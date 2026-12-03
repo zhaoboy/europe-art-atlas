@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>欧洲时序 · 历史地图</title>
+    <meta
+      name="description"
+      content="沿着时间轴查看欧洲国家边界、历史事件与人物。"
+    />
+    <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand-lockup">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div>
+            <p class="eyebrow">ATLAS / EUROPE</p>
+            <h1>欧洲时序</h1>
+          </div>
+        </div>
+        <button class="about-button" id="about-button" type="button">
+          数据说明 <span>↗</span>
+        </button>
+      </header>
+
+      <section class="hero-copy">
+        <h2>欧洲历史地图 <span class="hero-period">1914–1993</span></h2>
+        <p class="hero-note">
+          拖动时间轴看疆域变化。<br />点击地图上的政权或事件，继续阅读。
+        </p>
+      </section>
+
+      <div class="atlas-grid">
+        <section class="map-section" aria-label="欧洲历史地图">
+          <div id="map" class="map" aria-label="可交互历史边界地图"></div>
+          <div class="map-overlay map-caption">
+            <span class="caption-dot"></span
+            ><span id="snapshot-label">1914-06-01 · 一战前夕</span>
+          </div>
+          <div class="map-controls" aria-label="地图控制">
+            <button type="button" id="zoom-in" aria-label="放大">+</button>
+            <button type="button" id="zoom-out" aria-label="缩小">−</button>
+            <button type="button" id="reset-view" aria-label="重置视野">
+              ⌂
+            </button>
+          </div>
+          <div class="map-legend" id="map-legend"></div>
+          <p class="load-error" id="load-error" hidden>
+            地图数据加载失败。请通过本地服务器打开后重试。
+          </p>
+        </section>
+
+        <section class="timeline-panel" aria-label="时间轴">
+          <div class="timeline-heading">
+            <div>
+              <p class="eyebrow">地图取景日</p>
+              <div class="timeline-date" aria-live="polite">
+                <time id="date-year">1914-06-01</time
+                ><span class="date-divider">—</span
+                ><span id="date-name">一战前夕</span>
+              </div>
+            </div>
+            <div class="timeline-arrows">
+              <button
+                id="prev-snapshot"
+                type="button"
+                aria-label="上一个时间点"
+              >
+                ←
+              </button>
+              <button
+                id="next-snapshot"
+                type="button"
+                aria-label="下一个时间点"
+              >
+                →
+              </button>
+            </div>
+          </div>
+          <div class="timeline-track-wrap">
+            <input
+              id="timeline-slider"
+              class="timeline-slider"
+              type="range"
+              min="1914"
+              max="1993"
+              value="1914"
+              aria-label="地图取景年份"
+            />
+            <div class="timeline-ticks" id="timeline-ticks"></div>
+          </div>
+        </section>
+
+        <aside class="story-content" aria-label="历史详情">
+          <div
+            class="detail-panel"
+            id="detail-panel"
+            tabindex="-1"
+            aria-live="polite"
+          ></div>
+          <h3 class="event-list-title">相关事件</h3>
+          <div class="event-list" id="event-list"></div>
+        </aside>
+      </div>
+
+      <section class="story-grid" aria-label="波兰故事">
+        <div class="story-intro">
+          <p class="eyebrow">精选故事</p>
+          <h3>波兰的<br /><em>回归与西移</em></h3>
+          <p>
+            1795
+            年后消失在地图上的波兰，在一战结束时重新出现。二战后，波兰的国界向西移动。
+          </p>
+          <button class="text-button" id="poland-focus" type="button">
+            聚焦波兰 <span>→</span>
+          </button>
+          <div
+            class="story-steps"
+            id="story-steps"
+            aria-label="比较波兰边界"
+          ></div>
+        </div>
+      </section>
+
+      <footer class="source-footer">
+        <div>
+          <span class="eyebrow">历史边界</span
+          ><a href="https://icr.ethz.ch/data/cshapes/">CShapes 2.0</a
+          ><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
+            >CC BY-NC-SA 4.0</a
+          >
+        </div>
+        <div>
+          <span class="eyebrow">地理底图</span
+          ><a href="https://www.naturalearthdata.com/about/terms-of-use/"
+            >Natural Earth · 公共领域</a
+          >
+        </div>
+      </footer>
+    </main>
+
+    <dialog class="about-modal" id="about-modal" aria-labelledby="about-title">
+      <form method="dialog">
+        <button class="modal-close" type="submit" aria-label="关闭">×</button>
+      </form>
+      <h2 id="about-title">地图数据说明</h2>
+      <p>
+        本地图采用 CShapes 2.0
+        的政权边界，按日期节选欧洲记录。灰色陆地表示边界层未覆盖的地区。部分小国、历史占领区及争议边界有待补充。
+      </p>
+      <p>
+        CShapes 的 1939 年记录仍保留了奥地利和捷克斯洛伐克。本版采用 1937
+        年末作为战前快照，保留独立标注日期的 1939 年事件。
+      </p>
+      <p>
+        历史边界经 Schvitz、Rüegger、Girardin、Cederman、Weidmann 与 Gleditsch
+        的
+        <a href="https://icr.ethz.ch/data/cshapes/">CShapes 2.0</a> 节选，采用
+        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
+          >CC BY-NC-SA 4.0</a
+        >。
+      </p>
+    </dialog>
+
+    <script src="vendor/leaflet/leaflet.js"></script>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
