@@ -1,15 +1,37 @@
 import {
   countryName,
-  events,
-  people,
-  snapshots,
+  events as modernEvents,
+  people as modernPeople,
+  snapshots as modernSnapshots,
   territoryNote,
 } from "./history.js";
+import {
+  englandEvents,
+  englandPeople,
+  englandSnapshots,
+  englandTerritories,
+} from "./england.js";
+import { createTerrainLayer } from "./map/terrain.js";
+import { createWaterLayer } from "./map/water.js";
 
 const mapBounds = L.latLngBounds([
   [33, -25],
   [72, 61],
 ]);
+const englandBounds = L.latLngBounds([
+  [49.1, -8.6],
+  [58.8, 3.1],
+]);
+const snapshots = [...englandSnapshots, ...modernSnapshots];
+const modernStart = englandSnapshots.length;
+const events = [
+  ...englandEvents,
+  ...modernEvents.map((event) => ({
+    ...event,
+    snapshot: event.snapshot + modernStart,
+  })),
+];
+const people = { ...englandPeople, ...modernPeople };
 const map = L.map("map", {
   zoomControl: false,
   attributionControl: false,
@@ -86,13 +108,29 @@ const labels = {
   640: [39.4, 32.4],
 };
 const years = snapshots.map((snapshot) => Number(snapshot.date.slice(0, 4)));
-let dataset;
+let englandData;
+let modernData;
 let index = 0;
 let selectedCountry = null;
 let selectedEvent = null;
 let selectedPerson = null;
 let boundaryLayer;
 let boundaries = new Map();
+let waterOverlay;
+
+function isEngland(snapshot = index) {
+  return snapshot < modernStart;
+}
+
+function displayDate(snapshot = index) {
+  return isEngland(snapshot) ? `${years[snapshot]} 年` : snapshots[snapshot].date;
+}
+
+function territoryName(code) {
+  return isEngland()
+    ? boundaries.get(code).feature.properties.name
+    : countryName(code, years[index]);
+}
 
 function button(label, className, onClick) {
   const control = document.createElement("button");
@@ -119,20 +157,33 @@ function sourceLink(name, url) {
 }
 
 function resetView() {
-  map.fitBounds(mapBounds, { padding: [12, 14], animate: false });
+  map.off("zoomend", resetView);
+  if (map.getPane("mapPane").classList.contains("leaflet-zoom-anim")) {
+    map.once("zoomend", resetView);
+    return;
+  }
+  map.fitBounds(isEngland() ? englandBounds : mapBounds, {
+    padding: [12, 14],
+    animate: false,
+  });
 }
 
 function colorFor(code) {
-  return countryColors[code] ?? colors[(code * 13) % colors.length];
+  return (
+    englandTerritories[code]?.color ??
+    countryColors[code] ??
+    colors[(code * 13) % colors.length]
+  );
 }
 
-function countryStyle(code) {
+function countryStyle(code, hovered = false) {
   const selected = selectedCountry === code;
   return {
-    color: selected ? "#2d302e" : "#566561",
-    weight: selected ? 2 : 0.65,
+    color: selected ? "#65736e" : "#566561",
+    dashArray: isEngland() ? "4 3" : null,
+    weight: selected || hovered ? 1 : 0.65,
     fillColor: colorFor(code),
-    fillOpacity: selected ? 1 : 0.84,
+    fillOpacity: selected || hovered ? 1 : 0.84,
   };
 }
 
@@ -185,9 +236,15 @@ function showDetails() {
   const country = boundaries.get(selectedCountry);
   if (country) {
     details.append(
-      item("p", `${snapshots[index].date} · 地图取景日`, "eyebrow"),
-      item("h3", countryName(selectedCountry, years[index])),
+      item("p", `${displayDate()} · ${isEngland() ? "范围示意" : "地图取景日"}`, "eyebrow"),
+      item("h3", territoryName(selectedCountry)),
     );
+    const historical = englandTerritories[selectedCountry];
+    if (historical) {
+      if (historical.note) details.append(item("p", historical.note));
+      details.append(sourceLink("历史背景来源", historical.source));
+      return;
+    }
     const note = territoryNote(selectedCountry, years[index]);
     if (note) details.append(item("p", note));
     details.append(
@@ -196,10 +253,12 @@ function showDetails() {
     return;
   }
   details.append(
-    item("p", `${snapshots[index].date} · 地图取景日`, "eyebrow"),
+    item("p", `${displayDate()} · ${isEngland() ? "地图取景年" : "地图取景日"}`, "eyebrow"),
     item("h3", snapshots[index].title),
   );
-  details.append(item("p", "选择一个政权查看边界，或打开下面的相关事件。"));
+  details.append(
+    item("p", snapshots[index].summary ?? "选择一个政权查看边界，或打开下面的相关事件。"),
+  );
 }
 
 function revealDetails() {
@@ -244,7 +303,7 @@ function openEvent(event, fromList = false) {
     : null;
   if (event.snapshot !== index) showSnapshot(event.snapshot, true);
   else renderSelection();
-  map.setView(event.position, Math.max(map.getZoom(), 4.75));
+  map.setView(event.position, Math.max(map.getZoom(), 4.75), { animate: false });
   if (!fromList) revealDetails();
   else details.focus({ preventScroll: true });
 }
@@ -253,17 +312,46 @@ function refreshLabels() {
   countryLabels.clearLayers();
   const zoom = map.getZoom();
   const occupied = [];
-  for (const [code, position] of Object.entries(labels)) {
-    const countryCode = Number(code);
-    if (!boundaries.has(countryCode)) continue;
-    if (countryCode === 290 && years[index] < 1940)
-      positionForLabel(countryCode, [52.1, 24.7]);
-    else positionForLabel(countryCode, position);
+  if (isEngland()) {
+    for (const [code, layer] of boundaries) {
+      const position = layer.feature.properties.label;
+      if (position) positionForLabel(code, position);
+    }
+  } else {
+    for (const [code, position] of Object.entries(labels)) {
+      const countryCode = Number(code);
+      if (!boundaries.has(countryCode)) continue;
+      if (countryCode === 290 && years[index] < 1940)
+        positionForLabel(countryCode, [52.1, 24.7]);
+      else positionForLabel(countryCode, position);
+    }
+  }
+  if (waterOverlay && map.hasLayer(waterOverlay.layer)) {
+    eventMarkers.eachLayer((marker) => {
+      const point = map.latLngToContainerPoint(marker.getLatLng());
+      occupied.push({ x: point.x, y: point.y, width: 22, height: 22 });
+    });
+    const rect = map.getContainer().getBoundingClientRect();
+    for (const selector of [
+      ".map-caption",
+      ".map-controls",
+      ".map-layers",
+      ".map-legend",
+    ]) {
+      const area = document.querySelector(selector).getBoundingClientRect();
+      occupied.push({
+        x: area.left - rect.left + area.width / 2,
+        y: area.top - rect.top + area.height / 2,
+        width: area.width + 4,
+        height: area.height + 4,
+      });
+    }
+    waterOverlay.refreshLabels(occupied);
   }
 
   function positionForLabel(code, position) {
-    const name = countryName(code, years[index]);
-    const point = map.latLngToLayerPoint(position);
+    const name = territoryName(code);
+    const point = map.latLngToContainerPoint(position);
     const width = name.length * 11;
     if (
       zoom < 4 &&
@@ -278,7 +366,7 @@ function refreshLabels() {
       )
     )
       return;
-    occupied.push({ x: point.x, y: point.y, width });
+    occupied.push({ x: point.x, y: point.y, width, height: 18 });
     L.marker(position, {
       pane: "country-labels",
       interactive: false,
@@ -314,9 +402,11 @@ function renderSelection() {
     marker.on("click", () => openEvent(event));
     marker.addTo(eventMarkers);
   }
+  refreshLabels();
 }
 
-function showSnapshot(next, preserveEvent = false, moveSlider = true) {
+function showSnapshot(next, preserveEvent = false) {
+  const changeView = isEngland(index) !== isEngland(next);
   index = next;
   const snapshot = snapshots[index];
   if (!preserveEvent) {
@@ -325,6 +415,7 @@ function showSnapshot(next, preserveEvent = false, moveSlider = true) {
   }
   boundaryLayer?.remove();
   boundaries = new Map();
+  const dataset = isEngland() ? englandData : modernData;
   const features = dataset.snapshots[snapshot.date].map(
     (id) => dataset.features[id],
   );
@@ -334,37 +425,42 @@ function showSnapshot(next, preserveEvent = false, moveSlider = true) {
       const code = feature.properties.code;
       boundaries.set(code, layer);
       layer.bindTooltip(
-        countryName(code, years[index]) ?? feature.properties.name,
+        territoryName(code) ?? feature.properties.name,
         { sticky: true },
       );
       layer.on("mouseover", () =>
-        layer.setStyle({ weight: 1.8, fillOpacity: 1 }),
+        layer.setStyle(countryStyle(code, true)),
       );
       layer.on("mouseout", () => layer.setStyle(countryStyle(code)));
       layer.on("click", () => openCountry(code));
     },
   }).addTo(map);
   if (!boundaries.has(selectedCountry)) selectedCountry = null;
-  refreshLabels();
-  renderSelection();
 
-  element("snapshot-label").textContent =
-    `${snapshot.date} · ${snapshot.title}`;
+  const caption = displayDate();
+  element("snapshot-label").textContent = `${caption} · ${snapshot.title}`;
+  element("date-kind").textContent = isEngland() ? "地图取景年" : "地图取景日";
+  element("legend-england").hidden = !isEngland();
+  element("legend-poland").hidden = isEngland();
+  if (changeView) resetView();
+  renderSelection();
   element("date-year").dateTime = snapshot.date;
-  element("date-year").textContent = snapshot.date;
+  element("date-year").textContent = caption;
   element("date-name").textContent = snapshot.title;
-  if (moveSlider) slider.value = years[index];
-  slider.setAttribute("aria-valuetext", `${snapshot.date} ${snapshot.title}`);
+  slider.value = index;
+  slider.setAttribute("aria-valuetext", `${caption} ${snapshot.title}`);
   const timelineButtons = element("timeline-ticks").querySelectorAll("button");
   timelineButtons.forEach((control, i) =>
     control.setAttribute("aria-pressed", String(i === index)),
   );
   element("prev-snapshot").disabled = index === 0;
   element("next-snapshot").disabled = index === snapshots.length - 1;
+  element("england-start").setAttribute("aria-pressed", String(isEngland()));
+  element("poland-start").setAttribute("aria-pressed", String(!isEngland()));
   element("story-steps")
     .querySelectorAll("button")
     .forEach((control, i) =>
-      control.setAttribute("aria-pressed", String(i === index)),
+      control.setAttribute("aria-pressed", String(i + modernStart === index)),
     );
 }
 
@@ -379,29 +475,27 @@ function focusPoland(next) {
   selectedEvent = null;
   selectedPerson = null;
   renderSelection();
-  map.setView([52.2, 21], 5);
+  map.setView([52.2, 21], 5, { animate: false });
   element("map").scrollIntoView({ block: "center" });
 }
 
 function controls() {
   const timeline = element("timeline-ticks");
+  const keyYears = new Set([40, 650, 927, 1189, 1485, 1914, 1949, 1993]);
+  const compactYears = new Set([40, 650, 927, 1485, 1949, 1993]);
+  slider.max = snapshots.length - 1;
   for (const [i, year] of years.entries()) {
     const control = button(year, "timeline-tick", () => showSnapshot(i));
-    control.style.left = `${((year - years[0]) / (years.at(-1) - years[0])) * 100}%`;
+    control.classList.toggle("timeline-tick-key", keyYears.has(year));
+    control.classList.toggle("timeline-tick-compact", compactYears.has(year));
+    control.style.left = `${(i / (snapshots.length - 1)) * 100}%`;
     control.title = snapshots[i].title;
+    control.setAttribute("aria-label", `${year} 年 · ${snapshots[i].title}`);
     timeline.append(control);
   }
   slider.addEventListener("input", () => {
-    const year = Number(slider.value);
-    const closest = years.reduce(
-      (best, candidate, i) =>
-        Math.abs(candidate - year) < Math.abs(years[best] - year) ? i : best,
-      0,
-    );
-    if (closest !== index) showSnapshot(closest, false, false);
-  });
-  slider.addEventListener("change", () => {
-    slider.value = years[index];
+    const next = Number(slider.value);
+    if (next !== index) showSnapshot(next);
   });
   slider.addEventListener("keydown", (event) => {
     if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
@@ -414,12 +508,14 @@ function controls() {
   element("zoom-in").addEventListener("click", () => map.zoomIn());
   element("zoom-out").addEventListener("click", () => map.zoomOut());
   element("reset-view").addEventListener("click", resetView);
+  element("england-start").addEventListener("click", () => showSnapshot(0));
+  element("poland-start").addEventListener("click", () => showSnapshot(modernStart));
   element("poland-focus").addEventListener("click", () =>
-    focusPoland(boundaries.has(290) ? index : 1),
+    focusPoland(boundaries.has(290) ? index : modernStart + 1),
   );
-  for (const [i, year] of years.slice(0, 4).entries()) {
+  for (const [i, snapshot] of modernSnapshots.slice(0, 4).entries()) {
     element("story-steps").append(
-      button(year, "story-step", () => focusPoland(i)),
+      button(snapshot.date.slice(0, 4), "story-step", () => focusPoland(i + modernStart)),
     );
   }
   element("about-button").addEventListener("click", () =>
@@ -433,24 +529,62 @@ async function readJson(path) {
   return response.json();
 }
 
+function connectOverlay(id, layer, onChange = () => {}) {
+  if (!layer) return;
+  const control = element(id);
+  layer.addTo(map);
+  control.disabled = false;
+  control.setAttribute("aria-pressed", "true");
+  control.addEventListener("click", () => {
+    const visible = !map.hasLayer(layer);
+    if (visible) layer.addTo(map);
+    else layer.remove();
+    control.setAttribute("aria-pressed", String(visible));
+    onChange(visible);
+  });
+}
+
 async function init() {
-  const [land, snapshotsData] = await Promise.all([
+  const optional = (path) =>
+    readJson(path).catch((error) => {
+      console.error(error);
+      return null;
+    });
+  const [land, terrain, water, england, modern] = await Promise.all([
     readJson("data/natural-earth-land.geojson"),
+    optional("assets/terrain/index.json"),
+    optional("data/europe-water.geojson"),
+    readJson("data/england-snapshots.json"),
     readJson("data/europe-snapshots.json"),
   ]);
-  dataset = snapshotsData;
+  englandData = england;
+  modernData = modern;
   resetView();
   L.geoJSON(land, {
     interactive: false,
     style: { stroke: false, fillColor: "#d4d4c9", fillOpacity: 1 },
   }).addTo(map);
+  if (water) waterOverlay = createWaterLayer(map, water);
+  connectOverlay("toggle-terrain", terrain && createTerrainLayer(map, terrain));
+  const waterLegend = item("span", "河湖", "legend-item legend-water");
+  waterLegend.hidden = !waterOverlay;
+  const englandLegend = item("span", "范围示意", "legend-item legend-england");
+  englandLegend.id = "legend-england";
+  const polandLegend = item("span", "波兰", "legend-item legend-poland");
+  polandLegend.id = "legend-poland";
   element("map-legend").append(
-    item("span", "波兰", "legend-item legend-poland"),
+    englandLegend,
+    polandLegend,
     item("span", "边界层未覆盖", "legend-item legend-missing"),
+    waterLegend,
   );
+  connectOverlay("toggle-water", waterOverlay?.layer, (visible) => {
+    waterLegend.hidden = !visible;
+    refreshLabels();
+  });
   controls();
   showSnapshot(0);
-  map.on("zoomend", refreshLabels);
+  map.on("moveend", refreshLabels);
 }
 
 init().catch((error) => {

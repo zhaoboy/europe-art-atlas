@@ -9,6 +9,7 @@
   --sage: #728b7d;
   --blue: #5c7f91;
   --map-sea: #dce7e6;
+  --map-water-line: #416b80;
   --serif: "Noto Serif SC", Georgia, serif;
   --sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 }
@@ -129,6 +130,9 @@ h1 {
   font-family: var(--sans);
   background: var(--map-sea);
 }
+.map .leaflet-overlay-pane path.leaflet-interactive:focus:not(:focus-visible) {
+  outline: none;
+}
 .leaflet-control-attribution {
   display: none;
 }
@@ -156,6 +160,31 @@ h1 {
   height: 7px;
   background: var(--accent);
   border-radius: 50%;
+}
+.map-layers {
+  position: absolute;
+  top: 18px;
+  right: 17px;
+  z-index: 500;
+  display: flex;
+  gap: 4px;
+}
+.map-layers button {
+  min-height: 32px;
+  padding: 0 10px;
+  border: 1px solid rgba(23, 32, 35, 0.22);
+  background: var(--paper);
+  color: var(--muted);
+  font-size: 11px;
+  cursor: pointer;
+}
+.map-layers button[aria-pressed="true"] {
+  background: #38505a;
+  color: white;
+}
+.map-layers button:disabled {
+  opacity: 0.55;
+  cursor: default;
 }
 .map-controls {
   position: absolute;
@@ -450,6 +479,23 @@ h1 {
   white-space: nowrap;
   text-shadow: 0 1px 2px #fff9;
 }
+.water-label {
+  color: #254c63;
+  font-size: 10px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 16px;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow:
+    -1px 0 #e9f0ef,
+    0 1px #e9f0ef,
+    1px 0 #e9f0ef,
+    0 -1px #e9f0ef;
+}
+.water-label-lake {
+  font-style: normal;
+}
 .history-pin {
   background: #a33524;
   border: 2px solid #fff7e9;
@@ -472,6 +518,13 @@ h1 {
 }
 .legend-missing::before {
   background: #d4d4c9;
+}
+.legend-water::before {
+  background: var(--map-sea);
+  border-color: var(--map-water-line);
+}
+.legend-item[hidden] {
+  display: none;
 }
 .timeline-track-wrap {
   position: relative;
@@ -615,9 +668,15 @@ input:focus-visible {
     left: 9px;
     top: 9px;
   }
+  .map-layers {
+    right: 9px;
+    top: 9px;
+  }
   .map-legend {
     left: 9px;
     bottom: 9px;
+    max-width: calc(100% - 120px);
+    flex-wrap: wrap;
     gap: 7px;
   }
   .map-controls {
@@ -630,6 +689,12 @@ input:focus-visible {
   }
   .story-grid {
     padding-top: 25px;
+  }
+}
+
+@media (max-width: 365px) {
+  .map-layers {
+    top: 45px;
   }
 }
 
@@ -718,5 +783,74 @@ input:focus-visible {
   }
   .story-intro h3 {
     margin-bottom: 16px;
+  }
+}
+
+.atlas-sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+.atlas-sections button {
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  cursor: pointer;
+}
+.atlas-sections button[aria-pressed="true"],
+.atlas-sections button:hover {
+  border-color: var(--accent-deep);
+  color: var(--accent-deep);
+}
+.legend-england::before {
+  border-style: dashed;
+  background: #c2694e;
+}
+.timeline-track-wrap {
+  padding-inline: 22px;
+}
+.timeline-tick:nth-last-child(2),
+.timeline-tick:last-child {
+  transform: translateX(-50%);
+}
+.timeline-note {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+@media (max-width: 1080px) {
+  .timeline-tick {
+    width: min(28px, 5vw);
+    padding-top: 8px;
+  }
+  .timeline-tick:not(.timeline-tick-key) {
+    color: transparent;
+  }
+  .timeline-tick::before {
+    content: "";
+    position: absolute;
+    inset: 4px auto auto 50%;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--muted);
+    transform: translateX(-50%);
+  }
+  .timeline-tick[aria-pressed="true"]::before {
+    background: var(--accent-deep);
+  }
+}
+@media (max-width: 480px) {
+  .timeline-tick {
+    font-size: 10px;
+  }
+  .timeline-tick:not(.timeline-tick-compact) {
+    color: transparent;
+  }
+  .map-layers {
+    top: 45px;
   }
 }
