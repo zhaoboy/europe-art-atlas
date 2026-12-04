@@ -11,8 +11,36 @@ import {
   englandSnapshots,
   englandTerritories,
 } from "./england.js";
+import {
+  franceEvents,
+  francePeople,
+  franceSnapshots,
+  franceTerritories,
+} from "./france.js";
 import { createTerrainLayer } from "./map/terrain.js";
 import { createWaterLayer } from "./map/water.js";
+import {
+  eventArticles,
+  personArticles,
+  snapshotArticles,
+  territoryArticle,
+  wikipediaUrl,
+} from "./wikipedia.js";
+import {
+  greeceEvents,
+  greecePeople,
+  greecePlaces,
+  greeceSnapshots,
+  greeceTerritories,
+} from "./history/greece.js";
+import {
+  romeEvents,
+  romePeople,
+  romePlaces,
+  romeSnapshots,
+  romeTerritories,
+  sharedRomeEvents,
+} from "./history/rome.js";
 
 const mapBounds = L.latLngBounds([
   [33, -25],
@@ -22,16 +50,87 @@ const englandBounds = L.latLngBounds([
   [49.1, -8.6],
   [58.8, 3.1],
 ]);
-const snapshots = [...englandSnapshots, ...modernSnapshots];
-const modernStart = englandSnapshots.length;
+const franceBounds = L.latLngBounds([
+  [42.1, -5.6],
+  [51.5, 8.7],
+]);
+const aegeanBounds = L.latLngBounds([
+  [34.7, 20.2],
+  [41.7, 29.8],
+]);
+const hellenisticBounds = L.latLngBounds([
+  [27.8, 13.5],
+  [42.5, 49],
+]);
+const italyBounds = L.latLngBounds([
+  [34.5, 7.8],
+  [44.8, 22.3],
+]);
+const mediterraneanBounds = L.latLngBounds([
+  [27.0, -10.5],
+  [51.8, 41.8],
+]);
+const standardPanBounds = L.latLngBounds([
+  [21, -42],
+  [77, 81],
+]);
+const romanPanBounds = L.latLngBounds([
+  [-12, -42],
+  [77, 81],
+]);
+const ancientByDate = {
+  greece: new Map(greeceSnapshots.map((snapshot) => [snapshot.date, snapshot])),
+  rome: new Map(romeSnapshots.map((snapshot) => [snapshot.date, snapshot])),
+};
+const ancientDates = [
+  ...new Set([...ancientByDate.greece.keys(), ...ancientByDate.rome.keys()]),
+].sort((a, b) => Number(a) - Number(b));
+const franceByDate = new Map(
+  franceSnapshots.map((snapshot) => [snapshot.date, snapshot]),
+);
+const englandByDate = new Map(
+  englandSnapshots.map((snapshot) => [snapshot.date, snapshot]),
+);
+const medievalDates = [
+  ...new Set([...englandByDate.keys(), ...franceByDate.keys()]),
+].sort();
+const snapshots = [
+  ...ancientDates.map(
+    (date) => ancientByDate.greece.get(date) ?? ancientByDate.rome.get(date),
+  ),
+  ...medievalDates.map(
+    (date) => englandByDate.get(date) ?? franceByDate.get(date),
+  ),
+  ...modernSnapshots,
+];
+const medievalStart = ancientDates.length;
+const modernStart = medievalStart + medievalDates.length;
 const events = [
-  ...englandEvents,
+  ...romeEvents.map((event) => ({ ...event, region: "rome" })),
+  ...greeceEvents.map((event) => ({ ...event, region: "greece" })),
+  ...englandEvents.map((event) => ({
+    ...event,
+    region: "england",
+    snapshot: englandSnapshots[event.snapshot].date,
+  })),
+  ...franceEvents.map((event) => ({ ...event, region: "france" })),
   ...modernEvents.map((event) => ({
     ...event,
-    snapshot: event.snapshot + modernStart,
+    snapshot: modernSnapshots[event.snapshot].date,
   })),
-];
-const people = { ...englandPeople, ...modernPeople };
+].map((event) => ({
+  ...event,
+  snapshot: snapshots.findIndex(({ date }) => date === event.snapshot),
+}));
+const people = {
+  ...greecePeople,
+  ...romePeople,
+  ...englandPeople,
+  ...francePeople,
+  ...modernPeople,
+};
+const places = { ...greecePlaces, ...romePlaces };
+const ancientTerritories = { ...greeceTerritories, ...romeTerritories };
 const map = L.map("map", {
   zoomControl: false,
   attributionControl: false,
@@ -40,10 +139,7 @@ const map = L.map("map", {
   zoomDelta: 0.75,
   minZoom: 2,
   maxZoom: 7,
-  maxBounds: [
-    [28, -42],
-    [77, 81],
-  ],
+  maxBounds: standardPanBounds,
 });
 const element = (id) => document.getElementById(id);
 const slider = element("timeline-slider");
@@ -107,27 +203,74 @@ const labels = {
   395: [65.1, -18.7],
   640: [39.4, 32.4],
 };
-const years = snapshots.map((snapshot) => Number(snapshot.date.slice(0, 4)));
+const years = snapshots.map(
+  (snapshot) => snapshot.year ?? Number(snapshot.date.slice(0, 4)),
+);
+let greeceData;
+let romeData;
 let englandData;
+let franceData;
 let modernData;
 let index = 0;
+let ancientFocus = "greece";
+let medievalFocus = "england";
 let selectedCountry = null;
 let selectedEvent = null;
 let selectedPerson = null;
+let selectedPlace = null;
 let boundaryLayer;
+let standardLand;
+let detailedLand;
 let boundaries = new Map();
 let waterOverlay;
 
-function isEngland(snapshot = index) {
-  return snapshot < modernStart;
+function isMedieval(snapshot = index) {
+  return snapshot >= medievalStart && snapshot < modernStart;
+}
+
+function isAncient(snapshot = index) {
+  return snapshot < medievalStart;
+}
+
+function ancientRegion(date, preferred = ancientFocus) {
+  if (ancientByDate[preferred].has(date)) return preferred;
+  return preferred === "greece" ? "rome" : "greece";
+}
+
+function eventInRegion(event, region = ancientFocus) {
+  return (
+    event.region === region ||
+    (region === "rome" && sharedRomeEvents.has(event.id))
+  );
+}
+
+function eventsAtSnapshot() {
+  return events.filter(
+    (event) =>
+      event.snapshot === index && (!isAncient() || eventInRegion(event)),
+  );
+}
+
+function overview(snapshot = index) {
+  const base = snapshots[snapshot];
+  if (isAncient(snapshot)) {
+    return ancientByDate[ancientRegion(base.date)].get(base.date);
+  }
+  return medievalFocus === "france"
+    ? (franceByDate.get(base.date) ?? base)
+    : base;
 }
 
 function displayDate(snapshot = index) {
-  return isEngland(snapshot) ? `${years[snapshot]} 年` : snapshots[snapshot].date;
+  if (isAncient(snapshot)) return `公元前 ${-years[snapshot]} 年`;
+  return isMedieval(snapshot)
+    ? `${years[snapshot]} 年`
+    : snapshots[snapshot].date;
 }
 
 function territoryName(code) {
-  return isEngland()
+  if (isAncient()) return ancientTerritories[code].name;
+  return isMedieval()
     ? boundaries.get(code).feature.properties.name
     : countryName(code, years[index]);
 }
@@ -156,13 +299,31 @@ function sourceLink(name, url) {
   return link;
 }
 
+function wikipediaLink(article) {
+  const link = sourceLink("维基百科 ↗", wikipediaUrl(article));
+  link.classList.add("wikipedia-link");
+  return link;
+}
+
+function viewBounds() {
+  if (isAncient()) {
+    if (ancientFocus === "rome") {
+      return years[index] <= -241 ? italyBounds : mediterraneanBounds;
+    }
+    return years[index] < -334 ? aegeanBounds : hellenisticBounds;
+  }
+  if (isMedieval())
+    return medievalFocus === "france" ? franceBounds : englandBounds;
+  return mapBounds;
+}
+
 function resetView() {
   map.off("zoomend", resetView);
   if (map.getPane("mapPane").classList.contains("leaflet-zoom-anim")) {
     map.once("zoomend", resetView);
     return;
   }
-  map.fitBounds(isEngland() ? englandBounds : mapBounds, {
+  map.fitBounds(viewBounds(), {
     padding: [12, 14],
     animate: false,
   });
@@ -170,7 +331,9 @@ function resetView() {
 
 function colorFor(code) {
   return (
+    ancientTerritories[code]?.color ??
     englandTerritories[code]?.color ??
+    franceTerritories[code]?.[0] ??
     countryColors[code] ??
     colors[(code * 13) % colors.length]
   );
@@ -180,7 +343,7 @@ function countryStyle(code, hovered = false) {
   const selected = selectedCountry === code;
   return {
     color: selected ? "#65736e" : "#566561",
-    dashArray: isEngland() ? "4 3" : null,
+    dashArray: index < modernStart ? "4 3" : null,
     weight: selected || hovered ? 1 : 0.65,
     fillColor: colorFor(code),
     fillOpacity: selected || hovered ? 1 : 0.84,
@@ -190,6 +353,7 @@ function countryStyle(code, hovered = false) {
 function showDetails() {
   const event = selectedEvent;
   const person = people[selectedPerson];
+  const place = places[selectedPlace];
   details.replaceChildren();
   if (person) {
     details.append(
@@ -207,22 +371,36 @@ function showDetails() {
       button(`← ${event.title}`, "detail-action", () => {
         selectedPerson = null;
         showDetails();
+        if (isAncient()) renderEvents();
         details.focus({ preventScroll: true });
       }),
+      wikipediaLink(person.article ?? personArticles[selectedPerson]),
     );
     return;
   }
   if (event) {
     details.append(
-      item("p", `${event.date} · ${event.place}`, "eyebrow"),
+      item(
+        "p",
+        [event.date, event.category ?? event.place].join(" · "),
+        "eyebrow",
+      ),
       item("h3", event.title),
       item("p", event.summary),
     );
+    if (event.placeId) {
+      details.append(
+        button(`地点 · ${event.place}`, "detail-action", () =>
+          openPlace(event.placeId),
+        ),
+      );
+    }
     for (const id of event.people) {
       details.append(
         button(people[id].name, "detail-action", () => {
           selectedPerson = id;
           showDetails();
+          if (isAncient()) renderEvents();
           details.focus({ preventScroll: true });
         }),
       );
@@ -230,34 +408,82 @@ function showDetails() {
     details.append(
       button("在地图上查看", "detail-action", () => element("map").focus()),
       sourceLink(event.publisher, event.source),
+      wikipediaLink(event.article ?? eventArticles[event.id]),
+    );
+    return;
+  }
+  if (place) {
+    details.append(
+      item("p", "历史地点", "eyebrow"),
+      item("h3", place.name),
+      item("p", place.summary),
+      button("定位地点", "detail-action", () => {
+        locate(place.position);
+        element("map").focus();
+      }),
+      sourceLink(place.publisher, place.source),
+      wikipediaLink(place.article),
     );
     return;
   }
   const country = boundaries.get(selectedCountry);
   if (country) {
     details.append(
-      item("p", `${displayDate()} · ${isEngland() ? "范围示意" : "地图取景日"}`, "eyebrow"),
+      item(
+        "p",
+        `${displayDate()} · ${index < modernStart ? "范围示意" : "地图取景日"}`,
+        "eyebrow",
+      ),
       item("h3", territoryName(selectedCountry)),
     );
     const historical = englandTerritories[selectedCountry];
-    if (historical) {
+    const french = franceTerritories[selectedCountry];
+    const ancient = ancientTerritories[selectedCountry];
+    if (ancient) {
+      details.append(
+        item("p", ancient.note),
+        sourceLink("历史背景来源", ancient.source),
+      );
+    } else if (french) {
+      const [, , note, source] = french;
+      details.append(item("p", note), sourceLink("历史背景来源", source));
+    } else if (historical) {
       if (historical.note) details.append(item("p", historical.note));
       details.append(sourceLink("历史背景来源", historical.source));
-      return;
+    } else {
+      const note = territoryNote(selectedCountry, years[index]);
+      if (note) details.append(item("p", note));
+      details.append(
+        sourceLink(
+          "边界来源 · CShapes 2.0",
+          "https://icr.ethz.ch/data/cshapes/",
+        ),
+      );
     }
-    const note = territoryNote(selectedCountry, years[index]);
-    if (note) details.append(item("p", note));
     details.append(
-      sourceLink("边界来源 · CShapes 2.0", "https://icr.ethz.ch/data/cshapes/"),
+      wikipediaLink(
+        ancient?.article ??
+          french?.[1] ??
+          territoryArticle(selectedCountry, years[index]),
+      ),
     );
     return;
   }
+  const snapshot = overview();
   details.append(
-    item("p", `${displayDate()} · ${isEngland() ? "地图取景年" : "地图取景日"}`, "eyebrow"),
-    item("h3", snapshots[index].title),
+    item(
+      "p",
+      `${displayDate()} · ${index < modernStart ? "地图取景年" : "地图取景日"}`,
+      "eyebrow",
+    ),
+    item("h3", snapshot.title),
   );
   details.append(
-    item("p", snapshots[index].summary ?? "选择一个政权查看边界，或打开下面的相关事件。"),
+    item(
+      "p",
+      snapshot.summary ?? "选择一个政权查看边界，或打开下面的相关事件。",
+    ),
+    wikipediaLink(snapshot.article ?? snapshotArticles[snapshot.date]),
   );
 }
 
@@ -267,10 +493,33 @@ function revealDetails() {
 }
 
 function renderEvents() {
-  const related = selectedCountry
-    ? events.filter((event) => event.countries.includes(selectedCountry))
-    : events.filter((event) => event.snapshot === index);
+  const person = isAncient() ? people[selectedPerson] : null;
+  const related =
+    person || selectedPlace || selectedCountry
+      ? events.filter((event) => {
+          if (person)
+            return event.people.includes(selectedPerson) && event.placeId;
+          if (selectedPlace) return event.placeId === selectedPlace;
+          return (
+            event.countries.includes(selectedCountry) &&
+            (!isAncient() || eventInRegion(event))
+          );
+        })
+      : eventsAtSnapshot();
+  if (isMedieval()) {
+    related.sort(
+      (a, b) =>
+        Number(b.region === medievalFocus) - Number(a.region === medievalFocus),
+    );
+  } else {
+    related.sort((a, b) => a.snapshot - b.snapshot);
+  }
   eventList.replaceChildren();
+  element("event-list-title").textContent = person
+    ? "该人物的相关事件"
+    : selectedPlace
+      ? "该地点的相关事件"
+      : "相关事件";
   if (!related.length) {
     eventList.append(item("p", "这个政权的事件还有待补充。", "event-desc"));
     return;
@@ -289,21 +538,42 @@ function renderEvents() {
 
 function openCountry(code) {
   selectedCountry = code;
+  selectedPlace = null;
   selectedEvent = null;
   selectedPerson = null;
   renderSelection();
   revealDetails();
 }
 
+function locate(position) {
+  map.setView(position, Math.max(map.getZoom(), 4.75), { animate: false });
+}
+
+function openPlace(id) {
+  selectedPlace = id;
+  selectedCountry = null;
+  selectedEvent = null;
+  selectedPerson = null;
+  renderSelection();
+  locate(places[id].position);
+  revealDetails();
+}
+
 function openEvent(event, fromList = false) {
+  if (event.placeId !== selectedPlace) selectedPlace = null;
   selectedEvent = event;
   selectedPerson = null;
   selectedCountry = event.countries.includes(selectedCountry)
     ? selectedCountry
     : null;
-  if (event.snapshot !== index) showSnapshot(event.snapshot, true);
-  else renderSelection();
-  map.setView(event.position, Math.max(map.getZoom(), 4.75), { animate: false });
+  const region =
+    isAncient(event.snapshot) && !eventInRegion(event)
+      ? event.region
+      : ancientFocus;
+  if (event.snapshot !== index || region !== ancientFocus) {
+    showSnapshot(event.snapshot, true, region);
+  } else renderSelection();
+  locate(event.position);
   if (!fromList) revealDetails();
   else details.focus({ preventScroll: true });
 }
@@ -312,7 +582,7 @@ function refreshLabels() {
   countryLabels.clearLayers();
   const zoom = map.getZoom();
   const occupied = [];
-  if (isEngland()) {
+  if (index < modernStart) {
     for (const [code, layer] of boundaries) {
       const position = layer.feature.properties.label;
       if (position) positionForLabel(code, position);
@@ -386,7 +656,25 @@ function renderSelection() {
   showDetails();
   renderEvents();
   eventMarkers.clearLayers();
-  for (const event of events.filter((entry) => entry.snapshot === index)) {
+  const markedPlaces = new Set();
+  for (const event of eventsAtSnapshot()) {
+    if (event.placeId) {
+      if (markedPlaces.has(event.placeId)) continue;
+      markedPlaces.add(event.placeId);
+      const place = places[event.placeId];
+      const marker = L.marker(place.position, {
+        title: place.name,
+        alt: place.name,
+        icon: L.divIcon({
+          className: `history-pin place-pin${selectedPlace === event.placeId || selectedEvent?.placeId === event.placeId ? " active" : ""}`,
+          iconSize: [12, 12],
+        }),
+      });
+      marker.bindTooltip(place.name, { direction: "top", offset: [0, -9] });
+      marker.on("click", () => openPlace(event.placeId));
+      marker.addTo(eventMarkers);
+      continue;
+    }
     const marker = L.marker(event.position, {
       title: event.title,
       alt: event.title,
@@ -405,32 +693,65 @@ function renderSelection() {
   refreshLabels();
 }
 
-function showSnapshot(next, preserveEvent = false) {
-  const changeView = isEngland(index) !== isEngland(next);
+function snapshotFeatures(date) {
+  const readFeatures = (data, year) =>
+    data.snapshots[year].map((id) => data.features[id]);
+  if (isAncient())
+    return readFeatures(ancientFocus === "rome" ? romeData : greeceData, date);
+  if (!isMedieval()) return readFeatures(modernData, date);
+  const englandDate = englandDateAt(date);
+  const replaced =
+    {
+      "0486": [1010],
+      1204: [1051, 1052],
+      1453: [1053],
+    }[date] ?? [];
+  return [
+    ...readFeatures(englandData, englandDate).filter(
+      ({ properties }) => !replaced.includes(properties.code),
+    ),
+    ...readFeatures(franceData, date),
+  ];
+}
+
+function englandDateAt(date) {
+  return englandSnapshots.findLast((snapshot) => snapshot.date <= date).date;
+}
+
+function showSnapshot(
+  next,
+  preserveEvent = false,
+  preferredAncient = ancientFocus,
+) {
+  const previousBounds = viewBounds();
   index = next;
-  const snapshot = snapshots[index];
+  if (isAncient())
+    ancientFocus = ancientRegion(snapshots[index].date, preferredAncient);
+  const snapshot = overview();
   if (!preserveEvent) {
     selectedEvent = null;
     selectedPerson = null;
+    selectedPlace = null;
+  }
+  if (isAncient()) {
+    standardLand.remove();
+    if (!map.hasLayer(detailedLand)) detailedLand.addTo(map);
+  } else {
+    detailedLand.remove();
+    if (!map.hasLayer(standardLand)) standardLand.addTo(map);
   }
   boundaryLayer?.remove();
   boundaries = new Map();
-  const dataset = isEngland() ? englandData : modernData;
-  const features = dataset.snapshots[snapshot.date].map(
-    (id) => dataset.features[id],
-  );
+  const features = snapshotFeatures(snapshot.date);
   boundaryLayer = L.geoJSON(features, {
     style: (feature) => countryStyle(feature.properties.code),
     onEachFeature(feature, layer) {
       const code = feature.properties.code;
       boundaries.set(code, layer);
-      layer.bindTooltip(
-        territoryName(code) ?? feature.properties.name,
-        { sticky: true },
-      );
-      layer.on("mouseover", () =>
-        layer.setStyle(countryStyle(code, true)),
-      );
+      layer.bindTooltip(territoryName(code) ?? feature.properties.name, {
+        sticky: true,
+      });
+      layer.on("mouseover", () => layer.setStyle(countryStyle(code, true)));
       layer.on("mouseout", () => layer.setStyle(countryStyle(code)));
       layer.on("click", () => openCountry(code));
     },
@@ -439,24 +760,66 @@ function showSnapshot(next, preserveEvent = false) {
 
   const caption = displayDate();
   element("snapshot-label").textContent = `${caption} · ${snapshot.title}`;
-  element("date-kind").textContent = isEngland() ? "地图取景年" : "地图取景日";
-  element("legend-england").hidden = !isEngland();
-  element("legend-poland").hidden = isEngland();
-  if (changeView) resetView();
+  element("date-kind").textContent =
+    index < modernStart ? "地图取景年" : "地图取景日";
+  element("legend-england").hidden = index >= modernStart;
+  element("legend-poland").hidden = index < modernStart;
+  const earlierEngland = isMedieval() && !englandByDate.has(snapshot.date);
+  const timelineNote = element("timeline-note");
+  if (isAncient()) {
+    timelineNote.textContent =
+      "每格为一个地图快照。各事件的实际日期见词条；点击地图标记可查看该地点的事件。";
+  } else if (snapshot.date === "0486") {
+    timelineNote.textContent = "486 年的不列颠疆域尚未绘制。";
+  } else if (earlierEngland) {
+    timelineNote.textContent = `不列颠侧沿用 ${Number(englandDateAt(snapshot.date))} 年快照。`;
+  } else {
+    timelineNote.textContent = "每格为一个快照，各快照之间的实际时间间隔不同。";
+  }
+  if (previousBounds !== viewBounds()) {
+    const panBounds =
+      isAncient() && ancientFocus === "rome"
+        ? romanPanBounds
+        : standardPanBounds;
+    if (map.options.maxBounds !== panBounds) map.setMaxBounds(panBounds);
+    resetView();
+  }
   renderSelection();
-  element("date-year").dateTime = snapshot.date;
+  if (isAncient()) element("date-year").removeAttribute("datetime");
+  else element("date-year").dateTime = snapshot.date;
   element("date-year").textContent = caption;
   element("date-name").textContent = snapshot.title;
   slider.value = index;
   slider.setAttribute("aria-valuetext", `${caption} ${snapshot.title}`);
   const timelineButtons = element("timeline-ticks").querySelectorAll("button");
-  timelineButtons.forEach((control, i) =>
-    control.setAttribute("aria-pressed", String(i === index)),
-  );
+  timelineButtons.forEach((control, i) => {
+    const title = overview(i).title;
+    const year = years[i];
+    const yearLabel = year < 0 ? `公元前 ${-year} 年` : `${year} 年`;
+    control.title = title;
+    control.setAttribute("aria-label", `${yearLabel} · ${title}`);
+    control.setAttribute("aria-pressed", String(i === index));
+  });
   element("prev-snapshot").disabled = index === 0;
   element("next-snapshot").disabled = index === snapshots.length - 1;
-  element("england-start").setAttribute("aria-pressed", String(isEngland()));
-  element("poland-start").setAttribute("aria-pressed", String(!isEngland()));
+  for (const region of ["greece", "rome"]) {
+    element(`${region}-start`).setAttribute(
+      "aria-pressed",
+      String(isAncient() && ancientFocus === region),
+    );
+  }
+  element("england-start").setAttribute(
+    "aria-pressed",
+    String(isMedieval() && medievalFocus === "england"),
+  );
+  element("france-start").setAttribute(
+    "aria-pressed",
+    String(isMedieval() && medievalFocus === "france"),
+  );
+  element("poland-start").setAttribute(
+    "aria-pressed",
+    String(index >= modernStart),
+  );
   element("story-steps")
     .querySelectorAll("button")
     .forEach((control, i) =>
@@ -474,6 +837,7 @@ function focusPoland(next) {
   selectedCountry = boundaries.has(290) ? 290 : null;
   selectedEvent = null;
   selectedPerson = null;
+  selectedPlace = null;
   renderSelection();
   map.setView([52.2, 21], 5, { animate: false });
   element("map").scrollIntoView({ block: "center" });
@@ -481,16 +845,24 @@ function focusPoland(next) {
 
 function controls() {
   const timeline = element("timeline-ticks");
-  const keyYears = new Set([40, 650, 927, 1189, 1485, 1914, 1949, 1993]);
-  const compactYears = new Set([40, 650, 927, 1485, 1949, 1993]);
+  const keyYears = new Set([
+    -3000, -1200, -600, -480, -338, -301, -146, -27, 843, 1204, 1485, 1993,
+  ]);
+  const compactYears = new Set([-3000, -600, -338, -146, -27, 1485, 1993]);
+  timeline.style.setProperty(
+    "--timeline-tick-width",
+    `${100 / (snapshots.length - 1)}%`,
+  );
   slider.max = snapshots.length - 1;
   for (const [i, year] of years.entries()) {
-    const control = button(year, "timeline-tick", () => showSnapshot(i));
+    const control = button(
+      year < 0 ? `前${-year}` : year,
+      "timeline-tick",
+      () => showSnapshot(i),
+    );
     control.classList.toggle("timeline-tick-key", keyYears.has(year));
     control.classList.toggle("timeline-tick-compact", compactYears.has(year));
     control.style.left = `${(i / (snapshots.length - 1)) * 100}%`;
-    control.title = snapshots[i].title;
-    control.setAttribute("aria-label", `${year} 年 · ${snapshots[i].title}`);
     timeline.append(control);
   }
   slider.addEventListener("input", () => {
@@ -508,14 +880,37 @@ function controls() {
   element("zoom-in").addEventListener("click", () => map.zoomIn());
   element("zoom-out").addEventListener("click", () => map.zoomOut());
   element("reset-view").addEventListener("click", resetView);
-  element("england-start").addEventListener("click", () => showSnapshot(0));
-  element("poland-start").addEventListener("click", () => showSnapshot(modernStart));
+  for (const region of ["greece", "rome"]) {
+    element(`${region}-start`).addEventListener("click", () => {
+      const regionDates = ancientByDate[region];
+      const first = ancientDates.findIndex((date) => regionDates.has(date));
+      const previous = isAncient()
+        ? ancientDates.findLastIndex(
+            (date, i) => i <= index && regionDates.has(date),
+          )
+        : -1;
+      showSnapshot(previous >= 0 ? previous : first, false, region);
+      resetView();
+    });
+  }
+  for (const region of ["england", "france"]) {
+    element(`${region}-start`).addEventListener("click", () => {
+      medievalFocus = region;
+      showSnapshot(isMedieval() ? index : medievalStart);
+      resetView();
+    });
+  }
+  element("poland-start").addEventListener("click", () =>
+    showSnapshot(modernStart),
+  );
   element("poland-focus").addEventListener("click", () =>
     focusPoland(boundaries.has(290) ? index : modernStart + 1),
   );
   for (const [i, snapshot] of modernSnapshots.slice(0, 4).entries()) {
     element("story-steps").append(
-      button(snapshot.date.slice(0, 4), "story-step", () => focusPoland(i + modernStart)),
+      button(snapshot.date.slice(0, 4), "story-step", () =>
+        focusPoland(i + modernStart),
+      ),
     );
   }
   element("about-button").addEventListener("click", () =>
@@ -550,20 +945,42 @@ async function init() {
       console.error(error);
       return null;
     });
-  const [land, terrain, water, england, modern] = await Promise.all([
+  const [
+    land,
+    aegeanLand,
+    terrain,
+    water,
+    greece,
+    rome,
+    england,
+    france,
+    modern,
+  ] = await Promise.all([
     readJson("data/natural-earth-land.geojson"),
+    readJson("data/aegean-land.geojson"),
     optional("assets/terrain/index.json"),
     optional("data/europe-water.geojson"),
+    readJson("data/greece-snapshots.json"),
+    readJson("data/rome-snapshots.json"),
     readJson("data/england-snapshots.json"),
+    readJson("data/france-snapshots.json"),
     readJson("data/europe-snapshots.json"),
   ]);
+  greeceData = greece;
+  romeData = rome;
   englandData = england;
+  franceData = france;
   modernData = modern;
   resetView();
-  L.geoJSON(land, {
+  const landPane = map.createPane("land");
+  landPane.style.zIndex = 350;
+  const landStyle = {
+    pane: "land",
     interactive: false,
     style: { stroke: false, fillColor: "#d4d4c9", fillOpacity: 1 },
-  }).addTo(map);
+  };
+  standardLand = L.geoJSON(land, landStyle);
+  detailedLand = L.geoJSON(aegeanLand, landStyle);
   if (water) waterOverlay = createWaterLayer(map, water);
   connectOverlay("toggle-terrain", terrain && createTerrainLayer(map, terrain));
   const waterLegend = item("span", "河湖", "legend-item legend-water");

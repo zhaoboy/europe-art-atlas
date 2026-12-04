@@ -240,6 +240,7 @@ h1 {
 }
 .timeline-date #date-year {
   font: 600 24px var(--serif);
+  white-space: nowrap;
 }
 .timeline-date #date-name {
   font-size: 12px;
@@ -507,6 +508,11 @@ h1 {
   border-color: #a33524;
   box-shadow: 0 0 0 3px #aa4c3568;
 }
+.place-pin {
+  border-radius: 2px;
+  background: #38505a;
+  box-shadow: 0 0 0 1px #38505a;
+}
 .legend-item::before {
   content: "";
   width: 12px;
@@ -606,6 +612,11 @@ h1 {
   color: var(--accent-deep);
   text-underline-offset: 3px;
   margin-right: 10px;
+}
+.wikipedia-link {
+  display: block;
+  width: fit-content;
+  margin-top: 10px;
 }
 .event-list-title {
   margin: 24px 0 8px;
@@ -821,29 +832,32 @@ input:focus-visible {
   color: var(--muted);
   font-size: 11px;
 }
-@media (max-width: 1080px) {
-  .timeline-tick {
-    width: min(28px, 5vw);
-    padding-top: 8px;
-  }
-  .timeline-tick:not(.timeline-tick-key) {
-    color: transparent;
-  }
-  .timeline-tick::before {
-    content: "";
-    position: absolute;
-    inset: 4px auto auto 50%;
-    width: 4px;
-    height: 4px;
-    border-radius: 50%;
-    background: var(--muted);
-    transform: translateX(-50%);
-  }
-  .timeline-tick[aria-pressed="true"]::before {
-    background: var(--accent-deep);
-  }
+.timeline-ticks .timeline-tick {
+  width: min(42px, var(--timeline-tick-width, 100%));
+  padding-top: 8px;
+  white-space: nowrap;
+  text-align: center;
+}
+.timeline-tick:not(.timeline-tick-key) {
+  color: transparent;
+}
+.timeline-tick::before {
+  content: "";
+  position: absolute;
+  inset: 4px auto auto 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--muted);
+  transform: translateX(-50%);
+}
+.timeline-tick[aria-pressed="true"]::before {
+  background: var(--accent-deep);
 }
 @media (max-width: 480px) {
+  .timeline-date #date-year {
+    font-size: 17px;
+  }
   .timeline-tick {
     font-size: 10px;
   }

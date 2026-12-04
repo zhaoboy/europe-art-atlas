@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>重绘欧洲 · 40–1993</title>
+    <title>重绘欧洲 · 公元前 3000 年至 1993 年</title>
     <meta
       name="description"
-      content="沿着同一条时间轴查看英格兰早期历史和近现代欧洲的疆域、事件与人物。"
+      content="沿着同一条时间轴查看古希腊、罗马共和国、英法早期历史及近现代欧洲的疆域、事件与人物。"
     />
     <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
     <link rel="stylesheet" href="src/styles.css" />
@@ -29,15 +29,24 @@
       </header>
 
       <section class="hero-copy">
-        <h2>疆域变迁 <span class="hero-period">40–1993</span></h2>
+        <h2>疆域变迁 <span class="hero-period">前 3000 年–1993 年</span></h2>
         <p class="hero-note">
-          拖动时间轴看疆域变化。<br />点击地图上的政权或事件，继续阅读。
+          拖动时间轴看疆域变化。<br />点击地图上的政权或标记，查看词条。
         </p>
       </section>
 
       <nav class="atlas-sections" aria-label="时间轴专题">
-        <button type="button" id="england-start" aria-pressed="true">
+        <button type="button" id="greece-start" aria-pressed="true">
+          古希腊 · 前 3000–前 30
+        </button>
+        <button type="button" id="rome-start" aria-pressed="false">
+          罗马共和国 · 前 280–前 27
+        </button>
+        <button type="button" id="england-start" aria-pressed="false">
           英格兰 · 40–1485
+        </button>
+        <button type="button" id="france-start" aria-pressed="false">
+          法国 · 40–1485
         </button>
         <button type="button" id="poland-start" aria-pressed="false">
           波兰与欧洲 · 1914–1993
@@ -49,7 +58,9 @@
           <div id="map" class="map" aria-label="可交互历史边界地图"></div>
           <div class="map-overlay map-caption">
             <span class="caption-dot"></span
-            ><span id="snapshot-label">40 年 · 罗马征服前的不列颠</span>
+            ><span id="snapshot-label"
+              >公元前 3000 年 · 爱琴海的早期青铜时代</span
+            >
           </div>
           <div class="map-layers" role="group" aria-label="地图图层">
             <button
@@ -87,9 +98,9 @@
             <div>
               <p class="eyebrow" id="date-kind">地图取景年</p>
               <div class="timeline-date" aria-live="polite">
-                <time id="date-year" datetime="0040">40 年</time
+                <time id="date-year">公元前 3000 年</time
                 ><span class="date-divider">—</span
-                ><span id="date-name">罗马征服前的不列颠</span>
+                ><span id="date-name">爱琴海的早期青铜时代</span>
               </div>
             </div>
             <div class="timeline-arrows">
@@ -119,7 +130,9 @@
               aria-label="地图取景年份"
             />
             <div class="timeline-ticks" id="timeline-ticks"></div>
-            <p class="timeline-note">每格为一个快照，各快照之间的实际时间间隔不同。</p>
+            <p class="timeline-note" id="timeline-note">
+              每格为一个快照，各快照之间的实际时间间隔不同。
+            </p>
           </div>
         </section>
 
@@ -130,7 +143,7 @@
             tabindex="-1"
             aria-live="polite"
           ></div>
-          <h3 class="event-list-title">相关事件</h3>
+          <h3 class="event-list-title" id="event-list-title">相关事件</h3>
           <div class="event-list" id="event-list"></div>
         </aside>
       </div>
@@ -142,6 +155,13 @@
           <p>
             1795
             年后消失在地图上的波兰，在一战结束时重新出现。二战后，波兰的国界向西移动。
+            <a
+              class="source-link wikipedia-link"
+              href="https://en.wikipedia.org/wiki/Territorial_evolution_of_Poland"
+              target="_blank"
+              rel="noopener"
+              >维基百科 ↗</a
+            >
           </p>
           <button class="text-button" id="poland-focus" type="button">
             聚焦波兰 <span>→</span>
@@ -183,7 +203,17 @@
       </form>
       <h2 id="about-title">地图数据说明</h2>
       <p>
-        40–1485 年的快照以英格兰为主。色块与虚线示意政权、部族或势力的大致范围，
+        古希腊专题覆盖公元前 3000–30
+        年。青铜时代色块示意考古文化分布，后期色块示意主要城邦和王国的范围。地图标记对应地点，详情列出与该地点相关的事件及实际日期。
+      </p>
+      <p>
+        罗马共和国专题覆盖公元前 280–27
+        年，从皮洛士战争到奥古斯都获授称号。与古希腊专题重叠的年份可切换地图视角。色块概略示意罗马领地、部分行省、盟邦及周边政权。
+      </p>
+      <p>
+        40–1485
+        年的快照覆盖英格兰与法国。法国新增取景点通常沿用最近一张英格兰快照的不列颠侧疆域。486
+        年暂留空。 色块与虚线示意政权、部族或势力的大致范围，
         灰色陆地表示当前快照未绘制该地的归属。各图使用同一套当代海岸线、河湖和地形底图。
         历史背景可在政权和事件卡中查看。
       </p>
