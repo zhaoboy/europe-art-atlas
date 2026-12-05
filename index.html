@@ -6,7 +6,7 @@
     <title>重绘欧洲 · 公元前 3000 年至 1993 年</title>
     <meta
       name="description"
-      content="沿着同一条时间轴查看古希腊、罗马共和国、英法早期历史及近现代欧洲的疆域、事件与人物。"
+      content="按历史阶段查看古希腊、波斯、罗马、英法及近现代欧洲的疆域、事件与人物。"
     />
     <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
     <link rel="stylesheet" href="src/styles.css" />
@@ -31,55 +31,43 @@
       <section class="hero-copy">
         <h2>疆域变迁 <span class="hero-period">前 3000 年–1993 年</span></h2>
         <p class="hero-note">
-          拖动时间轴看疆域变化。<br />点击地图上的政权或标记，查看词条。
+          选择历史阶段，拖动时间轴看疆域变化。<br />点击地图上的政权或标记，查看词条。
         </p>
       </section>
 
-      <nav class="atlas-sections" aria-label="时间轴专题">
-        <button type="button" id="greece-start" aria-pressed="true">
-          古希腊 · 前 3000–前 30
-        </button>
-        <button type="button" id="rome-start" aria-pressed="false">
-          罗马共和国 · 前 280–前 27
-        </button>
-        <button type="button" id="england-start" aria-pressed="false">
-          英格兰 · 40–1485
-        </button>
-        <button type="button" id="france-start" aria-pressed="false">
-          法国 · 40–1485
-        </button>
-        <button type="button" id="poland-start" aria-pressed="false">
-          波兰与欧洲 · 1914–1993
-        </button>
+      <nav class="history-periods" aria-label="历史阶段">
+        <div class="history-period-controls" id="history-period-controls"></div>
+        <p class="history-period-summary" id="history-period-summary" aria-live="polite"></p>
       </nav>
 
-      <div class="atlas-grid">
+      <div class="atlas-grid" id="atlas-grid">
         <section class="map-section" aria-label="欧洲历史地图">
-          <div id="map" class="map" aria-label="可交互历史边界地图"></div>
+          <div id="map" class="map" aria-label="可交互欧洲历史地图"></div>
           <div class="map-overlay map-caption">
             <span class="caption-dot"></span
             ><span id="snapshot-label"
               >公元前 3000 年 · 爱琴海的早期青铜时代</span
             >
           </div>
-          <div class="map-layers" role="group" aria-label="地图图层">
-            <button
-              type="button"
-              id="toggle-terrain"
-              aria-pressed="false"
-              disabled
-            >
-              地形
-            </button>
-            <button
-              type="button"
-              id="toggle-water"
-              aria-pressed="false"
-              disabled
-            >
-              河湖
-            </button>
-          </div>
+          <details class="map-layers">
+            <summary>图层</summary>
+            <div class="map-layer-panel">
+              <fieldset id="history-layer-controls">
+                <legend>历史图层</legend>
+              </fieldset>
+              <fieldset>
+                <legend>地理底图</legend>
+                <label>
+                  <input type="checkbox" id="toggle-terrain" disabled />
+                  地形
+                </label>
+                <label>
+                  <input type="checkbox" id="toggle-water" disabled />
+                  河湖
+                </label>
+              </fieldset>
+            </div>
+          </details>
           <div class="map-controls" aria-label="地图控制">
             <button type="button" id="zoom-in" aria-label="放大">+</button>
             <button type="button" id="zoom-out" aria-label="缩小">−</button>
@@ -120,6 +108,13 @@
               </button>
             </div>
           </div>
+          <div
+            class="snapshot-views"
+            id="snapshot-views"
+            role="group"
+            aria-label="当前取景点的地图视角"
+            hidden
+          ></div>
           <div class="timeline-track-wrap">
             <input
               id="timeline-slider"
@@ -204,11 +199,18 @@
       <h2 id="about-title">地图数据说明</h2>
       <p>
         古希腊专题覆盖公元前 3000–30
-        年。青铜时代色块示意考古文化分布，后期色块示意主要城邦和王国的范围。地图标记对应地点，详情列出与该地点相关的事件及实际日期。
+        年。青铜时代色块示意考古文化分布，后期色块示意主要城邦和王国的范围。事件、人物和地点使用各自的标记，详情列出相关事件及实际日期。
       </p>
       <p>
-        罗马共和国专题覆盖公元前 280–27
-        年，从皮洛士战争到奥古斯都获授称号。与古希腊专题重叠的年份可切换地图视角。色块概略示意罗马领地、部分行省、盟邦及周边政权。
+        波斯视角从约前 550 年的居鲁士二世延伸到 363 年的罗马与萨珊和约。色块示意主要统治范围，争议边界和王朝更替时的地方归属只作概略处理。取景、事件和地点详情收录原始文献、铭文或考古资料。
+      </p>
+      <p>
+        地图右上角可独立开关七个历史图层。文化区域、部分战区和路线使用示意画法。人物标记来自已收录的活动地点及少量出生地。面板会标出当前取景缺少的数据。
+      </p>
+      <p>
+        罗马专题从公元前 280 年的皮洛士战争延续到公元 394
+        年的弗里吉杜斯河之战。帝国从前 27 年的元首制讲起，以 395
+        年东西分治为末界。色块概略示意罗马领地、部分行省、盟邦及周边政权。与古希腊、英格兰和法国专题重叠的年份可切换地图视角。
       </p>
       <p>
         40–1485

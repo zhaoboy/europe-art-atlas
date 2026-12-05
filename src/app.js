@@ -20,6 +20,21 @@ import {
 import { createTerrainLayer } from "./map/terrain.js";
 import { createWaterLayer } from "./map/water.js";
 import {
+  addHistoricalShape,
+  createHistoryLayers,
+  historyMarkerSize,
+  renderHistoryMarkers,
+} from "./map/history-layers.js";
+import {
+  artifactEvents,
+  cultureTerritoryCodes,
+  eventLayer,
+  historicalShapes,
+  mapEventPlaces,
+  mapPlaceId,
+  personLocations,
+} from "./history/map-layers.js";
+import {
   eventArticles,
   personArticles,
   snapshotArticles,
@@ -41,6 +56,22 @@ import {
   romeTerritories,
   sharedRomeEvents,
 } from "./history/rome.js";
+import {
+  empireEvents,
+  empirePeople,
+  empirePlaces,
+  empireSnapshots,
+  empireTerritories,
+} from "./history/roman-empire.js";
+import {
+  persiaEvents,
+  persiaPeople,
+  persiaPlaces,
+  persiaSharedEvents,
+  persiaSnapshots,
+  persiaTerritories,
+} from "./history/persia.js";
+import { historyPeriods } from "./history/periods.js";
 
 const mapBounds = L.latLngBounds([
   [33, -25],
@@ -70,6 +101,14 @@ const mediterraneanBounds = L.latLngBounds([
   [27.0, -10.5],
   [51.8, 41.8],
 ]);
+const empireBounds = L.latLngBounds([
+  [23.5, -11],
+  [56, 48],
+]);
+const persiaBounds = L.latLngBounds([
+  [23, 24],
+  [44, 75],
+]);
 const standardPanBounds = L.latLngBounds([
   [21, -42],
   [77, 81],
@@ -78,36 +117,48 @@ const romanPanBounds = L.latLngBounds([
   [-12, -42],
   [77, 81],
 ]);
+const persiaPanBounds = L.latLngBounds([
+  [8, 2],
+  [62, 97],
+]);
 const ancientByDate = {
   greece: new Map(greeceSnapshots.map((snapshot) => [snapshot.date, snapshot])),
-  rome: new Map(romeSnapshots.map((snapshot) => [snapshot.date, snapshot])),
+  rome: new Map(
+    [...romeSnapshots, ...empireSnapshots].map((snapshot) => [
+      snapshot.date,
+      snapshot,
+    ]),
+  ),
+  persia: new Map(persiaSnapshots.map((snapshot) => [snapshot.date, snapshot])),
 };
-const ancientDates = [
-  ...new Set([...ancientByDate.greece.keys(), ...ancientByDate.rome.keys()]),
-].sort((a, b) => Number(a) - Number(b));
 const franceByDate = new Map(
   franceSnapshots.map((snapshot) => [snapshot.date, snapshot]),
 );
 const englandByDate = new Map(
   englandSnapshots.map((snapshot) => [snapshot.date, snapshot]),
 );
-const medievalDates = [
-  ...new Set([...englandByDate.keys(), ...franceByDate.keys()]),
-].sort();
+const medievalDates = new Set([
+  ...englandByDate.keys(),
+  ...franceByDate.keys(),
+]);
+const historicalDates = [
+  ...new Set([
+    ...Object.values(ancientByDate).flatMap((dates) => [...dates.keys()]),
+    ...medievalDates,
+  ]),
+].sort((a, b) => Number(a) - Number(b));
 const snapshots = [
-  ...ancientDates.map(
-    (date) => ancientByDate.greece.get(date) ?? ancientByDate.rome.get(date),
-  ),
-  ...medievalDates.map(
-    (date) => englandByDate.get(date) ?? franceByDate.get(date),
-  ),
+  ...historicalDates.map((date) => ({ date })),
   ...modernSnapshots,
 ];
-const medievalStart = ancientDates.length;
-const modernStart = medievalStart + medievalDates.length;
+const modernStart = historicalDates.length;
 const events = [
-  ...romeEvents.map((event) => ({ ...event, region: "rome" })),
+  ...[...romeEvents, ...empireEvents].map((event) => ({
+    ...event,
+    region: "rome",
+  })),
   ...greeceEvents.map((event) => ({ ...event, region: "greece" })),
+  ...persiaEvents.map((event) => ({ ...event, region: "persia" })),
   ...englandEvents.map((event) => ({
     ...event,
     region: "england",
@@ -125,12 +176,25 @@ const events = [
 const people = {
   ...greecePeople,
   ...romePeople,
+  ...empirePeople,
+  ...persiaPeople,
   ...englandPeople,
   ...francePeople,
   ...modernPeople,
 };
-const places = { ...greecePlaces, ...romePlaces };
-const ancientTerritories = { ...greeceTerritories, ...romeTerritories };
+const places = {
+  ...greecePlaces,
+  ...romePlaces,
+  ...empirePlaces,
+  ...persiaPlaces,
+  ...mapEventPlaces(events),
+};
+const ancientTerritories = {
+  ...greeceTerritories,
+  ...romeTerritories,
+  ...empireTerritories,
+  ...persiaTerritories,
+};
 const map = L.map("map", {
   zoomControl: false,
   attributionControl: false,
@@ -149,7 +213,11 @@ const labelPane = map.createPane("country-labels");
 labelPane.style.zIndex = 420;
 labelPane.style.pointerEvents = "none";
 const countryLabels = L.layerGroup().addTo(map);
-const eventMarkers = L.layerGroup().addTo(map);
+const historyLayers = createHistoryLayers(
+  map,
+  element("history-layer-controls"),
+  renderMapMarkers,
+);
 
 const colors = [
   "#bd9573",
@@ -203,44 +271,76 @@ const labels = {
   395: [65.1, -18.7],
   640: [39.4, 32.4],
 };
-const years = snapshots.map(
-  (snapshot) => snapshot.year ?? Number(snapshot.date.slice(0, 4)),
+const years = snapshots.map(({ date }, i) =>
+  i < modernStart ? Number(date) : Number(date.slice(0, 4)),
 );
-let greeceData;
-let romeData;
+const periodSnapshots = new Map(
+  historyPeriods.map((period) => [
+    period,
+    years.flatMap((year, i) =>
+      period.start <= year && year <= period.end ? [i] : [],
+    ),
+  ]),
+);
+const snapshotViews = [
+  { region: "greece", label: "希腊视角", dates: ancientByDate.greece },
+  { region: "rome", label: "罗马视角", dates: ancientByDate.rome },
+  { region: "persia", label: "波斯视角", dates: ancientByDate.persia },
+  { region: "england", label: "英格兰视角", dates: englandByDate },
+  { region: "france", label: "法国视角", dates: franceByDate },
+];
+const periodButtons = [];
+let ancientData;
 let englandData;
 let franceData;
 let modernData;
 let index = 0;
-let ancientFocus = "greece";
+let activePeriod;
+let focus = "greece";
 let medievalFocus = "england";
 let selectedCountry = null;
 let selectedEvent = null;
 let selectedPerson = null;
+let selectedPersonLocation = null;
 let selectedPlace = null;
-let boundaryLayer;
+let selectedShape = null;
+let historyMarkers = [];
 let standardLand;
 let detailedLand;
 let boundaries = new Map();
 let waterOverlay;
 
-function isMedieval(snapshot = index) {
-  return snapshot >= medievalStart && snapshot < modernStart;
+function isMedieval() {
+  return focus === "england" || focus === "france";
 }
 
-function isAncient(snapshot = index) {
-  return snapshot < medievalStart;
+function isAncient() {
+  return Object.hasOwn(ancientByDate, focus);
 }
 
-function ancientRegion(date, preferred = ancientFocus) {
-  if (ancientByDate[preferred].has(date)) return preferred;
-  return preferred === "greece" ? "rome" : "greece";
+function focusAt(snapshot, preferred = focus) {
+  if (snapshot >= modernStart) return "modern";
+  const { date } = snapshots[snapshot];
+  if (ancientByDate[preferred]?.has(date)) return preferred;
+  if (medievalDates.has(date) && ["england", "france"].includes(preferred))
+    return preferred;
+  return (
+    Object.keys(ancientByDate).find((region) => ancientByDate[region].has(date)) ??
+    medievalFocus
+  );
 }
 
-function eventInRegion(event, region = ancientFocus) {
+function eventInRegion(event, region = focus) {
   return (
     event.region === region ||
-    (region === "rome" && sharedRomeEvents.has(event.id))
+    (region === "rome" && sharedRomeEvents.has(event.id)) ||
+    (region === "persia" && Object.hasOwn(persiaSharedEvents, event.id))
+  );
+}
+
+function eventCountries(event) {
+  return (
+    (focus === "persia" ? persiaSharedEvents[event.id] : null) ?? event.countries
   );
 }
 
@@ -253,17 +353,20 @@ function eventsAtSnapshot() {
 
 function overview(snapshot = index) {
   const base = snapshots[snapshot];
-  if (isAncient(snapshot)) {
-    return ancientByDate[ancientRegion(base.date)].get(base.date);
-  }
-  return medievalFocus === "france"
-    ? (franceByDate.get(base.date) ?? base)
-    : base;
+  const region = focusAt(snapshot);
+  const { date } = base;
+  return (
+    ancientByDate[region]?.get(date) ??
+    (region === "france" ? franceByDate.get(date) : null) ??
+    englandByDate.get(date) ??
+    franceByDate.get(date) ??
+    base
+  );
 }
 
 function displayDate(snapshot = index) {
-  if (isAncient(snapshot)) return `公元前 ${-years[snapshot]} 年`;
-  return isMedieval(snapshot)
+  if (years[snapshot] < 0) return `公元前 ${-years[snapshot]} 年`;
+  return snapshot < modernStart
     ? `${years[snapshot]} 年`
     : snapshots[snapshot].date;
 }
@@ -291,29 +394,23 @@ function item(tag, content, className = "") {
   return node;
 }
 
-function sourceLink(name, url) {
-  const link = item("a", name, "source-link");
-  link.href = url;
+function wikipediaLink(article) {
+  const link = item("a", "维基百科 ↗", "source-link wikipedia-link");
+  link.href = wikipediaUrl(article);
   link.target = "_blank";
   link.rel = "noopener";
   return link;
 }
 
-function wikipediaLink(article) {
-  const link = sourceLink("维基百科 ↗", wikipediaUrl(article));
-  link.classList.add("wikipedia-link");
-  return link;
-}
-
 function viewBounds() {
+  if (focus === "persia") return persiaBounds;
   if (isAncient()) {
-    if (ancientFocus === "rome") {
+    if (focus === "rome" && years[index] >= -9) return empireBounds;
+    if (focus === "rome")
       return years[index] <= -241 ? italyBounds : mediterraneanBounds;
-    }
     return years[index] < -334 ? aegeanBounds : hellenisticBounds;
   }
-  if (isMedieval())
-    return medievalFocus === "france" ? franceBounds : englandBounds;
+  if (isMedieval()) return focus === "france" ? franceBounds : englandBounds;
   return mapBounds;
 }
 
@@ -341,13 +438,35 @@ function colorFor(code) {
 
 function countryStyle(code, hovered = false) {
   const selected = selectedCountry === code;
+  const emphasized = selected || hovered;
+  if (cultureTerritoryCodes.has(code)) {
+    return {
+      color: "#726187",
+      dashArray: "4 4",
+      weight: emphasized ? 1 : 0.65,
+      fillColor: "#89739d",
+      fillOpacity: emphasized ? 0.46 : 0.28,
+    };
+  }
   return {
     color: selected ? "#65736e" : "#566561",
     dashArray: index < modernStart ? "4 3" : null,
-    weight: selected || hovered ? 1 : 0.65,
+    weight: emphasized ? 1 : 0.65,
     fillColor: colorFor(code),
-    fillOpacity: selected || hovered ? 1 : 0.84,
+    fillOpacity: emphasized ? 1 : 0.84,
   };
+}
+
+function historySource({ source, publisher }) {
+  const link = item("a", `${publisher} ↗`, "source-link wikipedia-link");
+  link.href = source;
+  link.target = "_blank";
+  link.rel = "noopener";
+  return link;
+}
+
+function appendPersiaSource(record) {
+  if (focus === "persia" && record?.source) details.append(historySource(record));
 }
 
 function showDetails() {
@@ -355,27 +474,48 @@ function showDetails() {
   const person = people[selectedPerson];
   const place = places[selectedPlace];
   details.replaceChildren();
+  if (selectedShape) {
+    const { layer, date, title, summary, person, event: eventId } = selectedShape;
+    details.append(
+      item("p", `${historyLayers[layer].name} · ${date}`, "eyebrow"),
+      item("h3", title),
+      item("p", summary),
+      historySource(selectedShape),
+    );
+    if (person) {
+      const relatedEvent = eventsAtSnapshot().find(({ id }) => id === eventId);
+      details.append(
+        button(people[person].name, "detail-action", () =>
+          openPerson(person, relatedEvent),
+        ),
+      );
+    }
+    return;
+  }
   if (person) {
     details.append(
       item("p", person.original, "eyebrow"),
       item("h3", person.name),
       item("p", person.summary),
     );
-    details.append(
-      sourceLink(
-        person.source ? "人物来源" : event.publisher,
-        person.source ?? event.source,
-      ),
-    );
+    if (selectedPersonLocation) {
+      details.append(
+        item("p", selectedPersonLocation.label),
+        historySource(selectedPersonLocation),
+      );
+    } else {
+      details.append(item("p", `活动地点 · ${event.place}`));
+    }
     details.append(
       button(`← ${event.title}`, "detail-action", () => {
         selectedPerson = null;
-        showDetails();
-        if (isAncient()) renderEvents();
+        selectedPersonLocation = null;
+        renderSelection();
         details.focus({ preventScroll: true });
       }),
       wikipediaLink(person.article ?? personArticles[selectedPerson]),
     );
+    appendPersiaSource(person);
     return;
   }
   if (event) {
@@ -388,10 +528,11 @@ function showDetails() {
       item("h3", event.title),
       item("p", event.summary),
     );
-    if (event.placeId) {
+    const placeId = event.placeId ?? mapPlaceId(event);
+    if (placeId) {
       details.append(
-        button(`地点 · ${event.place}`, "detail-action", () =>
-          openPlace(event.placeId),
+        button(`地点 · ${places[placeId].name}`, "detail-action", () =>
+          openPlace(placeId),
         ),
       );
     }
@@ -399,17 +540,17 @@ function showDetails() {
       details.append(
         button(people[id].name, "detail-action", () => {
           selectedPerson = id;
-          showDetails();
-          if (isAncient()) renderEvents();
+          selectedPersonLocation = null;
+          renderSelection();
           details.focus({ preventScroll: true });
         }),
       );
     }
     details.append(
       button("在地图上查看", "detail-action", () => element("map").focus()),
-      sourceLink(event.publisher, event.source),
       wikipediaLink(event.article ?? eventArticles[event.id]),
     );
+    appendPersiaSource(event);
     return;
   }
   if (place) {
@@ -421,45 +562,27 @@ function showDetails() {
         locate(place.position);
         element("map").focus();
       }),
-      sourceLink(place.publisher, place.source),
       wikipediaLink(place.article),
     );
+    appendPersiaSource(place);
     return;
   }
   const country = boundaries.get(selectedCountry);
   if (country) {
+    let dateKind = index < modernStart ? "范围示意" : "地图取景日";
+    if (cultureTerritoryCodes.has(selectedCountry)) dateKind = "文化范围示意";
     details.append(
-      item(
-        "p",
-        `${displayDate()} · ${index < modernStart ? "范围示意" : "地图取景日"}`,
-        "eyebrow",
-      ),
+      item("p", `${displayDate()} · ${dateKind}`, "eyebrow"),
       item("h3", territoryName(selectedCountry)),
     );
-    const historical = englandTerritories[selectedCountry];
     const french = franceTerritories[selectedCountry];
     const ancient = ancientTerritories[selectedCountry];
-    if (ancient) {
-      details.append(
-        item("p", ancient.note),
-        sourceLink("历史背景来源", ancient.source),
-      );
-    } else if (french) {
-      const [, , note, source] = french;
-      details.append(item("p", note), sourceLink("历史背景来源", source));
-    } else if (historical) {
-      if (historical.note) details.append(item("p", historical.note));
-      details.append(sourceLink("历史背景来源", historical.source));
-    } else {
-      const note = territoryNote(selectedCountry, years[index]);
-      if (note) details.append(item("p", note));
-      details.append(
-        sourceLink(
-          "边界来源 · CShapes 2.0",
-          "https://icr.ethz.ch/data/cshapes/",
-        ),
-      );
-    }
+    const note =
+      ancient?.note ??
+      french?.[2] ??
+      englandTerritories[selectedCountry]?.note ??
+      territoryNote(selectedCountry, years[index]);
+    if (note) details.append(item("p", note));
     details.append(
       wikipediaLink(
         ancient?.article ??
@@ -467,6 +590,7 @@ function showDetails() {
           territoryArticle(selectedCountry, years[index]),
       ),
     );
+    appendPersiaSource(ancient?.source ? ancient : overview());
     return;
   }
   const snapshot = overview();
@@ -485,6 +609,7 @@ function showDetails() {
     ),
     wikipediaLink(snapshot.article ?? snapshotArticles[snapshot.date]),
   );
+  appendPersiaSource(snapshot);
 }
 
 function revealDetails() {
@@ -493,23 +618,23 @@ function revealDetails() {
 }
 
 function renderEvents() {
-  const person = isAncient() ? people[selectedPerson] : null;
+  const person = people[selectedPerson];
   const related =
     person || selectedPlace || selectedCountry
       ? events.filter((event) => {
-          if (person)
-            return event.people.includes(selectedPerson) && event.placeId;
-          if (selectedPlace) return event.placeId === selectedPlace;
+          if (person) return event.people.includes(selectedPerson);
+          if (selectedPlace) {
+            return (event.placeId ?? mapPlaceId(event)) === selectedPlace;
+          }
           return (
-            event.countries.includes(selectedCountry) &&
+            eventCountries(event).includes(selectedCountry) &&
             (!isAncient() || eventInRegion(event))
           );
         })
       : eventsAtSnapshot();
   if (isMedieval()) {
     related.sort(
-      (a, b) =>
-        Number(b.region === medievalFocus) - Number(a.region === medievalFocus),
+      (a, b) => Number(b.region === focus) - Number(a.region === focus),
     );
   } else {
     related.sort((a, b) => a.snapshot - b.snapshot);
@@ -521,7 +646,7 @@ function renderEvents() {
       ? "该地点的相关事件"
       : "相关事件";
   if (!related.length) {
-    eventList.append(item("p", "这个政权的事件还有待补充。", "event-desc"));
+    eventList.append(item("p", "暂无相关事件。", "event-desc"));
     return;
   }
   for (const event of related) {
@@ -537,6 +662,7 @@ function renderEvents() {
 }
 
 function openCountry(code) {
+  selectedShape = null;
   selectedCountry = code;
   selectedPlace = null;
   selectedEvent = null;
@@ -550,6 +676,7 @@ function locate(position) {
 }
 
 function openPlace(id) {
+  selectedShape = null;
   selectedPlace = id;
   selectedCountry = null;
   selectedEvent = null;
@@ -560,22 +687,45 @@ function openPlace(id) {
 }
 
 function openEvent(event, fromList = false) {
-  if (event.placeId !== selectedPlace) selectedPlace = null;
+  selectedShape = null;
+  if ((event.placeId ?? mapPlaceId(event)) !== selectedPlace) {
+    selectedPlace = null;
+  }
   selectedEvent = event;
   selectedPerson = null;
-  selectedCountry = event.countries.includes(selectedCountry)
+  selectedPersonLocation = null;
+  selectedCountry = eventCountries(event).includes(selectedCountry)
     ? selectedCountry
     : null;
   const region =
-    isAncient(event.snapshot) && !eventInRegion(event)
-      ? event.region
-      : ancientFocus;
-  if (event.snapshot !== index || region !== ancientFocus) {
+    ancientByDate[event.region] && !eventInRegion(event) ? event.region : focus;
+  if (event.snapshot !== index || region !== focus) {
     showSnapshot(event.snapshot, true, region);
   } else renderSelection();
   locate(event.position);
   if (!fromList) revealDetails();
   else details.focus({ preventScroll: true });
+}
+
+function openPerson(id, event, location = null) {
+  selectedShape = null;
+  selectedCountry = null;
+  selectedPlace = null;
+  selectedEvent = event;
+  selectedPerson = id;
+  selectedPersonLocation = location;
+  renderSelection();
+  revealDetails();
+}
+
+function openShape(shape) {
+  selectedCountry = null;
+  selectedPlace = null;
+  selectedEvent = null;
+  selectedPerson = null;
+  selectedShape = shape;
+  renderSelection();
+  revealDetails();
 }
 
 function refreshLabels() {
@@ -585,9 +735,12 @@ function refreshLabels() {
   if (index < modernStart) {
     for (const [code, layer] of boundaries) {
       const position = layer.feature.properties.label;
-      if (position) positionForLabel(code, position);
+      const id = cultureTerritoryCodes.has(code) ? "culture" : "territory";
+      if (position && map.hasLayer(historyLayers[id].group)) {
+        positionForLabel(code, position);
+      }
     }
-  } else {
+  } else if (map.hasLayer(historyLayers.territory.group)) {
     for (const [code, position] of Object.entries(labels)) {
       const countryCode = Number(code);
       if (!boundaries.has(countryCode)) continue;
@@ -597,18 +750,25 @@ function refreshLabels() {
     }
   }
   if (waterOverlay && map.hasLayer(waterOverlay.layer)) {
-    eventMarkers.eachLayer((marker) => {
+    for (const { marker, dx, dy } of historyMarkers) {
       const point = map.latLngToContainerPoint(marker.getLatLng());
-      occupied.push({ x: point.x, y: point.y, width: 22, height: 22 });
-    });
+      occupied.push({
+        x: point.x + dx,
+        y: point.y + dy,
+        width: historyMarkerSize + 6,
+        height: historyMarkerSize + 6,
+      });
+    }
     const rect = map.getContainer().getBoundingClientRect();
     for (const selector of [
       ".map-caption",
       ".map-controls",
       ".map-layers",
+      ".map-layer-panel",
       ".map-legend",
     ]) {
       const area = document.querySelector(selector).getBoundingClientRect();
+      if (!area.width) continue;
       occupied.push({
         x: area.left - rect.left + area.width / 2,
         y: area.top - rect.top + area.height / 2,
@@ -651,53 +811,89 @@ function refreshLabels() {
 }
 
 function renderSelection() {
-  boundaryLayer.setStyle((feature) => countryStyle(feature.properties.code));
+  for (const [code, boundary] of boundaries) {
+    boundary.setStyle(countryStyle(code));
+  }
   boundaries.get(selectedCountry)?.bringToFront();
   showDetails();
   renderEvents();
-  eventMarkers.clearLayers();
+  renderMapMarkers();
+}
+
+function renderMapMarkers() {
+  for (const { marker, group } of historyMarkers) group.removeLayer(marker);
+  const entries = [];
+  const snapshotEvents = eventsAtSnapshot();
   const markedPlaces = new Set();
-  for (const event of eventsAtSnapshot()) {
-    if (event.placeId) {
-      if (markedPlaces.has(event.placeId)) continue;
-      markedPlaces.add(event.placeId);
-      const place = places[event.placeId];
-      const marker = L.marker(place.position, {
-        title: place.name,
-        alt: place.name,
-        icon: L.divIcon({
-          className: `history-pin place-pin${selectedPlace === event.placeId || selectedEvent?.placeId === event.placeId ? " active" : ""}`,
-          iconSize: [12, 12],
-        }),
-      });
-      marker.bindTooltip(place.name, { direction: "top", offset: [0, -9] });
-      marker.on("click", () => openPlace(event.placeId));
-      marker.addTo(eventMarkers);
-      continue;
-    }
-    const marker = L.marker(event.position, {
-      title: event.title,
-      alt: event.title,
-      icon: L.divIcon({
-        className: `history-pin${selectedEvent === event ? " active" : ""}`,
-        iconSize: [12, 12],
-      }),
+  const personEntries = new Map();
+  function addPlaceMarker(placeId) {
+    if (!placeId || markedPlaces.has(placeId)) return;
+    markedPlaces.add(placeId);
+    const place = places[placeId];
+    entries.push({
+      layer: "places",
+      position: place.position,
+      tooltip: place.name,
+      active:
+        selectedPlace === placeId ||
+        (selectedEvent && mapPlaceId(selectedEvent) === placeId),
+      open: () => openPlace(placeId),
     });
-    marker.bindTooltip(`${event.title} · ${event.date}`, {
-      direction: "top",
-      offset: [0, -9],
-    });
-    marker.on("click", () => openEvent(event));
-    marker.addTo(eventMarkers);
   }
+  for (const event of snapshotEvents) {
+    addPlaceMarker(mapPlaceId(event));
+    entries.push({
+      layer: eventLayer(event),
+      icon: artifactEvents.has(event.id) ? "artifact" : undefined,
+      position: event.position,
+      tooltip: `${event.title} · ${event.date}`,
+      active: selectedEvent === event && !selectedPerson,
+      open: () => openEvent(event),
+    });
+    for (const id of event.people) {
+      const key = `${id}:${event.position.join(",")}`;
+      if (personEntries.has(key) && event !== selectedEvent) continue;
+      personEntries.set(key, {
+        layer: "people",
+        position: event.position,
+        tooltip: `${people[id].name} · ${event.place}`,
+        active:
+          selectedPerson === id &&
+          selectedEvent === event &&
+          !selectedPersonLocation,
+        open: () => openPerson(id, event),
+      });
+    }
+  }
+  for (const placeId of overview().placeIds ?? []) addPlaceMarker(placeId);
+  entries.push(...personEntries.values());
+  for (const location of personLocations) {
+    const event = snapshotEvents.find(({ id }) => id === location.event);
+    if (!event) continue;
+    entries.push({
+      layer: "people",
+      position: location.position,
+      tooltip: `${people[location.person].name} · ${location.label}`,
+      active: selectedPerson === location.person && selectedPersonLocation === location,
+      open: () => openPerson(location.person, event, location),
+    });
+  }
+  const populated = new Set(entries.map(({ layer }) => layer));
+  for (const [id, { group, status }] of Object.entries(historyLayers)) {
+    status.hidden = populated.has(id) || group.getLayers().length > 0;
+  }
+  historyMarkers = renderHistoryMarkers(historyLayers, map, entries);
+  const territoryVisible = map.hasLayer(historyLayers.territory.group);
+  element("legend-england").hidden = index >= modernStart || !territoryVisible;
+  element("legend-poland").hidden = index < modernStart || !territoryVisible;
+  element("legend-missing").hidden = !territoryVisible;
   refreshLabels();
 }
 
 function snapshotFeatures(date) {
   const readFeatures = (data, year) =>
     data.snapshots[year].map((id) => data.features[id]);
-  if (isAncient())
-    return readFeatures(ancientFocus === "rome" ? romeData : greeceData, date);
+  if (isAncient()) return readFeatures(ancientData[focus], date);
   if (!isMedieval()) return readFeatures(modernData, date);
   const englandDate = englandDateAt(date);
   const replaced =
@@ -718,20 +914,95 @@ function englandDateAt(date) {
   return englandSnapshots.findLast((snapshot) => snapshot.date <= date).date;
 }
 
-function showSnapshot(
-  next,
-  preserveEvent = false,
-  preferredAncient = ancientFocus,
-) {
+function renderHistoryPeriod(period) {
+  activePeriod = period;
+  const available = periodSnapshots.get(period) ?? [];
+  periodButtons.forEach((control, i) => {
+    control.setAttribute("aria-pressed", String(historyPeriods[i] === period));
+  });
+  const description = period ? `${period.name} · ${period.themes}` : "";
+  element("history-period-summary").textContent = available.length
+    ? description
+    : `${description}。该阶段暂无地图快照。`;
+
+  const atlas = element("atlas-grid");
+  const wasHidden = atlas.hidden;
+  atlas.hidden = available.length === 0;
+  if (wasHidden && !atlas.hidden) map.invalidateSize({ pan: false });
+
+  const timeline = element("timeline-ticks");
+  const intervals = Math.max(available.length - 1, 1);
+  const labelStep = Math.ceil(intervals / 6);
+  const compactStep = available.length <= 5 ? 1 : labelStep * 2;
+  timeline.style.setProperty("--timeline-tick-width", `${100 / intervals}%`);
+  slider.max = Math.max(available.length - 1, 0);
+  slider.disabled = available.length <= 1;
+  timeline.replaceChildren();
+  for (const [position, snapshot] of available.entries()) {
+    const year = years[snapshot];
+    const control = button(year < 0 ? `前${-year}` : year, "timeline-tick", () =>
+      showSnapshot(snapshot),
+    );
+    const last = position === available.length - 1;
+    control.classList.toggle(
+      "timeline-tick-key",
+      last || position % labelStep === 0,
+    );
+    control.classList.toggle(
+      "timeline-tick-compact",
+      last || position % compactStep === 0,
+    );
+    control.style.left = `${(position / intervals) * 100}%`;
+    timeline.append(control);
+  }
+}
+
+function renderSnapshotViews(date) {
+  const group = element("snapshot-views");
+  const available = snapshotViews.filter(({ dates }) => dates.has(date));
+  group.hidden = available.length < 2;
+  group.querySelectorAll("button").forEach((control, i) => {
+    const view = snapshotViews[i];
+    control.hidden = !available.includes(view);
+    control.setAttribute("aria-pressed", String(view.region === focus));
+  });
+}
+
+function renderTimeline(caption, snapshot) {
+  const available = periodSnapshots.get(activePeriod) ?? [];
+  const position = available.indexOf(index);
+  slider.value = Math.max(position, 0);
+  slider.setAttribute("aria-valuetext", `${caption} ${snapshot.title}`);
+  const tickButtons = element("timeline-ticks").querySelectorAll("button");
+  tickButtons.forEach((control, i) => {
+    const tickSnapshot = available[i];
+    const title = overview(tickSnapshot).title;
+    control.title = title;
+    control.setAttribute("aria-label", `${displayDate(tickSnapshot)} · ${title}`);
+    control.setAttribute("aria-pressed", String(i === position));
+  });
+  element("prev-snapshot").disabled = position <= 0;
+  element("next-snapshot").disabled = position >= available.length - 1;
+}
+
+function showSnapshot(next, preserveEvent = false, preferred = focus) {
+  if (!periodSnapshots.get(activePeriod)?.includes(next)) {
+    const period = historyPeriods.find((period) =>
+      periodSnapshots.get(period).includes(next),
+    );
+    renderHistoryPeriod(period);
+  }
   const previousBounds = viewBounds();
   index = next;
-  if (isAncient())
-    ancientFocus = ancientRegion(snapshots[index].date, preferredAncient);
+  focus = focusAt(index, preferred);
+  if (isMedieval()) medievalFocus = focus;
   const snapshot = overview();
   if (!preserveEvent) {
     selectedEvent = null;
     selectedPerson = null;
+    selectedPersonLocation = null;
     selectedPlace = null;
+    selectedShape = null;
   }
   if (isAncient()) {
     standardLand.remove();
@@ -740,35 +1011,53 @@ function showSnapshot(
     detailedLand.remove();
     if (!map.hasLayer(standardLand)) standardLand.addTo(map);
   }
-  boundaryLayer?.remove();
+  for (const { group } of Object.values(historyLayers)) group.clearLayers();
   boundaries = new Map();
   const features = snapshotFeatures(snapshot.date);
-  boundaryLayer = L.geoJSON(features, {
-    style: (feature) => countryStyle(feature.properties.code),
-    onEachFeature(feature, layer) {
-      const code = feature.properties.code;
-      boundaries.set(code, layer);
-      layer.bindTooltip(territoryName(code) ?? feature.properties.name, {
-        sticky: true,
-      });
-      layer.on("mouseover", () => layer.setStyle(countryStyle(code, true)));
-      layer.on("mouseout", () => layer.setStyle(countryStyle(code)));
-      layer.on("click", () => openCountry(code));
-    },
-  }).addTo(map);
+  for (const id of ["territory", "culture"]) {
+    const cultural = id === "culture";
+    const subset = features.filter(({ properties }) =>
+      cultureTerritoryCodes.has(properties.code) === cultural,
+    );
+    if (!subset.length) continue;
+    const geoJson = L.geoJSON(subset, {
+      pane: cultural ? "history-culture" : "overlayPane",
+      style: (feature) => countryStyle(feature.properties.code),
+      onEachFeature(feature, layer) {
+        const code = feature.properties.code;
+        boundaries.set(code, layer);
+        layer.bindTooltip(territoryName(code) ?? feature.properties.name, {
+          sticky: true,
+        });
+        layer.on("mouseover", () => layer.setStyle(countryStyle(code, true)));
+        layer.on("mouseout", () => layer.setStyle(countryStyle(code)));
+        layer.on("click", () => openCountry(code));
+      },
+    });
+    geoJson.addTo(historyLayers[id].group);
+  }
+  const snapshotEventIds = new Set(eventsAtSnapshot().map(({ id }) => id));
+  for (const shape of historicalShapes) {
+    const visible = shape.event
+      ? snapshotEventIds.has(shape.event)
+      : shape.region === focus &&
+        years[index] >= shape.start &&
+        years[index] <= shape.end;
+    if (visible) {
+      addHistoricalShape(shape, historyLayers[shape.layer].group, () => openShape(shape));
+    }
+  }
   if (!boundaries.has(selectedCountry)) selectedCountry = null;
 
   const caption = displayDate();
   element("snapshot-label").textContent = `${caption} · ${snapshot.title}`;
   element("date-kind").textContent =
     index < modernStart ? "地图取景年" : "地图取景日";
-  element("legend-england").hidden = index >= modernStart;
-  element("legend-poland").hidden = index < modernStart;
   const earlierEngland = isMedieval() && !englandByDate.has(snapshot.date);
   const timelineNote = element("timeline-note");
   if (isAncient()) {
     timelineNote.textContent =
-      "每格为一个地图快照。各事件的实际日期见词条；点击地图标记可查看该地点的事件。";
+      "每格为一个地图快照。点击地图标记可查看词条及相关事件的实际日期。";
   } else if (snapshot.date === "0486") {
     timelineNote.textContent = "486 年的不列颠疆域尚未绘制。";
   } else if (earlierEngland) {
@@ -778,48 +1067,17 @@ function showSnapshot(
   }
   if (previousBounds !== viewBounds()) {
     const panBounds =
-      isAncient() && ancientFocus === "rome"
-        ? romanPanBounds
-        : standardPanBounds;
+      { rome: romanPanBounds, persia: persiaPanBounds }[focus] ?? standardPanBounds;
     if (map.options.maxBounds !== panBounds) map.setMaxBounds(panBounds);
     resetView();
   }
   renderSelection();
-  if (isAncient()) element("date-year").removeAttribute("datetime");
+  if (index < modernStart) element("date-year").removeAttribute("datetime");
   else element("date-year").dateTime = snapshot.date;
   element("date-year").textContent = caption;
   element("date-name").textContent = snapshot.title;
-  slider.value = index;
-  slider.setAttribute("aria-valuetext", `${caption} ${snapshot.title}`);
-  const timelineButtons = element("timeline-ticks").querySelectorAll("button");
-  timelineButtons.forEach((control, i) => {
-    const title = overview(i).title;
-    const year = years[i];
-    const yearLabel = year < 0 ? `公元前 ${-year} 年` : `${year} 年`;
-    control.title = title;
-    control.setAttribute("aria-label", `${yearLabel} · ${title}`);
-    control.setAttribute("aria-pressed", String(i === index));
-  });
-  element("prev-snapshot").disabled = index === 0;
-  element("next-snapshot").disabled = index === snapshots.length - 1;
-  for (const region of ["greece", "rome"]) {
-    element(`${region}-start`).setAttribute(
-      "aria-pressed",
-      String(isAncient() && ancientFocus === region),
-    );
-  }
-  element("england-start").setAttribute(
-    "aria-pressed",
-    String(isMedieval() && medievalFocus === "england"),
-  );
-  element("france-start").setAttribute(
-    "aria-pressed",
-    String(isMedieval() && medievalFocus === "france"),
-  );
-  element("poland-start").setAttribute(
-    "aria-pressed",
-    String(index >= modernStart),
-  );
+  renderTimeline(caption, snapshot);
+  renderSnapshotViews(snapshot.date);
   element("story-steps")
     .querySelectorAll("button")
     .forEach((control, i) =>
@@ -828,12 +1086,14 @@ function showSnapshot(
 }
 
 function moveSnapshot(delta) {
-  const next = Math.max(0, Math.min(snapshots.length - 1, index + delta));
-  if (next !== index) showSnapshot(next);
+  const available = periodSnapshots.get(activePeriod) ?? [];
+  const next = available[available.indexOf(index) + delta];
+  if (next !== undefined) showSnapshot(next);
 }
 
 function focusPoland(next) {
-  if (next !== index) showSnapshot(next);
+  if (next !== index || element("atlas-grid").hidden) showSnapshot(next);
+  selectedShape = null;
   selectedCountry = boundaries.has(290) ? 290 : null;
   selectedEvent = null;
   selectedPerson = null;
@@ -844,30 +1104,38 @@ function focusPoland(next) {
 }
 
 function controls() {
-  const timeline = element("timeline-ticks");
-  const keyYears = new Set([
-    -3000, -1200, -600, -480, -338, -301, -146, -27, 843, 1204, 1485, 1993,
-  ]);
-  const compactYears = new Set([-3000, -600, -338, -146, -27, 1485, 1993]);
-  timeline.style.setProperty(
-    "--timeline-tick-width",
-    `${100 / (snapshots.length - 1)}%`,
-  );
-  slider.max = snapshots.length - 1;
-  for (const [i, year] of years.entries()) {
-    const control = button(
-      year < 0 ? `前${-year}` : year,
-      "timeline-tick",
-      () => showSnapshot(i),
+  const layerMenu = document.querySelector(".map-layers");
+  layerMenu.addEventListener("toggle", refreshLabels);
+  layerMenu.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !layerMenu.open) return;
+    layerMenu.open = false;
+    layerMenu.querySelector("summary").focus();
+  });
+  const periodControls = element("history-period-controls");
+  for (const period of historyPeriods) {
+    const control = button(period.name, "history-period-button", () => {
+      if (period === activePeriod) return;
+      renderHistoryPeriod(period);
+      const available = periodSnapshots.get(period);
+      if (available.length) {
+        showSnapshot(available.includes(index) ? index : available[0]);
+      }
+    });
+    control.append(item("span", period.range, "history-period-range"));
+    periodButtons.push(control);
+    periodControls.append(control);
+  }
+  const viewControls = element("snapshot-views");
+  for (const { region, label } of snapshotViews) {
+    viewControls.append(
+      button(label, "snapshot-view", () => {
+        if (region !== focus) showSnapshot(index, false, region);
+      }),
     );
-    control.classList.toggle("timeline-tick-key", keyYears.has(year));
-    control.classList.toggle("timeline-tick-compact", compactYears.has(year));
-    control.style.left = `${(i / (snapshots.length - 1)) * 100}%`;
-    timeline.append(control);
   }
   slider.addEventListener("input", () => {
-    const next = Number(slider.value);
-    if (next !== index) showSnapshot(next);
+    const next = periodSnapshots.get(activePeriod)?.[Number(slider.value)];
+    if (next !== undefined && next !== index) showSnapshot(next);
   });
   slider.addEventListener("keydown", (event) => {
     if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
@@ -880,29 +1148,6 @@ function controls() {
   element("zoom-in").addEventListener("click", () => map.zoomIn());
   element("zoom-out").addEventListener("click", () => map.zoomOut());
   element("reset-view").addEventListener("click", resetView);
-  for (const region of ["greece", "rome"]) {
-    element(`${region}-start`).addEventListener("click", () => {
-      const regionDates = ancientByDate[region];
-      const first = ancientDates.findIndex((date) => regionDates.has(date));
-      const previous = isAncient()
-        ? ancientDates.findLastIndex(
-            (date, i) => i <= index && regionDates.has(date),
-          )
-        : -1;
-      showSnapshot(previous >= 0 ? previous : first, false, region);
-      resetView();
-    });
-  }
-  for (const region of ["england", "france"]) {
-    element(`${region}-start`).addEventListener("click", () => {
-      medievalFocus = region;
-      showSnapshot(isMedieval() ? index : medievalStart);
-      resetView();
-    });
-  }
-  element("poland-start").addEventListener("click", () =>
-    showSnapshot(modernStart),
-  );
   element("poland-focus").addEventListener("click", () =>
     focusPoland(boundaries.has(290) ? index : modernStart + 1),
   );
@@ -929,12 +1174,11 @@ function connectOverlay(id, layer, onChange = () => {}) {
   const control = element(id);
   layer.addTo(map);
   control.disabled = false;
-  control.setAttribute("aria-pressed", "true");
-  control.addEventListener("click", () => {
-    const visible = !map.hasLayer(layer);
+  control.checked = true;
+  control.addEventListener("change", () => {
+    const visible = control.checked;
     if (visible) layer.addTo(map);
     else layer.remove();
-    control.setAttribute("aria-pressed", String(visible));
     onChange(visible);
   });
 }
@@ -952,6 +1196,7 @@ async function init() {
     water,
     greece,
     rome,
+    persia,
     england,
     france,
     modern,
@@ -962,12 +1207,12 @@ async function init() {
     optional("data/europe-water.geojson"),
     readJson("data/greece-snapshots.json"),
     readJson("data/rome-snapshots.json"),
+    readJson("data/persia-snapshots.json"),
     readJson("data/england-snapshots.json"),
     readJson("data/france-snapshots.json"),
     readJson("data/europe-snapshots.json"),
   ]);
-  greeceData = greece;
-  romeData = rome;
+  ancientData = { greece, rome, persia };
   englandData = england;
   franceData = france;
   modernData = modern;
@@ -989,10 +1234,16 @@ async function init() {
   englandLegend.id = "legend-england";
   const polandLegend = item("span", "波兰", "legend-item legend-poland");
   polandLegend.id = "legend-poland";
+  const missingLegend = item(
+    "span",
+    "边界层未覆盖",
+    "legend-item legend-missing",
+  );
+  missingLegend.id = "legend-missing";
   element("map-legend").append(
     englandLegend,
     polandLegend,
-    item("span", "边界层未覆盖", "legend-item legend-missing"),
+    missingLegend,
     waterLegend,
   );
   connectOverlay("toggle-water", waterOverlay?.layer, (visible) => {
@@ -1002,6 +1253,7 @@ async function init() {
   controls();
   showSnapshot(0);
   map.on("moveend", refreshLabels);
+  map.on("zoomend", renderMapMarkers);
 }
 
 init().catch((error) => {
