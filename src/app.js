@@ -760,14 +760,18 @@ function refreshLabels() {
       });
     }
     const rect = map.getContainer().getBoundingClientRect();
+    const layerMenu = document.querySelector(".map-layers");
     for (const selector of [
       ".map-caption",
       ".map-controls",
-      ".map-layers",
       ".map-layer-panel",
       ".map-legend",
     ]) {
-      const area = document.querySelector(selector).getBoundingClientRect();
+      // 图层按钮已移入 header，不占地图空间；面板只在展开时才遮挡地图
+      if (selector === ".map-layer-panel" && !layerMenu?.open) continue;
+      const overlay = document.querySelector(selector);
+      if (!overlay) continue;
+      const area = overlay.getBoundingClientRect();
       if (!area.width) continue;
       occupied.push({
         x: area.left - rect.left + area.width / 2,
@@ -926,9 +930,10 @@ function renderHistoryPeriod(period) {
     : `${description}。该阶段暂无地图快照。`;
 
   const atlas = element("atlas-grid");
-  const wasHidden = atlas.hidden;
-  atlas.hidden = available.length === 0;
-  if (wasHidden && !atlas.hidden) map.invalidateSize({ pan: false });
+  const wasEmpty = atlas.classList.contains("is-empty");
+  const empty = available.length === 0;
+  atlas.classList.toggle("is-empty", empty);
+  if (wasEmpty && !empty) map.invalidateSize({ pan: false });
 
   const timeline = element("timeline-ticks");
   const intervals = Math.max(available.length - 1, 1);
@@ -1051,20 +1056,6 @@ function showSnapshot(next, preserveEvent = false, preferred = focus) {
 
   const caption = displayDate();
   element("snapshot-label").textContent = `${caption} · ${snapshot.title}`;
-  element("date-kind").textContent =
-    index < modernStart ? "地图取景年" : "地图取景日";
-  const earlierEngland = isMedieval() && !englandByDate.has(snapshot.date);
-  const timelineNote = element("timeline-note");
-  if (isAncient()) {
-    timelineNote.textContent =
-      "每格为一个地图快照。点击地图标记可查看词条及相关事件的实际日期。";
-  } else if (snapshot.date === "0486") {
-    timelineNote.textContent = "486 年的不列颠疆域尚未绘制。";
-  } else if (earlierEngland) {
-    timelineNote.textContent = `不列颠侧沿用 ${Number(englandDateAt(snapshot.date))} 年快照。`;
-  } else {
-    timelineNote.textContent = "每格为一个快照，各快照之间的实际时间间隔不同。";
-  }
   if (previousBounds !== viewBounds()) {
     const panBounds =
       { rome: romanPanBounds, persia: persiaPanBounds }[focus] ?? standardPanBounds;
@@ -1092,7 +1083,8 @@ function moveSnapshot(delta) {
 }
 
 function focusPoland(next) {
-  if (next !== index || element("atlas-grid").hidden) showSnapshot(next);
+  if (next !== index || element("atlas-grid").classList.contains("is-empty"))
+    showSnapshot(next);
   selectedShape = null;
   selectedCountry = boundaries.has(290) ? 290 : null;
   selectedEvent = null;
@@ -1112,8 +1104,9 @@ function controls() {
     layerMenu.querySelector("summary").focus();
   });
   const periodControls = element("history-period-controls");
-  for (const period of historyPeriods) {
-    const control = button(period.name, "history-period-button", () => {
+  for (const [position, period] of historyPeriods.entries()) {
+    const periodId = String(position + 1).padStart(2, "0");
+    const control = button("", "history-period-button", () => {
       if (period === activePeriod) return;
       renderHistoryPeriod(period);
       const available = periodSnapshots.get(period);
@@ -1121,7 +1114,31 @@ function controls() {
         showSnapshot(available.includes(index) ? index : available[0]);
       }
     });
-    control.append(item("span", period.range, "history-period-range"));
+    // 每个时期一个独立类，CSS 里可在 .period-XX 块中单独调这一期
+    control.classList.add(`period-${periodId}`);
+    const tile = item("span", "", "period-tile");
+    tile.setAttribute("aria-hidden", "true");
+    const cutout = document.createElement("img");
+    // 图片本身也带独立类，可直接写 .period-cutout-XX { ... } 覆盖单张
+    cutout.className = `period-cutout period-cutout-${periodId}`;
+    cutout.src = period.cutout;
+    cutout.alt = "";
+    cutout.decoding = "async";
+    cutout.setAttribute("aria-hidden", "true");
+    control.title = `${period.name} · 图版：${period.motif}`;
+    const number = item(
+      "span",
+      String(position + 1).padStart(2, "0"),
+      "history-period-number",
+    );
+    number.setAttribute("aria-hidden", "true");
+    control.append(
+      tile,
+      cutout,
+      item("span", period.name, "history-period-name"),
+      item("span", period.range, "history-period-range"),
+      number,
+    );
     periodButtons.push(control);
     periodControls.append(control);
   }
@@ -1161,6 +1178,15 @@ function controls() {
   element("about-button").addEventListener("click", () =>
     element("about-modal").showModal(),
   );
+  const detailToggle = element("detail-toggle");
+  detailToggle.addEventListener("click", () => {
+    const collapsed = element("atlas-grid").classList.toggle("is-collapsed");
+    detailToggle.textContent = collapsed ? "展开详情" : "收起详情";
+    detailToggle.setAttribute("aria-expanded", String(!collapsed));
+    // 容器宽度变化后 Leaflet 需重算，否则瓦片/矢量层会错位或留灰边
+    map?.invalidateSize?.();
+    requestAnimationFrame(() => map?.invalidateSize?.());
+  });
 }
 
 async function readJson(path) {

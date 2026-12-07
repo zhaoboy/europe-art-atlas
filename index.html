@@ -18,37 +18,26 @@
           <div class="brand-mark" aria-hidden="true">
             <span></span><span></span><span></span>
           </div>
-          <div>
+          <div class="brand-titles">
             <p class="eyebrow">EUROPE REDRAWN</p>
-            <h1>重绘欧洲</h1>
+            <div class="brand-title-row">
+              <h1>重绘欧洲</h1>
+              <span class="brand-subtitle">
+                疆域变迁 <span class="brand-period">前 3000 年–1993 年</span>
+              </span>
+            </div>
           </div>
         </div>
-        <button class="about-button" id="about-button" type="button">
-          数据说明 <span>↗</span>
-        </button>
-      </header>
-
-      <section class="hero-copy">
-        <h2>疆域变迁 <span class="hero-period">前 3000 年–1993 年</span></h2>
-        <p class="hero-note">
-          选择历史阶段，拖动时间轴看疆域变化。<br />点击地图上的政权或标记，查看词条。
-        </p>
-      </section>
-
-      <nav class="history-periods" aria-label="历史阶段">
-        <div class="history-period-controls" id="history-period-controls"></div>
-        <p class="history-period-summary" id="history-period-summary" aria-live="polite"></p>
-      </nav>
-
-      <div class="atlas-grid" id="atlas-grid">
-        <section class="map-section" aria-label="欧洲历史地图">
-          <div id="map" class="map" aria-label="可交互欧洲历史地图"></div>
-          <div class="map-overlay map-caption">
-            <span class="caption-dot"></span
-            ><span id="snapshot-label"
-              >公元前 3000 年 · 爱琴海的早期青铜时代</span
-            >
-          </div>
+        <div class="topbar-actions">
+          <button
+            class="detail-toggle"
+            id="detail-toggle"
+            type="button"
+            aria-expanded="true"
+            aria-controls="story-content"
+          >
+            收起详情
+          </button>
           <details class="map-layers">
             <summary>图层</summary>
             <div class="map-layer-panel">
@@ -68,6 +57,21 @@
               </fieldset>
             </div>
           </details>
+          <button class="about-button" id="about-button" type="button">
+            数据说明 <span>↗</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="atlas-grid" id="atlas-grid">
+        <section class="map-section" aria-label="欧洲历史地图">
+          <div id="map" class="map" aria-label="可交互欧洲历史地图"></div>
+          <div class="map-overlay map-caption">
+            <span class="caption-dot"></span
+            ><span id="snapshot-label"
+              >公元前 3000 年 · 爱琴海的早期青铜时代</span
+            >
+          </div>
           <div class="map-controls" aria-label="地图控制">
             <button type="button" id="zoom-in" aria-label="放大">+</button>
             <button type="button" id="zoom-out" aria-label="缩小">−</button>
@@ -82,39 +86,44 @@
         </section>
 
         <section class="timeline-panel" aria-label="时间轴">
+          <nav class="history-periods" aria-label="历史阶段">
+            <div class="history-period-controls" id="history-period-controls"></div>
+            <p class="history-period-summary" id="history-period-summary" aria-live="polite"></p>
+          </nav>
           <div class="timeline-heading">
             <div>
-              <p class="eyebrow" id="date-kind">地图取景年</p>
               <div class="timeline-date" aria-live="polite">
                 <time id="date-year">公元前 3000 年</time
                 ><span class="date-divider">—</span
                 ><span id="date-name">爱琴海的早期青铜时代</span>
               </div>
             </div>
-            <div class="timeline-arrows">
-              <button
-                id="prev-snapshot"
-                type="button"
-                aria-label="上一个时间点"
-              >
-                ←
-              </button>
-              <button
-                id="next-snapshot"
-                type="button"
-                aria-label="下一个时间点"
-              >
-                →
-              </button>
+            <div class="timeline-heading-actions">
+              <div
+                class="snapshot-views"
+                id="snapshot-views"
+                role="group"
+                aria-label="当前取景点的地图视角"
+                hidden
+              ></div>
+              <div class="timeline-arrows">
+                <button
+                  id="prev-snapshot"
+                  type="button"
+                  aria-label="上一个时间点"
+                >
+                  ←
+                </button>
+                <button
+                  id="next-snapshot"
+                  type="button"
+                  aria-label="下一个时间点"
+                >
+                  →
+                </button>
+              </div>
             </div>
           </div>
-          <div
-            class="snapshot-views"
-            id="snapshot-views"
-            role="group"
-            aria-label="当前取景点的地图视角"
-            hidden
-          ></div>
           <div class="timeline-track-wrap">
             <input
               id="timeline-slider"
@@ -125,13 +134,10 @@
               aria-label="地图取景年份"
             />
             <div class="timeline-ticks" id="timeline-ticks"></div>
-            <p class="timeline-note" id="timeline-note">
-              每格为一个快照，各快照之间的实际时间间隔不同。
-            </p>
           </div>
         </section>
 
-        <aside class="story-content" aria-label="历史详情">
+        <aside class="story-content" id="story-content" aria-label="历史详情">
           <div
             class="detail-panel"
             id="detail-panel"

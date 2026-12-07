@@ -1,3 +1,5 @@
+// cutout 为透明去背的时代主体贴纸（AI 生成的木刻／铜版画风格，已抠成 WebP 透明图），
+// motif 仅用于卡片的悬停说明；两者都不参与地图数据逻辑。
 export const historyPeriods = [
   {
     name: "史前与早期文明",
@@ -5,6 +7,8 @@ export const historyPeriods = [
     end: -800,
     range: "前 3000 年 — 前 800 年",
     themes: "早期欧洲文明、青铜时代、爱琴文明",
+    motif: "英国巨石阵",
+    cutout: "assets/periods/cutout-01.webp",
   },
   {
     name: "古典时代",
@@ -12,6 +16,8 @@ export const historyPeriods = [
     end: 476,
     range: "前 800 年 — 公元 476 年",
     themes: "古希腊、波斯、希腊化时代、罗马共和国、罗马帝国",
+    motif: "帕特农神庙",
+    cutout: "assets/periods/cutout-02.webp",
   },
   {
     name: "中世纪",
@@ -19,6 +25,8 @@ export const historyPeriods = [
     end: 1453,
     range: "476 年 — 1453 年",
     themes: "日耳曼诸国、法兰克王国、神圣罗马帝国、拜占庭、封建欧洲",
+    motif: "巴黎圣母院",
+    cutout: "assets/periods/cutout-03.webp",
   },
   {
     name: "文艺复兴与宗教改革",
@@ -26,6 +34,8 @@ export const historyPeriods = [
     end: 1700,
     range: "14 世纪 — 17 世纪",
     themes: "文艺复兴、宗教改革、民族国家兴起",
+    motif: "圣母百花大教堂穹顶",
+    cutout: "assets/periods/cutout-04.webp",
   },
   {
     name: "近代欧洲",
@@ -33,6 +43,8 @@ export const historyPeriods = [
     end: 1815,
     range: "1648 年 — 1815 年",
     themes: "威斯特伐利亚体系、启蒙运动、法国大革命、拿破仑战争",
+    motif: "巴黎凯旋门",
+    cutout: "assets/periods/cutout-05.webp",
   },
   {
     name: "现代欧洲",
@@ -40,6 +52,8 @@ export const historyPeriods = [
     end: 1914,
     range: "1815 年 — 1914 年",
     themes: "民族主义、工业革命、帝国主义、国家统一",
+    motif: "英式特快蒸汽机车（45° 视角车头）",
+    cutout: "assets/periods/cutout-06.webp",
   },
   {
     name: "世界大战时代",
@@ -47,6 +61,8 @@ export const historyPeriods = [
     end: 1945,
     range: "1914 年 — 1945 年",
     themes: "一战、战间期、二战",
+    motif: "虎式坦克",
+    cutout: "assets/periods/cutout-07.webp",
   },
   {
     name: "战后欧洲",
@@ -54,5 +70,7 @@ export const historyPeriods = [
     end: 1993,
     range: "1945 年 — 1993 年",
     themes: "战后重组、冷战、欧洲一体化、冷战后的新国家",
+    motif: "战后现代主义建筑",
+    cutout: "assets/periods/cutout-08.webp",
   },
 ];

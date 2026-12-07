@@ -82,6 +82,29 @@ h1 {
   font: 600 22px/1 var(--serif);
   letter-spacing: 0.08em;
 }
+.brand-titles {
+  min-width: 0;
+}
+.brand-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 13px;
+  margin-top: 6px;
+}
+.brand-subtitle {
+  padding-left: 13px;
+  border-left: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.brand-period {
+  margin-left: 0.5em;
+  color: var(--accent-deep);
+}
 .about-button {
   border: 0;
   background: transparent;
@@ -94,26 +117,9 @@ h1 {
   font-size: 15px;
   margin-left: 5px;
 }
-.hero-copy {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  padding: 51px 0 32px;
-}
-.hero-copy h2 {
-  margin: 9px 0 0;
-  font: 600 clamp(30px, 4vw, 52px) / 1.12 var(--serif);
-  letter-spacing: -0.035em;
-}
 .story-intro h3 em {
   font-style: normal;
   color: var(--accent);
-}
-.hero-note {
-  margin: 0 9% 3px 0;
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.8;
 }
 .map-section {
   position: relative;
@@ -302,12 +308,18 @@ h1 {
   align-items: center;
 }
 .timeline-panel {
-  padding: 25px 2px 10px;
+  padding: 25px 0 10px;
 }
 .timeline-heading {
   display: flex;
   justify-content: space-between;
   align-items: end;
+}
+/* 视角按钮与左右箭头同处一行，视角按钮始终在箭头左侧 */
+.timeline-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 .timeline-date {
   display: flex;
@@ -475,14 +487,6 @@ h1 {
   .topbar {
     padding-bottom: 19px;
   }
-  .hero-copy {
-    display: block;
-    padding: 38px 0 25px;
-  }
-  .hero-note {
-    margin: 18px 0 0;
-    font-size: 12px;
-  }
   .map {
     height: 58vh;
     min-height: 390px;
@@ -534,19 +538,8 @@ h1 {
 :root {
   --serif: "Songti SC", "Noto Serif CJK SC", Georgia, serif;
 }
-.hero-copy {
-  padding-top: 30px;
-  padding-bottom: 23px;
-}
-.hero-period {
-  color: var(--accent-deep);
-  font: 500 0.45em var(--sans);
-  white-space: nowrap;
-  letter-spacing: 0;
-  margin-left: 0.55em;
-}
 .map {
-  height: min(58vh, 570px);
+  height: var(--map-height);
 }
 .country-label {
   color: #283331;
@@ -777,15 +770,6 @@ input:focus-visible {
   outline-offset: 3px;
 }
 @media (max-width: 800px) {
-  .hero-copy {
-    padding-top: 25px;
-  }
-  .hero-note br {
-    display: none;
-  }
-  .hero-period {
-    margin-left: 0.2em;
-  }
   .map {
     height: 55vh;
     min-height: 330px;
@@ -827,14 +811,25 @@ input:focus-visible {
   }
 }
 .atlas-grid {
+  --map-height: max(430px, min(58vh, 570px));
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(290px, 28%);
-  grid-template-areas: "map detail" "timeline detail";
+  grid-template-areas: "map detail" "timeline timeline";
   column-gap: 20px;
   align-items: start;
 }
 .atlas-grid[hidden] {
   display: none;
+}
+.atlas-grid.is-empty .map-section,
+.atlas-grid.is-empty .story-content,
+.atlas-grid.is-empty .timeline-heading,
+.atlas-grid.is-empty .snapshot-views,
+.atlas-grid.is-empty .timeline-track-wrap {
+  display: none;
+}
+.atlas-grid.is-empty .timeline-panel {
+  padding-top: 18px;
 }
 .map-section {
   grid-area: map;
@@ -844,7 +839,12 @@ input:focus-visible {
 }
 .story-content {
   grid-area: detail;
-  align-self: stretch;
+  align-self: start;
+  height: calc(var(--map-height) + 2px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
   padding: 18px;
   border: 1px solid var(--line);
   background: #faf9f5;
@@ -898,6 +898,8 @@ input:focus-visible {
     display: block;
   }
   .story-content {
+    height: auto;
+    overflow: visible;
     padding: 14px;
     margin-bottom: 22px;
   }
@@ -910,7 +912,7 @@ input:focus-visible {
 }
 
 .history-periods {
-  margin-bottom: 18px;
+  margin: 0 0 20px;
 }
 .history-period-controls {
   display: grid;
@@ -961,7 +963,6 @@ input:focus-visible {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-top: 10px;
 }
 .snapshot-view {
   padding: 4px 8px;
@@ -986,11 +987,6 @@ input:focus-visible {
 .timeline-tick:nth-last-child(2),
 .timeline-tick:last-child {
   transform: translateX(-50%);
-}
-.timeline-note {
-  margin: 6px 0 0;
-  color: var(--muted);
-  font-size: 11px;
 }
 .timeline-ticks .timeline-tick {
   width: min(42px, var(--timeline-tick-width, 100%));
@@ -1026,5 +1022,476 @@ input:focus-visible {
   }
   .map-layers {
     top: 45px;
+  }
+}
+@media (max-width: 520px) {
+  .brand-title-row {
+    display: block;
+  }
+  .brand-subtitle {
+    display: block;
+    margin-top: 7px;
+    padding-left: 0;
+    border-left: 0;
+    white-space: normal;
+  }
+}
+
+/* 时期卡片：时代主体是去背贴纸，破框、与几何色块叠压。
+   所有装饰层绝对定位且保持端正，文字流不变，卡片行高完全由两行文字决定。 */
+.history-period-button {
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+  background-color: var(--paper);
+  --tile: var(--accent);
+  --tile-radius: 50%;
+  --capsule-x: 32%;
+}
+.history-period-button:hover,
+.history-period-button:focus-visible,
+.history-period-button[aria-pressed="true"] {
+  z-index: 6;
+}
+/* ── 每个时期独立配置 ───────────────────────────────────────────────
+   改某一期只改下面对应的 .period-XX 块，里面列出的都是当前生效值。
+   --tile            色块颜色（高明度浅色，与深墨主体拉开明度差）
+   --tile-radius     色块形状：50% 圆 / 4px 圆角方 / 50% 50% 4px 4px 拱形
+   --capsule-x       版号胶囊的水平位置（相对卡片宽度）
+   --cutout-top      图距卡片上沿，负值 = 向上探出破框
+   --cutout-right    图距卡片右沿，负值 = 向右溢出
+   --cutout-w/h      图的宽 / 高
+   --cutout-opacity  图的透明度
+   --cutout-brightness 图的明暗（1 = 原样，<1 加深，>1 提亮，如 .85）
+   单张图还能直接写普通 CSS：.period-cutout-01 ~ .period-cutout-08
+   （见本文件末尾的「单张图直接覆盖区」）。
+   通用描边、投影、色块尺寸在 .period-cutout / .period-tile 中。      */
+.period-01 {
+  --tile: #e7aa92;
+  --tile-radius: 50%;
+  --capsule-x: 15%;
+  --cutout-top: -20px;
+  --cutout-right: -15px;
+  --cutout-w: 94px;
+  --cutout-h: 94px;
+  --cutout-opacity: 1;
+}
+.period-02 {
+  --tile: #f0d49a;
+  --tile-radius: 4px;
+  --capsule-x: 15%;
+  --cutout-top: -28px;
+  --cutout-right: -10px;
+  --cutout-w: 94px;
+  --cutout-h: 94px;
+  --cutout-opacity: 1;
+}
+.period-03 {
+  --tile: #b3c8b9;
+  --tile-radius: 50% 50% 4px 4px;
+  --capsule-x: 15%;
+  --cutout-top: -30px;
+  --cutout-right: -15px;
+  --cutout-w: 94px;
+  --cutout-h: 94px;
+  --cutout-opacity: 1;
+}
+.period-04 {
+  --tile: #d5dfcd;
+  --tile-radius: 50%;
+  --capsule-x: 15%;
+  --cutout-top: -27px;
+  --cutout-right: -10px;
+  --cutout-w: 94px;
+  --cutout-h: 94px;
+  --cutout-opacity: 1;
+}
+.period-05 {
+  --tile: #aac6d4;
+  --tile-radius: 4px;
+  --capsule-x: 15%;
+  --cutout-top: -18px;
+  --cutout-right: -10px;
+  --cutout-w: 94px;
+  --cutout-h: 94px;
+  --cutout-opacity: 1;
+}
+.period-06 {
+  --tile: #eec3a3;
+  --tile-radius: 50% 50% 4px 4px;
+  --capsule-x: 15%;
+  --cutout-top: -24px;
+  --cutout-right: -10px;
+  --cutout-w: 94px;
+  --cutout-h: 94px;
+  --cutout-opacity: 1;
+}
+.period-07 {
+  --tile: #cdb6c6;
+  --tile-radius: 50%;
+  --capsule-x: 15%;
+  --cutout-top: -28px;
+  --cutout-right: -10px;
+  --cutout-w: 94px;
+  --cutout-h: 94px;
+  --cutout-opacity: 1;
+}
+.period-08 {
+  --tile: #e4cf9c;
+  --tile-radius: 4px;
+  --capsule-x: 15%;
+  --cutout-top: -20px;
+  --cutout-right: -10px;
+  --cutout-w: 94px;
+  --cutout-h: 94px;
+  --cutout-opacity: 1;
+}
+/* 左侧纸色衬底：文字区始终干净 */
+.history-period-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    var(--paper) 0%,
+    var(--paper) 58%,
+    rgba(243, 242, 238, 0.92) 68%,
+    rgba(243, 242, 238, 0.25) 78%,
+    rgba(243, 242, 238, 0) 88%
+  );
+}
+/* 前景色片：压住贴纸下缘，像插进纸堆里，只露出主体上半 */
+.history-period-button::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 4;
+  width: 38px;
+  height: 14px;
+  pointer-events: none;
+  border-top-left-radius: 6px;
+  background: var(--tile);
+  opacity: 0.38;
+}
+/* 色块：圆形／圆角矩形／拱形，只在右下角露一小块，不再当大背景 */
+.period-tile {
+  position: absolute;
+  z-index: 2;
+  top: -6px;
+  right: 4px;
+  width: 40px;
+  height: 42px;
+  border-radius: var(--tile-radius);
+  background: var(--tile);
+  opacity: 0.6;
+  mix-blend-mode: multiply;
+  transition:
+    transform 0.35s ease,
+    opacity 0.35s ease;
+}
+/* 透明贴纸：主体越出卡片上沿，不被矩形框住。
+   位置与尺寸全部读取各期 .period-XX 的变量，fallback 仅作保险 */
+.period-cutout {
+  position: absolute;
+  z-index: 3;
+  top: var(--cutout-top, -24px);
+  right: var(--cutout-right, -10px);
+  width: var(--cutout-w, 94px);
+  height: var(--cutout-h, 94px);
+  opacity: var(--cutout-opacity, 1);
+  object-fit: contain;
+  pointer-events: none;
+  /* 纸色描边把主体从色块上「剪」出来，再垫一层淡投影 */
+  filter:
+    contrast(1.06)
+    brightness(var(--cutout-brightness, 1))
+    drop-shadow(0 0 2px var(--paper))
+    drop-shadow(0 0 2px var(--paper))
+    drop-shadow(0 2px 2px rgba(23, 32, 35, 0.2));
+  transform: translateY(2px);
+  transition: transform 0.35s ease;
+}
+.history-period-name,
+.history-period-range,
+.history-period-number {
+  position: relative;
+  z-index: 5;
+  text-shadow:
+    0 0 3px var(--paper),
+    0 0 6px var(--paper),
+    0 0 8px var(--paper);
+}
+.history-period-name {
+  display: block;
+}
+/* 版号做成小胶囊标签，呼应参考图的年份标签 */
+.history-period-number {
+  position: absolute;
+  top: -11px;
+  left: var(--capsule-x);
+  transform: translateX(-50%);
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #e9c76f;
+  color: #4a3a1c;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.1em;
+  box-shadow: 0 1px 0 rgba(23, 32, 35, 0.12);
+}
+.history-period-button:hover .period-cutout,
+.history-period-button:focus-visible .period-cutout {
+  transform: translateY(-4px) scale(1.06);
+}
+.history-period-button:hover .period-tile,
+.history-period-button:focus-visible .period-tile {
+  opacity: 0.72;
+}
+.history-period-button[aria-pressed="true"] .period-tile {
+  opacity: 0.8;
+  transform: scale(1.08);
+}
+.history-period-button[aria-pressed="true"] .period-cutout {
+  transform: translateY(-3px) scale(1.1);
+}
+.history-period-button[aria-pressed="true"] .history-period-number {
+  background: var(--accent);
+  color: #fff9f2;
+}
+/* 多行网格时把破框幅度收进 6px 行距内，避免贴纸压住上一行卡片。
+   这条选择器特异性高于 .period-XX，会统一覆盖各期自定义的 top / 尺寸；
+   若某期在窄屏也要单独调，用 .period-03 .period-cutout 这类更高特异性写法 */
+@media (max-width: 1260px) {
+  .history-period-controls > .history-period-button {
+    --cutout-top: -5px;
+    --cutout-w: 82px;
+    --cutout-h: 74px;
+  }
+  .period-tile {
+    top: -3px;
+    right: 3px;
+    width: 36px;
+    height: 36px;
+  }
+  .history-period-number {
+    top: -5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .period-tile,
+  .period-cutout {
+    transition: none;
+  }
+}
+
+/* ── 单张图直接覆盖区 ─────────────────────────────────────────────
+   默认留空。想单独改某一张图的 filter / transform / clip-path /
+   mix-blend-mode 等，直接在对应选择器里写普通 CSS 即可
+   （优先级高于 .period-cutout）。位置尺寸建议改上方各期变量。    */
+.period-cutout-01 {
+  transform: translateY(-3px) scale(1) !important;
+}
+.period-cutout-02 {
+  transform: translateY(7px) translateX(3px) scale(1.1) !important;
+}
+.period-cutout-03 {
+  transform: translateY(7px) translateX(5px) scale(1.2) !important;
+}
+.period-cutout-04 {
+  transform: translateY(3px) translateX(5px) scale(0.9) !important;
+}
+.period-cutout-05 {
+  transform: translateY(-3px) translateX(5px) scale(1.1) !important;
+}
+.period-cutout-06 {
+  transform: translateY(2px) translateX(5px) scale(0.9) !important;
+}
+.period-cutout-07 {
+  transform: translateY(8px) translateX(5px) scale(1) !important;
+}
+.period-cutout-08 {
+  transform: translateY(1px) translateX(1px) scale(1) !important;
+}
+
+/* 窄屏且出现多视角按钮时，操作区整体换到下一行靠右；
+   箭头始终在视角按钮右侧。无视角按钮时布局完全不变。 */
+@media (max-width: 800px) {
+  .timeline-heading:has(.snapshot-views:not([hidden])) {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+  .timeline-heading:has(.snapshot-views:not([hidden])) .timeline-heading-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+
+/* ── 版面压紧（末尾统一覆盖前面分散的响应式规则，便于整体回退） ──────
+   页面零边距 · header 压缩 · 地图最大化 · 右栏收窄 1/5 且可折叠      */
+.app-shell {
+  padding: 0;
+}
+.topbar {
+  gap: 12px;
+  padding: 6px 12px 8px;
+}
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.detail-toggle {
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.detail-toggle:hover,
+.detail-toggle:focus-visible {
+  border-color: var(--accent-deep);
+  color: var(--accent-deep);
+}
+h1 {
+  font: 600 19px/1 var(--serif);
+  letter-spacing: 0.08em;
+}
+.brand-title-row {
+  margin-top: 3px;
+}
+.timeline-panel {
+  padding: 14px 12px 10px;
+}
+.story-grid {
+  padding: 24px 12px 32px;
+}
+
+.atlas-grid {
+  --map-height: max(480px, min(68vh, 700px));
+  grid-template-columns: minmax(0, 1fr) minmax(232px, 22.4%);
+  column-gap: 10px;
+}
+.story-content {
+  padding: 14px;
+}
+
+/* 折叠右栏：地图占满整行，详情窗口完全收起 */
+.atlas-grid.is-collapsed {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "map" "timeline";
+}
+.atlas-grid.is-collapsed .story-content {
+  display: none;
+}
+
+@media (max-width: 800px) {
+  .map {
+    height: 62vh;
+    min-height: 380px;
+  }
+}
+
+/* 极窄屏再压紧 header：按钮与副标题缩小，避免换行把 header 撑高 */
+@media (max-width: 520px) {
+  .topbar {
+    gap: 6px;
+    padding: 5px 10px 6px;
+  }
+  .topbar-actions {
+    gap: 5px;
+  }
+  .detail-toggle {
+    padding: 4px 6px;
+    font-size: 11px;
+  }
+  .about-button {
+    font-size: 11px;
+  }
+  .about-button span {
+    font-size: 13px;
+    margin-left: 3px;
+  }
+  .brand-subtitle {
+    font-size: 10px;
+    margin-top: 4px;
+  }
+}
+
+/* ── 图层切换移入 header：紧挨「收起详情」，面板从按钮下方浮出 ──────
+   用高优先级选择器覆盖前面 .map-layers 的地图内绝对定位，
+   以及 @media 里 right/top 的旧值；整段删掉即可回到原位置效果。   */
+.topbar-actions > .map-layers {
+  position: relative;
+  top: auto;
+  right: auto;
+  z-index: 1100;
+  flex: 0 0 auto;
+}
+.topbar-actions > .map-layers > summary {
+  min-height: 0;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.2;
+  white-space: nowrap;
+  list-style: none;
+  cursor: pointer;
+}
+.topbar-actions > .map-layers > summary::-webkit-details-marker {
+  display: none;
+}
+.topbar-actions > .map-layers > summary:hover,
+.topbar-actions > .map-layers > summary:focus-visible {
+  border-color: var(--accent-deep);
+  color: var(--accent-deep);
+}
+.topbar-actions > .map-layers[open] > summary,
+.topbar-actions > .map-layers[open] > summary:hover {
+  border-color: #38505a;
+  background: #38505a;
+  color: #fff;
+}
+.topbar-actions > .map-layers > .map-layer-panel {
+  z-index: 1100;
+  top: calc(100% + 7px);
+  right: 0;
+}
+
+@media (max-width: 520px) {
+  .topbar-actions > .map-layers > summary {
+    padding: 4px 6px;
+    font-size: 11px;
+  }
+  .topbar-actions > .map-layers > .map-layer-panel {
+    width: 210px;
+  }
+  /* 多一个按钮后品牌区变窄：让文字省略而不是换行把 header 撑高 */
+  .topbar-actions {
+    flex: 0 0 auto;
+  }
+  .brand-lockup {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .brand-titles {
+    min-width: 0;
+    overflow: hidden;
+  }
+  .brand-titles .eyebrow,
+  .brand-subtitle {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .about-button {
+    white-space: nowrap;
   }
 }
