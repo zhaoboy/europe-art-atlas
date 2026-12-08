@@ -328,7 +328,7 @@ h1 {
   margin-top: 6px;
 }
 .timeline-date #date-year {
-  font: 600 24px var(--serif);
+  font: 600 20px var(--serif);
   white-space: nowrap;
 }
 .timeline-date #date-name {
@@ -442,21 +442,6 @@ h1 {
   font-size: 11px;
   line-height: 1.7;
 }
-.source-footer {
-  display: flex;
-  justify-content: space-between;
-  padding: 16px 0 0;
-  border-top: 1px solid var(--line);
-  font-size: 10px;
-  color: var(--muted);
-}
-.source-footer > div {
-  display: flex;
-  gap: 12px;
-}
-.source-footer .eyebrow {
-  font-size: 8px;
-}
 .about-modal {
   position: relative;
   width: min(440px, 100%);
@@ -510,15 +495,8 @@ h1 {
   .event-card:nth-child(odd) {
     padding-right: 18px;
   }
-  .source-footer {
-    display: grid;
-    gap: 10px;
-  }
-  .source-footer > div {
-    justify-content: space-between;
-  }
   .timeline-date #date-year {
-    font-size: 21px;
+    font-size: 16px;
   }
   .timeline-date #date-name {
     font-size: 11px;
@@ -641,7 +619,7 @@ h1 {
 }
 .timeline-track-wrap {
   position: relative;
-  padding: 14px 14px 0;
+  padding: 4px 4px 0;
   margin-bottom: 22px;
 }
 .timeline-slider {
@@ -713,8 +691,22 @@ h1 {
 .detail-action {
   margin: 4px 12px 0 0;
 }
-.source-link,
-.source-footer a {
+/* 历史地点标题与「定位」按钮同一行，按钮紧跟名称之后 */
+.detail-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 6px 0;
+}
+.detail-title-row h3 {
+  margin: 0;
+}
+.detail-locate {
+  margin: 0;
+  white-space: nowrap;
+}
+.source-link {
   font-size: 12px;
   color: var(--accent-deep);
   text-underline-offset: 3px;
@@ -846,7 +838,8 @@ input:focus-visible {
   scrollbar-width: thin;
   scrollbar-color: var(--line) transparent;
   padding: 18px;
-  border: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
   background: #faf9f5;
 }
 .story-content .detail-panel {
@@ -912,12 +905,13 @@ input:focus-visible {
 }
 
 .history-periods {
-  margin: 0 0 20px;
+  margin: 0;
 }
 .history-period-controls {
   display: grid;
   grid-template-columns: repeat(8, minmax(0, 1fr));
   gap: 6px;
+  margin-top: 5px;
 }
 .history-period-button {
   padding: 8px 9px;
@@ -1012,7 +1006,7 @@ input:focus-visible {
 }
 @media (max-width: 480px) {
   .timeline-date #date-year {
-    font-size: 17px;
+    font-size: 14px;
   }
   .timeline-tick {
     font-size: 10px;
@@ -1204,6 +1198,10 @@ input:focus-visible {
   opacity: var(--cutout-opacity, 1);
   object-fit: contain;
   pointer-events: none;
+  /* 小屏笔记本由 --cutout-scale 整体缩小贴纸：用独立的 scale 属性，
+     不碰各期 .period-cutout-XX 里带 !important 的 transform 微调，
+     因此八张图连同破框幅度、右溢出量会一起等比收小。 */
+  scale: var(--cutout-scale, 1);
   /* 纸色描边把主体从色块上「剪」出来，再垫一层淡投影 */
   filter:
     contrast(1.06)
@@ -1331,8 +1329,11 @@ input:focus-visible {
 }
 
 /* ── 版面压紧（末尾统一覆盖前面分散的响应式规则，便于整体回退） ──────
-   页面零边距 · header 压缩 · 地图最大化 · 右栏收窄 1/5 且可折叠      */
+   页面零边距 · header 压缩 · 地图最大化 · 右栏收窄 1/5 且可折叠
+   width:100% 取消文件开头 min(1440px,100%) 的上限：1920 及更宽视口铺满整行，
+   1440 及以下仍等同于原先的 100%，布局零变化。                     */
 .app-shell {
+  width: 100%;
   padding: 0;
 }
 .topbar {
@@ -1493,5 +1494,635 @@ h1 {
   }
   .about-button {
     white-space: nowrap;
+  }
+}
+
+/* ── 详情折叠按钮：移到地图右边缘中缝，做成竖排小标签 ───────────────
+   DOM 从 .topbar-actions 移进 .map-section；定位相对地图区，
+   所以「查看全图」折叠右栏后标签会跟着移到视口最右侧。整段删掉
+   即回到顶栏按钮（需同时把 index.html 里的 button 移回 header）。 */
+.map-section > .detail-toggle {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  z-index: 800; /* 高于 Leaflet 各 pane（≤700），保证标签可点 */
+  transform: translateY(-50%);
+  writing-mode: vertical-rl;
+  padding: 11px 5px;
+  border: 1px solid var(--line);
+  border-right: 0;
+  border-radius: 5px 0 0 5px;
+  background: rgba(250, 249, 245, 0.94);
+  box-shadow: -1px 1px 7px rgba(23, 32, 35, 0.14);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.map-section > .detail-toggle:hover,
+.map-section > .detail-toggle:focus-visible {
+  border-color: var(--accent-deep);
+  background: #fff;
+  color: var(--accent-deep);
+}
+/* 全图态：同一枚拉手，用描边色提示当前状态 */
+.atlas-grid.is-collapsed .map-section > .detail-toggle {
+  border-color: var(--accent-deep);
+  color: var(--accent-deep);
+}
+/* 图层面板从 header 浮下时正好压住右侧中缝：标签暂时让位（display:none
+   让 refreshLabels 跳过这个障碍物），收起面板即恢复；避免标签压住面板
+   里的复选框文字，也避免点标签时误勾选图层。 */
+.app-shell:has(.map-layers[open]) .map-section > .detail-toggle {
+  display: none;
+}
+
+/* ── 地理（地点）标记：红菱形＋透明细线圈，右侧地名文字随选中变色 ──────
+   点位（菱形／线圈／呼吸灯／图例）恒为红色，只有 --place-ink 由 marker
+   上的 .active 切换：未选中地名用图层主题色 --layer-color（#38505a 蓝灰），
+   选中地名才回到深红 #8f3021。
+   选中态做「呼吸灯」：线圈轻微缩放＋外发光，::after 再向外扩散一圈涟漪。
+   所有装饰伪元素都压在 .pin-content / .pin-label 之下，文字永不被盖。
+   整段删掉即可回到原先的水滴形地标。 */
+@keyframes place-breathe {
+  0%, 100% {
+    transform: scale(var(--place-active-scale));
+    box-shadow:
+      0 0 0 1px rgba(216, 90, 59, 0.35),
+      0 0 0 3px rgba(216, 90, 59, 0.12),
+      0 1px 2px rgba(23, 32, 35, 0.22);
+  }
+  50% {
+    transform: scale(calc(var(--place-active-scale) * 1.12));
+    box-shadow:
+      0 0 0 1px rgba(216, 90, 59, 0.6),
+      0 0 0 6px rgba(216, 90, 59, 0),
+      0 1px 3px rgba(23, 32, 35, 0.25);
+  }
+}
+@keyframes place-halo {
+  0% { transform: scale(0.8); opacity: 0.68; }
+  70%, 100% { transform: scale(1.6); opacity: 0; }
+}
+.history-pin.layer-places {
+  --place-active-scale: 1.45; /* 末尾尺寸区块会覆盖成 1.0875 */
+  --place-ink: var(--layer-color); /* 未选中地名：蓝灰 #38505a */
+}
+.history-pin.layer-places.active {
+  --place-ink: #8f3021; /* 选中地名：深红 */
+}
+.layer-places .history-icon {
+  color: var(--accent);
+}
+.history-pin.layer-places .history-icon {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  stroke: none;
+  filter: drop-shadow(0 1px 1px rgba(23, 32, 35, 0.25));
+  transform: scale(0.78);
+  transition: transform 0.2s ease;
+}
+.history-pin.layer-places::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 3px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+/* 覆盖通用的 .history-pin.active::before（那个是 1px 描边＋米白底），
+   把线圈整体放大并做呼吸；背景保持透明，只靠深红细边＋淡晕强调。
+   transform / box-shadow 的静态值是「减少动态效果」时的回退 */
+.history-pin.layer-places.active::before {
+  inset: 3px;
+  border: 1px solid var(--accent-deep);
+  border-radius: 50%;
+  background: transparent;
+  transform: scale(var(--place-active-scale));
+  box-shadow:
+    0 0 0 1px rgba(216, 90, 59, 0.35),
+    0 1px 2px rgba(23, 32, 35, 0.22);
+  animation: place-breathe 2.4s ease-in-out infinite;
+}
+/* 向外扩散的涟漪：与圈本体同层级（0），低于 .pin-content(2)／.pin-label(3) */
+.history-pin.layer-places.active::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 3px;
+  border: 1.5px solid rgba(216, 90, 59, 0.5);
+  border-radius: 50%;
+  box-shadow: 0 0 7px rgba(216, 90, 59, 0.35);
+  pointer-events: none;
+  animation: place-halo 2.4s ease-out infinite;
+}
+.history-pin.layer-places.active .history-icon {
+  transform: scale(1.1);
+}
+/* 选中标记置顶：Leaflet 用内联 z-index 排序 marker，需要 !important 覆盖，
+   避免相邻图标／白盘压住选中的地名文字 */
+.history-pin.layer-places.active {
+  z-index: 9999 !important;
+}
+.pin-content {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+.pin-label {
+  position: absolute;
+  z-index: 3;
+  left: calc(100% + 4px);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--place-ink, #8f3021);
+  font: 700 13px/1.2 var(--serif);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  text-shadow:
+    -2px -2px 0 #fff,
+    2px -2px 0 #fff,
+    -2px 2px 0 #fff,
+    2px 2px 0 #fff,
+    0 0 3px #fff,
+    0 0 5px #fff;
+}
+/* 选中态文字再抬一层，并加厚白描边：即便呼吸光环扩散到附近也不会糊住笔画 */
+.history-pin.layer-places.active .pin-label {
+  left: calc(100% + 8px);
+  z-index: 4;
+  text-shadow:
+    -2px -2px 0 #fff,
+    2px -2px 0 #fff,
+    -2px 2px 0 #fff,
+    2px 2px 0 #fff,
+    0 0 4px #fff,
+    0 0 7px #fff;
+}
+
+/* ── 地图历史标记尺寸：原始尺寸的 3/4 ─────────────────────────────────
+   在减半版的基础上再放大 50%（0.5 → 0.75）：所有图层的图标、地点菱形与
+   白圈、其它图层的选中白盘统一缩放；地名文字同时收小，并随图标变大批
+   微调起点。整段删掉即可恢复原始尺寸（文字 13px、图标 1.0）。 */
+.history-pin .history-icon {
+  transform: scale(0.75);
+}
+.history-pin.active:not(.layer-places)::before {
+  transform: scale(0.75);
+}
+.history-pin.layer-places .history-icon {
+  transform: scale(0.585); /* 原 0.78 × 0.75 */
+}
+.history-pin.layer-places.active .history-icon {
+  transform: scale(0.825); /* 原 1.1 × 0.75 */
+}
+.history-pin.layer-places::before {
+  transform: scale(0.75);
+}
+/* 呼吸灯动画按当前尺寸档位取基准值，删掉本区块（回到原始尺寸）时自动用 1.45 */
+.history-pin.layer-places {
+  --place-active-scale: 1.0875; /* 原 1.45 × 0.75 */
+}
+.history-pin.layer-places.active::before {
+  transform: scale(var(--place-active-scale)); /* 无动画时的静态回退 */
+}
+.pin-label {
+  left: calc(50% + 10px);
+  font-size: 11px;
+  letter-spacing: 0.01em;
+  text-shadow:
+    -1.5px -1.5px 0 #fff,
+    1.5px -1.5px 0 #fff,
+    -1.5px 1.5px 0 #fff,
+    1.5px 1.5px 0 #fff,
+    0 0 3px #fff,
+    0 0 5px #fff;
+}
+/* 选中态线圈会呼吸、涟漪会向外扩散，文字右让到 32px，
+   保证任何动画帧里笔画都不与圈边或光环相交 */
+.history-pin.layer-places.active .pin-label {
+  left: calc(50% + 20px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .history-pin.layer-places.active::before,
+  .history-pin.layer-places.active::after {
+    animation: none;
+  }
+  .history-pin.layer-places.active::after {
+    display: none;
+  }
+}
+
+/* ── 阶段内快速切换：取代原来的主题描述文字 ─────────────────────────
+   按钮排在时间轴左右箭头的左侧，随所选历史阶段整体替换。点击直接跳到
+   该子阶段最接近的一张快照；已越过的最后一个快跳点用描边＋底色标出。
+   整段删掉即可回到「只有视角按钮＋箭头」的旧布局（需同时删掉 app.js
+   里的 renderPeriodShortcuts / renderShortcutState 与 index.html 的容器）。  */
+.timeline-heading {
+  flex-wrap: wrap;
+  row-gap: 8px;
+}
+.timeline-heading-actions {
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 10px;
+  min-width: 0;
+}
+.period-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 5px;
+  min-width: 0;
+}
+.period-shortcuts[hidden],
+.history-period-summary[hidden] {
+  display: none;
+}
+.period-shortcut {
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(250, 249, 245, 0.7);
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    border-color 0.18s ease,
+    color 0.18s ease,
+    background-color 0.18s ease;
+}
+.period-shortcut:hover:not(:disabled) {
+  border-color: var(--accent-deep);
+  background: #fff;
+  color: var(--accent-deep);
+}
+.period-shortcut[aria-pressed="true"] {
+  border-color: var(--accent-deep);
+  background: #faf9f5;
+  color: var(--accent-deep);
+  font-weight: 700;
+}
+.period-shortcut:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+@media (max-width: 800px) {
+  .timeline-heading-actions {
+    width: 100%;
+  }
+}
+/* 时期卡片去背贴纸在窄屏最右一列会探出容器 4px，横裁掉即可消除横向滚动 */
+.app-shell {
+  overflow-x: clip;
+}
+@media (max-width: 480px) {
+  .period-shortcut {
+    padding: 3px 7px;
+    font-size: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .period-shortcut {
+    transition: none;
+  }
+}
+
+/* ── 桌面全屏版式：整页恰好一屏，永不出现浏览器滚动条 ───────────────
+   「精选故事」与底部来源页脚已从 index.html 移除（来源与许可说明保留
+   在「数据说明」弹窗内，样式保留便于日后恢复）。头部按内容占高，
+   中间 .atlas-grid 吃掉剩余高度，再用 grid 把剩余高度全部分给
+   「地图／详情」这一行，时间轴按内容自然占高。
+   因此 1280×720 到 2560×1440 等任意桌面分辨率下，时间轴及其以上
+   内容都完整可见，地图自动伸展填满视口，页面本身没有纵向滚动条。
+   右栏与弹窗仍保留各自的内部滚动（长事件列表／数据说明需要）。
+   整段删掉即可回到按 vh 定高、可滚动的旧版式。                    */
+@media (min-width: 801px) {
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
+  }
+  .app-shell {
+    height: 100vh;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+  .topbar {
+    flex: 0 0 auto;
+  }
+  .atlas-grid {
+    flex: 1 1 auto;
+    min-height: 0;
+    align-items: stretch;
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+  .map-section,
+  .story-content {
+    align-self: stretch;
+    height: 100%;
+    min-height: 0;
+  }
+  /* 覆盖前面 .map 的固定 vh 高度与 430px 最小高：高度完全交给 grid */
+  .atlas-grid .map {
+    height: 100%;
+    min-height: 0;
+  }
+  .timeline-panel {
+    min-height: 0;
+    padding: 10px 12px 10px;
+  }
+  .timeline-track-wrap {
+    margin-bottom: 6px;
+  }
+  .about-modal {
+    max-height: min(88dvh, 760px);
+    overflow-y: auto;
+  }
+  /* 已移除的区块：保留 CSS 兜底，防止旧缓存里的 DOM 再撑出滚动条 */
+  .story-grid {
+    display: none;
+  }
+  /* 无快照阶段：地图区收起后，用一张占位卡片占住原来的地图位置，
+     否则满屏版式会留下一整块空白，看着像加载失败。 */
+  .atlas-grid.is-empty::before {
+    content: "该阶段暂无地图快照";
+    grid-column: 1 / -1;
+    grid-row: 1;
+    display: grid;
+    place-content: center;
+    border: 1px solid var(--line);
+    background: #faf9f5;
+    color: var(--muted);
+    font: 600 18px/1.6 var(--serif);
+    letter-spacing: 0.08em;
+  }
+  /* 同一句提示不再在时间轴下方重复出现；保留在可访问性树里供读屏播报 */
+  .atlas-grid.is-empty .history-period-summary {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* ── 小屏笔记本：八张时期贴纸按视口大小分档缩小 ───────────────────
+   8 列布局下卡片宽度随视口变化（1280 时仅 152px，1920 时 232px），
+   但贴纸固定 94px，小屏上会显得过大、还会向右压到相邻卡片。
+   scale 作用于 .period-cutout 整体，连破框与溢出一起等比收小；
+   大屏（≥1729px 宽且足够高）保持原来的 1，观感不变。
+   宽度 ≤1260px 时原本就切成 4 列并把贴纸改成 82×74，故这里从
+   1261px 起生效，避免重复缩小。                                  */
+@media (min-width: 1261px) and (max-width: 1728px) {
+  .history-period-controls {
+    --cutout-scale: 0.85;
+  }
+}
+/* 13/14 寸 MacBook 常见宽度，或窗口被压矮时，再收一档 */
+@media (min-width: 1261px) and (max-width: 1512px),
+  (min-width: 1261px) and (max-height: 860px) {
+  .history-period-controls {
+    --cutout-scale: 0.75;
+  }
+}
+
+/* ── 时间轴重做：渐变条 + 竖线刻度 + 白圈拖动手柄 ──────────────────
+   参考效果：进度条左端深红、向右逐渐褪成浅桃色，整体圆角；
+   刻度由原来的小圆点改成竖线（关键年份更长更深，当前年份用深红加粗）；
+   拖动块是白圈包一颗红点，带浅描边与投影。
+   原生 range 的 appearance 关掉后，WebKit / Firefox 各自定制轨道与滑块；
+   .timeline-ticks 左右各收 10px，让 0% / 100% 刻度对准 20px 手柄的
+   中心轨迹（原生 thumb 中心只走到半个身位，不会贴到轨道两端）。      */
+.timeline-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 20px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: grab;
+}
+.timeline-slider:active {
+  cursor: grabbing;
+}
+.timeline-slider:focus {
+  outline: none;
+}
+.timeline-slider::-webkit-slider-runnable-track {
+  height: 10px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    #c8402a 0%,
+    #dc5940 18%,
+    #ee7d5f 34%,
+    #f8a98b 47%,
+    #fcd8c5 55%,
+    #fde5d5 76%,
+    #fef1e9 100%
+  );
+  box-shadow:
+    0 1px 2px rgba(23, 32, 35, 0.12),
+    inset 0 0 0 1px rgba(23, 32, 35, 0.05);
+}
+.timeline-slider::-moz-range-track {
+  height: 10px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    #c8402a 0%,
+    #dc5940 18%,
+    #ee7d5f 34%,
+    #f8a98b 47%,
+    #fcd8c5 55%,
+    #fde5d5 76%,
+    #fef1e9 100%
+  );
+  box-shadow:
+    0 1px 2px rgba(23, 32, 35, 0.12),
+    inset 0 0 0 1px rgba(23, 32, 35, 0.05);
+}
+.timeline-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  margin-top: -5px; /* (轨道 10px - 手柄 20px) / 2 */
+  border: 1px solid rgba(23, 32, 35, 0.12);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 50%,
+    var(--accent-deep) 0 5px,
+    #fff 5px 100%
+  );
+  box-shadow:
+    0 2px 6px rgba(23, 32, 35, 0.22),
+    0 0 0 2px rgba(255, 255, 255, 0.75);
+  cursor: grab;
+  transition: transform 0.2s ease;
+}
+.timeline-slider::-moz-range-thumb {
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  border: 1px solid rgba(23, 32, 35, 0.12);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 50%,
+    var(--accent-deep) 0 5px,
+    #fff 5px 100%
+  );
+  box-shadow:
+    0 2px 6px rgba(23, 32, 35, 0.22),
+    0 0 0 2px rgba(255, 255, 255, 0.75);
+  cursor: grab;
+  transition: transform 0.2s ease;
+}
+.timeline-slider:active::-webkit-slider-thumb {
+  transform: scale(1.1);
+  cursor: grabbing;
+}
+.timeline-slider:active::-moz-range-thumb {
+  transform: scale(1.1);
+  cursor: grabbing;
+}
+.timeline-slider:focus-visible::-webkit-slider-thumb {
+  box-shadow:
+    0 0 0 3px rgba(168, 67, 48, 0.35),
+    0 2px 6px rgba(23, 32, 35, 0.22);
+}
+.timeline-slider:focus-visible::-moz-range-thumb {
+  box-shadow:
+    0 0 0 3px rgba(168, 67, 48, 0.35),
+    0 2px 6px rgba(23, 32, 35, 0.22);
+}
+.timeline-slider:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+/* 刻度容器：左右各留半个手柄，刻度线对准手柄中心；高度留出竖线 + 年份 */
+.timeline-ticks {
+  height: 20px;
+  margin-inline: 10px;
+}
+.timeline-ticks .timeline-tick {
+  padding-top: 4px;
+}
+.timeline-tick::before {
+  content: "";
+  position: absolute;
+  inset: -6px auto auto 50%;
+  width: 1px;
+  height: 8px;
+  border-radius: 1px;
+  background: #c9c9c2;
+  transform: translateX(-50%);
+}
+.timeline-tick-key::before {
+  height: 9px;
+  background: #8d9698;
+}
+.timeline-tick[aria-pressed="true"]::before {
+  width: 2px;
+  height: 10px;
+  background: var(--accent-deep);
+}
+/* 竖线刻度必须留在锚点上，窄屏不再把末尾两枚整体平移 */
+@media (max-width: 580px) {
+  .timeline-ticks .timeline-tick:nth-last-child(2),
+  .timeline-ticks .timeline-tick:last-child {
+    transform: translateX(-50%);
+  }
+}
+
+/* 矮屏（笔记本 768/720 高甚至更低）再压紧时间轴，给地图留出足够高度 */
+@media (min-width: 801px) and (max-height: 780px) {
+  .topbar {
+    padding-top: 4px;
+    padding-bottom: 5px;
+  }
+  .timeline-panel {
+    padding-top: 8px;
+    padding-bottom: 6px;
+  }
+  .history-period-controls {
+    gap: 4px;
+    margin-top: 3px;
+  }
+  .history-period-button {
+    padding: 5px 8px;
+    font-size: 12px;
+  }
+  .history-period-range {
+    margin-top: 2px;
+    font-size: 10px;
+  }
+  .timeline-date #date-year {
+    font-size: 18px;
+  }
+  .timeline-arrows button {
+    height: 26px;
+  }
+  .timeline-track-wrap {
+    padding-top: 2px;
+    margin-bottom: 2px;
+  }
+  .history-period-summary {
+    margin-top: 4px;
+  }
+}
+
+/* ── 时期卡片选中指示：底边正中的小红色三角箭头 ─────────────────────
+   卡片的 ::before / ::after 已分别用于纸色衬底和右下前景色片，
+   所以这里用 app.js 生成的独立 .period-arrow，绝对定位、不占布局、
+   不吃点击。只有 aria-pressed="true" 的当前阶段显示。          */
+.period-arrow {
+  position: absolute;
+  left: 50%;
+  bottom: -7px;
+  z-index: 7;
+  width: 12px;
+  height: 7px;
+  transform: translateX(-50%);
+  background: var(--accent);
+  /* ▼ 尖端朝下；改成 polygon(50% 0, 100% 100%, 0 100%) 即变成朝上 */
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.history-period-button[aria-pressed="true"] .period-arrow {
+  opacity: 1;
+}
+/* 多行网格时行距只有 6px，把箭头收小一点，避免顶到下一行卡片 */
+@media (max-width: 1260px) {
+  .period-arrow {
+    bottom: -6px;
+    width: 10px;
+    height: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .period-arrow {
+    transition: none;
   }
 }

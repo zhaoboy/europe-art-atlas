@@ -19,6 +19,7 @@ import {
 } from "./france.js";
 import { createTerrainLayer } from "./map/terrain.js";
 import { createWaterLayer } from "./map/water.js";
+import { layoutPinLabels } from "./map/label-layout.js";
 import {
   addHistoricalShape,
   createHistoryLayers,
@@ -290,6 +291,7 @@ const snapshotViews = [
   { region: "france", label: "法国视角", dates: franceByDate },
 ];
 const periodButtons = [];
+let shortcutEntries = [];
 let ancientData;
 let englandData;
 let franceData;
@@ -351,9 +353,9 @@ function eventsAtSnapshot() {
   );
 }
 
-function overview(snapshot = index) {
+function overview(snapshot = index, preferred = focus) {
   const base = snapshots[snapshot];
-  const region = focusAt(snapshot);
+  const region = focusAt(snapshot, preferred);
   const { date } = base;
   return (
     ancientByDate[region]?.get(date) ??
@@ -554,14 +556,19 @@ function showDetails() {
     return;
   }
   if (place) {
-    details.append(
-      item("p", "历史地点", "eyebrow"),
+    const titleRow = document.createElement("div");
+    titleRow.className = "detail-title-row";
+    titleRow.append(
       item("h3", place.name),
-      item("p", place.summary),
-      button("定位地点", "detail-action", () => {
+      button("定位", "detail-action detail-locate", () => {
         locate(place.position);
         element("map").focus();
       }),
+    );
+    details.append(
+      item("p", "历史地点", "eyebrow"),
+      titleRow,
+      item("p", place.summary),
       wikipediaLink(place.article),
     );
     appendPersiaSource(place);
@@ -728,10 +735,46 @@ function openShape(shape) {
   revealDetails();
 }
 
+// 地图上的浮层控件同样占空间，点标文字和水系名称都要绕开它们。
+function mapOverlayBoxes() {
+  const rect = map.getContainer().getBoundingClientRect();
+  const layerMenu = document.querySelector(".map-layers");
+  const boxes = [];
+  for (const selector of [
+    ".map-caption",
+    ".map-controls",
+    ".map-layer-panel",
+    ".map-legend",
+    ".detail-toggle", // 右边缘中缝的折叠标签，同样占地图空间
+  ]) {
+    // 图层按钮已移入 header，不占地图空间；面板只在展开时才遮挡地图
+    if (selector === ".map-layer-panel" && !layerMenu?.open) continue;
+    const overlay = document.querySelector(selector);
+    if (!overlay) continue;
+    const area = overlay.getBoundingClientRect();
+    if (!area.width) continue;
+    boxes.push({
+      x: area.left - rect.left + area.width / 2,
+      y: area.top - rect.top + area.height / 2,
+      width: area.width + 4,
+      height: area.height + 4,
+    });
+  }
+  return boxes;
+}
+
 function refreshLabels() {
   countryLabels.clearLayers();
   const zoom = map.getZoom();
-  const occupied = [];
+  const overlayBoxes = mapOverlayBoxes();
+  // 先给相邻点标的地名文字挑不互相遮挡的方向，再用摆好的真实矩形占位，
+  // 国名／文化区标签与河湖名称随后按这些矩形避让。
+  const occupied = layoutPinLabels(
+    map,
+    historyMarkers,
+    overlayBoxes,
+    historyMarkerSize,
+  );
   if (index < modernStart) {
     for (const [code, layer] of boundaries) {
       const position = layer.feature.properties.label;
@@ -750,37 +793,7 @@ function refreshLabels() {
     }
   }
   if (waterOverlay && map.hasLayer(waterOverlay.layer)) {
-    for (const { marker, dx, dy } of historyMarkers) {
-      const point = map.latLngToContainerPoint(marker.getLatLng());
-      occupied.push({
-        x: point.x + dx,
-        y: point.y + dy,
-        width: historyMarkerSize + 6,
-        height: historyMarkerSize + 6,
-      });
-    }
-    const rect = map.getContainer().getBoundingClientRect();
-    const layerMenu = document.querySelector(".map-layers");
-    for (const selector of [
-      ".map-caption",
-      ".map-controls",
-      ".map-layer-panel",
-      ".map-legend",
-    ]) {
-      // 图层按钮已移入 header，不占地图空间；面板只在展开时才遮挡地图
-      if (selector === ".map-layer-panel" && !layerMenu?.open) continue;
-      const overlay = document.querySelector(selector);
-      if (!overlay) continue;
-      const area = overlay.getBoundingClientRect();
-      if (!area.width) continue;
-      occupied.push({
-        x: area.left - rect.left + area.width / 2,
-        y: area.top - rect.top + area.height / 2,
-        width: area.width + 4,
-        height: area.height + 4,
-      });
-    }
-    waterOverlay.refreshLabels(occupied);
+    waterOverlay.refreshLabels([...occupied, ...overlayBoxes]);
   }
 
   function positionForLabel(code, position) {
@@ -838,6 +851,7 @@ function renderMapMarkers() {
       layer: "places",
       position: place.position,
       tooltip: place.name,
+      label: place.name,
       active:
         selectedPlace === placeId ||
         (selectedEvent && mapPlaceId(selectedEvent) === placeId),
@@ -918,16 +932,87 @@ function englandDateAt(date) {
   return englandSnapshots.findLast((snapshot) => snapshot.date <= date).date;
 }
 
+// 主题词改造成阶段内快跳：在本阶段的取景点里，挑最接近该子阶段代表年份的一张。
+// 指定了地图视角时，优先只在该视角存在的年份里挑，保证「波斯」「罗马共和国」
+// 等跳过去后看到的不是同一年份的另一个专题。
+function shortcutTarget(period, theme) {
+  const available = periodSnapshots.get(period) ?? [];
+  if (!available.length) return null;
+  const matching = theme.focus
+    ? available.filter(
+        (snapshot) => focusAt(snapshot, theme.focus) === theme.focus,
+      )
+    : available;
+  const pool = matching.length ? matching : available;
+  return pool.reduce((best, snapshot) =>
+    Math.abs(years[snapshot] - theme.at) < Math.abs(years[best] - theme.at)
+      ? snapshot
+      : best,
+  );
+}
+
+function renderPeriodShortcuts(period) {
+  const group = element("period-shortcuts");
+  shortcutEntries = [];
+  const controls = [];
+  for (const theme of period?.themes ?? []) {
+    const target = shortcutTarget(period, theme);
+    const control = button(theme.name, "period-shortcut", () => {
+      if (target === null) return;
+      switchPeriod(period, target, theme.focus);
+    });
+    control.setAttribute("aria-label", `快速切换到${theme.name}`);
+    if (target === null) {
+      control.disabled = true;
+      control.title = "该阶段暂无地图快照";
+    } else {
+      const view = overview(target, theme.focus ?? focus);
+      control.title = [`跳至 ${displayDate(target)}`, view.title]
+        .filter(Boolean)
+        .join(" · ");
+    }
+    shortcutEntries.push({ control, target });
+    controls.push(control);
+  }
+  group.replaceChildren(...controls);
+  group.hidden = controls.length === 0;
+}
+
+// 当前位置越过某个快跳点后把该按钮标为选中；多个主题落到同一张快照时一起高亮。
+function renderShortcutState() {
+  const reached = shortcutEntries
+    .filter(({ target }) => target !== null && target <= index)
+    .map(({ target }) => target);
+  const milestone = reached.length ? Math.max(...reached) : null;
+  for (const { control, target } of shortcutEntries) {
+    control.setAttribute(
+      "aria-pressed",
+      String(target !== null && target === milestone),
+    );
+  }
+}
+
+function switchPeriod(period, target = null, preferred = null) {
+  if (period !== activePeriod) renderHistoryPeriod(period);
+  const available = periodSnapshots.get(period) ?? [];
+  const next = target ?? (available.includes(index) ? index : available[0]);
+  if (next === undefined) return;
+  if (preferred) showSnapshot(next, false, preferred);
+  else showSnapshot(next);
+}
+
 function renderHistoryPeriod(period) {
   activePeriod = period;
   const available = periodSnapshots.get(period) ?? [];
   periodButtons.forEach((control, i) => {
     control.setAttribute("aria-pressed", String(historyPeriods[i] === period));
   });
-  const description = period ? `${period.name} · ${period.themes}` : "";
-  element("history-period-summary").textContent = available.length
-    ? description
-    : `${description}。该阶段暂无地图快照。`;
+  // 主题描述文字已移到箭头左侧的快跳按钮，这里只在无快照时留一句提示。
+  const emptyNote = available.length ? "" : "该阶段暂无地图快照。";
+  const summary = element("history-period-summary");
+  summary.textContent = emptyNote;
+  summary.hidden = !emptyNote;
+  renderPeriodShortcuts(period);
 
   const atlas = element("atlas-grid");
   const wasEmpty = atlas.classList.contains("is-empty");
@@ -988,6 +1073,7 @@ function renderTimeline(caption, snapshot) {
   });
   element("prev-snapshot").disabled = position <= 0;
   element("next-snapshot").disabled = position >= available.length - 1;
+  renderShortcutState();
 }
 
 function showSnapshot(next, preserveEvent = false, preferred = focus) {
@@ -1069,8 +1155,9 @@ function showSnapshot(next, preserveEvent = false, preferred = focus) {
   element("date-name").textContent = snapshot.title;
   renderTimeline(caption, snapshot);
   renderSnapshotViews(snapshot.date);
+  // 精选故事区块暂时移除，容器不存在时直接跳过（恢复区块即自动恢复高亮）。
   element("story-steps")
-    .querySelectorAll("button")
+    ?.querySelectorAll("button")
     .forEach((control, i) =>
       control.setAttribute("aria-pressed", String(i + modernStart === index)),
     );
@@ -1108,16 +1195,15 @@ function controls() {
     const periodId = String(position + 1).padStart(2, "0");
     const control = button("", "history-period-button", () => {
       if (period === activePeriod) return;
-      renderHistoryPeriod(period);
-      const available = periodSnapshots.get(period);
-      if (available.length) {
-        showSnapshot(available.includes(index) ? index : available[0]);
-      }
+      switchPeriod(period);
     });
     // 每个时期一个独立类，CSS 里可在 .period-XX 块中单独调这一期
     control.classList.add(`period-${periodId}`);
     const tile = item("span", "", "period-tile");
     tile.setAttribute("aria-hidden", "true");
+    // 选中态专用：卡片底边正中的小三角箭头（伪元素已被衬底／色片占用）
+    const arrow = item("span", "", "period-arrow");
+    arrow.setAttribute("aria-hidden", "true");
     const cutout = document.createElement("img");
     // 图片本身也带独立类，可直接写 .period-cutout-XX { ... } 覆盖单张
     cutout.className = `period-cutout period-cutout-${periodId}`;
@@ -1135,6 +1221,7 @@ function controls() {
     control.append(
       tile,
       cutout,
+      arrow,
       item("span", period.name, "history-period-name"),
       item("span", period.range, "history-period-range"),
       number,
@@ -1165,15 +1252,22 @@ function controls() {
   element("zoom-in").addEventListener("click", () => map.zoomIn());
   element("zoom-out").addEventListener("click", () => map.zoomOut());
   element("reset-view").addEventListener("click", resetView);
-  element("poland-focus").addEventListener("click", () =>
-    focusPoland(boundaries.has(290) ? index : modernStart + 1),
-  );
-  for (const [i, snapshot] of modernSnapshots.slice(0, 4).entries()) {
-    element("story-steps").append(
-      button(snapshot.date.slice(0, 4), "story-step", () =>
-        focusPoland(i + modernStart),
-      ),
+  // 精选故事区块暂时移除：按钮不存在就不注册，相关函数保留以便恢复。
+  const storyFocus = element("poland-focus");
+  const storySteps = element("story-steps");
+  if (storyFocus) {
+    storyFocus.addEventListener("click", () =>
+      focusPoland(boundaries.has(290) ? index : modernStart + 1),
     );
+  }
+  if (storySteps) {
+    for (const [i, snapshot] of modernSnapshots.slice(0, 4).entries()) {
+      storySteps.append(
+        button(snapshot.date.slice(0, 4), "story-step", () =>
+          focusPoland(i + modernStart),
+        ),
+      );
+    }
   }
   element("about-button").addEventListener("click", () =>
     element("about-modal").showModal(),
@@ -1181,12 +1275,30 @@ function controls() {
   const detailToggle = element("detail-toggle");
   detailToggle.addEventListener("click", () => {
     const collapsed = element("atlas-grid").classList.toggle("is-collapsed");
-    detailToggle.textContent = collapsed ? "展开详情" : "收起详情";
+    // 标签文字写「点击后的动作」：展开右栏时看全图，全图态时收回
+    detailToggle.textContent = collapsed ? "收起全图" : "查看全图";
     detailToggle.setAttribute("aria-expanded", String(!collapsed));
     // 容器宽度变化后 Leaflet 需重算，否则瓦片/矢量层会错位或留灰边
     map?.invalidateSize?.();
     requestAnimationFrame(() => map?.invalidateSize?.());
   });
+}
+
+// 桌面全屏布局下地图高度由 flex/grid 决定：空阶段、折叠详情栏、窗口缩放
+// 都会改变 #map 的尺寸，Leaflet 只监听 window.resize，需自行重算视野。
+function watchMapResize() {
+  if (typeof ResizeObserver === "undefined") return;
+  let width = 0;
+  let height = 0;
+  let frame = 0;
+  new ResizeObserver(([entry]) => {
+    const size = entry.contentRect;
+    if (size.width === width && size.height === height) return;
+    width = size.width;
+    height = size.height;
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(() => map.invalidateSize({ pan: false }));
+  }).observe(element("map"));
 }
 
 async function readJson(path) {
@@ -1277,6 +1389,7 @@ async function init() {
     refreshLabels();
   });
   controls();
+  watchMapResize();
   showSnapshot(0);
   map.on("moveend", refreshLabels);
   map.on("zoomend", renderMapMarkers);

@@ -26,6 +26,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 - `assets/terrain/index.json` 和 `assets/terrain/{z}/{x}/{y}.webp` 按[《江山时序》的地形瓦片结构](https://github.com/DeanChensj/jiangshan-map/blob/main/scripts/build_terrain_tiles.py)组织。地图按视野加载第 4–6 级的 512 像素 WebP 瓦片，每张由下一档的四张 [Mapzen Terrarium](https://registry.opendata.aws/terrain-tiles/) 高程瓦片生成。在北纬 45°，最高原生级别的高程采样间距约为 0.86 公里。
 - 地图右上角的「图层」面板包含国家与帝国疆域、文明与文化区域、战争与军事行动、历史事件、历史人物、历史城市与古迹、贸易与迁徙路线七个历史图层。图层开关在切换取景年或专题时保留。人物和路线默认关闭。
 - `src/history/map-layers.js` 保存图层分类，以及文化区域、战区、路线和人物活动范围的示意数据。人物标记来自关联事件与已收录的出生地。部分取景点收录了补充数据，面板会提示当前取景无数据的图层。
+- `src/history/periods.js` 定义八个历史阶段及其阶段内快跳主题。时间轴左右箭头左侧的按钮由当前阶段的 `themes` 生成，点击跳到该子阶段代表年份最接近的一张快照，并可指定优先的地图视角；悬停提示写明实际跳转的取景点。没有收录快照的阶段按钮置灰。
+- `src/map/label-layout.js` 按地名文字的实际宽度为相邻点标挑选不重叠的摆放方向（右／左／上／下及斜向），文字绕开其它图标、文字与地图控件；点的经纬度不变，国名与河湖标注再按摆好后的矩形避让。视野移动、缩放和切换取景点时都会重排。
 - `src/map/terrain.js` 和 `src/map/water.js` 分别管理地形与河湖底图。关闭河湖时同时隐藏水系标注。
 - `vendor/leaflet/` 包含 [Leaflet 1.9.4](https://leafletjs.com/) 的发布文件及其 BSD-2-Clause 许可文本。
 

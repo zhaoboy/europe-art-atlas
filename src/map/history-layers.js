@@ -9,7 +9,7 @@ const definitions = {
 };
 
 const iconPaths = {
-  places: "M12 2.4a7.2 7.2 0 0 0-7.2 7.2c0 4.8 7.2 11.9 7.2 11.9s7.2-7.1 7.2-11.9A7.2 7.2 0 0 0 12 2.4Zm0 4.3a2.9 2.9 0 1 1 0 5.8 2.9 2.9 0 0 1 0-5.8Z",
+  places: "M12 4.8 19.2 12 12 19.2 4.8 12Z",
   events: "M7 3h2v2h6V3h2v2h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2V3ZM5 10v9h14v-9H5Zm5 2h4v4h-4v-4Z",
   artifact: "M8 3h8v2h-1v3h2a3.5 3.5 0 0 1 1.3 6.7c-.5 2-2 3.7-4 4.5V21H9.7v-1.8a6.7 6.7 0 0 1-4-4.5A3.5 3.5 0 0 1 7 8h2V5H8V3ZM7.6 10H7a1.5 1.5 0 0 0-1.3 2.3c.4-.9 1-1.7 1.9-2.3ZM17 10h-.6c.9.6 1.5 1.4 1.9 2.3A1.5 1.5 0 0 0 17 10Z",
   military: "m3 3 5.3 1.5 4.3 4.3-3 3-5.1-3.5L3 3Zm18 0-1.5 5.3-9.1 9.1 1.3 1.3-1.5 1.5-1.3-1.3L6 21l-2-2 2.1-2.9-1.3-1.3 1.5-1.5 1.3 1.3L16 4.5 21 3Zm-5.8 10.8 1.2 1.2 1.3-1.3 1.5 1.5-1.3 1.3 2.1 2.9-2 2-2.9-2.1-1.3 1.3-1.5-1.5 1.3-1.3-1.2-1.2 2.8-2.8Z",
@@ -103,9 +103,15 @@ export function renderHistoryMarkers(layers, map, entries) {
   const markers = [];
   const occupied = [];
   for (const { center, entries: group } of points) {
-    group.forEach(({ entry, point }, i) => {
+    // 带地名的地点标记排在每组的最后一列：文字向右展开，不会压住
+    // 同一取景点上的事件、人物等其它图标。
+    const ordered = [
+      ...group.filter(({ entry }) => !entry.label),
+      ...group.filter(({ entry }) => entry.label),
+    ];
+    ordered.forEach(({ entry, point }, i) => {
       const column = i % 4;
-      const rowSize = Math.min(group.length - (i - column), 4);
+      const rowSize = Math.min(ordered.length - (i - column), 4);
       const x = center.x + (column - (rowSize - 1) / 2) * markerSpacing;
       let y = center.y - Math.floor(i / 4) * markerSpacing;
       while (
@@ -123,11 +129,21 @@ export function renderHistoryMarkers(layers, map, entries) {
       const { group: layerGroup } = layers[entry.layer];
       const tooltip = document.createElement("span");
       tooltip.textContent = entry.tooltip;
+      let html = historyIcon(entry.icon ?? entry.layer);
+      if (entry.label) {
+        const content = document.createElement("div");
+        content.className = "pin-content";
+        const label = document.createElement("span");
+        label.className = "pin-label";
+        label.textContent = entry.label;
+        content.append(html, label);
+        html = content;
+      }
       const marker = L.marker(entry.position, {
         title: entry.tooltip,
         icon: L.divIcon({
-          className: `history-pin layer-${entry.layer}${entry.active ? " active" : ""}`,
-          html: historyIcon(entry.icon ?? entry.layer),
+          className: `history-pin layer-${entry.layer}${entry.active ? " active" : ""}${entry.label ? " has-label" : ""}`,
+          html,
           iconSize: [historyMarkerSize, historyMarkerSize],
           iconAnchor: [historyMarkerSize / 2 - dx, historyMarkerSize / 2 - dy],
           tooltipAnchor: [dx, dy - historyMarkerSize / 2],

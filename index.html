@@ -29,15 +29,6 @@
           </div>
         </div>
         <div class="topbar-actions">
-          <button
-            class="detail-toggle"
-            id="detail-toggle"
-            type="button"
-            aria-expanded="true"
-            aria-controls="story-content"
-          >
-            收起详情
-          </button>
           <details class="map-layers">
             <summary>图层</summary>
             <div class="map-layer-panel">
@@ -66,6 +57,14 @@
       <div class="atlas-grid" id="atlas-grid">
         <section class="map-section" aria-label="欧洲历史地图">
           <div id="map" class="map" aria-label="可交互欧洲历史地图"></div>
+          <button
+            class="detail-toggle"
+            id="detail-toggle"
+            type="button"
+            aria-expanded="true"
+            aria-controls="story-content"
+            title="切换右侧详情栏"
+          >查看全图</button>
           <div class="map-overlay map-caption">
             <span class="caption-dot"></span
             ><span id="snapshot-label"
@@ -99,6 +98,12 @@
               </div>
             </div>
             <div class="timeline-heading-actions">
+              <div
+                class="period-shortcuts"
+                id="period-shortcuts"
+                role="group"
+                aria-label="阶段内快速切换"
+              ></div>
               <div
                 class="snapshot-views"
                 id="snapshot-views"
@@ -149,53 +154,6 @@
         </aside>
       </div>
 
-      <section class="story-grid" aria-label="波兰故事">
-        <div class="story-intro">
-          <p class="eyebrow">精选故事</p>
-          <h3>波兰的<br /><em>回归与西移</em></h3>
-          <p>
-            1795
-            年后消失在地图上的波兰，在一战结束时重新出现。二战后，波兰的国界向西移动。
-            <a
-              class="source-link wikipedia-link"
-              href="https://en.wikipedia.org/wiki/Territorial_evolution_of_Poland"
-              target="_blank"
-              rel="noopener"
-              >维基百科 ↗</a
-            >
-          </p>
-          <button class="text-button" id="poland-focus" type="button">
-            聚焦波兰 <span>→</span>
-          </button>
-          <div
-            class="story-steps"
-            id="story-steps"
-            aria-label="比较波兰边界"
-          ></div>
-        </div>
-      </section>
-
-      <footer class="source-footer">
-        <div>
-          <span class="eyebrow">近现代边界</span
-          ><a href="https://icr.ethz.ch/data/cshapes/">CShapes 2.0</a
-          ><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
-            >CC BY-NC-SA 4.0</a
-          >
-        </div>
-        <div>
-          <span class="eyebrow">地理底图</span
-          ><a href="https://www.naturalearthdata.com/about/terms-of-use/"
-            >Natural Earth · 公共领域</a
-          >
-        </div>
-        <div>
-          <span class="eyebrow">地形</span
-          ><a href="https://registry.opendata.aws/terrain-tiles/"
-            >Mapzen Terrain Tiles</a
-          >
-        </div>
-      </footer>
     </main>
 
     <dialog class="about-modal" id="about-modal" aria-labelledby="about-title">
@@ -246,7 +204,7 @@
         <a href="https://www.naturalearthdata.com/about/terms-of-use/"
           >Natural Earth</a
         >
-        的当代河湖底图。图层按钮可分别开关地形与河湖，放大后可查看更多河湖名称。
+        （公共领域）的当代河湖底图。图层按钮可分别开关地形与河湖，放大后可查看更多河湖名称。
       </p>
       <p>
         山体阴影使用
