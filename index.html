@@ -130,14 +130,21 @@
             </div>
           </div>
           <div class="timeline-track-wrap">
-            <input
-              id="timeline-slider"
-              class="timeline-slider"
-              type="range"
-              min="0"
-              value="0"
-              aria-label="地图取景年份"
-            />
+            <div class="timeline-slider-wrap">
+              <input
+                id="timeline-slider"
+                class="timeline-slider"
+                type="range"
+                min="0"
+                value="0"
+                aria-label="地图取景年份"
+              />
+              <span
+                class="timeline-thumb"
+                id="timeline-thumb"
+                aria-hidden="true"
+              ></span>
+            </div>
             <div class="timeline-ticks" id="timeline-ticks"></div>
           </div>
         </section>

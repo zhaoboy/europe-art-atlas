@@ -10,6 +10,14 @@
   --blue: #5c7f91;
   --map-sea: #dce7e6;
   --map-water-line: #416b80;
+  /* 地图文字共用的轻白描边：四方向 1px 实白 + 一层柔光。国名与地点名
+     都引用它，想调白边的距离／厚度只改这一处即可。 */
+  --map-label-outline:
+    -1px 0 #fff,
+    1px 0 #fff,
+    0 -1px #fff,
+    0 1px #fff,
+    0 1px 2px #fff9;
   --serif: "Noto Serif SC", Georgia, serif;
   --sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 }
@@ -123,7 +131,8 @@ h1 {
 }
 .map-section {
   position: relative;
-  border: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
   background: var(--map-sea);
   overflow: hidden;
 }
@@ -526,7 +535,9 @@ h1 {
   text-align: center;
   font-weight: 700;
   white-space: nowrap;
-  text-shadow: 0 1px 2px #fff9;
+  /* 与地点名共用 --map-label-outline；阴影不占布局，
+     label-layout 预量的文字宽度不受影响。 */
+  text-shadow: var(--map-label-outline);
 }
 .water-label {
   color: #254c63;
@@ -718,8 +729,30 @@ h1 {
   margin-top: 10px;
 }
 .event-list-title {
-  margin: 24px 0 8px;
-  font: 600 17px var(--serif);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 6px 0;
+  padding-top: 16px;
+  /* border-top: 1px solid var(--line); */
+  color: var(--accent-deep);
+  font: 600 14px var(--serif);
+}
+/* 标题前的橙色文档小图标，用伪元素绘制，不受 textContent 重写影响 */
+.event-list-title::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 19px;
+  height: 21px;
+  border-radius: 3px;
+  background-color: var(--accent);
+  background-image:
+    linear-gradient(#fff, #fff),
+    linear-gradient(#fff, #fff),
+    linear-gradient(#fff, #fff);
+  background-repeat: no-repeat;
+  background-size: 9px 1.5px, 9px 1.5px, 6px 1.5px;
+  background-position: 5px 6px, 5px 10px, 5px 14px;
 }
 .event-card {
   display: flex;
@@ -847,18 +880,113 @@ input:focus-visible {
   min-height: 0;
   border: 0;
 }
+/* 右侧「相关事件」时间线：左侧竖线串联节点圆点，右侧依次排年份、事件、地点。
+   选择器带 .event-list > 前缀，用于压过旧版两栏卡片的 nth-child 规则。 */
 .story-content .event-list {
-  grid-template-columns: 1fr;
+  position: relative;
+  display: block;
+  border-top: 0;
 }
-.story-content .event-card {
-  padding: 12px 0;
-  border-left: 0;
+.story-content .event-list > .event-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  /* 上 8px / 右 10px：激活态高亮块与文字之间留白（所有项统一，选中时不跳动）；
+     下 11px 中 8px 归高亮块内底部留白、3px 为块外的项间距（较原先减半） */
+  padding: 8px 10px 11px 27px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
 }
-.story-content .event-title {
+.story-content .event-list > .event-card:last-child {
+  padding-bottom: 8px;
+}
+/* 竖线分段拼接，段与段在卡片边界处连续；首项从圆点中心起，首点上方不出现线 */
+.story-content .event-list > .event-card::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: #eccbb2;
+}
+.story-content .event-list > .event-card:first-child::after {
+  top: 17px;
+}
+.story-content .event-list > .event-card:last-child::after {
+  bottom: auto;
+  height: 20px;
+}
+/* 只有一条事件时仅保留节点圆点，不画竖线（含末项那截短线） */
+.story-content .event-list > .event-card:only-child::after {
+  display: none;
+}
+/* 节点圆点盖在竖线上，中心与日期行对齐（上留白 8px + 行高中心约 9px） */
+.story-content .event-list > .event-card::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  top: 12px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+/* 事件名与地点用与右栏标题一致的衬线体；日期保持无衬线体以作区分 */
+.story-content .event-list > .event-card > .event-year {
+  color: var(--accent);
+  font: 400 12px/1.5 var(--sans);
+}
+.story-content .event-list > .event-card > .event-title {
   margin-top: 3px;
+  color: #2c2c2b;
+  font: 500 14px/1.55 var(--serif);
+  transition: color 0.2s;
 }
-.story-content .event-desc {
-  margin-top: 3px;
+.story-content .event-list > .event-desc,
+.story-content .event-list > .event-card > .event-desc {
+  margin: 4px 0 0;
+  color: #a0a09a;
+  font-family: var(--serif);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.story-content .event-list > .event-card:hover > .event-title {
+  color: var(--accent);
+}
+/* 当前激活事件：淡橙底 + 大号深红双环节点 + 加深加粗的文字，
+   与默认的小橙点形成明显区别；底色上下各留 8px，右侧留 10px，不顶文字。
+   calc 减去的值即块外项间距（非末项 3px、末项 0），保证块内底部始终留 8px。 */
+.story-content .event-list > .event-card[aria-pressed="true"] {
+  background: linear-gradient(#fbf0e7, #fbf0e7) no-repeat;
+  background-size: 100% calc(100% - 3px);
+}
+/* 末项没有块外间距，底色直接铺满整张卡片 */
+.story-content .event-list > .event-card:last-child[aria-pressed="true"] {
+  background-size: 100% 100%;
+}
+.story-content .event-list > .event-card[aria-pressed="true"]::before {
+  left: -3px;
+  top: 9px;
+  width: 17px;
+  height: 17px;
+  background: var(--accent-deep);
+  box-shadow: 0 0 0 3px #fff, 0 0 0 7px rgba(168, 67, 48, 0.22);
+}
+.story-content .event-list > .event-card[aria-pressed="true"] > .event-year {
+  color: var(--accent-deep);
+  font-weight: 600;
+}
+.story-content .event-list > .event-card[aria-pressed="true"] > .event-title {
+  color: var(--accent-deep);
+  font-weight: 700;
+}
+.story-content .event-list > .event-card[aria-pressed="true"] > .event-desc {
+  color: #8b8880;
 }
 .story-grid {
   display: block;
@@ -1581,7 +1709,11 @@ h1 {
   position: relative;
   width: 100%;
   height: 100%;
-  stroke: none;
+  /* 白色描边：菱形比其它图标缩得更小（0.585 vs 0.75），描边按比例
+     略加粗，视觉粗细才与通用图标的 2.5 一致；paint-order / linejoin
+     沿用 .history-pin .history-icon，红填充盖在描边之上，菱形不缩小 */
+  stroke: #fff;
+  stroke-width: 3;
   filter: drop-shadow(0 1px 1px rgba(23, 32, 35, 0.25));
   transform: scale(0.78);
   transition: transform 0.2s ease;
@@ -1645,25 +1777,14 @@ h1 {
   font: 700 13px/1.2 var(--serif);
   letter-spacing: 0.02em;
   white-space: nowrap;
-  text-shadow:
-    -2px -2px 0 #fff,
-    2px -2px 0 #fff,
-    -2px 2px 0 #fff,
-    2px 2px 0 #fff,
-    0 0 3px #fff,
-    0 0 5px #fff;
+  /* 与国名共用同一圈白边：四方向 1px，不再用早期的斜角＋大光晕 */
+  text-shadow: var(--map-label-outline);
 }
-/* 选中态文字再抬一层，并加厚白描边：即便呼吸光环扩散到附近也不会糊住笔画 */
+/* 选中态只抬层级、让开呼吸光环；白描边沿用统一的 --map-label-outline，
+   不再单独加厚，选中与否交给字号和深红字色区分 */
 .history-pin.layer-places.active .pin-label {
   left: calc(100% + 8px);
   z-index: 4;
-  text-shadow:
-    -2px -2px 0 #fff,
-    2px -2px 0 #fff,
-    -2px 2px 0 #fff,
-    2px 2px 0 #fff,
-    0 0 4px #fff,
-    0 0 7px #fff;
 }
 
 /* ── 地图历史标记尺寸：原始尺寸的 3/4 ─────────────────────────────────
@@ -1696,18 +1817,15 @@ h1 {
   left: calc(50% + 10px);
   font-size: 11px;
   letter-spacing: 0.01em;
-  text-shadow:
-    -1.5px -1.5px 0 #fff,
-    1.5px -1.5px 0 #fff,
-    -1.5px 1.5px 0 #fff,
-    1.5px 1.5px 0 #fff,
-    0 0 3px #fff,
-    0 0 5px #fff;
+  /* 白描边不随尺寸档位变化，统一由 :root 的 --map-label-outline 决定 */
 }
-/* 选中态线圈会呼吸、涟漪会向外扩散，文字右让到 32px，
-   保证任何动画帧里笔画都不与圈边或光环相交 */
+/* 选中态线圈会呼吸、涟漪会向外扩散，文字右让到 20px，
+   保证任何动画帧里笔画都不与圈边或光环相交；字号比未选中的 11px
+   放大一点（回到原始档位的 13px），让被选中的地名更醒目。
+   layoutPinLabels 实时测量文字矩形，放大后仍会自动避让其它标注。 */
 .history-pin.layer-places.active .pin-label {
   left: calc(50% + 20px);
+  font-size: 13px;
 }
 @media (prefers-reduced-motion: reduce) {
   .history-pin.layer-places.active::before,
@@ -2123,6 +2241,145 @@ h1 {
 }
 @media (prefers-reduced-motion: reduce) {
   .period-arrow {
+    transition: none;
+  }
+}
+
+/* ── 时间轴切换过渡：文字/详情淡入 + 历史边界浮现 ──────────────────
+   快照本身是离散的，拖动时每划过一格都会重建详情 DOM 和边界 path。
+   点击刻度/箭头用带轻微上移的完整版；拖动时用只改透明度的短版本，
+   连续划过多个年份也不会一直闪。动画只加在容器上，不占布局、不影响
+   aria-live 读屏。                                                  */
+@keyframes snapshot-enter {
+  from {
+    opacity: 0.15;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes snapshot-enter-soft {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.snapshot-enter {
+  animation: snapshot-enter 0.34s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+.snapshot-enter-soft {
+  animation: snapshot-enter-soft 0.18s ease-out both;
+}
+
+/* showSnapshot 每次新建的边界 path 带 .history-boundary，动画随插入自动
+   播放；拖动时 countryStyle 改用 -soft 版本，从半透明而不是全透明起步。 */
+@keyframes boundary-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes boundary-enter-soft {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.history-boundary {
+  animation: boundary-enter 0.34s ease-out both;
+}
+.history-boundary.history-boundary-soft {
+  animation: boundary-enter-soft 0.18s ease-out both;
+}
+
+/* 当前年份的红色刻度线也跟着渐变，不再瞬间跳色 */
+.timeline-tick,
+.timeline-tick::before {
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    width 0.2s ease,
+    height 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snapshot-enter,
+  .snapshot-enter-soft,
+  .history-boundary,
+  .history-boundary.history-boundary-soft {
+    animation: none;
+  }
+  .timeline-tick,
+  .timeline-tick::before {
+    transition: none;
+  }
+}
+
+/* ── 时间轴手柄：原生 thumb 隐藏，改用可连续定位的自定义手柄 ──────
+   原生 range 的 thumb 只能落在 step 上，位置也不是 CSS 属性、无法过渡。
+   .timeline-slider-wrap 与 input 同宽，只作为手柄的定位参照；
+   --thumb-progress 是 0~1 的连续进度，拖动时由指针 x 直接写入。      */
+.timeline-slider-wrap {
+  position: relative;
+  --thumb-progress: 0;
+}
+.timeline-slider::-webkit-slider-thumb {
+  opacity: 0;
+}
+.timeline-slider::-moz-range-thumb {
+  opacity: 0;
+}
+.timeline-thumb {
+  position: absolute;
+  z-index: 2;
+  top: 10px; /* 20px 高的 input、10px 高的轨道，垂直中心 */
+  left: calc(10px + (100% - 20px) * var(--thumb-progress));
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  border: 1px solid rgba(23, 32, 35, 0.12);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 50%,
+    var(--accent-deep) 0 5px,
+    #fff 5px 100%
+  );
+  box-shadow:
+    0 2px 6px rgba(23, 32, 35, 0.22),
+    0 0 0 2px rgba(255, 255, 255, 0.75);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  transition:
+    left 0.32s cubic-bezier(0.22, 0.61, 0.36, 1),
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+/* 指针按住时手柄完全跟手：位置不做过渡，避免发黏 */
+.timeline-slider-wrap.is-grabbing .timeline-thumb {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  transform: translate(-50%, -50%) scale(1.1);
+}
+.timeline-slider:focus-visible + .timeline-thumb {
+  box-shadow:
+    0 0 0 3px rgba(168, 67, 48, 0.35),
+    0 2px 6px rgba(23, 32, 35, 0.22);
+}
+.timeline-slider:disabled + .timeline-thumb {
+  opacity: 0.55;
+}
+@media (prefers-reduced-motion: reduce) {
+  .timeline-thumb,
+  .timeline-slider-wrap.is-grabbing .timeline-thumb {
     transition: none;
   }
 }

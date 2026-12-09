@@ -208,6 +208,7 @@ const map = L.map("map", {
 });
 const element = (id) => document.getElementById(id);
 const slider = element("timeline-slider");
+const sliderWrap = document.querySelector(".timeline-slider-wrap");
 const details = element("detail-panel");
 const eventList = element("event-list");
 const labelPane = map.createPane("country-labels");
@@ -310,6 +311,17 @@ let historyMarkers = [];
 let standardLand;
 let detailedLand;
 let boundaries = new Map();
+// 拖动时间轴时切换更密集：文字过渡与地图飞行动画都更短，避免动画堆积。
+let scrubbing = false;
+// 首屏加载不播放切换动画，初始化完成后才启用。
+let booted = false;
+let viewPending = false;
+let viewPendingTimer = 0;
+// 指针压在滑块上时手柄走连续坐标；松手后才回到离散刻度。
+let pointerActive = false;
+let pointerFrame = 0;
+let pendingPointerX = 0;
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 let waterOverlay;
 
 function isMedieval() {
@@ -417,14 +429,32 @@ function viewBounds() {
 }
 
 function resetView() {
-  map.off("zoomend", resetView);
+  // 缩放动画进行中先排队，等结束再按最新的取景范围重算，避免动画互相打断。
   if (map.getPane("mapPane").classList.contains("leaflet-zoom-anim")) {
-    map.once("zoomend", resetView);
+    if (!viewPending) {
+      viewPending = true;
+      const resume = () => {
+        if (!viewPending) return;
+        clearTimeout(viewPendingTimer);
+        viewPending = false;
+        resetView();
+      };
+      map.once("zoomend", resume);
+      // 兜底：zoomend 万一没派发，也不能让之后的切换一直被挡住。
+      viewPendingTimer = setTimeout(resume, 600);
+    }
     return;
   }
+  // 只有取景范围真的变了才会走到这里（同一视角内拖动不触发），
+  // 所以拖动中也敢开动画：跨希腊/罗马/波斯视角时地图平滑飞过去，
+  // 只是时长短一些，避免在连续切换时拖尾。缩放过渡由 Leaflet CSS 固定
+  // 为 0.25s，这里的 duration 只影响平移部分，不宜设太长以免两段式。
+  const animated = booted && !reducedMotion.matches;
   map.fitBounds(viewBounds(), {
     padding: [12, 14],
-    animate: false,
+    animate: animated,
+    duration: scrubbing ? 0.25 : 0.35,
+    easeLinearity: 0.25,
   });
 }
 
@@ -441,8 +471,12 @@ function colorFor(code) {
 function countryStyle(code, hovered = false) {
   const selected = selectedCountry === code;
   const emphasized = selected || hovered;
+  const className = scrubbing
+    ? "history-boundary history-boundary-soft"
+    : "history-boundary";
   if (cultureTerritoryCodes.has(code)) {
     return {
+      className,
       color: "#726187",
       dashArray: "4 4",
       weight: emphasized ? 1 : 0.65,
@@ -451,6 +485,7 @@ function countryStyle(code, hovered = false) {
     };
   }
   return {
+    className,
     color: selected ? "#65736e" : "#566561",
     dashArray: index < modernStart ? "4 3" : null,
     weight: emphasized ? 1 : 0.65,
@@ -1058,10 +1093,40 @@ function renderSnapshotViews(date) {
   });
 }
 
+// 原生 range 的 thumb 只能停在离散刻度上，位置也没法用 CSS 过渡。
+// 隐藏它之后用 .timeline-thumb 显示：拖动时跟随指针的连续 x，
+// 松手或点击刻度时由 CSS 平滑滑到目标刻度。
+function setThumbProgress(progress) {
+  sliderWrap.style.setProperty(
+    "--thumb-progress",
+    String(Math.min(1, Math.max(0, progress))),
+  );
+}
+
+function syncThumbToValue() {
+  const max = Number(slider.max);
+  setThumbProgress(max > 0 ? Number(slider.value) / max : 0);
+}
+
+function followPointer(event) {
+  if (!pointerActive) return;
+  pendingPointerX = event.clientX;
+  if (pointerFrame) return;
+  pointerFrame = requestAnimationFrame(() => {
+    pointerFrame = 0;
+    const bounds = slider.getBoundingClientRect();
+    // thumb 中心轨迹是 [left+10, right-10]，与刻度的 10px 内缩一致。
+    const travel = Math.max(bounds.width - 20, 1);
+    setThumbProgress((pendingPointerX - bounds.left - 10) / travel);
+  });
+}
+
 function renderTimeline(caption, snapshot) {
   const available = periodSnapshots.get(activePeriod) ?? [];
   const position = available.indexOf(index);
   slider.value = Math.max(position, 0);
+  // 拖动中手柄由指针连续定位，别被离散刻度值拉回去。
+  if (!pointerActive) syncThumbToValue();
   slider.setAttribute("aria-valuetext", `${caption} ${snapshot.title}`);
   const tickButtons = element("timeline-ticks").querySelectorAll("button");
   tickButtons.forEach((control, i) => {
@@ -1074,6 +1139,27 @@ function renderTimeline(caption, snapshot) {
   element("prev-snapshot").disabled = position <= 0;
   element("next-snapshot").disabled = position >= available.length - 1;
   renderShortcutState();
+}
+
+// 切换快照后重放淡入：年份、地图题注、右栏详情与事件列表不再整块硬替换。
+// 拖动时改用更短、不带位移的动画类，连续划过多个年份也不会一直闪。
+let enterNodes;
+function replayEnter() {
+  if (!booted || reducedMotion.matches) return;
+  enterNodes ??= [
+    ".map-caption",
+    ".timeline-date",
+    "#detail-panel",
+    "#event-list-title",
+    "#event-list",
+  ]
+    .map((selector) => document.querySelector(selector))
+    .filter(Boolean);
+  for (const node of enterNodes)
+    node.classList.remove("snapshot-enter", "snapshot-enter-soft");
+  void document.body.offsetWidth; // 一次强制重排，保证动画从头重放
+  for (const node of enterNodes)
+    node.classList.add(scrubbing ? "snapshot-enter-soft" : "snapshot-enter");
 }
 
 function showSnapshot(next, preserveEvent = false, preferred = focus) {
@@ -1161,6 +1247,7 @@ function showSnapshot(next, preserveEvent = false, preferred = focus) {
     .forEach((control, i) =>
       control.setAttribute("aria-pressed", String(i + modernStart === index)),
     );
+  replayEnter();
 }
 
 function moveSnapshot(delta) {
@@ -1237,10 +1324,44 @@ function controls() {
       }),
     );
   }
+  // 拖动时 input 会连续触发，一帧只切换一次快照，避免重建/重排堆在一起。
+  let pendingValue = null;
+  let scrubFrame = 0;
   slider.addEventListener("input", () => {
-    const next = periodSnapshots.get(activePeriod)?.[Number(slider.value)];
-    if (next !== undefined && next !== index) showSnapshot(next);
+    pendingValue = Number(slider.value);
+    if (scrubFrame) return;
+    scrubFrame = requestAnimationFrame(() => {
+      scrubFrame = 0;
+      const next = periodSnapshots.get(activePeriod)?.[pendingValue];
+      pendingValue = null;
+      if (next !== undefined && next !== index) showSnapshot(next);
+    });
   });
+  // 拖动态既缩短内容/地图过渡，也让手柄跟着指针连续走；松手后归位到刻度。
+  const startScrub = () => {
+    scrubbing = true;
+  };
+  const stopScrub = () => {
+    if (!scrubbing && !pointerActive) return;
+    scrubbing = false;
+    pointerActive = false;
+    if (pointerFrame) cancelAnimationFrame(pointerFrame);
+    pointerFrame = 0;
+    sliderWrap.classList.remove("is-grabbing");
+    // 下一帧再归位，保证 left 的过渡已经重新启用，手柄是滑回去而不是跳回去。
+    requestAnimationFrame(syncThumbToValue);
+  };
+  slider.addEventListener("pointerdown", (event) => {
+    startScrub();
+    pointerActive = true;
+    sliderWrap.classList.add("is-grabbing");
+    followPointer(event);
+  });
+  window.addEventListener("pointermove", followPointer);
+  window.addEventListener("pointerup", stopScrub);
+  window.addEventListener("pointercancel", stopScrub);
+  slider.addEventListener("change", stopScrub);
+  slider.addEventListener("blur", stopScrub);
   slider.addEventListener("keydown", (event) => {
     if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
       event.preventDefault();
@@ -1391,6 +1512,7 @@ async function init() {
   controls();
   watchMapResize();
   showSnapshot(0);
+  booted = true;
   map.on("moveend", refreshLabels);
   map.on("zoomend", renderMapMarkers);
 }
