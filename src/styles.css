@@ -131,7 +131,6 @@ h1 {
 }
 .map-section {
   position: relative;
-  border-right: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   background: var(--map-sea);
   overflow: hidden;
@@ -702,21 +701,6 @@ h1 {
 .detail-action {
   margin: 4px 12px 0 0;
 }
-/* 历史地点标题与「定位」按钮同一行，按钮紧跟名称之后 */
-.detail-title-row {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 6px 0;
-}
-.detail-title-row h3 {
-  margin: 0;
-}
-.detail-locate {
-  margin: 0;
-  white-space: nowrap;
-}
 .source-link {
   font-size: 12px;
   color: var(--accent-deep);
@@ -727,6 +711,15 @@ h1 {
   display: block;
   width: fit-content;
   margin-top: 10px;
+}
+/* WIKI 与资料来源内联在简介段落末尾：字号、行高、基线跟正文对齐。
+   长来源名允许在段内换行（含无空格的长串），不撑宽右栏产生横向滚动。 */
+.summary-source-link {
+  font: inherit;
+  margin-right: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  vertical-align: baseline;
 }
 .event-list-title {
   display: flex;
@@ -840,7 +833,7 @@ input:focus-visible {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(290px, 28%);
   grid-template-areas: "map detail" "timeline timeline";
-  column-gap: 20px;
+  column-gap: 0;
   align-items: start;
 }
 .atlas-grid[hidden] {
@@ -1504,7 +1497,7 @@ h1 {
 .atlas-grid {
   --map-height: max(480px, min(68vh, 700px));
   grid-template-columns: minmax(0, 1fr) minmax(232px, 22.4%);
-  column-gap: 10px;
+  column-gap: 0;
 }
 .story-content {
   padding: 14px;
@@ -2382,4 +2375,280 @@ h1 {
   .timeline-slider-wrap.is-grabbing .timeline-thumb {
     transition: none;
   }
+}
+
+/* ── 详情跳转标签 ──────────────────────────────────────────────
+   胶囊形：浅粉米底 + 细粉边，左侧实心图标（地点 / 人物 / 地图），
+   右侧细箭头。旧的直角方框 .detail-action 规则仍供 .story-step 复用，
+   这里用更具体的选择器单独覆盖详情栏里的按钮。            */
+.detail-panel .detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 2px;
+}
+.detail-panel .detail-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  padding: 4px 8px 4px 7px;
+  border: 1px solid #e8cbbb;
+  border-radius: 999px;
+  background: #f5ebe2;
+  color: #5d554c;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    transform 0.18s ease;
+}
+.detail-panel .detail-action:hover,
+.detail-panel .detail-action:focus-visible {
+  border-color: var(--accent);
+  background: #f8e2d4;
+  color: var(--accent-deep);
+}
+.detail-panel .detail-action:focus-visible {
+  outline: 2px solid rgba(168, 67, 48, 0.38);
+  outline-offset: 2px;
+}
+.detail-panel .detail-action:active {
+  transform: translateY(1px);
+}
+.detail-panel .tag-icon {
+  flex: 0 0 auto;
+  width: 11px;
+  height: 11px;
+  fill: currentColor;
+}
+.detail-panel .tag-chevron {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 10px;
+  margin-left: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.62;
+}
+@media (prefers-reduced-motion: reduce) {
+  .detail-panel .detail-action {
+    transition: none;
+  }
+}
+/* 取景年卡与事件详情的关联胶囊都只留主项 + 一个「+N」，主项不再画尾部箭头。 */
+.detail-panel .tag-primary .tag-chevron {
+  display: none;
+}
+.detail-panel .tag-more {
+  border-color: #f2cdbc;
+  background: #fbe8df;
+  color: var(--accent-deep);
+}
+.detail-panel .tag-more:hover,
+.detail-panel .tag-more:focus-visible,
+.detail-panel .tag-more[aria-expanded="true"] {
+  border-color: var(--accent);
+  background: #f8dccc;
+}
+.detail-panel .tag-more .tag-chevron {
+  width: 11px;
+  height: 11px;
+  transform: rotate(90deg);
+  opacity: 0.8;
+}
+/* 关联项浮层：小箭头指向「+N」胶囊，列表项复用实心图标 + 细箭头。 */
+.related-popover {
+  position: fixed;
+  z-index: 1200;
+  width: 268px;
+  padding: 10px 0 4px;
+  border: 1px solid #e5d4c2;
+  border-radius: 14px;
+  background: linear-gradient(140deg, #fffdfa 0%, #fbf6ef 58%, #f5ebdf 100%);
+  box-shadow:
+    0 12px 30px rgba(64, 44, 30, 0.16),
+    0 2px 6px rgba(64, 44, 30, 0.08);
+  font-family: var(--sans);
+}
+.related-popover::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: var(--arrow-x, 20px);
+  width: 10px;
+  height: 10px;
+  transform: translateX(-50%) rotate(45deg);
+  border-top: 1px solid #e5d4c2;
+  border-left: 1px solid #e5d4c2;
+  background: #fffdfa;
+}
+.related-popover.is-above::before {
+  top: auto;
+  bottom: -6px;
+  transform: translateX(-50%) rotate(225deg);
+}
+.related-popover-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 14px 9px;
+  border-bottom: 1px solid #eadfd3;
+}
+.related-popover-heading {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #5d554c;
+  font-size: 13px;
+  font-weight: 600;
+}
+.related-popover-heading .tag-icon {
+  width: 14px;
+  height: 14px;
+  fill: var(--accent);
+}
+.related-popover-count {
+  color: #8b8378;
+  font-size: 11px;
+}
+.related-popover-list {
+  padding: 2px 6px 4px;
+}
+.related-popover-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+.related-popover-item:hover,
+.related-popover-item:focus-visible {
+  background: #f8efe6;
+  outline: none;
+}
+.related-popover-item:focus-visible {
+  box-shadow: inset 0 0 0 2px rgba(168, 67, 48, 0.35);
+}
+.related-popover-item > .tag-icon {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  fill: var(--accent);
+}
+.related-item-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.related-item-name {
+  overflow: hidden;
+  color: #2e2b27;
+  font-size: 13px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.related-item-note {
+  overflow: hidden;
+  color: #8b8378;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.related-popover-item .tag-chevron {
+  flex: 0 0 auto;
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: #8b8378;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ── 右栏取景年卡 ──────────────────────────────────────────────
+   无选中时展开完整取景年卡；有选中时上半部分折成一行，点它回到
+   初始状态。折叠行自带底色，下面选中详情不再重复画分隔线。    */
+.story-content .snapshot-context h3 {
+  font-size: 20px;
+}
+.story-content .selection-detail:not(:empty) {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.story-content .selection-detail.after-compact {
+  margin-top: 10px;
+  padding-top: 0;
+  border-top: 0;
+}
+.story-content .snapshot-context-compact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #e8cbbb;
+  border-radius: 6px;
+  background: #f5ebe2;
+  color: var(--accent-deep);
+  font: 500 12px/1.5 var(--sans);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease;
+}
+.story-content .snapshot-context-compact .compact-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.story-content .snapshot-context-compact::after {
+  content: "↩";
+  flex: 0 0 auto;
+  font: 400 13px/1 var(--sans);
+  opacity: 0.6;
+}
+.story-content .snapshot-context-compact:hover,
+.story-content .snapshot-context-compact:focus-visible {
+  background: #f0e2d6;
+  border-color: var(--accent);
+}
+.story-content .snapshot-context-compact:focus-visible {
+  outline: 2px solid rgba(168, 67, 48, 0.38);
+  outline-offset: 2px;
+}
+.detail-panel .detail-action[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: #f8e2d4;
+  color: var(--accent-deep);
+}
+@media (prefers-reduced-motion: reduce) {
+  .story-content .snapshot-context-compact {
+    transition: none;
+  }
+}
+/* 详情面板的 tabindex=-1 只用于 aria-live 播报焦点，不需要容器轮廓；
+   内部按钮的焦点环不受影响。 */
+.story-content #detail-panel:focus-visible {
+  outline: none;
 }

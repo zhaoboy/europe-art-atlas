@@ -210,7 +210,13 @@ const element = (id) => document.getElementById(id);
 const slider = element("timeline-slider");
 const sliderWrap = document.querySelector(".timeline-slider-wrap");
 const details = element("detail-panel");
+// 右栏是信息流：取景年卡常驻，当前选中详情另起一块，两张卡各自更新。
+const snapshotContext = element("snapshot-context");
+const selectionDetail = element("selection-detail");
 const eventList = element("event-list");
+// 「+N」关联标签的浮层挂在 body 上，不受右栏 overflow 裁切。
+let relatedPopover = null;
+let relatedPopoverCleanup = null;
 const labelPane = map.createPane("country-labels");
 labelPane.style.zIndex = 420;
 labelPane.style.pointerEvents = "none";
@@ -324,6 +330,144 @@ let pendingPointerX = 0;
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 let waterOverlay;
 
+// ---- 视图状态与 URL 同步 ----
+// 刷新后回到同一取景年、视角与地图视野；链接也可以直接分享当前画面。
+// 用 replaceState 而不是 pushState：连续拖动时间轴和地图时不会塞满浏览历史。
+const urlLayerIds = [
+  "territory",
+  "culture",
+  "military",
+  "events",
+  "people",
+  "places",
+  "routes",
+  "terrain",
+  "water",
+];
+const urlViews = new Set([
+  "greece",
+  "rome",
+  "persia",
+  "england",
+  "france",
+  "modern",
+]);
+
+function readUrlState() {
+  const params = new URLSearchParams(window.location.search);
+  const date = params.get("date");
+  const view = params.get("view");
+  const lat = Number(params.get("lat"));
+  const lng = Number(params.get("lng"));
+  const zoom = Number(params.get("zoom"));
+  const selection = params.get("sel")?.split(":");
+  const hasView =
+    params.has("lat") &&
+    params.has("lng") &&
+    params.has("zoom") &&
+    Number.isFinite(lat) &&
+    Number.isFinite(lng) &&
+    Number.isFinite(zoom);
+  return {
+    index: snapshots.findIndex((snapshot) => String(snapshot.date) === date),
+    focus: urlViews.has(view) ? view : null,
+    view: hasView ? { lat, lng, zoom } : null,
+    layers: params.has("layers") ? new Set(params.get("layers").split(",")) : null,
+    collapsed: params.get("panel") === "collapsed",
+    selection:
+      ["c", "e", "p", "l"].includes(selection?.[0]) && selection[1]
+        ? { type: selection[0], id: selection[1], extra: selection[2] }
+        : null,
+  };
+}
+
+function syncUrl() {
+  const params = new URLSearchParams();
+  params.set("date", String(snapshots[index].date));
+  if (focus !== "modern") params.set("view", focus);
+  const center = map.getCenter();
+  params.set("lat", center.lat.toFixed(4));
+  params.set("lng", center.lng.toFixed(4));
+  params.set("zoom", map.getZoom().toFixed(2));
+  params.set(
+    "layers",
+    urlLayerIds.filter((id) => element(`toggle-${id}`)?.checked).join(","),
+  );
+  if (element("atlas-grid")?.classList.contains("is-collapsed")) {
+    params.set("panel", "collapsed");
+  }
+  const selected = selectedPerson
+    ? ["p", selectedPerson, selectedEvent?.id].filter(Boolean)
+    : selectedEvent?.id
+      ? ["e", selectedEvent.id]
+      : selectedPlace
+        ? ["l", selectedPlace]
+        : selectedCountry !== null
+          ? ["c", selectedCountry]
+          : null;
+  if (selected) params.set("sel", selected.join(":"));
+  const search = `?${params}`;
+  if (search !== window.location.search) {
+    history.replaceState(null, "", `${window.location.pathname}${search}`);
+  }
+}
+
+// URL 中的图层状态在首屏渲染前应用，避免先按默认图层建好标记再重建。
+function applyUrlLayers(layers) {
+  if (!layers) return;
+  for (const id of urlLayerIds) {
+    const input = element(`toggle-${id}`);
+    if (!input || input.disabled || input.checked === layers.has(id)) continue;
+    input.checked = layers.has(id);
+    if (id === "terrain" || id === "water") {
+      // 交给 connectOverlay 注册的监听器处理，图例和标注同步更新。
+      input.dispatchEvent(new Event("change"));
+    } else if (input.checked) {
+      historyLayers[id].group.addTo(map);
+    } else {
+      map.removeLayer(historyLayers[id].group);
+    }
+  }
+}
+
+function restorePanel(collapsed) {
+  const grid = element("atlas-grid");
+  grid.classList.toggle("is-collapsed", collapsed);
+  const toggle = element("detail-toggle");
+  toggle.textContent = collapsed ? "收起全图" : "查看全图";
+  toggle.setAttribute("aria-expanded", String(!collapsed));
+  map.invalidateSize();
+}
+
+function restoreSelection(selection) {
+  if (!selection) return;
+  const { type, id, extra } = selection;
+  if (type === "c") {
+    const code = Number(id);
+    if (Number.isInteger(code) && boundaries.has(code)) selectedCountry = code;
+  } else if (type === "e") {
+    const event = events.find(({ id: eventId }) => eventId === id);
+    if (event) selectedEvent = event;
+  } else if (type === "p") {
+    // 人物详情需要关联事件才能渲染，缺事件时退回该年份收录的第一条。
+    const event =
+      events.find(({ id: eventId }) => eventId === extra) ??
+      events.find(
+        ({ snapshot, people: peopleIds }) =>
+          snapshot === index && peopleIds?.includes(id),
+      );
+    if (people[id] && event) {
+      selectedPerson = id;
+      selectedEvent = event;
+    }
+  } else if (type === "l") {
+    if (places[id]) selectedPlace = id;
+  }
+  if (selectedCountry !== null || selectedEvent || selectedPerson || selectedPlace) {
+    renderSelection();
+  }
+}
+
 function isMedieval() {
   return focus === "england" || focus === "france";
 }
@@ -401,6 +545,61 @@ function button(label, className, onClick) {
   return control;
 }
 
+// 详情里的跳转标签：胶囊外形、前置实心图标、尾部细箭头。图标沿用地图图层
+// 面板的 SVG path 画法，地点用定位针、人物用半身像。
+const tagIconPaths = {
+  place:
+    "M12 2.2c-3.9 0-7 3.08-7 6.88 0 4.92 5.9 11.35 6.38 11.85a.87.87 0 0 0 1.24 0c.48-.5 6.38-6.93 6.38-11.85 0-3.8-3.1-6.88-7-6.88Zm0 9.45a2.57 2.57 0 1 1 0-5.14 2.57 2.57 0 0 1 0 5.14Z",
+  person:
+    "M12 3a4.1 4.1 0 1 1 0 8.2A4.1 4.1 0 0 1 12 3Zm0 10c4.9 0 8 2.6 8 6v2H4v-2c0-3.4 3.1-6 8-6Z",
+  back: "M10.4 5 3.4 12l7 7 1.4-1.4-4.6-4.6H20v-2H7.2l4.6-4.6L10.4 5Z",
+};
+
+function iconSvg(kind) {
+  const namespace = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(namespace, "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("class", "tag-icon");
+  svg.setAttribute("aria-hidden", "true");
+  svg.setAttribute("focusable", "false");
+  const path = document.createElementNS(namespace, "path");
+  path.setAttribute("d", tagIconPaths[kind]);
+  path.setAttribute("fill-rule", "evenodd");
+  svg.append(path);
+  return svg;
+}
+
+function chevronSvg() {
+  const namespace = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(namespace, "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("class", "tag-chevron");
+  svg.setAttribute("aria-hidden", "true");
+  svg.setAttribute("focusable", "false");
+  const path = document.createElementNS(namespace, "path");
+  path.setAttribute("d", "m9 5 7 7-7 7");
+  svg.append(path);
+  return svg;
+}
+
+function action(label, kind, onClick, extraClass = "") {
+  const control = document.createElement("button");
+  control.type = "button";
+  control.className = `detail-action detail-tag tag-${kind}${extraClass ? ` ${extraClass}` : ""}`;
+  control.append(iconSvg(kind), item("span", label, "tag-label"));
+  // 返回按钮的图标本身已指明动作，不再重复画右箭头。
+  if (kind !== "back") control.append(chevronSvg());
+  control.addEventListener("click", onClick);
+  return control;
+}
+
+function tags(...buttons) {
+  const row = document.createElement("div");
+  row.className = "detail-tags";
+  row.append(...buttons);
+  return row;
+}
+
 function item(tag, content, className = "") {
   const node = document.createElement(tag);
   node.textContent = content;
@@ -409,11 +608,23 @@ function item(tag, content, className = "") {
 }
 
 function wikipediaLink(article) {
-  const link = item("a", "维基百科 ↗", "source-link wikipedia-link");
+  const link = item("a", "WIKI ↗", "source-link summary-source-link");
   link.href = wikipediaUrl(article);
   link.target = "_blank";
   link.rel = "noopener";
   return link;
+}
+
+// 链接接在简介文字末尾，与正文同一段落，不单独占一行。
+// 不换行空格让第一个链接始终跟着简介最后一个字；后续链接之间用普通空格分隔。
+function summaryParagraph(text, ...links) {
+  const paragraph = item("p", text);
+  if (text) paragraph.append("\u00a0");
+  links.filter(Boolean).forEach((link, linkIndex) => {
+    if (linkIndex > 0) paragraph.append(" ");
+    paragraph.append(link);
+  });
+  return paragraph;
 }
 
 function viewBounds() {
@@ -494,126 +705,153 @@ function countryStyle(code, hovered = false) {
   };
 }
 
-function historySource({ source, publisher }) {
-  const link = item("a", `${publisher} ↗`, "source-link wikipedia-link");
+function historySource({ source, publisher }, inline = false) {
+  const link = item(
+    "a",
+    `${publisher ?? "资料来源"} ↗`,
+    `source-link ${inline ? "summary-source-link" : "wikipedia-link"}`,
+  );
   link.href = source;
   link.target = "_blank";
   link.rel = "noopener";
   return link;
 }
 
-function appendPersiaSource(record) {
-  if (focus === "persia" && record?.source) details.append(historySource(record));
+// 各专题的资料来源统一跟在对应简介/WIKI 后面，同段内联，不另起一行。
+function sourceLink(record) {
+  return record?.source ? historySource(record, true) : null;
 }
 
-function showDetails() {
+function renderSelectionDetail() {
   const event = selectedEvent;
   const person = people[selectedPerson];
   const place = places[selectedPlace];
-  details.replaceChildren();
+  selectionDetail.replaceChildren();
   if (selectedShape) {
     const { layer, date, title, summary, person, event: eventId } = selectedShape;
-    details.append(
+    selectionDetail.append(
       item("p", `${historyLayers[layer].name} · ${date}`, "eyebrow"),
       item("h3", title),
-      item("p", summary),
-      historySource(selectedShape),
+      summaryParagraph(summary, sourceLink(selectedShape)),
     );
     if (person) {
       const relatedEvent = eventsAtSnapshot().find(({ id }) => id === eventId);
-      details.append(
-        button(people[person].name, "detail-action", () =>
-          openPerson(person, relatedEvent),
+      selectionDetail.append(
+        tags(
+          action(people[person].name, "person", () =>
+            openPerson(person, relatedEvent),
+          ),
         ),
       );
     }
     return;
   }
   if (person) {
-    details.append(
+    selectionDetail.append(
       item("p", person.original, "eyebrow"),
       item("h3", person.name),
-      item("p", person.summary),
+      summaryParagraph(
+        person.summary,
+        wikipediaLink(person.article ?? personArticles[selectedPerson]),
+        sourceLink(person),
+      ),
     );
     if (selectedPersonLocation) {
-      details.append(
-        item("p", selectedPersonLocation.label),
-        historySource(selectedPersonLocation),
+      selectionDetail.append(
+        summaryParagraph(
+          selectedPersonLocation.label,
+          sourceLink(selectedPersonLocation),
+        ),
       );
     } else {
-      details.append(item("p", `活动地点 · ${event.place}`));
+      selectionDetail.append(item("p", `活动地点 · ${event.place}`));
     }
-    details.append(
-      button(`← ${event.title}`, "detail-action", () => {
-        selectedPerson = null;
-        selectedPersonLocation = null;
-        renderSelection();
-        details.focus({ preventScroll: true });
-      }),
-      wikipediaLink(person.article ?? personArticles[selectedPerson]),
+    selectionDetail.append(
+      tags(
+        action(event.title, "back", () => {
+          selectedPerson = null;
+          selectedPersonLocation = null;
+          renderSelection();
+          details.focus({ preventScroll: true });
+        }),
+      ),
     );
-    appendPersiaSource(person);
     return;
   }
   if (event) {
-    details.append(
+    selectionDetail.append(
       item(
         "p",
         [event.date, event.category ?? event.place].join(" · "),
         "eyebrow",
       ),
       item("h3", event.title),
-      item("p", event.summary),
+      summaryParagraph(
+        event.summary,
+        wikipediaLink(event.article ?? eventArticles[event.id]),
+        sourceLink(event),
+      ),
     );
+    const eventTags = [];
     const placeId = event.placeId ?? mapPlaceId(event);
+    // 图标已经表明「地点」，不再叠「地点 ·」文字前缀。
     if (placeId) {
-      details.append(
-        button(`地点 · ${places[placeId].name}`, "detail-action", () =>
-          openPlace(placeId),
+      eventTags.push(
+        action(
+          places[placeId].name,
+          "place",
+          () => openPlace(placeId),
+          "tag-primary",
         ),
       );
     }
-    for (const id of event.people) {
-      details.append(
-        button(people[id].name, "detail-action", () => {
-          selectedPerson = id;
-          selectedPersonLocation = null;
-          renderSelection();
-          details.focus({ preventScroll: true });
-        }),
+    // 事件详情里的关联人物同样只留首个胶囊，其余收进「+N」浮层，
+    // 与取景年卡的关联标签保持一致；点人物后仍回到同一事件。
+    const openEventPerson = (id) => {
+      selectedPerson = id;
+      selectedPersonLocation = null;
+      renderSelection();
+      details.focus({ preventScroll: true });
+    };
+    const personIds = event.people ?? [];
+    if (personIds.length) {
+      eventTags.push(
+        action(
+          people[personIds[0]].name,
+          "person",
+          () => openEventPerson(personIds[0]),
+          "tag-primary",
+        ),
       );
+      const otherPeople = personIds.slice(1).map((id) => ({
+        name: people[id].name,
+        note: people[id].original ?? "历史人物",
+        open: () => openEventPerson(id),
+      }));
+      if (otherPeople.length) {
+        eventTags.push(relatedMoreButton("person", otherPeople));
+      }
     }
-    details.append(
-      button("在地图上查看", "detail-action", () => element("map").focus()),
-      wikipediaLink(event.article ?? eventArticles[event.id]),
-    );
-    appendPersiaSource(event);
+    selectionDetail.append(tags(...eventTags));
     return;
   }
   if (place) {
-    const titleRow = document.createElement("div");
-    titleRow.className = "detail-title-row";
-    titleRow.append(
-      item("h3", place.name),
-      button("定位", "detail-action detail-locate", () => {
-        locate(place.position);
-        element("map").focus();
-      }),
-    );
-    details.append(
+    selectionDetail.append(
       item("p", "历史地点", "eyebrow"),
-      titleRow,
-      item("p", place.summary),
-      wikipediaLink(place.article),
+      item("h3", place.name),
+      summaryParagraph(
+        place.summary,
+        wikipediaLink(place.article),
+        sourceLink(place),
+      ),
     );
-    appendPersiaSource(place);
     return;
   }
   const country = boundaries.get(selectedCountry);
   if (country) {
     let dateKind = index < modernStart ? "范围示意" : "地图取景日";
     if (cultureTerritoryCodes.has(selectedCountry)) dateKind = "文化范围示意";
-    details.append(
+    selectionDetail.append(
       item("p", `${displayDate()} · ${dateKind}`, "eyebrow"),
       item("h3", territoryName(selectedCountry)),
     );
@@ -624,34 +862,272 @@ function showDetails() {
       french?.[2] ??
       englandTerritories[selectedCountry]?.note ??
       territoryNote(selectedCountry, years[index]);
-    if (note) details.append(item("p", note));
-    details.append(
-      wikipediaLink(
-        ancient?.article ??
-          french?.[1] ??
-          territoryArticle(selectedCountry, years[index]),
+    selectionDetail.append(
+      summaryParagraph(
+        note ?? "",
+        wikipediaLink(
+          ancient?.article ??
+            french?.[1] ??
+            territoryArticle(selectedCountry, years[index]),
+        ),
+        sourceLink(ancient?.source ? ancient : overview()),
       ),
     );
-    appendPersiaSource(ancient?.source ? ancient : overview());
     return;
   }
+  // 没有选中项时右栏只留常驻的取景年卡，不再重复一份取景年信息。
+}
+
+// 关联地点、人物超过一个时只展示当前（或首个）胶囊，其余收进「+N」浮层。
+// 浮层用固定定位挂在 body 上：右栏本身可滚动且窄于浮层，放在里面会被裁切。
+function closeRelatedPopover() {
+  if (!relatedPopover) return;
+  relatedPopover.remove();
+  relatedPopover = null;
+  relatedPopoverCleanup?.();
+  relatedPopoverCleanup = null;
+  for (const anchor of document.querySelectorAll(
+    '.tag-more[aria-expanded="true"]',
+  )) {
+    anchor.setAttribute("aria-expanded", "false");
+  }
+}
+
+function positionRelatedPopover(popover, anchor) {
+  const rect = anchor.getBoundingClientRect();
+  const width = popover.offsetWidth;
+  const height = popover.offsetHeight;
+  const gap = 8;
+  const left = Math.max(
+    gap,
+    Math.min(rect.left - 12, window.innerWidth - width - gap),
+  );
+  const below = rect.bottom + gap;
+  const top =
+    below + height <= window.innerHeight - gap
+      ? below
+      : Math.max(gap, rect.top - height - gap);
+  popover.style.left = `${left}px`;
+  popover.style.top = `${top}px`;
+  popover.style.setProperty(
+    "--arrow-x",
+    `${Math.max(16, Math.min(rect.left + rect.width / 2 - left, width - 16))}px`,
+  );
+  popover.classList.toggle("is-above", top < rect.top);
+}
+
+function openRelatedPopover(anchor, kind, entries) {
+  closeRelatedPopover();
+  const title = kind === "place" ? "其他相关地点" : "其他相关人物";
+  const popover = document.createElement("div");
+  popover.className = "related-popover";
+  popover.setAttribute("role", "dialog");
+  popover.setAttribute("aria-label", title);
+  popover.anchor = anchor;
+
+  const heading = document.createElement("div");
+  heading.className = "related-popover-heading";
+  heading.append(iconSvg(kind), item("span", title));
+  const header = document.createElement("div");
+  header.className = "related-popover-header";
+  header.append(heading, item("span", `共${entries.length}个`, "related-popover-count"));
+
+  const list = document.createElement("div");
+  list.className = "related-popover-list";
+  for (const entry of entries) {
+    const row = button("", "related-popover-item", () => {
+      closeRelatedPopover();
+      entry.open();
+    });
+    const text = document.createElement("span");
+    text.className = "related-item-text";
+    text.append(
+      item("span", entry.name, "related-item-name"),
+      item("span", entry.note, "related-item-note"),
+    );
+    row.append(iconSvg(kind), text, chevronSvg());
+    list.append(row);
+  }
+  popover.append(header, list);
+  document.body.append(popover);
+  positionRelatedPopover(popover, anchor);
+  anchor.setAttribute("aria-expanded", "true");
+  relatedPopover = popover;
+
+  const onPointerDown = (event) => {
+    if (!popover.contains(event.target) && !anchor.contains(event.target)) {
+      closeRelatedPopover();
+    }
+  };
+  const onKeyDown = (event) => {
+    if (event.key !== "Escape") return;
+    closeRelatedPopover();
+    anchor.focus({ preventScroll: true });
+  };
+  const onLayoutChange = () => closeRelatedPopover();
+  // 切换取景年时详情栏有 0.34s 淡入位移，浮层若在动画中打开，等动画结束
+  // 再按最终位置校正一次，避免小箭头偏离「+N」胶囊。
+  const onDetailAnimationEnd = () => {
+    if (relatedPopover === popover) positionRelatedPopover(popover, anchor);
+  };
+  document.addEventListener("pointerdown", onPointerDown, true);
+  document.addEventListener("keydown", onKeyDown, true);
+  window.addEventListener("resize", onLayoutChange);
+  window.addEventListener("scroll", onLayoutChange, true);
+  details.addEventListener("animationend", onDetailAnimationEnd);
+  relatedPopoverCleanup = () => {
+    document.removeEventListener("pointerdown", onPointerDown, true);
+    document.removeEventListener("keydown", onKeyDown, true);
+    window.removeEventListener("resize", onLayoutChange);
+    window.removeEventListener("scroll", onLayoutChange, true);
+    details.removeEventListener("animationend", onDetailAnimationEnd);
+  };
+  list.querySelector(".related-popover-item")?.focus({ preventScroll: true });
+}
+
+function relatedMoreButton(kind, entries) {
+  const control = button(`+${entries.length}`, "detail-action detail-tag tag-more", () => {
+    if (relatedPopover?.anchor === control) closeRelatedPopover();
+    else openRelatedPopover(control, kind, entries);
+  });
+  control.setAttribute("aria-haspopup", "dialog");
+  control.setAttribute("aria-expanded", "false");
+  control.dataset.relatedKind = kind;
+  control.append(chevronSvg());
+  return control;
+}
+
+// 取景年卡固定在右栏第一条：拖动时间轴时随年份与视角刷新，点开事件、地点或
+// 人物后仍留在信息流里。下面的选中详情是另一张卡，两张卡各自更新互不覆盖。
+function snapshotContextTags() {
+  // 汇总该取景点所有事件的地点与人物，再补上专题自带的地点。人物记下首次
+  // 出现的事件，点开后人物详情里的「返回事件」才有目标。
+  const placeIds = [];
+  const personEvents = [];
+  const placeNotes = new Map();
+  const seenPlaces = new Set();
+  const seenPeople = new Set();
+  for (const event of eventsAtSnapshot()) {
+    const placeId = event.placeId ?? mapPlaceId(event);
+    if (placeId && places[placeId] && !seenPlaces.has(placeId)) {
+      seenPlaces.add(placeId);
+      placeIds.push(placeId);
+      placeNotes.set(placeId, event.title ?? "历史地点");
+    }
+    for (const id of event.people ?? []) {
+      if (!people[id] || seenPeople.has(id)) continue;
+      seenPeople.add(id);
+      personEvents.push([id, event]);
+    }
+  }
+  for (const placeId of overview().placeIds ?? []) {
+    if (placeId && places[placeId] && !seenPlaces.has(placeId)) {
+      seenPlaces.add(placeId);
+      placeIds.push(placeId);
+      placeNotes.set(placeId, "历史地点");
+    }
+  }
+  const controls = [];
+  const currentPlace =
+    selectedPlace && seenPlaces.has(selectedPlace) ? selectedPlace : placeIds[0];
+  if (currentPlace) {
+    const control = action(
+      places[currentPlace].name,
+      "place",
+      () => openPlace(currentPlace),
+      "tag-primary",
+    );
+    if (selectedPlace === currentPlace)
+      control.setAttribute("aria-pressed", "true");
+    controls.push(control);
+  }
+  const otherPlaces = placeIds
+    .filter((id) => id !== currentPlace)
+    .map((id) => ({
+      name: places[id].name,
+      note: placeNotes.get(id) ?? "历史地点",
+      open: () => openPlace(id),
+    }));
+  if (otherPlaces.length) controls.push(relatedMoreButton("place", otherPlaces));
+
+  const currentPerson =
+    selectedPerson && seenPeople.has(selectedPerson)
+      ? personEvents.find(([id]) => id === selectedPerson)
+      : personEvents[0];
+  if (currentPerson) {
+    const [id, event] = currentPerson;
+    const control = action(
+      people[id].name,
+      "person",
+      () => openPerson(id, event),
+      "tag-primary",
+    );
+    if (selectedPerson === id) control.setAttribute("aria-pressed", "true");
+    controls.push(control);
+  }
+  const otherPeople = personEvents
+    .filter((entry) => entry !== currentPerson)
+    .map(([id, event]) => ({
+      name: people[id].name,
+      note: people[id].original ?? "历史人物",
+      open: () => openPerson(id, event),
+    }));
+  if (otherPeople.length) controls.push(relatedMoreButton("person", otherPeople));
+  return controls;
+}
+
+// 点击折叠后的取景年行，回到「完整取景年卡 + 当前取景相关事件」的初始状态。
+function clearSelection() {
+  selectedShape = null;
+  selectedCountry = null;
+  selectedPlace = null;
+  selectedEvent = null;
+  selectedPerson = null;
+  selectedPersonLocation = null;
+  renderSelection();
+  details.focus({ preventScroll: true });
+}
+
+function renderSnapshotContext(compact = false) {
   const snapshot = overview();
-  details.append(
+  if (compact) {
+    // 有选中项时上半部分折成一行：只留时间与取景标题，取代原来的大标题与标签。
+    const control = button("", "snapshot-context-compact", clearSelection);
+    control.append(
+      item("span", `${displayDate()} · ${snapshot.title}`, "compact-label"),
+    );
+    snapshotContext.replaceChildren(control);
+    return;
+  }
+  const contextLinks = [
+    wikipediaLink(snapshot.article ?? snapshotArticles[snapshot.date]),
+  ];
+  // 来源链接紧跟 WIKI，同段内联，不另起一行。
+  if (snapshot?.source) contextLinks.push(historySource(snapshot, true));
+  snapshotContext.replaceChildren(
     item(
       "p",
       `${displayDate()} · ${index < modernStart ? "地图取景年" : "地图取景日"}`,
       "eyebrow",
     ),
     item("h3", snapshot.title),
-  );
-  details.append(
-    item(
-      "p",
+    summaryParagraph(
       snapshot.summary ?? "选择一个政权查看边界，或打开下面的相关事件。",
+      ...contextLinks,
     ),
-    wikipediaLink(snapshot.article ?? snapshotArticles[snapshot.date]),
   );
-  appendPersiaSource(snapshot);
+  const contextTags = snapshotContextTags();
+  if (contextTags.length) snapshotContext.append(tags(...contextTags));
+}
+
+function showDetails() {
+  // 切换取景年或选中项后，旧的浮层锚点已经不在 DOM 里，直接关掉。
+  closeRelatedPopover();
+  // 先定选中详情是否为空，再决定取景年卡展开还是折叠，避免多出一层标题。
+  renderSelectionDetail();
+  const compact = selectionDetail.childElementCount > 0;
+  selectionDetail.classList.toggle("after-compact", compact);
+  renderSnapshotContext(compact);
 }
 
 function revealDetails() {
@@ -870,6 +1346,7 @@ function renderSelection() {
   showDetails();
   renderEvents();
   renderMapMarkers();
+  syncUrl();
 }
 
 function renderMapMarkers() {
@@ -1248,6 +1725,7 @@ function showSnapshot(next, preserveEvent = false, preferred = focus) {
       control.setAttribute("aria-pressed", String(i + modernStart === index)),
     );
   replayEnter();
+  syncUrl();
 }
 
 function moveSnapshot(delta) {
@@ -1324,6 +1802,9 @@ function controls() {
       }),
     );
   }
+  for (const id of urlLayerIds) {
+    element(`toggle-${id}`).addEventListener("change", syncUrl);
+  }
   // 拖动时 input 会连续触发，一帧只切换一次快照，避免重建/重排堆在一起。
   let pendingValue = null;
   let scrubFrame = 0;
@@ -1395,6 +1876,7 @@ function controls() {
   );
   const detailToggle = element("detail-toggle");
   detailToggle.addEventListener("click", () => {
+    closeRelatedPopover();
     const collapsed = element("atlas-grid").classList.toggle("is-collapsed");
     // 标签文字写「点击后的动作」：展开右栏时看全图，全图态时收回
     detailToggle.textContent = collapsed ? "收起全图" : "查看全图";
@@ -1402,6 +1884,7 @@ function controls() {
     // 容器宽度变化后 Leaflet 需重算，否则瓦片/矢量层会错位或留灰边
     map?.invalidateSize?.();
     requestAnimationFrame(() => map?.invalidateSize?.());
+    syncUrl();
   });
 }
 
@@ -1511,10 +1994,31 @@ async function init() {
   });
   controls();
   watchMapResize();
-  showSnapshot(0);
+  const urlState = readUrlState();
+  applyUrlLayers(urlState.layers);
+  restorePanel(urlState.collapsed);
+  // 右栏折叠会改变地图宽度，先按最终尺寸取一次景，再恢复 URL 里的精确视野。
+  resetView();
+  const startIndex = urlState.index >= 0 ? urlState.index : 0;
+  showSnapshot(startIndex, false, urlState.focus ?? focusAt(startIndex));
+  if (urlState.view) {
+    // 右栏折叠等布局变化还会触发 resize，等一帧布局稳定后再落回保存的视野。
+    requestAnimationFrame(() =>
+      map.setView([urlState.view.lat, urlState.view.lng], urlState.view.zoom, {
+        animate: false,
+      }),
+    );
+  }
+  restoreSelection(urlState.selection);
   booted = true;
-  map.on("moveend", refreshLabels);
-  map.on("zoomend", renderMapMarkers);
+  map.on("moveend", () => {
+    refreshLabels();
+    syncUrl();
+  });
+  map.on("zoomend", () => {
+    renderMapMarkers();
+    syncUrl();
+  });
 }
 
 init().catch((error) => {
