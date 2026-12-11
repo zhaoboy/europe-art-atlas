@@ -32,6 +32,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 - `src/map/label-layout.js` 按地名文字的实际宽度为相邻点标挑选不重叠的摆放方向（右／左／上／下及斜向），文字绕开其它图标、文字与地图控件；点的经纬度不变，国名与河湖标注再按摆好后的矩形避让。视野移动、缩放和切换取景点时都会重排。
 - `src/map/terrain.js` 和 `src/map/water.js` 分别管理地形与河湖底图。关闭河湖时同时隐藏水系标注。
 - `vendor/leaflet/` 包含 [Leaflet 1.9.4](https://leafletjs.com/) 的发布文件及其 BSD-2-Clause 许可文本。
+- `assets/history-images/` 保存全部 239 张事件图、153 张人物图与 114 张取景年主题图（按「视角:日期」区分），`src/history-images.js` 记录本地路径、作者、许可与原文件链接。取景年主题图显示在右栏顶部的取景年卡中，事件/人物详情与事件列表沿用原有配图。图片来自 Wikimedia Commons 的自由许可作品，页面统一施加旧纸色调滤镜。`data/history-images-sources.json` 缓存词条到文件的映射，`scripts/history-image-overrides.json` 存放少量人工选定图片，缺图清单见 `data/history-images-missing.json`。执行 `python3 scripts/build_history_images.py` 可增量补齐；加 `--force` 则重新抓取全部（需要 Node.js、`requests` 和 Pillow）。
 
 从 CShapes 官方下载 `CShapes-2.0.geojson` 后，执行 `python3 scripts/build_snapshots.py /path/to/CShapes-2.0.geojson` 可以重建快照数据。增减取景点时，同步修改 `scripts/build_snapshots.py` 和 `src/history.js` 的日期。
 

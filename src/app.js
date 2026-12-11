@@ -73,6 +73,7 @@ import {
   persiaTerritories,
 } from "./history/persia.js";
 import { historyPeriods } from "./history/periods.js";
+import { historyImages } from "./history-images.js";
 
 const mapBounds = L.latLngBounds([
   [33, -25],
@@ -722,11 +723,51 @@ function sourceLink(record) {
   return record?.source ? historySource(record, true) : null;
 }
 
+// 事件与人物配图统一来自 Wikimedia Commons，页面只负责叠一层滤镜和署名。
+function historyImage(kind, key, className = "", withCredit = true, label = "") {
+  const record = historyImages[kind]?.[key];
+  if (!record) return null;
+  const frame = item("span", "", `history-image ${className}`.trim());
+  const image = document.createElement("img");
+  image.src = record.src;
+  image.alt = label ? `${label}配图` : "历史配图";
+  image.loading = "lazy";
+  image.decoding = "async";
+  frame.append(image);
+  if (withCredit && record.fileUrl) {
+    const caption = item("span", "", "history-image-credit");
+    const link = item("a", "图源 ↗", "history-image-source");
+    link.href = record.fileUrl;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.title = record.credit || "Wikimedia Commons";
+    caption.append(link);
+    frame.append(caption);
+  }
+  return frame;
+}
+
+// 事件/人物详情沿用取景年卡的竖图规则：标题不动，图与描述左右并排，标签另起一行。
+function appendDetailBody(container, image, record, paragraphs, tagRow) {
+  const portrait = !!image && !!record && record.height > record.width * 1.05;
+  container.classList.toggle("is-portrait", portrait);
+  if (portrait) {
+    const row = item("div", "", "detail-portrait-row");
+    row.append(image, ...paragraphs);
+    container.append(row);
+  } else {
+    if (image) container.append(image);
+    container.append(...paragraphs);
+  }
+  if (tagRow) container.append(tagRow);
+}
+
 function renderSelectionDetail() {
   const event = selectedEvent;
   const person = people[selectedPerson];
   const place = places[selectedPlace];
   selectionDetail.replaceChildren();
+  selectionDetail.classList.remove("is-portrait");
   if (selectedShape) {
     const { layer, date, title, summary, person, event: eventId } = selectedShape;
     selectionDetail.append(
@@ -750,23 +791,36 @@ function renderSelectionDetail() {
     selectionDetail.append(
       item("p", person.original, "eyebrow"),
       item("h3", person.name),
+    );
+    const personImage = historyImage(
+      "people",
+      selectedPerson,
+      "selection-image",
+      true,
+      person.name,
+    );
+    const paragraphs = [
       summaryParagraph(
         person.summary,
         wikipediaLink(person.article ?? personArticles[selectedPerson]),
         sourceLink(person),
       ),
-    );
+    ];
     if (selectedPersonLocation) {
-      selectionDetail.append(
+      paragraphs.push(
         summaryParagraph(
           selectedPersonLocation.label,
           sourceLink(selectedPersonLocation),
         ),
       );
     } else {
-      selectionDetail.append(item("p", `活动地点 · ${event.place}`));
+      paragraphs.push(item("p", `活动地点 · ${event.place}`));
     }
-    selectionDetail.append(
+    appendDetailBody(
+      selectionDetail,
+      personImage,
+      historyImages.people?.[selectedPerson],
+      paragraphs,
       tags(
         action(event.title, "back", () => {
           selectedPerson = null;
@@ -786,12 +840,21 @@ function renderSelectionDetail() {
         "eyebrow",
       ),
       item("h3", event.title),
+    );
+    const eventImage = historyImage(
+      "events",
+      event.id,
+      "selection-image",
+      true,
+      event.title,
+    );
+    const eventParagraphs = [
       summaryParagraph(
         event.summary,
         wikipediaLink(event.article ?? eventArticles[event.id]),
         sourceLink(event),
       ),
-    );
+    ];
     const eventTags = [];
     const placeId = event.placeId ?? mapPlaceId(event);
     // 图标已经表明「地点」，不再叠「地点 ·」文字前缀。
@@ -832,7 +895,13 @@ function renderSelectionDetail() {
         eventTags.push(relatedMoreButton("person", otherPeople));
       }
     }
-    selectionDetail.append(tags(...eventTags));
+    appendDetailBody(
+      selectionDetail,
+      eventImage,
+      historyImages.events?.[event.id],
+      eventParagraphs,
+      tags(...eventTags),
+    );
     return;
   }
   if (place) {
@@ -1088,8 +1157,23 @@ function clearSelection() {
   details.focus({ preventScroll: true });
 }
 
+// 取景年配图按「视角:日期」存，同一年在希腊/罗马/波斯视角下主题可能不同；
+// overview() 有跨视角回退，因此按实际命中的快照对象反查来源。
+function snapshotImageKey(snapshot) {
+  const date = snapshots[index].date;
+  const region = focusAt(index);
+  if (ancientByDate[region]?.get(date) === snapshot) return `${region}:${date}`;
+  for (const [key, map] of Object.entries(ancientByDate)) {
+    if (map.get(date) === snapshot) return `${key}:${date}`;
+  }
+  if (englandByDate.get(date) === snapshot) return `england:${date}`;
+  if (franceByDate.get(date) === snapshot) return `france:${date}`;
+  return `modern:${date}`;
+}
+
 function renderSnapshotContext(compact = false) {
   const snapshot = overview();
+  snapshotContext.classList.remove("is-portrait");
   if (compact) {
     // 有选中项时上半部分折成一行：只留时间与取景标题，取代原来的大标题与标签。
     const control = button("", "snapshot-context-compact", clearSelection);
@@ -1104,20 +1188,45 @@ function renderSnapshotContext(compact = false) {
   ];
   // 来源链接紧跟 WIKI，同段内联，不另起一行。
   if (snapshot?.source) contextLinks.push(historySource(snapshot, true));
-  snapshotContext.replaceChildren(
-    item(
-      "p",
-      `${displayDate()} · ${index < modernStart ? "地图取景年" : "地图取景日"}`,
-      "eyebrow",
-    ),
-    item("h3", snapshot.title),
-    summaryParagraph(
-      snapshot.summary ?? "选择一个政权查看边界，或打开下面的相关事件。",
-      ...contextLinks,
-    ),
+  const eyebrow = item(
+    "p",
+    `${displayDate()} · ${index < modernStart ? "地图取景年" : "地图取景日"}`,
+    "eyebrow",
+  );
+  const heading = item("h3", snapshot.title);
+  const summary = summaryParagraph(
+    snapshot.summary ?? "选择一个政权查看边界，或打开下面的相关事件。",
+    ...contextLinks,
   );
   const contextTags = snapshotContextTags();
-  if (contextTags.length) snapshotContext.append(tags(...contextTags));
+  const tagRow = contextTags.length ? tags(...contextTags) : null;
+  const imageKey = snapshotImageKey(snapshot);
+  const imageRecord = historyImages.snapshots?.[imageKey];
+  const snapshotImage = historyImage(
+    "snapshots",
+    imageKey,
+    "snapshot-image",
+    true,
+    snapshot.title,
+  );
+  // 竖版画作/肖像在 118px 横条里会被裁成头像：标题与日期仍在顶部不动，
+  // 竖图与简介左右并排，标签在下方独占一行。
+  const portrait =
+    !!snapshotImage &&
+    !!imageRecord &&
+    imageRecord.height > imageRecord.width * 1.05;
+  snapshotContext.classList.toggle("is-portrait", portrait);
+  const children = [eyebrow, heading];
+  if (portrait) {
+    const row = item("div", "", "snapshot-portrait-row");
+    row.append(snapshotImage, summary);
+    children.push(row);
+  } else {
+    if (snapshotImage) children.push(snapshotImage);
+    children.push(summary);
+  }
+  if (tagRow) children.push(tagRow);
+  snapshotContext.replaceChildren(...children);
 }
 
 function showDetails() {
@@ -1170,6 +1279,17 @@ function renderEvents() {
   for (const event of related) {
     const card = button("", "event-card", () => openEvent(event, true));
     card.setAttribute("aria-pressed", String(event === selectedEvent));
+    const thumbnail = historyImage(
+      "events",
+      event.id,
+      "event-card-image",
+      false,
+      event.title,
+    );
+    if (thumbnail) {
+      card.classList.add("has-image");
+      card.append(thumbnail);
+    }
     card.append(
       item("span", event.date, "event-year"),
       item("span", event.title, "event-title"),

@@ -761,6 +761,86 @@ h1 {
 .event-year {
   color: var(--accent-deep);
 }
+/* 事件／人物配图：原图保留在本地 WebP，统一用这层滤镜压成旧印刷品质感。 */
+.history-image {
+  position: relative;
+  display: block;
+  margin: 0;
+  overflow: hidden;
+  background: var(--paper-strong);
+  border: 1px solid var(--line);
+}
+.history-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(0.6) sepia(0.24) saturate(0.72) contrast(1.08) brightness(0.97);
+}
+.history-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(247, 242, 229, 0.06), rgba(74, 57, 39, 0.16));
+  mix-blend-mode: multiply;
+}
+.history-image-credit {
+  position: absolute;
+  right: 7px;
+  bottom: 6px;
+  z-index: 1;
+  padding: 2px 6px;
+  border-radius: 2px;
+  background: rgba(23, 32, 35, 0.62);
+}
+.history-image-source {
+  color: #f7f2e5;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+.history-image-source:hover {
+  text-decoration: underline;
+}
+.selection-detail > .history-image.selection-image {
+  height: 150px;
+  margin: 12px 0 14px;
+}
+/* 竖版事件/人物配图：标题保持原位，图与简介左右并排，标签在下方独占一行。 */
+.selection-detail.is-portrait .detail-portrait-row {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  column-gap: 12px;
+  align-items: start;
+  margin: 12px 0 14px;
+}
+.selection-detail.is-portrait .detail-portrait-row > .history-image.selection-image {
+  width: 84px;
+  height: 112px;
+  margin: 0;
+}
+.selection-detail.is-portrait .detail-portrait-row > .history-image.selection-image img {
+  object-position: center 30%;
+}
+.selection-detail.is-portrait .detail-portrait-row > p {
+  min-width: 0;
+}
+.event-card.has-image {
+  padding-right: 84px;
+}
+.event-card .history-image.event-card-image {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 58px;
+  height: 58px;
+  margin: 0;
+}
+.event-card.has-image .event-title,
+.event-card.has-image .event-desc {
+  padding-right: 0;
+}
 .load-error {
   margin: 0;
 }
@@ -980,6 +1060,15 @@ input:focus-visible {
 }
 .story-content .event-list > .event-card[aria-pressed="true"] > .event-desc {
   color: #8b8880;
+}
+.story-content .event-list > .event-card.has-image {
+  padding-right: 78px;
+}
+.story-content .event-list > .event-card .history-image.event-card-image {
+  top: 9px;
+  right: 10px;
+  width: 52px;
+  height: 52px;
 }
 .story-grid {
   display: block;
@@ -2587,6 +2676,40 @@ h1 {
    初始状态。折叠行自带底色，下面选中详情不再重复画分隔线。    */
 .story-content .snapshot-context h3 {
   font-size: 20px;
+}
+/* 取景年主题图：与事件/人物详情共用滤镜和「图源」署名。 */
+.story-content .snapshot-context > .history-image.snapshot-image {
+  height: 118px;
+  margin: 10px 0 12px;
+}
+/* 竖版素材不裁成横条：标题保持原位，图片与简介左右并排。 */
+.story-content .snapshot-context.is-portrait .snapshot-portrait-row {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  column-gap: 12px;
+  align-items: start;
+  margin: 10px 0 12px;
+}
+.story-content .snapshot-context.is-portrait .snapshot-portrait-row > .history-image.snapshot-image {
+  width: 84px;
+  height: 112px;
+  margin: 0;
+}
+.story-content .snapshot-context.is-portrait .snapshot-portrait-row > .history-image.snapshot-image img {
+  object-position: center 30%;
+}
+.story-content .snapshot-context.is-portrait .snapshot-portrait-row > p {
+  min-width: 0;
+}
+/* 竖图文字列较窄，长地点名要能在胶囊内折行，不能撑宽右栏。 */
+.story-content .snapshot-context.is-portrait .detail-action {
+  max-width: 100%;
+  white-space: normal;
+  text-align: left;
+}
+.story-content .snapshot-context.is-portrait .tag-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 .story-content .selection-detail:not(:empty) {
   margin-top: 14px;
