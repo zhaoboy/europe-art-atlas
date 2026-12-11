@@ -1,0 +1,3136 @@
+{
+  "id": "empire",
+  "label": "罗马帝国",
+  "geometry": "rome-snapshots.json",
+  "snapshots": [
+    {
+      "date": "-0009",
+      "year": -9,
+      "title": "奥古斯都扩展北部边疆",
+      "summary": "罗马将控制伸入阿尔卑斯山与多瑙河沿线。日耳曼尼亚的远征跨过莱茵河，边界仍在变化。",
+      "article": "奧古斯都"
+    },
+    {
+      "date": "0009",
+      "year": 9,
+      "title": "条顿堡森林战役",
+      "summary": "瓦鲁斯及所部三个军团覆没。图上以莱茵河一带示意日耳曼前线，罗马随后仍曾渡河远征。",
+      "article": "條頓堡森林戰役"
+    },
+    {
+      "date": "0014",
+      "year": 14,
+      "title": "提比略继承奥古斯都",
+      "summary": "奥古斯都去世，提比略接掌元首权力。莱茵河与多瑙河一带的军团相继哗变。",
+      "article": "提比略"
+    },
+    {
+      "date": "0040",
+      "year": 40,
+      "title": "朱里亚·克劳狄王朝",
+      "summary": "卡利古拉在位。罗马已将卡帕多基亚设省，不列颠仍在帝国疆界之外。",
+      "article": "儒略-克勞狄王朝"
+    },
+    {
+      "date": "0043",
+      "year": 43,
+      "title": "克劳狄征服不列颠",
+      "summary": "罗马军控制不列颠东南部，在卡姆洛杜努姆建立据点。其余地区的征服持续数十年。",
+      "article": "羅馬征服不列顛"
+    },
+    {
+      "date": "0054",
+      "year": 54,
+      "title": "尼禄即位",
+      "summary": "克劳狄去世，尼禄继位。不列颠行省向西、向北推进，北非毛里塔尼亚与巴尔干色雷斯已纳入帝国。",
+      "article": "尼禄"
+    },
+    {
+      "date": "0069",
+      "year": 69,
+      "title": "四帝之年",
+      "summary": "尼禄死后，加尔巴、奥托、维特里乌斯和韦斯巴芗相继争夺帝位。取景展示内战结束时的帝国大致范围。",
+      "article": "四帝之年"
+    },
+    {
+      "date": "0080",
+      "year": 80,
+      "title": "弗拉维王朝与罗马斗兽场",
+      "summary": "提图斯在位。耶路撒冷陷落与维苏威火山喷发相隔不到十年，罗马斗兽场在这一年落成启用。",
+      "article": "弗拉維王朝"
+    },
+    {
+      "date": "0096",
+      "year": 96,
+      "title": "涅尔瓦结束弗拉维王朝",
+      "summary": "图密善遇刺，涅尔瓦继位。次年他收养在莱茵边疆拥有军队支持的图拉真。",
+      "article": "涅尔瓦"
+    },
+    {
+      "date": "0117",
+      "year": 117,
+      "title": "图拉真时代的最大扩张",
+      "summary": "达契亚已设省。东征期间罗马一度控制亚美尼亚与美索不达米亚的部分地区，东部色块示意短期占领。",
+      "article": "图拉真"
+    },
+    {
+      "date": "0122",
+      "year": 122,
+      "title": "哈德良调整帝国边界",
+      "summary": "罗马撤出图拉真在东方新占领的大片地区，保留达契亚与阿拉伯行省。哈德良在不列颠修筑长城。",
+      "article": "哈德良"
+    },
+    {
+      "date": "0161",
+      "year": 161,
+      "title": "安敦尼王朝的交接",
+      "summary": "安敦尼·庇护去世，马可·奥勒留与卢基乌斯·维鲁斯共治。不列颠北界示意安敦尼长城防线。",
+      "article": "安敦尼王朝"
+    },
+    {
+      "date": "0180",
+      "year": 180,
+      "title": "马可·奥勒留去世",
+      "summary": "康茂德继承帝位，并与多瑙河对岸的部族议和。不列颠的主要防线已退回哈德良长城。",
+      "article": "康茂德"
+    },
+    {
+      "date": "0193",
+      "year": 193,
+      "title": "五帝之年与塞维鲁王朝",
+      "summary": "康茂德遇刺后，元老院、禁卫军与行省军团分别拥立皇帝。塞普蒂米乌斯·塞维鲁进军罗马，随后继续与竞争者交战。",
+      "article": "五帝之年"
+    },
+    {
+      "date": "0212",
+      "year": 212,
+      "title": "卡拉卡拉扩大罗马公民权",
+      "summary": "《安东尼努斯敕令》把公民权扩及帝国绝大多数自由居民。罗马已在北美索不达米亚设省。",
+      "article": "安東尼努斯敕令"
+    },
+    {
+      "date": "0235",
+      "year": 235,
+      "title": "塞维鲁王朝终结",
+      "summary": "亚历山大·塞维鲁遇害，军队拥立马克西米努斯。接下来的几十年，帝国连遭内战、外敌入侵和疫病。",
+      "article": "三世紀危機"
+    },
+    {
+      "date": "0260",
+      "year": 260,
+      "title": "瓦勒良被俘与高卢政权兴起",
+      "summary": "萨珊军俘虏瓦勒良，加里恩努斯留守。波斯图穆斯在莱茵前线建立独立于中央的罗马政权。",
+      "article": "三世紀危機"
+    },
+    {
+      "date": "0272",
+      "year": 272,
+      "title": "奥勒良进军帕尔米拉",
+      "summary": "取景示意奥勒良东征开始时的局面。芝诺比娅控制埃及及东方诸地，西部仍由高卢政权掌握。",
+      "article": "帕爾米拉帝國"
+    },
+    {
+      "date": "0274",
+      "year": 274,
+      "title": "奥勒良恢复帝国统一",
+      "summary": "奥勒良接连结束帕尔米拉和高卢割据。罗马放弃多瑙河以北的达契亚主要领土。",
+      "article": "奧勒良"
+    },
+    {
+      "date": "0284",
+      "year": 284,
+      "title": "戴克里先获军队拥立",
+      "summary": "戴克里先在东方获拥立，次年击败卡里努斯。之后他起用马克西米安协助处理西部边防与内乱。",
+      "article": "戴克里先"
+    },
+    {
+      "date": "0293",
+      "year": 293,
+      "title": "戴克里先建立四帝共治",
+      "summary": "色块示意两位奥古斯都和两位凯撒的主要军政责任区。不列颠仍由另立的政权控制。",
+      "article": "四帝共治制"
+    },
+    {
+      "date": "0312",
+      "year": 312,
+      "title": "君士坦丁在米尔维安大桥获胜",
+      "summary": "君士坦丁击败马克森提乌斯并进入罗马。此时李锡尼等皇帝仍在东方掌权。",
+      "article": "米尔维安大桥战役"
+    },
+    {
+      "date": "0324",
+      "year": 324,
+      "title": "君士坦丁击败李锡尼",
+      "summary": "君士坦丁赢得最后一轮内战，成为唯一皇帝，并开始扩建博斯普鲁斯海峡边的拜占庭。",
+      "article": "君士坦丁大帝"
+    },
+    {
+      "date": "0330",
+      "year": 330,
+      "title": "君士坦丁堡落成",
+      "summary": "君士坦丁扩建博斯普鲁斯海峡边的古城拜占庭，并在这一年正式启用新都。",
+      "article": "君士坦丁堡"
+    },
+    {
+      "date": "0337",
+      "year": 337,
+      "title": "从君士坦丁到诸子共治",
+      "summary": "君士坦丁去世。帝都君士坦丁堡已经启用，帝国随后由他的三个儿子分治。",
+      "article": "君士坦丁王朝"
+    },
+    {
+      "date": "0363",
+      "year": 363,
+      "title": "尤利安远征与东方边界收缩",
+      "summary": "尤利安在萨珊战事中阵亡。约维安以割让尼西比斯和部分东方领土换取军队安全撤退。",
+      "article": "尤利安"
+    },
+    {
+      "date": "0378",
+      "year": 378,
+      "title": "阿德里安堡之战",
+      "summary": "瓦伦斯在色雷斯迎战入境的哥特人，战败身亡。哥特人随后在巴尔干活动，图上仍以帝国的辖区范围为底。",
+      "article": "阿德里安堡戰役"
+    },
+    {
+      "date": "0380",
+      "year": 380,
+      "title": "狄奥多西与尼西亚派基督教",
+      "summary": "狄奥多西发布《帖撒罗尼迦敕令》。次年，他召集东方主教在君士坦丁堡召开公会议。",
+      "article": "帖撒羅尼迦敕令"
+    },
+    {
+      "date": "0394",
+      "year": 394,
+      "title": "狄奥多西击败尤金尼乌斯",
+      "summary": "狄奥多西在弗里吉杜斯河击败西部竞争者。阿卡狄乌斯与霍诺留已获奥古斯都称号，395 年父亲去世后分别掌管东西两部。",
+      "article": "狄奧多西一世"
+    }
+  ],
+  "places": [
+    {
+      "id": "rhine-mogontiacum",
+      "name": "莫贡提亚库姆（美因茨）",
+      "position": [
+        49.999,
+        8.264
+      ],
+      "summary": "莱茵河畔罗马军团基地。德鲁苏斯从莱茵沿线对日耳曼尼亚发动远征。",
+      "article": "@Mogontiacum",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/55*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "eboracum",
+      "name": "埃博拉库姆（约克）",
+      "position": [
+        53.961,
+        -1.082
+      ],
+      "summary": "不列颠北部的军团驻地。塞维鲁和君士坦提乌斯一世都在此去世，君士坦丁随后在此获军队拥立。",
+      "article": "@Eboracum",
+      "source": "https://www.english-heritage.org.uk/learn/story-of-england/romans/introduction/",
+      "publisher": "英格兰遗产委员会"
+    },
+    {
+      "id": "kalkriese",
+      "name": "卡尔克里泽",
+      "position": [
+        52.407,
+        8.128
+      ],
+      "summary": "今德国奥斯纳布吕克以北的考古遗址，一般认为是条顿堡战事的主要地点之一。",
+      "article": "@Kalkriese",
+      "source": "https://www.kalkriese-varusschlacht.de/en/",
+      "publisher": "卡尔克里泽博物馆与公园"
+    },
+    {
+      "id": "capri",
+      "name": "卡普里岛",
+      "position": [
+        40.553,
+        14.244
+      ],
+      "summary": "那不勒斯湾外的一座岛。提比略晚年主要居于岛上。",
+      "article": "卡普里岛",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/4*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "roman-jerusalem",
+      "name": "耶路撒冷",
+      "position": [
+        31.778,
+        35.236
+      ],
+      "summary": "第二圣殿在公元 70 年陷落时被毁。哈德良时代在此建立埃利亚·卡皮托利纳。",
+      "article": "耶路撒冷",
+      "source": "https://whc.unesco.org/en/list/148/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "camulodunum-rome",
+      "name": "卡姆洛杜努姆（科尔切斯特）",
+      "position": [
+        51.889,
+        0.9
+      ],
+      "summary": "罗马征服前是不列颠东南部的政治中心，后来成为退伍军人殖民地。",
+      "article": "@Camulodunum",
+      "source": "https://www.english-heritage.org.uk/learn/story-of-england/romans/introduction/",
+      "publisher": "英格兰遗产委员会"
+    },
+    {
+      "id": "roman-london",
+      "name": "伦迪尼乌姆（伦敦）",
+      "position": [
+        51.513,
+        -0.085
+      ],
+      "summary": "泰晤士河畔的罗马城镇，在布狄卡起事时遭焚毁，随后重建。",
+      "article": "@Londinium",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "vesuvius",
+      "name": "维苏威火山与庞贝",
+      "position": [
+        40.751,
+        14.488
+      ],
+      "summary": "火山喷发埋没庞贝、赫库兰尼姆及周围聚落。地图标记位于庞贝。",
+      "article": "庞贝",
+      "source": "https://whc.unesco.org/en/list/829/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "colosseum",
+      "name": "弗拉维圆形剧场（罗马斗兽场）",
+      "position": [
+        41.89,
+        12.492
+      ],
+      "summary": "韦斯巴芗开工，提图斯主持启用，图密善继续增建。",
+      "article": "羅馬競技場",
+      "source": "https://colosseo.it/en/area/the-colosseum/",
+      "publisher": "罗马斗兽场考古公园"
+    },
+    {
+      "id": "carnuntum",
+      "name": "卡尔农图姆",
+      "position": [
+        48.111,
+        16.865
+      ],
+      "summary": "多瑙河畔的行省军团基地。塞普蒂米乌斯·塞维鲁在此获拥立。",
+      "article": "@Carnuntum",
+      "source": "https://www.carnuntum.at/en",
+      "publisher": "卡尔农图姆罗马城遗址"
+    },
+    {
+      "id": "dacian-capital",
+      "name": "萨尔米泽盖图萨·雷吉亚",
+      "position": [
+        45.622,
+        23.311
+      ],
+      "summary": "达契亚王国的核心山城，图拉真的军队在第二次达契亚战争中攻入这一区域。",
+      "article": "@Sarmizegetusa Regia",
+      "source": "https://whc.unesco.org/en/list/906/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "roman-petra",
+      "name": "佩特拉",
+      "position": [
+        30.328,
+        35.441
+      ],
+      "summary": "纳巴泰王国的都会和商贸中心。106 年后纳入罗马阿拉伯行省。",
+      "article": "佩特拉",
+      "source": "https://whc.unesco.org/en/list/326/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "ctesiphon",
+      "name": "泰西封一带",
+      "position": [
+        33.096,
+        44.581
+      ],
+      "summary": "底格里斯河畔的帕提亚都城，后来也是萨珊王朝的都城之一。",
+      "article": "泰西封",
+      "source": "https://www.metmuseum.org/essays/the-world-between-empires-art-and-identity-in-the-ancient-middle-east",
+      "publisher": "大都会艺术博物馆"
+    },
+    {
+      "id": "hadrian-wall",
+      "name": "哈德良长城",
+      "position": [
+        54.99,
+        -2.38
+      ],
+      "summary": "罗马不列颠北部的防御工事。图上标记在豪斯戴兹罗马堡附近。",
+      "article": "哈德良长城",
+      "source": "https://whc.unesco.org/en/list/430/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "antonine-wall",
+      "name": "安敦尼长城",
+      "position": [
+        55.969,
+        -3.974
+      ],
+      "summary": "横跨今苏格兰中部的罗马防线。图上标记在拉夫城堡遗址附近。",
+      "article": "安東尼長城",
+      "source": "https://www.antoninewall.org/about-the-wall",
+      "publisher": "安敦尼长城世界遗产项目"
+    },
+    {
+      "id": "danube-frontier",
+      "name": "文多博纳（维也纳）",
+      "position": [
+        48.21,
+        16.372
+      ],
+      "summary": "多瑙河防线上的军团驻地。马可·奥勒留最后几年主要在多瑙河前线度过。",
+      "article": "@Vindobona",
+      "source": "https://whc.unesco.org/en/list/1608/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "roman-lyon",
+      "name": "卢格杜努姆（里昂）",
+      "position": [
+        45.76,
+        4.821
+      ],
+      "summary": "罗马高卢的重要城市，197 年塞维鲁与克洛狄乌斯·阿尔比努斯在附近决战。",
+      "article": "@Lugdunum",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/3*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "roman-edessa",
+      "name": "埃德萨（尚勒乌尔法）",
+      "position": [
+        37.157,
+        38.789
+      ],
+      "summary": "上美索不达米亚的城市，瓦勒良在其附近兵败被俘。",
+      "article": "@Edessa",
+      "source": "https://www.metmuseum.org/essays/the-world-between-empires-art-and-identity-in-the-ancient-middle-east",
+      "publisher": "大都会艺术博物馆"
+    },
+    {
+      "id": "roman-cologne",
+      "name": "科洛尼亚（科隆）",
+      "position": [
+        50.938,
+        6.957
+      ],
+      "summary": "莱茵河畔的罗马城市，曾是波斯图穆斯建立的高卢政权的中心。",
+      "article": "@Colonia Claudia Ara Agrippinensium",
+      "source": "https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d",
+      "publisher": "大都会艺术博物馆"
+    },
+    {
+      "id": "roman-alexandria",
+      "name": "亚历山大里亚",
+      "position": [
+        31.201,
+        29.918
+      ],
+      "summary": "罗马埃及的主要港口和行政中心，四世纪也是基督教神学争论的中心之一。",
+      "article": "亚历山大港",
+      "source": "https://www.newadvent.org/fathers/26021.htm",
+      "publisher": "索佐门《教会史》"
+    },
+    {
+      "id": "roman-palmyra",
+      "name": "帕尔米拉",
+      "position": [
+        34.55,
+        38.268
+      ],
+      "summary": "叙利亚沙漠中的绿洲城市，在芝诺比娅掌权时一度统治帝国东部的大片地区。",
+      "article": "巴尔米拉",
+      "source": "https://whc.unesco.org/en/list/23/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "naissus",
+      "name": "奈苏斯（尼什）",
+      "position": [
+        43.32,
+        21.895
+      ],
+      "summary": "多瑙河以南的重要城市。三世纪罗马军在周边与哥特军交战。",
+      "article": "@Naissus",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Claudius*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "chalons",
+      "name": "沙隆一带",
+      "position": [
+        48.956,
+        4.36
+      ],
+      "summary": "今法国香槟地区。一般将奥勒良收复高卢的最后一场战役定位于此附近。",
+      "article": "@Battle of Châlons (274)",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Aurelian*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "nicomedia",
+      "name": "尼科米底亚（伊兹米特）",
+      "position": [
+        40.765,
+        29.924
+      ],
+      "summary": "戴克里先的主要驻地，也是 303 年镇压基督徒的首批敕令颁行地。",
+      "article": "尼科米底亞",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "milvian-bridge",
+      "name": "米尔维安大桥",
+      "position": [
+        41.936,
+        12.467
+      ],
+      "summary": "罗马北郊跨台伯河的桥梁。312 年君士坦丁与马克森提乌斯在此附近交战。",
+      "article": "米尔维安大桥战役",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "roman-milan",
+      "name": "梅迪奥拉努姆（米兰）",
+      "position": [
+        45.464,
+        9.191
+      ],
+      "summary": "帝国西部的皇帝驻地。君士坦丁与李锡尼于 313 年会晤，四世纪末安波罗修任此地的主教。",
+      "article": "米蘭",
+      "source": "https://sourcebooks.fordham.edu/source/edict-milan.asp",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "roman-byzantium",
+      "name": "拜占庭／君士坦丁堡",
+      "position": [
+        41.009,
+        28.979
+      ],
+      "summary": "博斯普鲁斯海峡边的古希腊城，君士坦丁扩建后于 330 年举行新都落成仪式。",
+      "article": "君士坦丁堡",
+      "source": "https://whc.unesco.org/en/list/356/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "nicaea",
+      "name": "尼西亚（伊兹尼克）",
+      "position": [
+        40.428,
+        29.72
+      ],
+      "summary": "比提尼亚的湖畔城市。君士坦丁召集的第一次尼西亚公会议在此召开。",
+      "article": "尼西亞",
+      "source": "https://www.newadvent.org/fathers/3801.htm",
+      "publisher": "《第一次尼西亚公会议文献》"
+    },
+    {
+      "id": "roman-nisibis",
+      "name": "尼西比斯（努赛宾）",
+      "position": [
+        37.071,
+        41.216
+      ],
+      "summary": "罗马与萨珊边疆重镇。363 年和约后由萨珊接管。",
+      "article": "@Nisibis",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/25*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "roman-adrianople",
+      "name": "阿德里安堡（埃迪尔内）",
+      "position": [
+        41.676,
+        26.556
+      ],
+      "summary": "色雷斯的罗马城市。378 年瓦伦斯在附近战败。",
+      "article": "阿德里安堡戰役",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/31*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "roman-thessalonica",
+      "name": "帖撒罗尼迦",
+      "position": [
+        40.635,
+        22.947
+      ],
+      "summary": "连接多瑙河地区与爱琴海的要地。狄奥多西在此颁布宗教敕令。",
+      "article": "塞萨洛尼基",
+      "source": "https://www.newadvent.org/fathers/26027.htm",
+      "publisher": "索佐门《教会史》"
+    },
+    {
+      "id": "frigidus",
+      "name": "弗里吉杜斯河谷一带",
+      "position": [
+        45.88,
+        13.9
+      ],
+      "summary": "今斯洛文尼亚维帕瓦河谷一带。394 年狄奥多西在此击败尤金尼乌斯。",
+      "article": "弗里吉杜斯河戰役",
+      "source": "https://www.newadvent.org/fathers/27025.htm",
+      "publisher": "狄奥多勒《教会史》"
+    }
+  ],
+  "people": [
+    {
+      "id": "drusus",
+      "name": "老德鲁苏斯",
+      "original": "Nero Claudius Drusus",
+      "summary": "奥古斯都的继子，参与征服阿尔卑斯地区，并从莱茵河沿线远征日耳曼尼亚。",
+      "article": "尼祿·克勞狄·德魯蘇斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/55*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "varus",
+      "name": "瓦鲁斯",
+      "original": "Publius Quinctilius Varus",
+      "summary": "奥古斯都派往日耳曼前线的总督，在条顿堡溃败中自杀。",
+      "article": "瓦鲁斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/56*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "arminius",
+      "name": "阿米尼乌斯",
+      "original": "Arminius",
+      "summary": "曾在罗马军中服役的切鲁西首领，组织多个日耳曼部族伏击瓦鲁斯的军团。",
+      "article": "阿米尼乌斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/56*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "tiberius",
+      "name": "提比略",
+      "original": "Tiberius",
+      "summary": "在位 14–37 年。奥古斯都的继承者，曾在莱茵河与多瑙河边疆领兵，晚年主要居于卡普里岛。",
+      "article": "提比略",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Tiberius*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "germanicus",
+      "name": "日耳曼尼库斯",
+      "original": "Germanicus",
+      "summary": "提比略的养子和卡利古拉的父亲，镇抚莱茵河军团，随后率军渡河作战。",
+      "article": "日耳曼尼库斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/1*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "caligula",
+      "name": "卡利古拉",
+      "original": "Gaius Caesar (Caligula)",
+      "summary": "在位 37–41 年。日耳曼尼库斯之子，遇刺后由叔父克劳狄接掌帝位。",
+      "article": "卡利古拉",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Caligula*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "claudius",
+      "name": "克劳狄",
+      "original": "Claudius",
+      "summary": "在位 41–54 年。派军征服不列颠并亲赴当地，统治期间罗马又兼并色雷斯等地。",
+      "article": "克勞狄烏斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "nero",
+      "name": "尼禄",
+      "original": "Nero",
+      "summary": "在位 54–68 年。其统治期间发生不列颠起义、罗马大火和第一次犹太战争，最终在叛乱中失势。",
+      "article": "尼禄",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Nero*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "agrippina",
+      "name": "小阿格里皮娜",
+      "original": "Agrippina the Younger",
+      "summary": "克劳狄的妻子、尼禄的母亲，促成克劳狄收养尼禄。59 年被尼禄下令杀害。",
+      "article": "小阿格里皮娜",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "boudica",
+      "name": "布狄卡",
+      "original": "Boudica",
+      "summary": "爱西尼人的王后，领导不列颠多个部族起兵，攻击罗马殖民地和城镇。",
+      "article": "布狄卡",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "jesus",
+      "name": "拿撒勒人耶稣",
+      "original": "Jesus of Nazareth",
+      "summary": "在罗马控制下的犹太地区传道，提比略在位时被本丢·彼拉多判处死刑。",
+      "article": "耶稣",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "galba",
+      "name": "加尔巴",
+      "original": "Galba",
+      "summary": "在位 68–69 年。西班牙总督出身，尼禄死后获得帝位，入罗马后为拥护奥托的士兵杀害。",
+      "article": "加尔巴",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Galba*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "otho",
+      "name": "奥托",
+      "original": "Otho",
+      "summary": "69 年称帝。军队被拥护维特里乌斯的莱茵军团击败后自尽。",
+      "article": "奥托",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Otho*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "vitellius",
+      "name": "维特里乌斯",
+      "original": "Vitellius",
+      "summary": "69 年获莱茵河军团拥立。韦斯巴芗一方攻入罗马后被杀。",
+      "article": "维特里乌斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Vitellius*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "vespasian",
+      "name": "韦斯巴芗",
+      "original": "Vespasian",
+      "summary": "在位 69–79 年。参加不列颠征服，后在犹太战争期间获军队拥立，建立弗拉维王朝。",
+      "article": "韦斯巴芗",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Vespasian*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "titus",
+      "name": "提图斯",
+      "original": "Titus",
+      "summary": "在位 79–81 年。即位前率军攻陷耶路撒冷，在位时经历维苏威火山喷发并主持斗兽场启用。",
+      "article": "提图斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Titus*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "domitian",
+      "name": "图密善",
+      "original": "Domitian",
+      "summary": "在位 81–96 年。提图斯的弟弟，巩固莱茵河边疆，并与达契亚交战。",
+      "article": "图密善",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Domitian*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "nerva",
+      "name": "涅尔瓦",
+      "original": "Nerva",
+      "summary": "在位 96–98 年。图密善遇刺后由元老院推举，收养图拉真为继承人。",
+      "article": "涅尔瓦",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "trajan",
+      "name": "图拉真",
+      "original": "Trajan",
+      "summary": "在位 98–117 年。征服达契亚，并在帕提亚战争中推进至底格里斯河下游。",
+      "article": "图拉真",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "decebalus",
+      "name": "德凯巴鲁斯",
+      "original": "Decebalus",
+      "summary": "达契亚国王，先后与图密善和图拉真的军队交战。106 年在罗马征服中自尽。",
+      "article": "德凯巴鲁斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "hadrian",
+      "name": "哈德良",
+      "original": "Hadrian",
+      "summary": "在位 117–138 年。撤出图拉真在东方的部分占领区，经常巡视行省，在不列颠修筑长城。",
+      "article": "哈德良",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/69*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "bar-kokhba",
+      "name": "巴尔·科赫巴",
+      "original": "Simon bar Kokhba",
+      "summary": "132–135 年犹太起义的领导者，曾建立短暂的地方政权。",
+      "article": "西門·巴爾·科赫巴",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/69*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "antoninus-pius",
+      "name": "安敦尼·庇护",
+      "original": "Antoninus Pius",
+      "summary": "在位 138–161 年。其统治期间，罗马军一度将不列颠的防线北推至苏格兰中部。",
+      "article": "安敦尼·畢尤",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Antoninus_Pius*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "marcus-aurelius",
+      "name": "马可·奥勒留",
+      "original": "Marcus Aurelius",
+      "summary": "在位 161–180 年。《沉思录》的作者，与卢基乌斯·维鲁斯共治，晚年长期在多瑙河沿线作战。",
+      "article": "馬可·奧理略",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/71*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "lucius-verus",
+      "name": "卢基乌斯·维鲁斯",
+      "original": "Lucius Verus",
+      "summary": "在位 161–169 年。与马可·奥勒留同时获授奥古斯都称号，在帕提亚战争期间驻于东方。",
+      "article": "卢基乌斯·维鲁斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Lucius_Verus*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "commodus",
+      "name": "康茂德",
+      "original": "Commodus",
+      "summary": "177 年成为共治皇帝，180 年独掌帝位。自比赫拉克勒斯，192 年被宫廷人员合谋杀害。",
+      "article": "康茂德",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/1*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "pertinax",
+      "name": "佩蒂纳克斯",
+      "original": "Pertinax",
+      "summary": "193 年继任皇帝，数月内被禁卫军杀害。",
+      "article": "佩蒂纳克斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/2*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "didius-julianus",
+      "name": "狄狄乌斯·尤利安努斯",
+      "original": "Didius Julianus",
+      "summary": "向禁卫军许诺赏金后于 193 年登基。塞维鲁进军罗马时被元老院罢黜。",
+      "article": "狄狄乌斯·尤利安努斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/2*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "septimius-severus",
+      "name": "塞普蒂米乌斯·塞维鲁",
+      "original": "Septimius Severus",
+      "summary": "在位 193–211 年。多瑙河军团拥立后击败国内竞争者，攻下泰西封，并在不列颠北部作战。",
+      "article": "塞普蒂米烏斯·塞維魯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/3*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "caracalla",
+      "name": "卡拉卡拉",
+      "original": "Caracalla",
+      "summary": "198 年起与父亲塞维鲁共治，211 年杀死弟弟盖塔而独掌帝位。次年颁布扩大公民权的敕令。",
+      "article": "卡拉卡拉",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/78*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "geta",
+      "name": "盖塔",
+      "original": "Geta",
+      "summary": "209–211 年为共治皇帝。父亲塞维鲁去世后，被兄长卡拉卡拉下令杀害。",
+      "article": "盖塔",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/4*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "macrinus",
+      "name": "马克里努斯",
+      "original": "Macrinus",
+      "summary": "在位 217–218 年。卡拉卡拉遇刺后即位，后败于拥立埃拉伽巴路斯的军队。",
+      "article": "马克里努斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/4*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "elagabalus",
+      "name": "埃拉伽巴路斯",
+      "original": "Elagabalus",
+      "summary": "在位 218–222 年。出身叙利亚埃梅萨的祭司家族，即位后在罗马推广本地神崇拜，最后遭禁卫军杀害。",
+      "article": "埃拉伽巴路斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/5*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "severus-alexander",
+      "name": "亚历山大·塞维鲁",
+      "original": "Severus Alexander",
+      "summary": "在位 222–235 年。与新兴的萨珊王朝交战，后在莱茵前线被兵变者杀害。",
+      "article": "亞歷山大·塞維魯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/6*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "maximinus",
+      "name": "马克西米努斯·色雷克斯",
+      "original": "Maximinus Thrax",
+      "summary": "在位 235–238 年。莱茵军团出身，获拥立后仍主要驻兵边疆，最后死于军队叛变。",
+      "article": "马克西米努斯·色雷克斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/7*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "gordian-iii",
+      "name": "戈尔迪安三世",
+      "original": "Gordian III",
+      "summary": "在位 238–244 年。六帝之年的内斗后即位，在对萨珊王朝远征期间死亡。",
+      "article": "戈尔迪安三世",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Gordiani*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "philip-arab",
+      "name": "阿拉伯人菲利普",
+      "original": "Philip the Arab",
+      "summary": "在位 244–249 年。与萨珊议和，主持罗马建城千年庆典，后来败于德西乌斯。",
+      "article": "阿拉伯人菲利普",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Gordiani*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "decius",
+      "name": "德西乌斯",
+      "original": "Decius",
+      "summary": "在位 249–251 年。下令居民公开献祭，随后在与哥特军交战时身亡。",
+      "article": "德西乌斯",
+      "source": "https://www.newadvent.org/fathers/250106.htm",
+      "publisher": "优西比乌《教会史》第六卷"
+    },
+    {
+      "id": "valerian",
+      "name": "瓦勒良",
+      "original": "Valerian",
+      "summary": "在位 253–260 年。与儿子加里恩努斯共治，在埃德萨附近兵败后被萨珊俘虏。",
+      "article": "瓦勒良",
+      "source": "https://www.metmuseum.org/essays/the-world-between-empires-art-and-identity-in-the-ancient-middle-east",
+      "publisher": "大都会艺术博物馆"
+    },
+    {
+      "id": "gallienus",
+      "name": "加里恩努斯",
+      "original": "Gallienus",
+      "summary": "在位 253–268 年。父亲瓦勒良被俘后继续统治，面临边疆入侵、军队叛乱与高卢割据。",
+      "article": "加里恩努斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Gallieni*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "shapur-i",
+      "name": "沙普尔一世",
+      "original": "Shapur I",
+      "summary": "萨珊君主，多次与罗马交战，260 年俘虏罗马皇帝瓦勒良。",
+      "article": "沙普爾一世",
+      "source": "https://isac.uchicago.edu/publications/third-century-iran-sapor-and-kartir",
+      "publisher": "沙普尔一世铭文 · 芝加哥大学"
+    },
+    {
+      "id": "shapur-ii",
+      "name": "沙普尔二世",
+      "original": "Shapur II",
+      "summary": "四世纪的萨珊君主。与罗马长期交战，尤利安死后与约维安议和并取得尼西比斯。",
+      "article": "沙普尔二世",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/25*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "postumus",
+      "name": "波斯图穆斯",
+      "original": "Postumus",
+      "summary": "莱茵军队拥立的皇帝，自 260 年起控制高卢、不列颠等西部地区。",
+      "article": "波斯图穆斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Thirty_Pretenders*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "claudius-ii",
+      "name": "克劳狄二世",
+      "original": "Claudius II Gothicus",
+      "summary": "在位 268–270 年。在位期间罗马军击败入侵巴尔干的哥特人。",
+      "article": "克劳狄二世",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Claudius*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "aurelian",
+      "name": "奥勒良",
+      "original": "Aurelian",
+      "summary": "在位 270–275 年。收复帝国东、西两端的割据地区，并在罗马修筑奥勒良城墙。",
+      "article": "奧勒良",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Aurelian*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "zenobia",
+      "name": "芝诺比娅",
+      "original": "Zenobia",
+      "summary": "帕尔米拉的统治者。以儿子瓦巴拉图斯的名义扩大领地，一度控制埃及。",
+      "article": "芝諾比婭",
+      "source": "https://whc.unesco.org/en/list/23/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "tetricus",
+      "name": "泰特里库斯一世",
+      "original": "Tetricus I",
+      "summary": "高卢政权最后一位皇帝，274 年败于奥勒良。",
+      "article": "泰特里库斯一世",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Thirty_Pretenders*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "probus",
+      "name": "普罗布斯",
+      "original": "Probus",
+      "summary": "在位 276–282 年。击退侵入高卢的部族，并镇压帝国内部的叛乱。",
+      "article": "普罗布斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Probus*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "diocletian",
+      "name": "戴克里先",
+      "original": "Diocletian",
+      "summary": "在位 284–305 年。推行四帝共治、军政与税制改革，也在晚年颁布镇压基督徒的敕令。",
+      "article": "戴克里先",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "maximian",
+      "name": "马克西米安",
+      "original": "Maximian",
+      "summary": "286 年成为奥古斯都，主要负责帝国西部，305 年与戴克里先共同退位。",
+      "article": "馬克西米安",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "constantius-i",
+      "name": "君士坦提乌斯一世",
+      "original": "Constantius I Chlorus",
+      "summary": "293 年任西部凯撒，夺回不列颠后升任奥古斯都。306 年去世后，军队拥立其子君士坦丁。",
+      "article": "君士坦提乌斯一世",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "galerius",
+      "name": "伽列里乌斯",
+      "original": "Galerius",
+      "summary": "293 年任东部凯撒，305 年成为奥古斯都。311 年在临终前颁布敕令，允许基督徒集会。",
+      "article": "伽列里乌斯",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "constantine",
+      "name": "君士坦丁大帝",
+      "original": "Constantine I",
+      "summary": "306 年获军队拥立，324 年成为唯一皇帝。保护基督教，召集尼西亚公会议，并扩建君士坦丁堡。",
+      "article": "君士坦丁大帝",
+      "source": "https://www.newadvent.org/fathers/25023.htm",
+      "publisher": "优西比乌《君士坦丁传》第三卷"
+    },
+    {
+      "id": "maxentius",
+      "name": "马克森提乌斯",
+      "original": "Maxentius",
+      "summary": "306–312 年间以罗马为据点统治意大利等地，在米尔维安大桥之战中溺亡。",
+      "article": "马克森提乌斯",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "licinius",
+      "name": "李锡尼",
+      "original": "Licinius",
+      "summary": "308 年起为奥古斯都，与君士坦丁共同确认宗教宽容政策，324 年兵败。",
+      "article": "李锡尼",
+      "source": "https://sourcebooks.fordham.edu/source/edict-milan.asp",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "constantius-ii",
+      "name": "君士坦提乌斯二世",
+      "original": "Constantius II",
+      "summary": "在位 337–361 年。起初统治东方，击败马格嫩提乌斯后独掌帝位，并继续与萨珊作战。",
+      "article": "君士坦提乌斯二世",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/21*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "constantine-ii",
+      "name": "君士坦丁二世",
+      "original": "Constantine II",
+      "summary": "337 年分得帝国西部的若干地区，340 年进攻弟弟君士坦斯的领地时阵亡。",
+      "article": "君士坦丁二世",
+      "source": "https://www.newadvent.org/fathers/26023.htm",
+      "publisher": "索佐门《教会史》"
+    },
+    {
+      "id": "constans",
+      "name": "君士坦斯",
+      "original": "Constans",
+      "summary": "在位 337–350 年。击败兄长君士坦丁二世后统治帝国西部，后来被马格嫩提乌斯推翻。",
+      "article": "君士坦斯一世",
+      "source": "https://www.newadvent.org/fathers/26024.htm",
+      "publisher": "索佐门《教会史》"
+    },
+    {
+      "id": "julian",
+      "name": "尤利安",
+      "original": "Julian",
+      "summary": "在位 361–363 年。曾镇守高卢，即位后恢复对传统祭祀的支持，最后在远征萨珊时负伤身亡。",
+      "article": "尤利安",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/25*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "jovian",
+      "name": "约维安",
+      "original": "Jovian",
+      "summary": "在位 363–364 年。尤利安死后获军队拥立，与萨珊签订和约并撤军。",
+      "article": "约维安",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/25*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "valentinian-i",
+      "name": "瓦伦提尼安一世",
+      "original": "Valentinian I",
+      "summary": "在位 364–375 年。主要负责帝国西部和莱茵、多瑙河前线，擢升弟弟瓦伦斯统治东方。",
+      "article": "瓦伦提尼安一世",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/26*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "valens",
+      "name": "瓦伦斯",
+      "original": "Valens",
+      "summary": "在位 364–378 年。统治东方，准许部分哥特人越过多瑙河，后在阿德里安堡战败身亡。",
+      "article": "瓦倫斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/31*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "gratian",
+      "name": "格拉提安",
+      "original": "Gratian",
+      "summary": "在位 367–383 年。曾与瓦伦提尼安一世共治，瓦伦斯战死后任命狄奥多西治理东方。",
+      "article": "格拉提安",
+      "source": "https://www.newadvent.org/fathers/26027.htm",
+      "publisher": "索佐门《教会史》"
+    },
+    {
+      "id": "theodosius",
+      "name": "狄奥多西一世",
+      "original": "Theodosius I",
+      "summary": "在位 379–395 年。确立尼西亚派的官方地位，先后击败西部的马克西穆斯和尤金尼乌斯。",
+      "article": "狄奧多西一世",
+      "source": "https://www.newadvent.org/fathers/27025.htm",
+      "publisher": "狄奥多勒《教会史》"
+    },
+    {
+      "id": "ambrose",
+      "name": "安波罗修",
+      "original": "Ambrose of Milan",
+      "summary": "米兰主教。曾就帖撒罗尼迦屠杀要求狄奥多西公开悔罪。",
+      "article": "安波羅修",
+      "source": "https://www.newadvent.org/fathers/27025.htm",
+      "publisher": "狄奥多勒《教会史》"
+    },
+    {
+      "id": "magnus-maximus",
+      "name": "马格努斯·马克西穆斯",
+      "original": "Magnus Maximus",
+      "summary": "383 年由不列颠军队拥立，随后接管高卢等地，388 年被狄奥多西击败。",
+      "article": "馬格努斯·馬克西穆斯",
+      "source": "https://www.newadvent.org/fathers/26027.htm",
+      "publisher": "索佐门《教会史》"
+    },
+    {
+      "id": "eugenius",
+      "name": "尤金尼乌斯",
+      "original": "Eugenius",
+      "summary": "392 年在西部获拥立，394 年在弗里吉杜斯河之战中败亡。",
+      "article": "尤金尼乌斯",
+      "source": "https://www.newadvent.org/fathers/27025.htm",
+      "publisher": "狄奥多勒《教会史》"
+    },
+    {
+      "id": "arcadius",
+      "name": "阿卡狄乌斯",
+      "original": "Arcadius",
+      "summary": "狄奥多西长子，383 年获授奥古斯都称号，395 年起主持东方宫廷。",
+      "article": "阿卡狄奧斯",
+      "source": "https://www.newadvent.org/fathers/26028.htm",
+      "publisher": "索佐门《教会史》"
+    },
+    {
+      "id": "honorius",
+      "name": "霍诺留",
+      "original": "Honorius",
+      "summary": "狄奥多西次子，393 年获授奥古斯都称号，395 年起主持西方宫廷。",
+      "article": "霍諾留",
+      "source": "https://www.newadvent.org/fathers/26028.htm",
+      "publisher": "索佐门《教会史》"
+    }
+  ],
+  "territories": [
+    {
+      "code": 1400,
+      "name": "罗马帝国",
+      "color": "#b88071",
+      "article": "羅馬帝國",
+      "note": "示意帝国的直属疆域。埃及、不列颠及部分边疆地区单独标色，地方控制随时间和军队部署变化。",
+      "source": "https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d",
+      "publisher": "大都会艺术博物馆"
+    },
+    {
+      "code": 1401,
+      "name": "罗马治下的埃及",
+      "color": "#c29781",
+      "article": "埃及 (羅馬行省)",
+      "note": "奥古斯都将埃及纳入罗马。尼罗河河谷和三角洲是核心，红海沿岸有重要的贸易港口。",
+      "source": "https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d",
+      "publisher": "大都会艺术博物馆"
+    },
+    {
+      "code": 1402,
+      "name": "罗马不列颠",
+      "color": "#c39382",
+      "article": "不列顛尼亞 (羅馬行省)",
+      "note": "从东南部向西、向北征服。二世纪修建哈德良长城和安敦尼长城，主防线曾随驻屯政策改变。",
+      "source": "https://www.english-heritage.org.uk/learn/story-of-england/romans/introduction/",
+      "publisher": "英格兰遗产委员会"
+    },
+    {
+      "code": 1403,
+      "name": "达契亚行省",
+      "color": "#cc9d89",
+      "article": "@Roman Dacia",
+      "note": "图拉真征服了多瑙河以北的部分达契亚领土，罗马在三世纪后期撤出该地区的大部分领土。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "code": 1404,
+      "name": "罗马在美索不达米亚的控制区",
+      "color": "#c49481",
+      "article": "@Mesopotamia (Roman province)",
+      "note": "图拉真时期一度向南推进，塞维鲁时期恢复对北部部分地区的持续控制，363 年又向萨珊割让部分边境领土。",
+      "source": "https://www.metmuseum.org/essays/the-world-between-empires-art-and-identity-in-the-ancient-middle-east",
+      "publisher": "大都会艺术博物馆"
+    },
+    {
+      "code": 1405,
+      "name": "阿拉伯行省",
+      "color": "#c79982",
+      "article": "阿拉伯行省",
+      "note": "罗马在 106 年兼并纳巴泰王国后设省，佩特拉和博斯拉是主要城市。",
+      "source": "https://whc.unesco.org/en/list/326/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "code": 1406,
+      "name": "纳巴泰王国",
+      "color": "#a6a681",
+      "article": "纳巴泰王国",
+      "note": "以佩特拉为中心，控制南黎凡特至阿拉伯半岛西北部的多条商路。图上示意其核心范围。",
+      "source": "https://whc.unesco.org/en/list/326/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "code": 1407,
+      "name": "亚美尼亚王国",
+      "color": "#a3ab91",
+      "article": "@Kingdom of Armenia (antiquity)",
+      "note": "长期处于罗马与帕提亚、后来萨珊王朝的势力之间。国土和对外从属关系多次变化，图上合画其核心区域。",
+      "source": "https://www.metmuseum.org/essays/the-world-between-empires-art-and-identity-in-the-ancient-middle-east",
+      "publisher": "大都会艺术博物馆"
+    },
+    {
+      "code": 1408,
+      "name": "毛里塔尼亚王国",
+      "color": "#a9a184",
+      "article": "毛里塔尼亞",
+      "note": "从今摩洛哥北部延伸至阿尔及利亚西部。罗马在末代国王托勒密死后兼并其领地。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/60*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "code": 1409,
+      "name": "高卢帝国",
+      "color": "#879d9e",
+      "article": "高盧帝國",
+      "note": "波斯图穆斯在莱茵前线建立的政权。色块示意以高卢和不列颠为主的核心辖区。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Thirty_Pretenders*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "code": 1410,
+      "name": "帕尔米拉帝国",
+      "color": "#a9a17f",
+      "article": "帕爾米拉帝國",
+      "note": "芝诺比娅政权一度控制埃及、叙利亚及邻近部分地区。色块示意奥勒良东征前的范围。",
+      "source": "https://whc.unesco.org/en/list/23/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "code": 1412,
+      "name": "犹太行省",
+      "color": "#cb9b87",
+      "article": "猶太 (羅馬行省)",
+      "note": "自 6 年起，罗马在原希律·阿基劳斯辖地设置直属行政区。随后曾短暂交还希律·阿格里帕一世。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/12*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "code": 1413,
+      "name": "罗马治下的犹太地区",
+      "color": "#cc9f89",
+      "article": "猶太 (羅馬行省)",
+      "note": "罗马曾通过希律家族管理此地，也曾派出直属长官。色块合画犹太地区的核心范围。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/12*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "code": 1414,
+      "name": "色雷斯属国",
+      "color": "#aead91",
+      "article": "色雷斯",
+      "note": "色雷斯王室曾在罗马庇护下统治，克劳狄于 46 年将其地区组织为罗马行省。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/60*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "code": 1415,
+      "name": "罗马占领下的亚美尼亚",
+      "color": "#c79e8b",
+      "article": "@Roman Armenia",
+      "note": "图拉真在东征中短暂将亚美尼亚并入帝国，哈德良即位后放弃直接统治。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "code": 1416,
+      "name": "割据中的罗马不列颠",
+      "color": "#879d9e",
+      "article": "@Carausian revolt",
+      "note": "卡劳修斯反叛四帝共治的前身政权，其继任者阿勒克图斯于 296 年战败。",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "code": 1417,
+      "name": "戴克里先的东方责任区",
+      "color": "#c49380",
+      "article": "四帝共治制",
+      "note": "东部奥古斯都戴克里先主要从尼科米底亚管理东方事务。色块示意主要责任区，四位皇帝的实际驻地与辖区随军情调整。",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "code": 1418,
+      "name": "伽列里乌斯的多瑙河责任区",
+      "color": "#ac9c7c",
+      "article": "四帝共治制",
+      "note": "东部凯撒伽列里乌斯主要负责多瑙河与巴尔干防务，也曾率军与萨珊作战。",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "code": 1419,
+      "name": "君士坦提乌斯的高卢责任区",
+      "color": "#a8a086",
+      "article": "四帝共治制",
+      "note": "西部凯撒君士坦提乌斯镇守高卢边疆，并在 296 年收复不列颠。",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "code": 1420,
+      "name": "马克西米安的西部责任区",
+      "color": "#b88071",
+      "article": "四帝共治制",
+      "note": "西部奥古斯都马克西米安主要负责意大利、北非和伊比利亚等地。",
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    }
+  ],
+  "events": [
+    {
+      "id": "alpine-campaigns",
+      "snapshot": "-0009",
+      "date": "前 15 年",
+      "title": "罗马征服阿尔卑斯地区",
+      "placeId": "rhine-mogontiacum",
+      "category": "战争与外交",
+      "people": [
+        "octavian",
+        "drusus",
+        "tiberius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "提比略与德鲁苏斯从不同方向进军，控制阿尔卑斯山北侧与邻近地区。地图标记在德鲁苏斯随后活动的莱茵河基地。",
+      "article": "@Alpine campaigns of Augustus",
+      "place": "莫贡提亚库姆（美因茨）",
+      "position": [
+        49.999,
+        8.264
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/54*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "drusus-germania",
+      "snapshot": "-0009",
+      "date": "前 12–9 年",
+      "title": "德鲁苏斯越过莱茵河",
+      "placeId": "rhine-mogontiacum",
+      "category": "战争与外交",
+      "people": [
+        "drusus",
+        "octavian"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "德鲁苏斯多次率军深入日耳曼尼亚，最远抵达易北河一带，返程时受伤去世。",
+      "article": "@Campaigns of Drusus in Germania",
+      "place": "莫贡提亚库姆（美因茨）",
+      "position": [
+        49.999,
+        8.264
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/55*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "teutoburg",
+      "snapshot": "0009",
+      "date": "9 年",
+      "title": "条顿堡森林战役",
+      "placeId": "kalkriese",
+      "category": "战争与外交",
+      "people": [
+        "octavian",
+        "varus",
+        "arminius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "阿米尼乌斯等部族领袖伏击瓦鲁斯所率的三个罗马军团。罗马之后仍有跨莱茵河的战事，河以东未被持续组织为稳定的行省。",
+      "article": "條頓堡森林戰役",
+      "place": "卡尔克里泽",
+      "position": [
+        52.407,
+        8.128
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/56*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "tiberius-succession",
+      "snapshot": "0014",
+      "date": "14 年",
+      "title": "奥古斯都去世，提比略继位",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "octavian",
+        "tiberius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "奥古斯都在诺拉去世，元老院在罗马确认提比略接掌元首权力。",
+      "article": "提比略",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/1*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "germanicus-rhine",
+      "snapshot": "0014",
+      "date": "14–16 年",
+      "title": "日耳曼尼库斯镇抚军团并渡过莱茵河",
+      "placeId": "rhine-mogontiacum",
+      "category": "战争与外交",
+      "people": [
+        "germanicus",
+        "arminius",
+        "tiberius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "新帝即位后莱茵军团哗变。日耳曼尼库斯平息事态，随后发动数次远征，并在阿米尼乌斯活动的地区与日耳曼军交战。",
+      "article": "日耳曼尼库斯",
+      "place": "莫贡提亚库姆（美因茨）",
+      "position": [
+        49.999,
+        8.264
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/1*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "tiberius-capri",
+      "snapshot": "0040",
+      "date": "26 年起",
+      "title": "提比略离开罗马",
+      "placeId": "capri",
+      "category": "政治与制度",
+      "people": [
+        "tiberius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "提比略离开罗马，后来长期居住在卡普里岛，继续从岛上处理帝国事务。",
+      "article": "提比略",
+      "place": "卡普里岛",
+      "position": [
+        40.553,
+        14.244
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Tiberius*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "jesus-crucifixion",
+      "snapshot": "0040",
+      "date": "约 30 年",
+      "title": "耶稣在耶路撒冷被钉十字架",
+      "placeId": "roman-jerusalem",
+      "category": "宗教与信仰",
+      "people": [
+        "jesus",
+        "tiberius"
+      ],
+      "countries": [
+        1400,
+        1412
+      ],
+      "summary": "提比略在位期间，犹太的罗马长官本丢·彼拉多处死耶稣。塔西佗后来在记载尼禄时期的基督徒时提到此事。",
+      "article": "耶穌受難",
+      "place": "耶路撒冷",
+      "position": [
+        31.778,
+        35.236
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "caligula-accession",
+      "snapshot": "0040",
+      "date": "37 年",
+      "title": "卡利古拉继位",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "caligula",
+        "tiberius",
+        "germanicus"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "提比略去世后，日耳曼尼库斯之子盖乌斯获得军队与元老院支持，继任皇帝。",
+      "article": "卡利古拉",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Caligula*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "claudius-accession",
+      "snapshot": "0043",
+      "date": "41 年",
+      "title": "卡利古拉遇刺，克劳狄即位",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "caligula",
+        "claudius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "卡利古拉在罗马遇刺，禁卫军拥立其叔父克劳狄。",
+      "article": "克勞狄烏斯",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "claudian-britain",
+      "snapshot": "0043",
+      "date": "43 年",
+      "title": "克劳狄发动不列颠征服",
+      "placeId": "camulodunum-rome",
+      "category": "战争与外交",
+      "people": [
+        "claudius",
+        "vespasian"
+      ],
+      "countries": [
+        1400,
+        1402
+      ],
+      "summary": "奥卢斯·普劳提乌斯率罗马军登陆。克劳狄随后亲赴不列颠，卡姆洛杜努姆成为征服初期的重要据点。",
+      "article": "羅馬征服不列顛",
+      "place": "卡姆洛杜努姆（科尔切斯特）",
+      "position": [
+        51.889,
+        0.9
+      ],
+      "source": "https://www.english-heritage.org.uk/learn/story-of-england/romans/introduction/",
+      "publisher": "英格兰遗产委员会"
+    },
+    {
+      "id": "nero-accession",
+      "snapshot": "0054",
+      "date": "54 年",
+      "title": "尼禄继承克劳狄",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "claudius",
+        "nero",
+        "agrippina"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "克劳狄死后，禁卫军拥护其养子尼禄。尼禄的母亲小阿格里皮娜在这次权力交接中起了重要作用。",
+      "article": "尼禄",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/12*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "boudican-revolt",
+      "snapshot": "0069",
+      "date": "60–61 年",
+      "title": "布狄卡起义",
+      "placeId": "roman-london",
+      "category": "战争与外交",
+      "people": [
+        "boudica",
+        "nero"
+      ],
+      "countries": [
+        1400,
+        1402
+      ],
+      "summary": "布狄卡联合爱西尼人等部族，攻打卡姆洛杜努姆、伦迪尼乌姆和维鲁拉米乌姆，最终败于总督苏埃托尼乌斯·保利努斯。",
+      "article": "布狄卡",
+      "place": "伦迪尼乌姆（伦敦）",
+      "position": [
+        51.513,
+        -0.085
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "great-fire-rome",
+      "snapshot": "0069",
+      "date": "64 年",
+      "title": "罗马大火",
+      "placeId": "rome",
+      "category": "社会与文化",
+      "people": [
+        "nero"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "大火烧毁罗马多个城区。塔西佗记载尼禄后来惩处城中的基督徒。火灾起因缺乏可靠的定论。",
+      "article": "羅馬大火",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15*.html",
+      "publisher": "塔西佗《编年史》"
+    },
+    {
+      "id": "nero-falls",
+      "snapshot": "0069",
+      "date": "68 年",
+      "title": "尼禄失势，朱里亚·克劳狄王朝终结",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "nero",
+        "galba"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "行省叛乱蔓延，禁卫军转而支持加尔巴。尼禄逃离罗马，随后自杀。",
+      "article": "尼禄",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Nero*.html",
+      "publisher": "苏埃托尼乌斯《罗马十二帝王传》"
+    },
+    {
+      "id": "four-emperors",
+      "snapshot": "0069",
+      "date": "69 年",
+      "title": "四帝之年与弗拉维王朝建立",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "galba",
+        "otho",
+        "vitellius",
+        "vespasian"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "加尔巴遇刺，奥托败于维特里乌斯。支持韦斯巴芗的军队夺取罗马，结束本轮内战。",
+      "article": "四帝之年",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/3*.html",
+      "publisher": "塔西佗《历史》"
+    },
+    {
+      "id": "second-temple-falls",
+      "snapshot": "0080",
+      "date": "70 年",
+      "title": "提图斯攻陷耶路撒冷",
+      "placeId": "roman-jerusalem",
+      "category": "战争与外交",
+      "people": [
+        "vespasian",
+        "titus"
+      ],
+      "countries": [
+        1400,
+        1413
+      ],
+      "summary": "66 年犹太战争爆发。韦斯巴芗即位后由提图斯继续围攻耶路撒冷，第二圣殿在战事中被毁。",
+      "article": "耶路撒冷圍城戰 (70年)",
+      "place": "耶路撒冷",
+      "position": [
+        31.778,
+        35.236
+      ],
+      "source": "https://www.perseus.tufts.edu/hopper/text?doc=J.+BJ+6",
+      "publisher": "约瑟夫斯《犹太战争》"
+    },
+    {
+      "id": "pompeii-eruption",
+      "snapshot": "0080",
+      "date": "79 年",
+      "title": "维苏威火山喷发",
+      "placeId": "vesuvius",
+      "category": "社会与文化",
+      "people": [
+        "titus"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "火山灰和火山碎屑掩埋庞贝、赫库兰尼姆等地。小普林尼在书信中留下目击记载，喷发的确切日期仍有争论。",
+      "article": "@Eruption of Mount Vesuvius in 79 AD",
+      "place": "维苏威火山与庞贝",
+      "position": [
+        40.751,
+        14.488
+      ],
+      "source": "https://www.perseus.tufts.edu/hopper/text?doc=Plin.+Ep.+6.16",
+      "publisher": "小普林尼《书信集》"
+    },
+    {
+      "id": "colosseum-inauguration",
+      "snapshot": "0080",
+      "date": "80 年",
+      "title": "罗马斗兽场启用",
+      "placeId": "colosseum",
+      "category": "社会与文化",
+      "people": [
+        "vespasian",
+        "titus",
+        "domitian"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "韦斯巴芗在尼禄宫殿原有的人工湖一带兴建圆形剧场。提图斯主持启用，图密善续建地下设施。",
+      "article": "羅馬競技場",
+      "place": "弗拉维圆形剧场（罗马斗兽场）",
+      "position": [
+        41.89,
+        12.492
+      ],
+      "source": "https://colosseo.it/en/area/the-colosseum/",
+      "publisher": "罗马斗兽场考古公园"
+    },
+    {
+      "id": "domitian-dacia",
+      "snapshot": "0096",
+      "date": "85–89 年",
+      "title": "图密善与达契亚交战",
+      "placeId": "dacian-capital",
+      "category": "战争与外交",
+      "people": [
+        "domitian",
+        "decebalus"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "多瑙河冲突升级，罗马与德凯巴鲁斯多次交战并缔和。达契亚直到图拉真时期才被罗马征服。",
+      "article": "@Domitian's Dacian War",
+      "place": "萨尔米泽盖图萨·雷吉亚",
+      "position": [
+        45.622,
+        23.311
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/67*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "nerva-accession",
+      "snapshot": "0096",
+      "date": "96–97 年",
+      "title": "图密善遇刺，涅尔瓦收养图拉真",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "domitian",
+        "nerva",
+        "trajan"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "图密善在宫中遇刺，涅尔瓦成为皇帝。面对禁卫军和其他军队的压力，涅尔瓦于次年收养图拉真。",
+      "article": "涅尔瓦",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "trajan-dacia",
+      "snapshot": "0117",
+      "date": "101–102、105–106 年",
+      "title": "图拉真的两次达契亚战争",
+      "placeId": "dacian-capital",
+      "category": "战争与外交",
+      "people": [
+        "trajan",
+        "decebalus"
+      ],
+      "countries": [
+        1400,
+        1403
+      ],
+      "summary": "图拉真率军两度越过多瑙河，攻克达契亚王国的核心地区。罗马在征服的地区设立达契亚行省。",
+      "article": "達契亞戰爭",
+      "place": "萨尔米泽盖图萨·雷吉亚",
+      "position": [
+        45.622,
+        23.311
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "arabia-annexed",
+      "snapshot": "0117",
+      "date": "106 年",
+      "title": "纳巴泰并入罗马",
+      "placeId": "roman-petra",
+      "category": "政治与制度",
+      "people": [
+        "trajan"
+      ],
+      "countries": [
+        1400,
+        1405,
+        1406
+      ],
+      "summary": "纳巴泰王国并入帝国，罗马设立阿拉伯行省。佩特拉仍是重要的定居和贸易中心。",
+      "article": "阿拉伯行省",
+      "place": "佩特拉",
+      "position": [
+        30.328,
+        35.441
+      ],
+      "source": "https://whc.unesco.org/en/list/326/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "trajan-parthia",
+      "snapshot": "0117",
+      "date": "114–117 年",
+      "title": "图拉真东征帕提亚",
+      "placeId": "ctesiphon",
+      "category": "战争与外交",
+      "people": [
+        "trajan",
+        "hadrian"
+      ],
+      "countries": [
+        1400,
+        1404,
+        1407,
+        1415
+      ],
+      "summary": "罗马进军亚美尼亚和美索不达米亚，116 年占领泰西封。战后出现反抗，哈德良即位后撤出大部分新占领区。",
+      "article": "@Trajan's Parthian campaign",
+      "place": "泰西封一带",
+      "position": [
+        33.096,
+        44.581
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "hadrians-wall-built",
+      "snapshot": "0122",
+      "date": "122 年起",
+      "title": "哈德良修建长城",
+      "placeId": "hadrian-wall",
+      "category": "战争与外交",
+      "people": [
+        "hadrian"
+      ],
+      "countries": [
+        1400,
+        1402
+      ],
+      "summary": "罗马在不列颠北部修筑横贯东西的长城、堡垒和驻地，以管控人员通行并驻防。",
+      "article": "哈德良长城",
+      "place": "哈德良长城",
+      "position": [
+        54.99,
+        -2.38
+      ],
+      "source": "https://whc.unesco.org/en/list/430/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "bar-kokhba-revolt",
+      "snapshot": "0122",
+      "date": "132–135 年",
+      "title": "巴尔·科赫巴起义",
+      "placeId": "roman-jerusalem",
+      "category": "战争与外交",
+      "people": [
+        "hadrian",
+        "bar-kokhba"
+      ],
+      "countries": [
+        1400,
+        1413
+      ],
+      "summary": "犹太起义者在巴尔·科赫巴领导下与罗马军交战，主力最后在贝塔尔被击败。",
+      "article": "巴爾科赫巴起義",
+      "place": "耶路撒冷",
+      "position": [
+        31.778,
+        35.236
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/69*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "antonine-wall-built",
+      "snapshot": "0161",
+      "date": "约 142 年起",
+      "title": "安敦尼长城向北推进",
+      "placeId": "antonine-wall",
+      "category": "战争与外交",
+      "people": [
+        "antoninus-pius"
+      ],
+      "countries": [
+        1400,
+        1402
+      ],
+      "summary": "安敦尼·庇护时期，罗马军在福斯湾与克莱德湾之间修筑新防线。到二世纪后期，主要边防再次回到哈德良长城。",
+      "article": "安東尼長城",
+      "place": "安敦尼长城",
+      "position": [
+        55.969,
+        -3.974
+      ],
+      "source": "https://www.antoninewall.org/about-the-wall",
+      "publisher": "安敦尼长城世界遗产项目"
+    },
+    {
+      "id": "philosopher-co-rulers",
+      "snapshot": "0161",
+      "date": "161 年",
+      "title": "马可·奥勒留与卢基乌斯·维鲁斯共治",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "antoninus-pius",
+        "marcus-aurelius",
+        "lucius-verus"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "安敦尼·庇护去世后，马可·奥勒留和卢基乌斯·维鲁斯同时获授奥古斯都称号。",
+      "article": "安敦尼王朝",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Marcus_Aurelius*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "antonine-plague",
+      "snapshot": "0180",
+      "date": "约 165 年起",
+      "title": "安敦尼瘟疫流行",
+      "placeId": "rome",
+      "category": "社会与文化",
+      "people": [
+        "marcus-aurelius",
+        "lucius-verus"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "帕提亚战争结束前后，严重疫病在帝国多地流行。古代医生盖伦留下临床描述，病原仍有争论。",
+      "article": "安東尼大瘟疫",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/72*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "marcomannic-wars",
+      "snapshot": "0180",
+      "date": "约 166–180 年",
+      "title": "马可曼尼战争",
+      "placeId": "danube-frontier",
+      "category": "战争与外交",
+      "people": [
+        "marcus-aurelius",
+        "lucius-verus",
+        "commodus"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "马可曼尼人、夸迪人等与罗马在多瑙河两岸交战。马可·奥勒留在前线统军，康茂德继位后议和。",
+      "article": "馬科曼尼戰爭",
+      "place": "文多博纳（维也纳）",
+      "position": [
+        48.21,
+        16.372
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/71*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "commodus-accession",
+      "snapshot": "0180",
+      "date": "180 年",
+      "title": "康茂德独掌帝位",
+      "placeId": "danube-frontier",
+      "category": "政治与制度",
+      "people": [
+        "marcus-aurelius",
+        "commodus"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "马可·奥勒留在多瑙河前线去世，地点传统上多指文多博纳一带，也有其他说法。已与父亲共治的康茂德接掌帝国。",
+      "article": "康茂德",
+      "place": "文多博纳（维也纳）",
+      "position": [
+        48.21,
+        16.372
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/1*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "commodus-assassination",
+      "snapshot": "0193",
+      "date": "192 年",
+      "title": "康茂德在宫中遇刺",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "commodus",
+        "pertinax"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "宫廷人员合谋杀死康茂德，佩蒂纳克斯继位。禁卫军随后杀死佩蒂纳克斯，行省军团纷纷拥立自己的皇帝。",
+      "article": "康茂德",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/1*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "five-emperors",
+      "snapshot": "0193",
+      "date": "193 年",
+      "title": "五帝之年与塞维鲁崛起",
+      "placeId": "carnuntum",
+      "category": "政治与制度",
+      "people": [
+        "pertinax",
+        "didius-julianus",
+        "septimius-severus"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "禁卫军支持狄狄乌斯·尤利安努斯，多瑙河、叙利亚与不列颠的军队也分别拥立塞维鲁、尼格尔和阿尔比努斯。塞维鲁先夺取罗马。",
+      "article": "五帝之年",
+      "place": "卡尔农图姆",
+      "position": [
+        48.111,
+        16.865
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/2*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "lugdunum-battle",
+      "snapshot": "0193",
+      "date": "197 年",
+      "title": "塞维鲁在里昂附近赢得内战",
+      "placeId": "roman-lyon",
+      "category": "战争与外交",
+      "people": [
+        "septimius-severus"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "塞维鲁击败克洛狄乌斯·阿尔比努斯，控制帝国西部，结束始于 193 年的帝位争夺。",
+      "article": "盧格杜努姆戰役",
+      "place": "卢格杜努姆（里昂）",
+      "position": [
+        45.76,
+        4.821
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/3*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "severan-parthia",
+      "snapshot": "0212",
+      "date": "197–198 年",
+      "title": "塞维鲁攻占泰西封",
+      "placeId": "ctesiphon",
+      "category": "战争与外交",
+      "people": [
+        "septimius-severus",
+        "caracalla"
+      ],
+      "countries": [
+        1400,
+        1404
+      ],
+      "summary": "塞维鲁攻入帕提亚都城。罗马随后在北美索不达米亚巩固行政和军事据点。",
+      "article": "@Parthian campaigns of Septimius Severus",
+      "place": "泰西封一带",
+      "position": [
+        33.096,
+        44.581
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/3*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "caracalla-geta",
+      "snapshot": "0212",
+      "date": "211 年",
+      "title": "卡拉卡拉杀死共治皇帝盖塔",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "septimius-severus",
+        "caracalla",
+        "geta"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "塞维鲁死后，卡拉卡拉和盖塔本应共治。卡拉卡拉下令杀死弟弟，转为单独统治。",
+      "article": "盖塔",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/4*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "roman-citizenship",
+      "snapshot": "0212",
+      "date": "212 年",
+      "title": "《安东尼努斯敕令》扩大公民权",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "caracalla"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "卡拉卡拉让帝国绝大多数自由居民获得罗马公民权。出土纸草保存了敕令的部分文字。",
+      "article": "安東尼努斯敕令",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://www.ub.uni-giessen.de/ueber-uns/sammlungen-und-bestaende/sammlungen/papyri",
+      "publisher": "吉森大学图书馆纸草收藏"
+    },
+    {
+      "id": "macrinus-elagabalus",
+      "snapshot": "0235",
+      "date": "217–222 年",
+      "title": "卡拉卡拉遇刺与塞维鲁家族复位",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "caracalla",
+        "macrinus",
+        "elagabalus",
+        "severus-alexander"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "禁卫军长官马克里努斯在卡拉卡拉遇刺后即位，很快被拥立埃拉伽巴路斯的一方击败。222 年埃拉伽巴路斯遇害，由亚历山大·塞维鲁继位。",
+      "article": "塞維魯王朝",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/5*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "severan-end",
+      "snapshot": "0235",
+      "date": "235 年",
+      "title": "亚历山大·塞维鲁遇害",
+      "placeId": "rhine-mogontiacum",
+      "category": "政治与制度",
+      "people": [
+        "severus-alexander",
+        "maximinus"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "莱茵军队在美因茨附近发动兵变，杀死亚历山大·塞维鲁并拥立马克西米努斯。",
+      "article": "三世紀危機",
+      "place": "莫贡提亚库姆（美因茨）",
+      "position": [
+        49.999,
+        8.264
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/6*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "six-emperors",
+      "snapshot": "0260",
+      "date": "238 年",
+      "title": "六帝之年",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "maximinus",
+        "gordian-iii"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "北非爆发反对马克西米努斯的起事。数位皇帝相继获拥立或身亡，局势暂以戈尔迪安三世即位告一段落。",
+      "article": "六帝之年",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodian/7*.html",
+      "publisher": "希罗狄安《马可·奥勒留之后的帝国史》"
+    },
+    {
+      "id": "millennium-rome",
+      "snapshot": "0260",
+      "date": "248 年",
+      "title": "罗马建城千年庆典",
+      "placeId": "rome",
+      "category": "社会与文化",
+      "people": [
+        "gordian-iii",
+        "philip-arab"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "菲利普以罗马传统建城纪年举行千年庆典，发行纪念钱币，并举办表演与竞技活动。",
+      "article": "阿拉伯人菲利普",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://www.britishmuseum.org/collection/term/BIOG43633",
+      "publisher": "大英博物馆"
+    },
+    {
+      "id": "decian-edict",
+      "snapshot": "0260",
+      "date": "249–251 年",
+      "title": "德西乌斯的献祭命令",
+      "placeId": "rome",
+      "category": "宗教与信仰",
+      "people": [
+        "decius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "德西乌斯要求帝国居民履行公开献祭。埃及出土的证明文书记录了地方官员核验献祭的过程，一些拒绝献祭的基督徒受到惩处。",
+      "article": "@Decian persecution",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "source": "https://www.newadvent.org/fathers/250106.htm",
+      "publisher": "优西比乌《教会史》第六卷"
+    },
+    {
+      "id": "valerian-captured",
+      "snapshot": "0260",
+      "date": "260 年",
+      "title": "沙普尔一世俘虏瓦勒良",
+      "placeId": "roman-edessa",
+      "category": "战争与外交",
+      "people": [
+        "valerian",
+        "gallienus",
+        "shapur-i"
+      ],
+      "countries": [
+        1400,
+        1404
+      ],
+      "summary": "罗马与萨珊交战，瓦勒良在埃德萨附近落入敌手。萨珊铭文记载了这次胜利，加里恩努斯继续统治罗马。",
+      "article": "瓦勒良",
+      "place": "埃德萨（尚勒乌尔法）",
+      "position": [
+        37.157,
+        38.789
+      ],
+      "source": "https://isac.uchicago.edu/publications/third-century-iran-sapor-and-kartir",
+      "publisher": "沙普尔一世铭文 · 芝加哥大学"
+    },
+    {
+      "id": "gallic-empire",
+      "snapshot": "0260",
+      "date": "260 年",
+      "title": "波斯图穆斯建立高卢政权",
+      "placeId": "roman-cologne",
+      "category": "政治与制度",
+      "people": [
+        "gallienus",
+        "postumus"
+      ],
+      "countries": [
+        1400,
+        1409
+      ],
+      "summary": "莱茵军队拥立波斯图穆斯。新政权以高卢和莱茵前线为中心，控制不列颠，并一度得到伊比利亚部分地区承认。",
+      "article": "高盧帝國",
+      "place": "科洛尼亚（科隆）",
+      "position": [
+        50.938,
+        6.957
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Thirty_Pretenders*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "naissus-battle",
+      "snapshot": "0272",
+      "date": "约 269 年",
+      "title": "罗马军在奈苏斯一带击败哥特人",
+      "placeId": "naissus",
+      "category": "战争与外交",
+      "people": [
+        "gallienus",
+        "claudius-ii"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "哥特军在巴尔干遭罗马军重创。古代记载对前后数次战事的次序和统帅归属说法不一。",
+      "article": "奈蘇斯戰役",
+      "place": "奈苏斯（尼什）",
+      "position": [
+        43.32,
+        21.895
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Claudius*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "zenobia-egypt",
+      "snapshot": "0272",
+      "date": "约 270 年",
+      "title": "芝诺比娅夺取埃及",
+      "placeId": "roman-alexandria",
+      "category": "战争与外交",
+      "people": [
+        "zenobia",
+        "aurelian"
+      ],
+      "countries": [
+        1400,
+        1401,
+        1410
+      ],
+      "summary": "帕尔米拉的军队进入埃及。在奥勒良发起东征前，芝诺比娅控制埃及和西亚的多个罗马行省。",
+      "article": "帕爾米拉帝國",
+      "place": "亚历山大里亚",
+      "position": [
+        31.201,
+        29.918
+      ],
+      "source": "https://whc.unesco.org/en/list/23/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "palmyra-reconquered",
+      "snapshot": "0272",
+      "date": "272–273 年",
+      "title": "奥勒良收复帕尔米拉",
+      "placeId": "roman-palmyra",
+      "category": "战争与外交",
+      "people": [
+        "zenobia",
+        "aurelian"
+      ],
+      "countries": [
+        1400,
+        1410
+      ],
+      "summary": "奥勒良先后在安条克附近和埃梅萨击败帕尔米拉军，继而攻下该城。273 年当地再次起事，随后遭罗马军镇压。",
+      "article": "奧勒良",
+      "place": "帕尔米拉",
+      "position": [
+        34.55,
+        38.268
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Aurelian*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "dacia-evacuated",
+      "snapshot": "0274",
+      "date": "约 271–275 年",
+      "title": "罗马自多瑙河以北的达契亚撤军",
+      "placeId": "dacian-capital",
+      "category": "政治与制度",
+      "people": [
+        "aurelian"
+      ],
+      "countries": [
+        1400,
+        1403
+      ],
+      "summary": "在边防压力下，奥勒良时期撤出原达契亚行省大部，在多瑙河以南重新组织同名行省。",
+      "article": "@Roman Dacia",
+      "place": "萨尔米泽盖图萨·雷吉亚",
+      "position": [
+        45.622,
+        23.311
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Aurelian*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "gallic-reconquest",
+      "snapshot": "0274",
+      "date": "274 年",
+      "title": "奥勒良收复高卢",
+      "placeId": "chalons",
+      "category": "战争与外交",
+      "people": [
+        "aurelian",
+        "tetricus"
+      ],
+      "countries": [
+        1400,
+        1409
+      ],
+      "summary": "泰特里库斯的军队在沙隆一带与奥勒良交战。高卢政权随战事结束，其辖地重归中央。",
+      "article": "@Battle of Châlons (274)",
+      "place": "沙隆一带",
+      "position": [
+        48.956,
+        4.36
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Aurelian*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "probus-rhine",
+      "snapshot": "0284",
+      "date": "约 277–278 年",
+      "title": "普罗布斯恢复莱茵边防",
+      "placeId": "rhine-mogontiacum",
+      "category": "战争与外交",
+      "people": [
+        "probus"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "普罗布斯率军驱逐进入高卢的部族，并加强莱茵河沿线的控制。",
+      "article": "普羅布斯",
+      "place": "莫贡提亚库姆（美因茨）",
+      "position": [
+        49.999,
+        8.264
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Probus*.html",
+      "publisher": "《罗马皇帝传》"
+    },
+    {
+      "id": "diocletian-accession",
+      "snapshot": "0284",
+      "date": "284–285 年",
+      "title": "戴克里先获拥立并夺取帝位",
+      "placeId": "nicomedia",
+      "category": "政治与制度",
+      "people": [
+        "diocletian",
+        "maximian"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "努梅里安死后，东方军队在尼科米底亚附近拥立戴克里先。次年西部皇帝卡里努斯败亡。",
+      "article": "戴克里先",
+      "place": "尼科米底亚（伊兹米特）",
+      "position": [
+        40.765,
+        29.924
+      ],
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "tetrarchy",
+      "snapshot": "0293",
+      "date": "293 年",
+      "title": "戴克里先确立四帝共治",
+      "placeId": "nicomedia",
+      "category": "政治与制度",
+      "people": [
+        "diocletian",
+        "maximian",
+        "constantius-i",
+        "galerius"
+      ],
+      "countries": [
+        1400,
+        1417,
+        1418,
+        1419,
+        1420
+      ],
+      "summary": "戴克里先与马克西米安继续担任奥古斯都，君士坦提乌斯与伽列里乌斯任凯撒。四人分别处理各地军政事务。",
+      "article": "四帝共治制",
+      "place": "尼科米底亚（伊兹米特）",
+      "position": [
+        40.765,
+        29.924
+      ],
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "britain-reconquered",
+      "snapshot": "0293",
+      "date": "296 年",
+      "title": "四帝共治政权夺回不列颠",
+      "placeId": "roman-london",
+      "category": "战争与外交",
+      "people": [
+        "constantius-i"
+      ],
+      "countries": [
+        1400,
+        1402,
+        1416,
+        1419
+      ],
+      "summary": "君士坦提乌斯派舰队跨越海峡，击败阿勒克图斯，结束卡劳修斯以来的不列颠割据。",
+      "article": "@Carausian revolt",
+      "place": "伦迪尼乌姆（伦敦）",
+      "position": [
+        51.513,
+        -0.085
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Eutropius/9*.html",
+      "publisher": "欧特罗皮乌斯《罗马史概要》"
+    },
+    {
+      "id": "diocletian-prices",
+      "snapshot": "0293",
+      "date": "301 年",
+      "title": "戴克里先颁行最高限价敕令",
+      "placeId": "nicomedia",
+      "category": "政治与制度",
+      "people": [
+        "diocletian",
+        "maximian",
+        "constantius-i",
+        "galerius"
+      ],
+      "countries": [
+        1400,
+        1417,
+        1418,
+        1419,
+        1420
+      ],
+      "summary": "敕令规定了许多商品、服务与劳务的最高价格，试图遏制物价上涨。各地发现的碑文保存了部分条款。",
+      "article": "@Edict on Maximum Prices",
+      "place": "尼科米底亚（伊兹米特）",
+      "position": [
+        40.765,
+        29.924
+      ],
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "diocletian-persecution",
+      "snapshot": "0293",
+      "date": "303 年起",
+      "title": "戴克里先时期的大迫害",
+      "placeId": "nicomedia",
+      "category": "宗教与信仰",
+      "people": [
+        "diocletian",
+        "galerius",
+        "maximian"
+      ],
+      "countries": [
+        1400,
+        1417,
+        1418,
+        1420
+      ],
+      "summary": "皇帝颁行敕令，要求毁坏教堂、收缴经书，后来又扩大处罚。各地执行力度不同。",
+      "article": "戴克里先迫害",
+      "place": "尼科米底亚（伊兹米特）",
+      "position": [
+        40.765,
+        29.924
+      ],
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "constantine-proclaimed",
+      "snapshot": "0312",
+      "date": "306 年",
+      "title": "君士坦丁在约克获拥立",
+      "placeId": "eboracum",
+      "category": "政治与制度",
+      "people": [
+        "constantius-i",
+        "constantine",
+        "galerius"
+      ],
+      "countries": [
+        1400,
+        1402
+      ],
+      "summary": "君士坦提乌斯一世在埃博拉库姆去世，随军部队拥立他的儿子君士坦丁。伽列里乌斯起初只承认后者为凯撒。",
+      "article": "君士坦丁大帝",
+      "place": "埃博拉库姆（约克）",
+      "position": [
+        53.961,
+        -1.082
+      ],
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "milvian-victory",
+      "snapshot": "0312",
+      "date": "312 年",
+      "title": "米尔维安大桥之战",
+      "placeId": "milvian-bridge",
+      "category": "战争与外交",
+      "people": [
+        "constantine",
+        "maxentius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "君士坦丁军击败马克森提乌斯，控制罗马和意大利。马克森提乌斯在撤退时落水身亡。",
+      "article": "米尔维安大桥战役",
+      "place": "米尔维安大桥",
+      "position": [
+        41.936,
+        12.467
+      ],
+      "source": "https://www.newadvent.org/fathers/0705.htm",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "edict-of-milan",
+      "snapshot": "0312",
+      "date": "313 年",
+      "title": "君士坦丁和李锡尼在米兰议定宗教宽容",
+      "placeId": "roman-milan",
+      "category": "宗教与信仰",
+      "people": [
+        "constantine",
+        "licinius",
+        "galerius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "继伽列里乌斯 311 年放宽限制后，两位皇帝同意给予基督徒及其他居民信仰自由，并归还被没收的基督徒团体财产。",
+      "article": "米蘭詔書",
+      "place": "梅迪奥拉努姆（米兰）",
+      "position": [
+        45.464,
+        9.191
+      ],
+      "source": "https://sourcebooks.fordham.edu/source/edict-milan.asp",
+      "publisher": "拉克坦提乌斯《迫害者之死》"
+    },
+    {
+      "id": "licinius-defeated",
+      "snapshot": "0324",
+      "date": "324 年",
+      "title": "君士坦丁击败李锡尼",
+      "placeId": "roman-byzantium",
+      "category": "战争与外交",
+      "people": [
+        "constantine",
+        "licinius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "经过阿德里安堡、赫勒斯滂海峡和克里索波利斯的战斗，李锡尼投降，君士坦丁成为唯一皇帝。",
+      "article": "@Battle of Chrysopolis",
+      "place": "拜占庭／君士坦丁堡",
+      "position": [
+        41.009,
+        28.979
+      ],
+      "source": "https://www.newadvent.org/fathers/25022.htm",
+      "publisher": "优西比乌《君士坦丁传》第二卷"
+    },
+    {
+      "id": "nicaea-council",
+      "snapshot": "0324",
+      "date": "325 年",
+      "title": "第一次尼西亚公会议",
+      "placeId": "nicaea",
+      "category": "宗教与信仰",
+      "people": [
+        "constantine"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "君士坦丁召集各地主教讨论阿里乌争议等问题。会议拟定信经并公布教规。",
+      "article": "第一次尼西亞公會議",
+      "place": "尼西亚（伊兹尼克）",
+      "position": [
+        40.428,
+        29.72
+      ],
+      "source": "https://www.newadvent.org/fathers/3801.htm",
+      "publisher": "《第一次尼西亚公会议文献》"
+    },
+    {
+      "id": "constantinople-founded",
+      "snapshot": "0330",
+      "date": "330 年",
+      "title": "君士坦丁堡举行落成仪式",
+      "placeId": "roman-byzantium",
+      "category": "政治与制度",
+      "people": [
+        "constantine"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "君士坦丁在旧拜占庭基础上兴建新都。海峡位置便于联系多瑙河、爱琴海和东方行省。",
+      "article": "君士坦丁堡",
+      "place": "拜占庭／君士坦丁堡",
+      "position": [
+        41.009,
+        28.979
+      ],
+      "source": "https://whc.unesco.org/en/list/356/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "constantine-succession",
+      "snapshot": "0337",
+      "date": "337 年",
+      "title": "君士坦丁去世，三子分治",
+      "placeId": "nicomedia",
+      "category": "政治与制度",
+      "people": [
+        "constantine",
+        "constantine-ii",
+        "constantius-ii",
+        "constans"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "君士坦丁在尼科米底亚附近去世。继承冲突后，他的三个儿子均获奥古斯都称号，各掌管部分帝国辖区。",
+      "article": "君士坦丁王朝",
+      "place": "尼科米底亚（伊兹米特）",
+      "position": [
+        40.765,
+        29.924
+      ],
+      "source": "https://www.newadvent.org/fathers/26023.htm",
+      "publisher": "索佐门《教会史》"
+    },
+    {
+      "id": "julian-persia",
+      "snapshot": "0363",
+      "date": "363 年",
+      "title": "尤利安远征萨珊并阵亡",
+      "placeId": "ctesiphon",
+      "category": "战争与外交",
+      "people": [
+        "julian",
+        "jovian",
+        "constantius-ii"
+      ],
+      "countries": [
+        1400,
+        1404
+      ],
+      "summary": "尤利安率罗马军抵达泰西封附近，随后撤军，在同萨珊军交战时受伤身亡。",
+      "article": "尤利安",
+      "place": "泰西封一带",
+      "position": [
+        33.096,
+        44.581
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/25*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "nisibis-ceded",
+      "snapshot": "0363",
+      "date": "363 年",
+      "title": "约维安割让尼西比斯",
+      "placeId": "roman-nisibis",
+      "category": "战争与外交",
+      "people": [
+        "jovian",
+        "shapur-ii"
+      ],
+      "countries": [
+        1400,
+        1404
+      ],
+      "summary": "新帝约维安与沙普尔二世缔约。罗马交出尼西比斯等据点并放弃部分底格里斯河以东地区。",
+      "article": "@Treaty of 363",
+      "place": "尼西比斯（努赛宾）",
+      "position": [
+        37.071,
+        41.216
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/25*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "valentinian-valens",
+      "snapshot": "0378",
+      "date": "364 年",
+      "title": "瓦伦提尼安一世任命瓦伦斯共治",
+      "placeId": "roman-byzantium",
+      "category": "政治与制度",
+      "people": [
+        "valentinian-i",
+        "valens",
+        "gratian"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "瓦伦提尼安一世在君士坦丁堡擢升瓦伦斯。兄弟二人分别治理西部和东部，西部后来增设格拉提安为共治皇帝。",
+      "article": "瓦伦提尼安王朝",
+      "place": "拜占庭／君士坦丁堡",
+      "position": [
+        41.009,
+        28.979
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/26*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "adrianople-defeat",
+      "snapshot": "0378",
+      "date": "378 年 8 月 9 日",
+      "title": "瓦伦斯在阿德里安堡战败身亡",
+      "placeId": "roman-adrianople",
+      "category": "战争与外交",
+      "people": [
+        "valens",
+        "gratian"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "部分哥特人于 376 年进入罗马境内，随后因供应危机及地方官员盘剥而起事。瓦伦斯在援军抵达前交战，罗马军大败。",
+      "article": "阿德里安堡戰役",
+      "place": "阿德里安堡（埃迪尔内）",
+      "position": [
+        41.676,
+        26.556
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/31*.html",
+      "publisher": "阿米阿努斯《罗马史》"
+    },
+    {
+      "id": "thessalonica-edict",
+      "snapshot": "0380",
+      "date": "380 年",
+      "title": "《帖撒罗尼迦敕令》",
+      "placeId": "roman-thessalonica",
+      "category": "宗教与信仰",
+      "people": [
+        "theodosius",
+        "gratian"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "狄奥多西以共治皇帝名义颁布敕令，规定帝国臣民应遵守以尼西亚信经为基础的信仰。",
+      "article": "帖撒羅尼迦敕令",
+      "place": "帖撒罗尼迦",
+      "position": [
+        40.635,
+        22.947
+      ],
+      "source": "https://sourcebooks.fordham.edu/source/theodcodeXVI.asp",
+      "publisher": "《狄奥多西法典》第十六卷"
+    },
+    {
+      "id": "constantinople-council",
+      "snapshot": "0380",
+      "date": "381 年",
+      "title": "第一次君士坦丁堡公会议",
+      "placeId": "roman-byzantium",
+      "category": "宗教与信仰",
+      "people": [
+        "theodosius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "狄奥多西召集东方主教在君士坦丁堡开会，重申尼西亚信仰并通过多项教规。",
+      "article": "第一次君士坦丁堡公會議",
+      "place": "拜占庭／君士坦丁堡",
+      "position": [
+        41.009,
+        28.979
+      ],
+      "source": "https://www.newadvent.org/fathers/26027.htm",
+      "publisher": "索佐门《教会史》"
+    },
+    {
+      "id": "maximus-defeated",
+      "snapshot": "0394",
+      "date": "388 年",
+      "title": "狄奥多西击败马克西穆斯",
+      "placeId": "frigidus",
+      "category": "战争与外交",
+      "people": [
+        "theodosius",
+        "magnus-maximus",
+        "gratian"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "曾夺取格拉提安地盘的马克西穆斯进军意大利。狄奥多西出兵击败他，马克西穆斯在阿奎莱亚被处死。图上标记在进军意大利的通道一带。",
+      "article": "馬格努斯·馬克西穆斯",
+      "place": "弗里吉杜斯河谷一带",
+      "position": [
+        45.88,
+        13.9
+      ],
+      "source": "https://www.newadvent.org/fathers/26027.htm",
+      "publisher": "索佐门《教会史》"
+    },
+    {
+      "id": "thessalonica-massacre",
+      "snapshot": "0394",
+      "date": "390 年",
+      "title": "帖撒罗尼迦屠杀与安波罗修的抗议",
+      "placeId": "roman-thessalonica",
+      "category": "宗教与信仰",
+      "people": [
+        "theodosius",
+        "ambrose"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "当地发生骚乱后，罗马军队杀害大量居民。米兰主教安波罗修要求狄奥多西悔罪。",
+      "article": "帖撒羅尼迦大屠殺",
+      "place": "帖撒罗尼迦",
+      "position": [
+        40.635,
+        22.947
+      ],
+      "source": "https://www.newadvent.org/fathers/27025.htm",
+      "publisher": "狄奥多勒《教会史》"
+    },
+    {
+      "id": "battle-frigidus",
+      "snapshot": "0394",
+      "date": "394 年 9 月 5–6 日",
+      "title": "弗里吉杜斯河之战与帝国重新统一",
+      "placeId": "frigidus",
+      "category": "战争与外交",
+      "people": [
+        "theodosius",
+        "eugenius",
+        "arcadius",
+        "honorius"
+      ],
+      "countries": [
+        1400
+      ],
+      "summary": "狄奥多西击败尤金尼乌斯及其将领阿尔博加斯特。在 395 年 1 月狄奥多西去世后，阿卡狄乌斯与霍诺留分别治理帝国东、西两部。",
+      "article": "弗里吉杜斯河戰役",
+      "place": "弗里吉杜斯河谷一带",
+      "position": [
+        45.88,
+        13.9
+      ],
+      "source": "https://www.newadvent.org/fathers/27025.htm",
+      "publisher": "狄奥多勒《教会史》"
+    }
+  ]
+}

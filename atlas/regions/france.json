@@ -1,0 +1,742 @@
+{
+  "id": "france",
+  "label": "法国",
+  "geometry": "france-snapshots.json",
+  "snapshots": [
+    {
+      "date": "0040",
+      "title": "罗马统治下的高卢",
+      "summary": "此时高卢已纳入罗马帝国。图上标出卢格敦、阿基坦、比利时和纳博讷四个主要高卢行省。",
+      "article": "罗马高卢",
+      "year": 40
+    },
+    {
+      "date": "0180",
+      "title": "罗马高卢的行省与城市",
+      "summary": "里昂是罗马在高卢的重要行政和宗教中心。隔着海峡，可以对照罗马不列颠的范围。",
+      "article": "罗马高卢",
+      "year": 180
+    },
+    {
+      "date": "0486",
+      "title": "克洛维夺取苏瓦松",
+      "summary": "法兰克人控制了原属叙阿格里乌斯的领地。南部仍有西哥特和勃艮第政权。",
+      "article": "@Battle of Soissons (486)",
+      "year": 486
+    },
+    {
+      "date": "0650",
+      "title": "墨洛温王朝的诸王国",
+      "summary": "纽斯特里亚、奥斯特拉西亚与勃艮第是法兰克政治的几个中心。各地的王位和辖区时有变化。",
+      "article": "墨洛温王朝",
+      "year": 650
+    },
+    {
+      "date": "0843",
+      "title": "《凡尔登条约》与西法兰克",
+      "summary": "查理曼的三位孙子分割帝国。图上显示西法兰克和中法兰克的西部，查理曼帝国的东部延伸至当前图层以外。",
+      "article": "凡尔登条约",
+      "year": 843
+    },
+    {
+      "date": "0900",
+      "title": "西法兰克与地方势力",
+      "summary": "西法兰克王国在皇帝查理三世死后继续独立发展。布列塔尼及东南部的勃艮第诸王国各有自己的政治中心。",
+      "article": "西法兰克王国",
+      "year": 900
+    },
+    {
+      "date": "0911",
+      "title": "诺曼底的起点",
+      "summary": "查理三世把塞纳河下游的部分土地授予罗洛。地图标出以鲁昂为中心的早期范围。",
+      "article": "@Treaty of Saint-Clair-sur-Epte",
+      "year": 911
+    },
+    {
+      "date": "0927",
+      "title": "西法兰克与早期诺曼底",
+      "summary": "诺曼人的势力以塞纳河下游为中心。西法兰克的王位与地方封臣之间仍有竞争。",
+      "article": "西法兰克王国",
+      "year": 927
+    },
+    {
+      "date": "0987",
+      "title": "卡佩王朝建立",
+      "summary": "于格·卡佩即位。王室主要直接控制巴黎和奥尔良一带，其他大块领地掌握在地方诸侯手中。",
+      "article": "卡佩王朝",
+      "year": 987
+    },
+    {
+      "date": "1086",
+      "title": "卡佩王室与跨海的诺曼底",
+      "summary": "诺曼底公爵威廉同时是英格兰国王。切到英格兰视野可以看到他的另一片领地。",
+      "article": "诺曼第公国",
+      "year": 1086
+    },
+    {
+      "date": "1189",
+      "title": "法王与金雀花王室的领地",
+      "summary": "腓力二世的核心领地位于巴黎周边。诺曼底、安茹和阿基坦等地由兼任英王的金雀花家族掌握。",
+      "article": "安茹帝国",
+      "year": 1189
+    },
+    {
+      "date": "1204",
+      "title": "诺曼底并入法兰西王领",
+      "summary": "腓力二世从约翰王手中取得诺曼底，也控制了安茹等地。金雀花王室仍保有部分西南领地。",
+      "article": "诺曼第公国",
+      "year": 1204
+    },
+    {
+      "date": "1303",
+      "title": "法兰西王权扩张",
+      "summary": "卡佩王室控制范围扩大，部分地区由王室亲属或地方领主管理。英王仍以封臣身份掌握加斯科涅的领地。",
+      "article": "法蘭西王國",
+      "year": 1303
+    },
+    {
+      "date": "1429",
+      "title": "奥尔良解围与瓦卢瓦王位",
+      "summary": "英方控制诺曼底和巴黎一带，勃艮第公爵另有领地。查理七世的主要根据地在卢瓦尔河以南。",
+      "article": "奥尔良之围",
+      "year": 1429
+    },
+    {
+      "date": "1453",
+      "title": "百年战争结束",
+      "summary": "法军在卡斯蒂永获胜，同年接收波尔多。英格兰在海峡对岸仍掌握加来。",
+      "article": "百年戰爭",
+      "year": 1453
+    },
+    {
+      "date": "1485",
+      "title": "瓦卢瓦王朝与布列塔尼",
+      "summary": "查理八世在位，王室已取得勃艮第公国本部，并继承普罗旺斯。布列塔尼仍由公爵弗朗索瓦二世统治。",
+      "article": "法蘭西王國",
+      "year": 1485
+    }
+  ],
+  "people": [
+    {
+      "id": "clovis",
+      "name": "克洛维一世",
+      "original": "Clovis Ier",
+      "article": "克洛维一世",
+      "summary": "墨洛温王朝的法兰克国王。夺取苏瓦松后，他继续向南扩张，并皈依基督教。"
+    },
+    {
+      "id": "charlesBald",
+      "name": "秃头查理",
+      "original": "Charles le Chauve",
+      "article": "秃头查理",
+      "summary": "查理曼的孙子。843 年取得西法兰克，晚年亦获皇帝头衔。"
+    },
+    {
+      "id": "rollo",
+      "name": "罗洛",
+      "original": "Rollon",
+      "article": "@Rollo",
+      "summary": "维京首领。获得塞纳河下游领地后，其后裔建立诺曼底公国。"
+    },
+    {
+      "id": "hughCapet",
+      "name": "于格·卡佩",
+      "original": "Hugues Capet",
+      "article": "于格·卡佩",
+      "summary": "987 年成为法兰克人的国王，开创卡佩王朝。王室的直接领地集中在巴黎和奥尔良附近。"
+    },
+    {
+      "id": "philip2",
+      "name": "腓力二世",
+      "original": "Philippe Auguste",
+      "article": "腓力二世 (法兰西)",
+      "summary": "卡佩王朝国王。1204 年从英格兰国王约翰手中夺取诺曼底，大幅扩张了王室领地。"
+    },
+    {
+      "id": "philip4",
+      "name": "腓力四世",
+      "original": "Philippe le Bel",
+      "article": "腓力四世 (法兰西)",
+      "summary": "卡佩王朝国王。与教宗博尼法斯八世冲突期间，他于 1302 年召集三级会议。"
+    },
+    {
+      "id": "joan",
+      "name": "贞德",
+      "original": "Jeanne d’Arc",
+      "article": "聖女貞德",
+      "summary": "1429 年参与解救奥尔良，并随查理七世前往兰斯加冕。"
+    },
+    {
+      "id": "charles7",
+      "name": "查理七世",
+      "original": "Charles VII",
+      "article": "查理七世 (法兰西)",
+      "summary": "瓦卢瓦王朝国王，1429 年在兰斯加冕。在他统治期间，法国夺回诺曼底与加斯科涅。"
+    },
+    {
+      "id": "francis2",
+      "name": "弗朗索瓦二世",
+      "original": "François II de Bretagne",
+      "article": "弗朗索瓦二世 (布列塔尼)",
+      "summary": "布列塔尼公爵。1485 年在位，其女安娜后来继承公国。"
+    },
+    {
+      "id": "charles8",
+      "name": "查理八世",
+      "original": "Charles VIII",
+      "article": "查理八世 (法兰西)",
+      "summary": "1483 年继承法国王位。他年少即位后，姐姐安娜·德·博热及其丈夫主持政务。"
+    }
+  ],
+  "territories": [
+    {
+      "code": 1101,
+      "color": "#839fba",
+      "article": "卢格敦高卢",
+      "note": "以卢格敦（今里昂）命名的罗马行省。",
+      "source": "https://lugdunum.grandlyon.com/Highlighted-work/1209-The-Claudian-Table"
+    },
+    {
+      "code": 1102,
+      "color": "#96a5bb",
+      "article": "阿基坦高卢",
+      "note": "罗马统治下的高卢西南部。",
+      "source": "https://lugdunum.grandlyon.com/Highlighted-work/1209-The-Claudian-Table"
+    },
+    {
+      "code": 1103,
+      "color": "#8796af",
+      "article": "@Gallia Belgica",
+      "note": "罗马高卢北部的行省，范围超出今日法国。",
+      "source": "https://lugdunum.grandlyon.com/Highlighted-work/1209-The-Claudian-Table"
+    },
+    {
+      "code": 1104,
+      "color": "#a2aec1",
+      "article": "纳博讷高卢",
+      "note": "罗马较早设立的高卢行省，位于地中海沿岸。",
+      "source": "https://lugdunum.grandlyon.com/Highlighted-work/1209-The-Claudian-Table"
+    },
+    {
+      "code": 1110,
+      "color": "#7799b7",
+      "article": "克洛维一世",
+      "note": "克洛维在高卢北部建立的统治范围。",
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4"
+    },
+    {
+      "code": 1111,
+      "color": "#a7a07f",
+      "article": "西哥特王国",
+      "note": "5 世纪末，西哥特人的统治以图卢兹为中心，并向伊比利亚半岛延伸。",
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4"
+    },
+    {
+      "code": 1112,
+      "color": "#a08eaa",
+      "article": "@Kingdom of Burgundy",
+      "note": "示意勃艮第地区。6 世纪起这一地区纳入法兰克王国，仍是墨洛温时期的主要分区之一。",
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4"
+    },
+    {
+      "code": 1113,
+      "color": "#799cb9",
+      "article": "纽斯特里亚",
+      "note": "墨洛温时期主要由塞纳河与卢瓦尔河流域构成的西部政治中心。",
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4"
+    },
+    {
+      "code": 1114,
+      "color": "#86a49d",
+      "article": "奥斯特拉西亚",
+      "note": "墨洛温时期的东部政治中心，向莱茵河以东延伸。",
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4"
+    },
+    {
+      "code": 1115,
+      "color": "#a9a780",
+      "article": "阿基坦",
+      "note": "示意法兰克统治下的阿基坦地区，具体辖区随王位分配而变动。",
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4"
+    },
+    {
+      "code": 1120,
+      "color": "#7799b7",
+      "article": "西法兰克王国",
+      "note": "843 年分封给秃头查理的王国，是中世纪法兰西王国的前身。",
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4"
+    },
+    {
+      "code": 1121,
+      "color": "#8ea68d",
+      "article": "布列塔尼公国",
+      "note": "示意布列塔尼政治中心的范围。早期部族与王国的辖区和后来的公国并不完全重合。",
+      "source": "https://www.chateaunantes.fr/thematiques/le-chateau-et-ses-personnages/"
+    },
+    {
+      "code": 1122,
+      "color": "#a398ac",
+      "article": "@Kingdom of Arles",
+      "note": "图中概略示意勃艮第和普罗旺斯的相关领地。",
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4"
+    },
+    {
+      "code": 1123,
+      "color": "#a398ac",
+      "article": "中法兰克王国",
+      "note": "仅显示洛泰尔在今法国东部附近取得的领地。王国还向北、向南延伸。",
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4"
+    },
+    {
+      "code": 1124,
+      "color": "#a8ac8d",
+      "article": "@County of Provence",
+      "note": "普罗旺斯伯国处于罗讷河以东。15 世纪末由法国王室继承。",
+      "source": "https://classes.bnf.fr/pdf/Idrisi3.pdf#page=6"
+    },
+    {
+      "code": 1130,
+      "color": "#7799b7",
+      "article": "法蘭西王國",
+      "note": "色块示意法国王室直接掌握或控制的主要地区。早期王室领地之外还有受其宗主权约束的封地。",
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4"
+    },
+    {
+      "code": 1132,
+      "color": "#ad9e87",
+      "article": "诺曼第公国",
+      "note": "诺曼底始于塞纳河下游的罗洛领地，其后的公国范围继续扩大。",
+      "source": "https://illustres-normands.normandie.fr/rollon.html"
+    },
+    {
+      "code": 1133,
+      "color": "#a89a8a",
+      "article": "阿基坦公国",
+      "note": "法兰西西南的大封地，12 世纪通过埃莉诺的婚姻进入金雀花王朝的统治网络。",
+      "source": "https://classes.bnf.fr/pdf/Idrisi3.pdf#page=6"
+    },
+    {
+      "code": 1134,
+      "color": "#ada08a",
+      "article": "@County of Anjou",
+      "note": "以昂热为中心的安茹伯国，是金雀花家族早期的领地之一。",
+      "source": "https://classes.bnf.fr/pdf/Idrisi3.pdf#page=6"
+    },
+    {
+      "code": 1135,
+      "color": "#a4a37c",
+      "article": "@County of Flanders",
+      "note": "海峡沿岸的伯国，领地延伸至今日比利时。",
+      "source": "https://classes.bnf.fr/pdf/Idrisi3.pdf#page=6"
+    },
+    {
+      "code": 1136,
+      "color": "#9c9aba",
+      "article": "@County of Champagne",
+      "note": "法兰西东北部的封地，后来纳入王室。",
+      "source": "https://classes.bnf.fr/pdf/Idrisi3.pdf#page=6"
+    },
+    {
+      "code": 1137,
+      "color": "#a08da8",
+      "article": "勃艮第公國",
+      "note": "以第戎一带为核心的封地。",
+      "source": "https://classes.bnf.fr/pdf/Idrisi3.pdf#page=6"
+    },
+    {
+      "code": 1138,
+      "color": "#a8a176",
+      "article": "图卢兹伯国",
+      "note": "以图卢兹为中心的南部封地，13 世纪并入王室。",
+      "source": "https://classes.bnf.fr/pdf/Idrisi3.pdf#page=6"
+    },
+    {
+      "code": 1140,
+      "color": "#a08da8",
+      "article": "勃艮第公國",
+      "note": "示意勃艮第公爵在法国及低地地区的部分控制范围。1485 年的色块仅显示仍由哈布斯堡家族掌握的附近低地领地。",
+      "source": "https://classes.bnf.fr/pdf/Idrisi3.pdf#page=6"
+    },
+    {
+      "code": 1141,
+      "color": "#c49689",
+      "article": "百年戰爭",
+      "note": "示意百年战争期间英方控制的法国北部地区，包括诺曼底和巴黎一带。",
+      "source": "https://www.orleans.fr/fileadmin/orleans/MEDIA/kiosque/ville_art_histoire/vdh_jeannedarc.pdf"
+    }
+  ],
+  "events": [
+    {
+      "id": "lyon-177",
+      "title": "里昂基督徒遇害",
+      "date": "177 年",
+      "place": "里昂三高卢圆形剧场",
+      "position": [
+        45.771,
+        4.831
+      ],
+      "snapshot": "0180",
+      "countries": [
+        1101
+      ],
+      "people": [],
+      "source": "https://www.lyon.fr/lieu/antiquite/amphitheatre-romain-des-trois-gaules",
+      "publisher": "里昂市政府",
+      "summary": "当地基督徒遭到迫害。早期记载保存了布兰迪娜等遇害者的故事。",
+      "article": "@Persecution in Lyon"
+    },
+    {
+      "id": "dagobert-639",
+      "title": "达戈贝尔一世去世",
+      "date": "639 年",
+      "place": "圣但尼（安葬地）",
+      "position": [
+        48.936,
+        2.36
+      ],
+      "snapshot": "0650",
+      "countries": [
+        1113,
+        1114,
+        1112
+      ],
+      "people": [],
+      "source": "https://www.saint-denis-basilique.fr/agenda/visite-guidee-a-distance-la-necropole-royale-et-les-faces-cachees-de-la-basilique-cathedrale-saint-denis",
+      "publisher": "法国国家古迹中心",
+      "summary": "达戈贝尔一世死后，其子分别统治王国的不同部分。图上可对照墨洛温时期几个主要政治中心。",
+      "article": "达戈贝尔特一世"
+    },
+    {
+      "id": "charles-898",
+      "title": "查理三世掌握西法兰克王位",
+      "date": "898 年",
+      "place": "兰斯（代表地点）",
+      "position": [
+        49.254,
+        4.034
+      ],
+      "snapshot": "0900",
+      "countries": [
+        1120
+      ],
+      "people": [],
+      "source": "https://gallica.bnf.fr/ark:/12148/bpt6k75067w",
+      "publisher": "法国国家图书馆",
+      "summary": "巴黎伯爵厄德去世后，早已受膏为王的加洛林家族成员查理三世逐渐获得原先反对者的承认。",
+      "article": "查理三世 (西法兰克)"
+    },
+    {
+      "id": "normandy-924",
+      "title": "诺曼人向贝桑扩张",
+      "date": "924 年",
+      "place": "贝叶（贝桑中心）",
+      "position": [
+        49.276,
+        -0.703
+      ],
+      "snapshot": "0927",
+      "countries": [
+        1120,
+        1132
+      ],
+      "people": [
+        "rollo"
+      ],
+      "source": "https://illustres-normands.normandie.fr/rollon.html",
+      "publisher": "诺曼底大区",
+      "summary": "911 年形成的鲁昂领地逐步扩大。约 924 年诺曼人取得贝桑一带，数年后势力继续向西扩张。",
+      "article": "诺曼第公国"
+    },
+    {
+      "id": "william-1087",
+      "title": "威廉去世后两地分属其子",
+      "date": "1087-09-09",
+      "place": "鲁昂",
+      "position": [
+        49.443,
+        1.099
+      ],
+      "snapshot": "1086",
+      "countries": [
+        1040,
+        1051
+      ],
+      "people": [
+        "william"
+      ],
+      "source": "https://www.english-heritage.org.uk/learn/story-of-england/medieval/introduction/",
+      "publisher": "英格兰遗产委员会",
+      "summary": "征服者威廉去世后，长子罗贝尔继承诺曼底，威廉二世继承英格兰。地图取景于分割前的 1086 年。",
+      "article": "威廉一世 (英格兰)"
+    },
+    {
+      "id": "claudian-table",
+      "title": "克劳狄乌斯为高卢显贵请愿",
+      "date": "48 年",
+      "place": "里昂（铜牌出土地）",
+      "position": [
+        45.774,
+        4.827
+      ],
+      "snapshot": "0040",
+      "countries": [
+        1101
+      ],
+      "people": [
+        "claudius"
+      ],
+      "source": "https://lugdunum.grandlyon.com/Highlighted-work/1209-The-Claudian-Table",
+      "publisher": "里昂罗马博物馆",
+      "summary": "克劳狄乌斯在罗马元老院为高卢显贵争取进入帝国政治体系的权利。演说刻在后来于里昂出土的铜牌上。",
+      "article": "@Lyon Tablet"
+    },
+    {
+      "id": "soissons",
+      "title": "克洛维击败叙阿格里乌斯",
+      "date": "约 486 年",
+      "place": "苏瓦松",
+      "position": [
+        49.381,
+        3.323
+      ],
+      "snapshot": "0486",
+      "countries": [
+        1110
+      ],
+      "people": [
+        "clovis"
+      ],
+      "source": "https://www.soissons.fr/notre-ville/2000-ans-dhistoire/le-vase-de-soissons/",
+      "publisher": "苏瓦松市政府",
+      "summary": "克洛维夺取苏瓦松，把原由叙阿格里乌斯掌握的高卢北部地区纳入法兰克人的统治。",
+      "article": "@Battle of Soissons (486)"
+    },
+    {
+      "id": "verdun",
+      "title": "《凡尔登条约》分割帝国",
+      "date": "843 年",
+      "place": "凡尔登",
+      "position": [
+        49.159,
+        5.387
+      ],
+      "snapshot": "0843",
+      "countries": [
+        1120,
+        1123
+      ],
+      "people": [
+        "charlesBald"
+      ],
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4",
+      "publisher": "法国国家图书馆",
+      "summary": "路易一世的三个儿子将加洛林帝国划分为西、中、东三个王国。西法兰克由秃头查理掌握。",
+      "article": "凡尔登条约"
+    },
+    {
+      "id": "rollo-911",
+      "title": "罗洛获得塞纳河下游领地",
+      "date": "911 年",
+      "place": "圣克莱尔叙雷普特",
+      "position": [
+        49.205,
+        1.679
+      ],
+      "snapshot": "0911",
+      "countries": [
+        1120,
+        1132
+      ],
+      "people": [
+        "rollo"
+      ],
+      "source": "https://illustres-normands.normandie.fr/rollon.html",
+      "publisher": "诺曼底大区",
+      "summary": "西法兰克国王查理三世把鲁昂周围的领地授予罗洛。这是诺曼底公国形成的起点。",
+      "article": "@Treaty of Saint-Clair-sur-Epte"
+    },
+    {
+      "id": "capet-987",
+      "title": "于格·卡佩登基",
+      "date": "987 年",
+      "place": "桑利斯（推举地点）",
+      "position": [
+        49.208,
+        2.585
+      ],
+      "snapshot": "0987",
+      "countries": [
+        1130,
+        1120
+      ],
+      "people": [
+        "hughCapet"
+      ],
+      "source": "https://classes.bnf.fr/pdf/carolingiens1.pdf#page=4",
+      "publisher": "法国国家图书馆",
+      "summary": "加洛林王路易五世去世后，于格被推举为王。法国的卡佩王朝由此开始。",
+      "article": "于格·卡佩"
+    },
+    {
+      "id": "third-crusade-france",
+      "title": "腓力二世与理查一世出征",
+      "date": "1190 年",
+      "place": "韦兹莱",
+      "position": [
+        47.466,
+        3.747
+      ],
+      "snapshot": "1189",
+      "countries": [
+        1130,
+        1051,
+        1053
+      ],
+      "people": [
+        "philip2"
+      ],
+      "source": "https://classes.bnf.fr/pdf/Idrisi3.pdf#page=6",
+      "publisher": "法国国家图书馆",
+      "summary": "法国国王腓力二世和英格兰国王理查一世参与第三次十字军东征。此前两家已经围绕法国境内的封地发生争夺。",
+      "article": "第三次十字军东征"
+    },
+    {
+      "id": "normandy-1204",
+      "title": "腓力二世夺取诺曼底",
+      "date": "1204 年",
+      "place": "鲁昂",
+      "position": [
+        49.443,
+        1.099
+      ],
+      "snapshot": "1204",
+      "countries": [
+        1130,
+        1051,
+        1132,
+        1134
+      ],
+      "people": [
+        "philip2",
+        "john"
+      ],
+      "source": "https://catalogue.bnf.fr/ark:/12148/cb11958988j",
+      "publisher": "法国国家图书馆",
+      "summary": "腓力二世攻下诺曼底，鲁昂于 1204 年投降。英王后来在《巴黎条约》中承认失去诺曼底。",
+      "article": "诺曼第公国"
+    },
+    {
+      "id": "estates-1302",
+      "title": "腓力四世召集三级会议",
+      "date": "1302-04-10",
+      "place": "巴黎圣母院",
+      "position": [
+        48.853,
+        2.35
+      ],
+      "snapshot": "1303",
+      "countries": [
+        1130
+      ],
+      "people": [
+        "philip4"
+      ],
+      "source": "https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L15S2020PO419604N010.html",
+      "publisher": "法国国民议会",
+      "summary": "在与教宗的冲突中，腓力四世召集教士、贵族和城镇代表，以争取支持。这通常被视为法国第一次三级会议。",
+      "article": "@Estates General (France)"
+    },
+    {
+      "id": "orleans-1429",
+      "title": "奥尔良解围",
+      "date": "1429-05-08",
+      "place": "奥尔良",
+      "position": [
+        47.902,
+        1.91
+      ],
+      "snapshot": "1429",
+      "countries": [
+        1130,
+        1141
+      ],
+      "people": [
+        "joan",
+        "charles7"
+      ],
+      "source": "https://www.orleans.fr/fileadmin/orleans/MEDIA/kiosque/ville_art_histoire/vdh_jeannedarc.pdf",
+      "publisher": "奥尔良市政府",
+      "summary": "贞德参与法军的解围行动，英军撤出。数月后，查理七世在兰斯加冕。",
+      "article": "奥尔良之围"
+    },
+    {
+      "id": "reims-1429",
+      "title": "查理七世在兰斯加冕",
+      "date": "1429-07-17",
+      "place": "兰斯主教座堂",
+      "position": [
+        49.254,
+        4.034
+      ],
+      "snapshot": "1429",
+      "countries": [
+        1130,
+        1140
+      ],
+      "people": [
+        "charles7",
+        "joan"
+      ],
+      "source": "https://www.orleans.fr/fileadmin/orleans/MEDIA/kiosque/ville_art_histoire/vdh_jeannedarc.pdf",
+      "publisher": "奥尔良市政府",
+      "summary": "奥尔良解围后，贞德陪同查理七世前往兰斯，在传统的法国王室加冕地点完成仪式。",
+      "article": "查理七世 (法兰西)"
+    },
+    {
+      "id": "castillon-france",
+      "title": "卡斯蒂永战役与波尔多失守",
+      "date": "1453-07-17",
+      "place": "卡斯蒂永",
+      "position": [
+        44.863,
+        -0.03
+      ],
+      "snapshot": "1453",
+      "countries": [
+        1130,
+        1053,
+        1070
+      ],
+      "people": [
+        "charles7"
+      ],
+      "source": "https://www.castillonlabataille.fr/la-bataille-de-castillon/",
+      "publisher": "卡斯蒂永市政府",
+      "summary": "法军击败约翰·塔尔博特率领的英军。同年波尔多投降，法国夺回加斯科涅，英格兰仍保有加来。",
+      "article": "卡斯蒂永战役"
+    },
+    {
+      "id": "brittany-1485",
+      "title": "布列塔尼仍由公爵统治",
+      "date": "1485 年",
+      "place": "南特布列塔尼公爵城堡",
+      "position": [
+        47.216,
+        -1.549
+      ],
+      "snapshot": "1485",
+      "countries": [
+        1121,
+        1130
+      ],
+      "people": [
+        "francis2",
+        "charles8"
+      ],
+      "source": "https://www.chateaunantes.fr/thematiques/le-chateau-et-ses-personnages/",
+      "publisher": "南特历史博物馆",
+      "summary": "弗朗索瓦二世在南特经营公爵的政治中心。布列塔尼此时仍有自己的统治者，后来其继承人安娜与查理八世结婚。",
+      "article": "布列塔尼公国"
+    }
+  ]
+}

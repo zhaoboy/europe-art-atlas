@@ -1,22 +1,3 @@
-import {
-  countryName,
-  events as modernEvents,
-  people as modernPeople,
-  snapshots as modernSnapshots,
-  territoryNote,
-} from "./history.js";
-import {
-  englandEvents,
-  englandPeople,
-  englandSnapshots,
-  englandTerritories,
-} from "./england.js";
-import {
-  franceEvents,
-  francePeople,
-  franceSnapshots,
-  franceTerritories,
-} from "./france.js";
 import { createTerrainLayer } from "./map/terrain.js";
 import { createWaterLayer } from "./map/water.js";
 import { layoutPinLabels } from "./map/label-layout.js";
@@ -26,177 +7,57 @@ import {
   historyMarkerSize,
   renderHistoryMarkers,
 } from "./map/history-layers.js";
-import {
-  artifactEvents,
-  cultureTerritoryCodes,
-  eventLayer,
-  historicalShapes,
-  mapEventPlaces,
-  mapPlaceId,
-  personLocations,
-} from "./history/map-layers.js";
-import {
-  eventArticles,
-  personArticles,
-  snapshotArticles,
-  territoryArticle,
-  wikipediaUrl,
-} from "./wikipedia.js";
-import {
-  greeceEvents,
-  greecePeople,
-  greecePlaces,
-  greeceSnapshots,
-  greeceTerritories,
-} from "./history/greece.js";
-import {
-  romeEvents,
-  romePeople,
-  romePlaces,
-  romeSnapshots,
-  romeTerritories,
-  sharedRomeEvents,
-} from "./history/rome.js";
-import {
-  empireEvents,
-  empirePeople,
-  empirePlaces,
-  empireSnapshots,
-  empireTerritories,
-} from "./history/roman-empire.js";
-import {
-  persiaEvents,
-  persiaPeople,
-  persiaPlaces,
-  persiaSharedEvents,
-  persiaSnapshots,
-  persiaTerritories,
-} from "./history/persia.js";
-import { historyPeriods } from "./history/periods.js";
-import { historyImages } from "./history-images.js";
+import { deriveAtlas } from "./data-helpers.js";
 
-const mapBounds = L.latLngBounds([
-  [33, -25],
-  [72, 61],
-]);
-const englandBounds = L.latLngBounds([
-  [49.1, -8.6],
-  [58.8, 3.1],
-]);
-const franceBounds = L.latLngBounds([
-  [42.1, -5.6],
-  [51.5, 8.7],
-]);
-const aegeanBounds = L.latLngBounds([
-  [34.7, 20.2],
-  [41.7, 29.8],
-]);
-const hellenisticBounds = L.latLngBounds([
-  [27.8, 13.5],
-  [42.5, 49],
-]);
-const italyBounds = L.latLngBounds([
-  [34.5, 7.8],
-  [44.8, 22.3],
-]);
-const mediterraneanBounds = L.latLngBounds([
-  [27.0, -10.5],
-  [51.8, 41.8],
-]);
-const empireBounds = L.latLngBounds([
-  [23.5, -11],
-  [56, 48],
-]);
-const persiaBounds = L.latLngBounds([
-  [23, 24],
-  [44, 75],
-]);
-const standardPanBounds = L.latLngBounds([
-  [21, -42],
-  [77, 81],
-]);
-const romanPanBounds = L.latLngBounds([
-  [-12, -42],
-  [77, 81],
-]);
-const persiaPanBounds = L.latLngBounds([
-  [8, 2],
-  [62, 97],
-]);
-const ancientByDate = {
-  greece: new Map(greeceSnapshots.map((snapshot) => [snapshot.date, snapshot])),
-  rome: new Map(
-    [...romeSnapshots, ...empireSnapshots].map((snapshot) => [
-      snapshot.date,
-      snapshot,
-    ]),
-  ),
-  persia: new Map(persiaSnapshots.map((snapshot) => [snapshot.date, snapshot])),
-};
-const franceByDate = new Map(
-  franceSnapshots.map((snapshot) => [snapshot.date, snapshot]),
-);
-const englandByDate = new Map(
-  englandSnapshots.map((snapshot) => [snapshot.date, snapshot]),
-);
-const medievalDates = new Set([
-  ...englandByDate.keys(),
-  ...franceByDate.keys(),
-]);
-const historicalDates = [
-  ...new Set([
-    ...Object.values(ancientByDate).flatMap((dates) => [...dates.keys()]),
-    ...medievalDates,
-  ]),
-].sort((a, b) => Number(a) - Number(b));
-const snapshots = [
-  ...historicalDates.map((date) => ({ date })),
-  ...modernSnapshots,
-];
-const modernStart = historicalDates.length;
-const events = [
-  ...[...romeEvents, ...empireEvents].map((event) => ({
-    ...event,
-    region: "rome",
-  })),
-  ...greeceEvents.map((event) => ({ ...event, region: "greece" })),
-  ...persiaEvents.map((event) => ({ ...event, region: "persia" })),
-  ...englandEvents.map((event) => ({
-    ...event,
-    region: "england",
-    snapshot: englandSnapshots[event.snapshot].date,
-  })),
-  ...franceEvents.map((event) => ({ ...event, region: "france" })),
-  ...modernEvents.map((event) => ({
-    ...event,
-    snapshot: modernSnapshots[event.snapshot].date,
-  })),
-].map((event) => ({
-  ...event,
-  snapshot: snapshots.findIndex(({ date }) => date === event.snapshot),
-}));
-const people = {
-  ...greecePeople,
-  ...romePeople,
-  ...empirePeople,
-  ...persiaPeople,
-  ...englandPeople,
-  ...francePeople,
-  ...modernPeople,
-};
-const places = {
-  ...greecePlaces,
-  ...romePlaces,
-  ...empirePlaces,
-  ...persiaPlaces,
-  ...mapEventPlaces(events),
-};
-const ancientTerritories = {
-  ...greeceTerritories,
-  ...romeTerritories,
-  ...empireTerritories,
-  ...persiaTerritories,
-};
+// All canonical data is derived from the single data/atlas.json bundle.
+// `atlas` is populated in init(); runtime values below are assigned there too.
+let atlas;
+let D;
+let snapshots;
+let modernStart;
+let events;
+let people;
+let places;
+let ancientTerritories;
+let englandTerritories;
+let franceTerritories;
+let historyPeriods;
+let historyImages;
+let historicalShapes;
+let personLocations;
+let artifactEvents;
+let cultureTerritoryCodes;
+let colors;
+let countryColors;
+let labels;
+let years;
+let periodSnapshots;
+let snapshotViews;
+let countryName;
+let territoryNote;
+let territoryArticle;
+let wikipediaUrl;
+let eventLayer;
+let mapPlaceId;
+let mapEventPlaces;
+let ancientByDate;
+let franceByDate;
+let englandByDate;
+let viewDates;
+let sharedRomeEvents;
+let persiaSharedEvents;
+let personArticles;
+let eventArticles;
+let snapshotArticles;
+let medievalDates;
+let historicalDates;
+
+// Pan bounds are fixed map-engine configuration (not community data), so they
+// stay as top-level literals available before atlas.json is fetched.
+const standardPanBounds = L.latLngBounds([[21, -42], [77, 81]]);
+const romanPanBounds = L.latLngBounds([[-12, -42], [77, 81]]);
+const persiaPanBounds = L.latLngBounds([[8, 2], [62, 97]]);
+
 const map = L.map("map", {
   zoomControl: false,
   attributionControl: false,
@@ -228,76 +89,6 @@ const historyLayers = createHistoryLayers(
   renderMapMarkers,
 );
 
-const colors = [
-  "#bd9573",
-  "#829da9",
-  "#b9a77a",
-  "#a59bb1",
-  "#90a78c",
-  "#c49689",
-  "#9da7bd",
-  "#b3a18d",
-];
-const countryColors = {
-  200: "#9aabb4",
-  220: "#849ea9",
-  255: "#a796a9",
-  260: "#8d99af",
-  265: "#a2859e",
-  290: "#c2694e",
-  300: "#c1a278",
-  315: "#92a795",
-  325: "#9da58b",
-  365: "#a7a087",
-  380: "#9aabc0",
-  640: "#b6937d",
-};
-const labels = {
-  200: [54.4, -2.4],
-  205: [53.4, -8.3],
-  220: [46.7, 2.3],
-  230: [40.2, -3.5],
-  235: [39.4, -8.1],
-  255: [51.3, 11.3],
-  260: [50.8, 8.9],
-  265: [52.6, 11.8],
-  290: [52.2, 19.3],
-  300: [47.7, 20],
-  310: [47, 19.6],
-  315: [49.7, 16.1],
-  316: [49.9, 15.5],
-  317: [48.7, 19.6],
-  325: [43.5, 11.7],
-  345: [43.9, 20.6],
-  350: [39.6, 22.1],
-  360: [46, 25.4],
-  365: [58, 41],
-  369: [49, 31],
-  370: [53.7, 28],
-  375: [65, 27.2],
-  380: [62.8, 16.4],
-  385: [62.2, 8.7],
-  395: [65.1, -18.7],
-  640: [39.4, 32.4],
-};
-const years = snapshots.map(({ date }, i) =>
-  i < modernStart ? Number(date) : Number(date.slice(0, 4)),
-);
-const periodSnapshots = new Map(
-  historyPeriods.map((period) => [
-    period,
-    years.flatMap((year, i) =>
-      period.start <= year && year <= period.end ? [i] : [],
-    ),
-  ]),
-);
-const snapshotViews = [
-  { region: "greece", label: "希腊视角", dates: ancientByDate.greece },
-  { region: "rome", label: "罗马视角", dates: ancientByDate.rome },
-  { region: "persia", label: "波斯视角", dates: ancientByDate.persia },
-  { region: "england", label: "英格兰视角", dates: englandByDate },
-  { region: "france", label: "法国视角", dates: franceByDate },
-];
 const periodButtons = [];
 let shortcutEntries = [];
 let ancientData;
@@ -629,15 +420,7 @@ function summaryParagraph(text, ...links) {
 }
 
 function viewBounds() {
-  if (focus === "persia") return persiaBounds;
-  if (isAncient()) {
-    if (focus === "rome" && years[index] >= -9) return empireBounds;
-    if (focus === "rome")
-      return years[index] <= -241 ? italyBounds : mediterraneanBounds;
-    return years[index] < -334 ? aegeanBounds : hellenisticBounds;
-  }
-  if (isMedieval()) return focus === "france" ? franceBounds : englandBounds;
-  return mapBounds;
+  return D.viewBounds(focus, years[index], isAncient(), isMedieval());
 }
 
 function resetView() {
@@ -674,7 +457,7 @@ function colorFor(code) {
   return (
     ancientTerritories[code]?.color ??
     englandTerritories[code]?.color ??
-    franceTerritories[code]?.[0] ??
+    franceTerritories[code]?.color ??
     countryColors[code] ??
     colors[(code * 13) % colors.length]
   );
@@ -928,7 +711,7 @@ function renderSelectionDetail() {
     const ancient = ancientTerritories[selectedCountry];
     const note =
       ancient?.note ??
-      french?.[2] ??
+      french?.note ??
       englandTerritories[selectedCountry]?.note ??
       territoryNote(selectedCountry, years[index]);
     selectionDetail.append(
@@ -936,7 +719,7 @@ function renderSelectionDetail() {
         note ?? "",
         wikipediaLink(
           ancient?.article ??
-            french?.[1] ??
+            french?.article ??
             territoryArticle(selectedCountry, years[index]),
         ),
         sourceLink(ancient?.source ? ancient : overview()),
@@ -1546,12 +1329,7 @@ function snapshotFeatures(date) {
   if (isAncient()) return readFeatures(ancientData[focus], date);
   if (!isMedieval()) return readFeatures(modernData, date);
   const englandDate = englandDateAt(date);
-  const replaced =
-    {
-      "0486": [1010],
-      1204: [1051, 1052],
-      1453: [1053],
-    }[date] ?? [];
+  const replaced = atlas.manifest.replacements[date] ?? [];
   return [
     ...readFeatures(englandData, englandDate).filter(
       ({ properties }) => !replaced.includes(properties.code),
@@ -1561,7 +1339,7 @@ function snapshotFeatures(date) {
 }
 
 function englandDateAt(date) {
-  return englandSnapshots.findLast((snapshot) => snapshot.date <= date).date;
+  return D.regions.england.snapshots.findLast((snapshot) => snapshot.date <= date).date;
 }
 
 // 主题词改造成阶段内快跳：在本阶段的取景点里，挑最接近该子阶段代表年份的一张。
@@ -1983,7 +1761,7 @@ function controls() {
     );
   }
   if (storySteps) {
-    for (const [i, snapshot] of modernSnapshots.slice(0, 4).entries()) {
+    for (const [i, snapshot] of snapshots.slice(modernStart, modernStart + 4).entries()) {
       storySteps.append(
         button(snapshot.date.slice(0, 4), "story-step", () =>
           focusPoland(i + modernStart),
@@ -2051,33 +1829,83 @@ async function init() {
       console.error(error);
       return null;
     });
-  const [
-    land,
-    aegeanLand,
-    terrain,
-    water,
-    greece,
-    rome,
-    persia,
-    england,
-    france,
-    modern,
-  ] = await Promise.all([
-    readJson("data/natural-earth-land.geojson"),
-    readJson("data/aegean-land.geojson"),
+  // Single canonical data source. Terrain tiles stay as a separate optional asset.
+  const [bundle, terrain] = await Promise.all([
+    readJson("data/atlas.json"),
     optional("assets/terrain/index.json"),
-    optional("data/europe-water.geojson"),
-    readJson("data/greece-snapshots.json"),
-    readJson("data/rome-snapshots.json"),
-    readJson("data/persia-snapshots.json"),
-    readJson("data/england-snapshots.json"),
-    readJson("data/france-snapshots.json"),
-    readJson("data/europe-snapshots.json"),
   ]);
-  ancientData = { greece, rome, persia };
-  englandData = england;
-  franceData = france;
-  modernData = modern;
+  atlas = bundle;
+  D = deriveAtlas(bundle);
+  snapshots = D.snapshots;
+  modernStart = D.modernStart;
+  events = D.events;
+  people = D.people;
+  places = D.places;
+  ancientTerritories = D.ancientTerritories;
+  englandTerritories = Object.fromEntries((D.regions.england.territories ?? []).map((t) => [t.code, t]));
+  franceTerritories = Object.fromEntries((D.regions.france.territories ?? []).map((t) => [t.code, t]));
+  historyPeriods = D.historyPeriods;
+  historyImages = D.historyImages;
+  historicalShapes = D.historicalShapes;
+  personLocations = D.personLocations;
+  artifactEvents = D.artifactEvents;
+  cultureTerritoryCodes = D.cultureTerritoryCodes;
+  colors = bundle.manifest.palette;
+  countryColors = bundle.manifest.countryColors;
+  labels = bundle.manifest.countryLabels;
+  years = snapshots.map(({ date }, i) =>
+    i < modernStart ? Number(date) : Number(date.slice(0, 4)),
+  );
+  periodSnapshots = new Map(
+    historyPeriods.map((period) => [
+      period,
+      years.flatMap((year, i) =>
+        period.start <= year && year <= period.end ? [i] : [],
+      ),
+    ]),
+  );
+  viewDates = D.viewDates;
+  sharedRomeEvents = new Set(D.regions.rome.sharedEvents ?? []);
+  persiaSharedEvents = D.regions.persia.sharedEvents ?? {};
+  personArticles = D.wikipedia.people;
+  eventArticles = D.wikipedia.events;
+  snapshotArticles = D.wikipedia.snapshots;
+  medievalDates = D.medievalDates;
+  historicalDates = D.historicalDates;
+  ancientByDate = {
+    greece: new Map(D.regions.greece.snapshots.map((s) => [s.date, s])),
+    rome: new Map(
+      [...D.regions.rome.snapshots, ...D.regions.empire.snapshots].map((s) => [s.date, s]),
+    ),
+    persia: new Map(D.regions.persia.snapshots.map((s) => [s.date, s])),
+  };
+  franceByDate = new Map(D.regions.france.snapshots.map((s) => [s.date, s]));
+  englandByDate = new Map(D.regions.england.snapshots.map((s) => [s.date, s]));
+  snapshotViews = [
+    { region: "greece", label: "希腊视角", dates: ancientByDate.greece },
+    { region: "rome", label: "罗马视角", dates: ancientByDate.rome },
+    { region: "persia", label: "波斯视角", dates: ancientByDate.persia },
+    { region: "england", label: "英格兰视角", dates: englandByDate },
+    { region: "france", label: "法国视角", dates: franceByDate },
+  ];
+  countryName = D.countryName;
+  territoryNote = D.territoryNote;
+  territoryArticle = D.territoryArticle;
+  wikipediaUrl = D.wikipediaUrl;
+  eventLayer = D.eventLayer;
+  mapPlaceId = D.mapPlaceId;
+  mapEventPlaces = D.mapEventPlaces;
+  const land = bundle.geometry.land;
+  const aegeanLand = bundle.geometry.aegeanLand;
+  const water = bundle.geometry.water;
+  ancientData = {
+    greece: bundle.geometry.greece,
+    rome: bundle.geometry.rome,
+    persia: bundle.geometry.persia,
+  };
+  englandData = bundle.geometry.england;
+  franceData = bundle.geometry.france;
+  modernData = bundle.geometry.europe;
   resetView();
   const landPane = map.createPane("land");
   landPane.style.zIndex = 350;

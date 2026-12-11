@@ -1,0 +1,923 @@
+{
+  "id": "rome",
+  "label": "罗马共和国",
+  "geometry": "rome-snapshots.json",
+  "snapshots": [
+    {
+      "date": "-0280",
+      "year": -280,
+      "title": "皮洛士与罗马在意大利交锋",
+      "summary": "罗马势力已遍及意大利半岛的大部分地区。塔兰托向伊庇鲁斯求援，皮洛士渡过亚得里亚海。",
+      "article": "皮洛士戰爭"
+    },
+    {
+      "date": "-0241",
+      "year": -241,
+      "title": "第一次布匿战争结束",
+      "summary": "迦太基退出西西里。罗马取得岛上原有的迦太基领地，叙拉古王国仍控制东南部。",
+      "article": "第一次布匿戰爭"
+    },
+    {
+      "date": "-0216",
+      "year": -216,
+      "title": "汉尼拔在坎尼获胜",
+      "summary": "迦太基在伊比利亚和北非仍有领地。坎尼战后，卡普阿等意大利盟城倒向汉尼拔，图上概略标出个别据点。",
+      "article": "坎尼會戰"
+    },
+    {
+      "date": "-0201",
+      "year": -201,
+      "title": "第二次布匿战争结束",
+      "summary": "扎马战败后，迦太基接受和约，放弃海外领地。罗马在伊比利亚的主要控制区沿东岸和南岸分布。",
+      "article": "第二次布匿戰爭"
+    },
+    {
+      "date": "-0200",
+      "year": -200,
+      "title": "罗马转向希腊东部",
+      "summary": "第二次马其顿战争展开。伊比利亚沿海和西西里显示罗马在西部的据点，事件卡继续追踪罗马在东部的战争。",
+      "article": "第二次馬其頓戰爭"
+    },
+    {
+      "date": "-0168",
+      "year": -168,
+      "title": "彼得那之后的马其顿",
+      "summary": "珀尔修斯战败。地图按次年战后安排示意四个马其顿地区的整体范围。",
+      "article": "彼得那戰役"
+    },
+    {
+      "date": "-0146",
+      "year": -146,
+      "title": "迦太基与科林斯陷落",
+      "summary": "罗马同年攻下迦太基和科林斯。对照北非新设的阿非利加行省，以及罗马在希腊的控制范围。",
+      "article": "第三次布匿戰爭"
+    },
+    {
+      "date": "-0133",
+      "year": -133,
+      "title": "努曼提亚与帕加马的遗赠",
+      "summary": "西庇阿攻下努曼提亚，阿塔罗斯三世将王国遗赠罗马。帕加马随后经历数年争夺，才被纳入罗马行省。",
+      "article": "阿塔罗斯三世"
+    },
+    {
+      "date": "-0089",
+      "year": -89,
+      "title": "意大利同盟者争取公民权",
+      "summary": "科尔菲尼乌姆一带成为意大利同盟者的政治中心。罗马在战时先后以法律扩大公民资格。",
+      "article": "同盟者戰爭"
+    },
+    {
+      "date": "-0063",
+      "year": -63,
+      "title": "庞培重组东地中海",
+      "summary": "庞培结束对本都的战争，罗马在叙利亚设省，并介入犹太地区的王位争端。",
+      "article": "格奈乌斯·庞培"
+    },
+    {
+      "date": "-0052",
+      "year": -52,
+      "title": "阿莱西亚与高卢征服",
+      "summary": "维钦托利向凯撒投降。图上标出受罗马军事控制的高卢大致范围，部分地区随后仍抵抗。",
+      "article": "阿萊西亞之戰"
+    },
+    {
+      "date": "-0044",
+      "year": -44,
+      "title": "凯撒遇刺",
+      "summary": "从跨越卢比孔河到法萨卢斯和罗马城，回看凯撒如何取得独裁权，以及他的遇刺为何引出新一轮内战。",
+      "article": "刺殺尤利烏斯·凱撒"
+    },
+    {
+      "date": "-0031",
+      "year": -31,
+      "title": "亚克兴与共和国的最后内战",
+      "summary": "屋大维一方在亚克兴击败安东尼和克娄巴特拉。色块合画各派掌握的罗马领地，取景时埃及仍由托勒密王朝统治。",
+      "article": "亚克兴海战"
+    },
+    {
+      "date": "-0030",
+      "year": -30,
+      "title": "埃及转入罗马统治",
+      "summary": "亚历山大里亚陷落，托勒密王朝终结。对照前一年，观察埃及在罗马地中海版图上的变化。",
+      "article": "埃及 (羅馬行省)"
+    },
+    {
+      "date": "-0027",
+      "year": -27,
+      "title": "奥古斯都与元首制",
+      "summary": "元老院授予屋大维奥古斯都称号。他掌握若干重要行省的统治权，罗马史通常以这一年作为帝制的起点。",
+      "article": "奥古斯都"
+    }
+  ],
+  "places": [
+    {
+      "id": "rome",
+      "name": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ],
+      "summary": "台伯河畔的共和国政治中心。凯撒遇刺地点在庞培剧场附属的集会场所附近。",
+      "article": "羅馬",
+      "source": "https://whc.unesco.org/en/list/91/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "aegates",
+      "name": "埃加迪群岛海域",
+      "position": [
+        38.024,
+        12.156
+      ],
+      "summary": "西西里岛西端的群岛。第一次布匿战争最后一次主要海战发生在这片海域。",
+      "article": "埃加迪群島戰役",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html#60",
+      "publisher": "波利比乌斯《历史》"
+    },
+    {
+      "id": "cannae",
+      "name": "坎尼",
+      "position": [
+        41.296,
+        16.132
+      ],
+      "summary": "意大利东南部奥菲杜斯河（今奥凡托河）附近。地图标记战场所在地区。",
+      "article": "坎尼會戰",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html#113",
+      "publisher": "波利比乌斯《历史》"
+    },
+    {
+      "id": "carthage",
+      "name": "迦太基",
+      "position": [
+        36.853,
+        10.326
+      ],
+      "summary": "今突尼斯湾畔的古城及港口遗址，曾是西地中海海上贸易和迦太基政权的中心。",
+      "article": "迦太基",
+      "source": "https://whc.unesco.org/en/list/37/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "zama",
+      "name": "扎马一带",
+      "position": [
+        36.1,
+        9.28
+      ],
+      "summary": "这场决战的位置仍有争议，标记指向今突尼斯中北部的大致地区。",
+      "article": "扎馬戰役",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html#9",
+      "publisher": "波利比乌斯《历史》"
+    },
+    {
+      "id": "tarraco",
+      "name": "塔拉科",
+      "position": [
+        41.118,
+        1.257
+      ],
+      "summary": "今西班牙塔拉戈纳。罗马在第二次布匿战争期间在这里建立基地，后来成为重要的行省中心。",
+      "article": "塔拉科",
+      "source": "https://whc.unesco.org/en/list/875/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "numantia",
+      "name": "努曼提亚遗址",
+      "position": [
+        41.81,
+        -2.444
+      ],
+      "summary": "今西班牙索里亚北面，杜罗河上游的凯尔特伊比利亚人山城。",
+      "article": "努曼提亞",
+      "source": "https://www.spain.info/es/lugares-interes/yacimiento-arqueologico-numancia/",
+      "publisher": "西班牙国家旅游局"
+    },
+    {
+      "id": "corfinium",
+      "name": "科尔菲尼乌姆",
+      "position": [
+        42.124,
+        13.84
+      ],
+      "summary": "今意大利阿布鲁佐的科尔菲尼奥。同盟者战争期间，一部分反叛的意大利同盟者以这里为政治中心。",
+      "article": "科爾菲尼奧",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1*.html#39",
+      "publisher": "阿庇安《内战记》"
+    },
+    {
+      "id": "antioch",
+      "name": "安条克",
+      "position": [
+        36.203,
+        36.16
+      ],
+      "summary": "奥龙特斯河畔的塞琉古王国重镇，后来是罗马叙利亚行省的行政中心。",
+      "article": "安条克",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "jerusalem",
+      "name": "耶路撒冷",
+      "position": [
+        31.778,
+        35.235
+      ],
+      "summary": "罗马介入哈斯蒙尼王朝争位后，庞培围攻并进入这座城市。",
+      "article": "耶路撒冷",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37*.html#15",
+      "publisher": "卡西乌斯·狄奥《罗马史》"
+    },
+    {
+      "id": "alesia",
+      "name": "阿莱西亚遗址",
+      "position": [
+        47.538,
+        4.5
+      ],
+      "summary": "今法国阿利斯圣雷讷附近。奥苏瓦山上的高卢山城与周边罗马围城遗址共同标示战场。",
+      "article": "阿萊西亞之戰",
+      "source": "https://alesia.com/histoire-du-site/",
+      "publisher": "阿莱西亚遗址博物馆"
+    },
+    {
+      "id": "rubicon",
+      "name": "卢比孔河一带",
+      "position": [
+        44.142,
+        12.393
+      ],
+      "summary": "罗马意大利与山南高卢之间的古代界河，古河道及渡河点仍有争议。",
+      "article": "盧比孔河",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html#32",
+      "publisher": "普鲁塔克《凯撒传》"
+    },
+    {
+      "id": "pharsalus",
+      "name": "法萨卢斯一带",
+      "position": [
+        39.307,
+        22.391
+      ],
+      "summary": "今希腊色萨利法尔萨拉附近。古代会战的确切位置有不同重建。",
+      "article": "法薩盧斯戰役",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html#42",
+      "publisher": "普鲁塔克《凯撒传》"
+    },
+    {
+      "id": "philippi",
+      "name": "腓立比",
+      "position": [
+        41.013,
+        24.286
+      ],
+      "summary": "今希腊北部的古城。前 42 年的两次交战发生在城西平原。",
+      "article": "腓立比战役",
+      "source": "https://whc.unesco.org/en/list/1517/",
+      "publisher": "联合国教科文组织"
+    }
+  ],
+  "people": [
+    {
+      "id": "hannibal",
+      "name": "汉尼拔",
+      "original": "Hannibal Barca",
+      "summary": "迦太基统帅，从伊比利亚进入意大利，在坎尼获胜，后在扎马败于西庇阿。",
+      "article": "汉尼拔",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html#113"
+    },
+    {
+      "id": "scipio",
+      "name": "大西庇阿",
+      "original": "Publius Cornelius Scipio Africanus",
+      "summary": "先在伊比利亚作战，后来率罗马军赴北非，在扎马击败汉尼拔。",
+      "article": "大西庇阿",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html#9"
+    },
+    {
+      "id": "scipio-aemilianus",
+      "name": "小西庇阿",
+      "original": "Publius Cornelius Scipio Aemilianus",
+      "summary": "先后指挥罗马军攻下迦太基和努曼提亚。",
+      "article": "小西庇阿",
+      "source": "https://whc.unesco.org/en/list/37/"
+    },
+    {
+      "id": "pompey",
+      "name": "庞培",
+      "original": "Gnaeus Pompeius Magnus",
+      "summary": "罗马将领，重组东地中海的罗马领地与属国，后来与凯撒争夺权力。",
+      "article": "格奈乌斯·庞培",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pompey*.html#39"
+    },
+    {
+      "id": "caesar",
+      "name": "尤利乌斯·凯撒",
+      "original": "Gaius Julius Caesar",
+      "summary": "指挥高卢战争，在罗马内战中击败庞培，后任终身独裁官，前 44 年遇刺。",
+      "article": "尤利烏斯·凱撒",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html#57"
+    },
+    {
+      "id": "vercingetorix",
+      "name": "维钦托利",
+      "original": "Vercingetorix",
+      "summary": "阿维尔尼人首领，联合多个高卢部族反抗凯撒，在阿莱西亚投降。",
+      "article": "维钦托利",
+      "source": "https://alesia.com/histoire-du-site/"
+    },
+    {
+      "id": "brutus",
+      "name": "马库斯·布鲁图斯",
+      "original": "Marcus Junius Brutus",
+      "summary": "参与刺杀凯撒，之后与卡西乌斯在东部集结军队，最终在腓立比战败。",
+      "article": "马尔库斯·尤尼乌斯·布鲁图斯",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Brutus*.html#17"
+    }
+  ],
+  "territories": [
+    {
+      "code": 1301,
+      "name": "罗马的意大利盟邦",
+      "color": "#c8a28d",
+      "article": "同盟者戰爭",
+      "note": "浅棕色示意与罗马维持条约关系的意大利地区。各共同体的义务、自治和公民地位各不相同。",
+      "source": "https://dhc.westpoint.edu/atlases/#ancient-medieval"
+    },
+    {
+      "code": 1302,
+      "name": "迦太基",
+      "color": "#849a9d",
+      "article": "迦太基",
+      "note": "以突尼斯湾为中心，曾在西西里、萨丁尼亚和伊比利亚设有领地或据点。前 201 年后只保有北非部分领地。",
+      "source": "https://whc.unesco.org/en/list/37/"
+    },
+    {
+      "code": 1303,
+      "name": "萨丁尼亚与科西嘉",
+      "color": "#b58b7e",
+      "article": "薩丁尼亞與科西嘉行省",
+      "note": "罗马在第一次布匿战争后取得萨丁尼亚和科西嘉，并在两岛设立行省。山区的控制程度各异。",
+      "source": "https://dhc.westpoint.edu/atlases/#ancient-medieval"
+    },
+    {
+      "code": 1304,
+      "name": "罗马在伊比利亚的领地",
+      "color": "#b78e82",
+      "article": "西班牙 (罗马行省)",
+      "note": "罗马先在伊比利亚东南沿海建立据点，前 197 年组织近西班牙和远西班牙两省。色块示意两省及其前期控制区。",
+      "source": "https://whc.unesco.org/en/list/875/"
+    },
+    {
+      "code": 1305,
+      "name": "努米底亚",
+      "color": "#9eab86",
+      "article": "努米底亞",
+      "note": "位于迦太基以西。马西尼萨在第二次布匿战争期间与罗马结盟；后期色块示意努米底亚王国的剩余地区。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html#18"
+    },
+    {
+      "code": 1306,
+      "name": "阿非利加",
+      "color": "#b48577",
+      "article": "阿非利加行省",
+      "note": "核心是前 146 年罗马接收的迦太基部分旧领。前 46 年后，色块合画旧阿非利加和新并入的努米底亚地区。",
+      "source": "https://whc.unesco.org/en/list/37/"
+    },
+    {
+      "code": 1307,
+      "name": "意大利同盟者起事区",
+      "color": "#bca182",
+      "article": "同盟者戰爭",
+      "note": "示意同盟者战争期间中亚平宁山地及周边的部分起事地区。交战各方在整个战期中的控制范围多次变化。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1*.html#39"
+    },
+    {
+      "code": 1308,
+      "name": "罗马在高卢的控制区",
+      "color": "#b08d83",
+      "article": "高盧戰爭",
+      "note": "罗马最早在高卢南部建立行省。前 52 年起，色块将凯撒征服的更广范围合并示意。",
+      "source": "https://alesia.com/histoire-du-site/"
+    },
+    {
+      "code": 1309,
+      "name": "叙利亚行省",
+      "color": "#bc9180",
+      "article": "叙利亚 (罗马行省)",
+      "note": "前 64 年庞培设立行省。地图以叙利亚及腓尼基沿海的核心范围为主，邻近属国分别标色或留灰。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37*.html"
+    },
+    {
+      "code": 1310,
+      "name": "本都与比提尼亚的罗马控制区",
+      "color": "#b58f86",
+      "article": "比提尼亞與本都行省",
+      "note": "前 63 年前后罗马把本都西部与比提尼亚的罗马领地合并。东部仍有受罗马支配的地方王国。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37*.html"
+    },
+    {
+      "code": 1311,
+      "name": "塔兰托",
+      "color": "#a7a07d",
+      "article": "塔兰托",
+      "note": "意大利南部的希腊城邦。面对罗马扩张，塔兰托请伊庇鲁斯国王皮洛士率军援助。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pyrrhus*.html#13"
+    },
+    {
+      "code": 1312,
+      "name": "犹太地区的罗马属国",
+      "color": "#a5a18a",
+      "article": "哈斯蒙尼王朝",
+      "note": "庞培重组这一带后，地方统治者仍管理犹太地区。哈斯蒙尼家族后来被希律取代。色块示意两时期的核心地区。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37*.html"
+    },
+    {
+      "code": 1314,
+      "name": "倒向迦太基的意大利据点",
+      "color": "#849a9d",
+      "article": "第二次布匿戰爭",
+      "note": "简化标示坎尼之后倒向迦太基的个别城市及其周边，各地归属在战争期间反复变化。",
+      "source": "https://dhc.westpoint.edu/atlases/#ancient-medieval"
+    },
+    {
+      "code": 1315,
+      "name": "纳博讷高卢",
+      "color": "#b08d83",
+      "article": "納博訥高盧",
+      "note": "罗马在前 2 世纪末占领高卢南部的地中海沿岸，这一带成为意大利通往伊比利亚的陆路通道。",
+      "source": "https://dhc.westpoint.edu/atlases/#ancient-medieval"
+    },
+    {
+      "code": 1316,
+      "name": "克里特与昔兰尼加",
+      "color": "#b78c82",
+      "article": "克里特和昔兰尼加行省",
+      "note": "昔兰尼加与克里特分别在前 1 世纪进入罗马统治。色块合画这两处隔海相望的地区。",
+      "source": "https://dhc.westpoint.edu/atlases/#ancient-medieval"
+    },
+    {
+      "code": 1317,
+      "name": "罗马治下的塞浦路斯",
+      "color": "#b78c82",
+      "article": "塞浦路斯 (罗马行省)",
+      "note": "罗马于前 58 年接管塞浦路斯。晚期内战中该岛曾重新交给托勒密王朝，随后又纳入罗马统治。",
+      "source": "https://dhc.westpoint.edu/atlases/#ancient-medieval"
+    }
+  ],
+  "events": [
+    {
+      "id": "aegates-battle",
+      "snapshot": "-0241",
+      "date": "前 241 年",
+      "title": "埃加迪群岛海战与西西里和约",
+      "placeId": "aegates",
+      "category": "战争与外交",
+      "people": [],
+      "countries": [
+        1220,
+        1302
+      ],
+      "summary": "罗马舰队获胜后，迦太基同意撤出西西里并支付赔款。罗马取得岛上的第一批海外领地，叙拉古暂时保持独立。",
+      "article": "埃加迪群島戰役",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html#62",
+      "publisher": "波利比乌斯《历史》",
+      "place": "埃加迪群岛海域",
+      "position": [
+        38.024,
+        12.156
+      ]
+    },
+    {
+      "id": "tarraco-base",
+      "snapshot": "-0216",
+      "date": "前 218 年起",
+      "title": "罗马在塔拉科一带建立据点",
+      "placeId": "tarraco",
+      "category": "战争与外交",
+      "people": [],
+      "countries": [
+        1216,
+        1302,
+        1304
+      ],
+      "summary": "罗马军在伊比利亚东北岸登陆，塔拉科一带成为此后在伊比利亚作战的基地。",
+      "article": "塔拉科",
+      "source": "https://whc.unesco.org/en/list/875/",
+      "publisher": "联合国教科文组织",
+      "place": "塔拉科",
+      "position": [
+        41.118,
+        1.257
+      ]
+    },
+    {
+      "id": "cannae-battle",
+      "snapshot": "-0216",
+      "date": "前 216 年",
+      "title": "汉尼拔在坎尼击败罗马军",
+      "placeId": "cannae",
+      "category": "战争与外交",
+      "people": [
+        "hannibal"
+      ],
+      "countries": [
+        1216,
+        1301,
+        1302,
+        1314
+      ],
+      "summary": "罗马两位执政官的军队在意大利东南部遭遇惨败。此后部分盟邦改投迦太基，罗马仍保有大部分意大利同盟网络。",
+      "article": "坎尼會戰",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html#116",
+      "publisher": "波利比乌斯《历史》",
+      "place": "坎尼",
+      "position": [
+        41.296,
+        16.132
+      ]
+    },
+    {
+      "id": "zama-battle",
+      "snapshot": "-0201",
+      "date": "前 202 年",
+      "title": "西庇阿在扎马击败汉尼拔",
+      "placeId": "zama",
+      "category": "战争与外交",
+      "people": [
+        "scipio",
+        "hannibal"
+      ],
+      "countries": [
+        1216,
+        1302,
+        1305
+      ],
+      "summary": "西庇阿在努米底亚盟军的协助下击败汉尼拔，随后罗马向迦太基提出新的议和条件。",
+      "article": "扎馬戰役",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html#14",
+      "publisher": "波利比乌斯《历史》",
+      "place": "扎马一带",
+      "position": [
+        36.1,
+        9.28
+      ]
+    },
+    {
+      "id": "punic-peace",
+      "snapshot": "-0201",
+      "date": "前 201 年",
+      "title": "迦太基放弃海外领地",
+      "placeId": "carthage",
+      "category": "战争与外交",
+      "people": [
+        "scipio",
+        "hannibal"
+      ],
+      "countries": [
+        1302,
+        1304,
+        1305
+      ],
+      "summary": "和约限制迦太基舰队和对外作战，罗马巩固了在伊比利亚的沿海据点。两座西班牙行省于前 197 年设立。",
+      "article": "第二次布匿戰爭",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html#18",
+      "publisher": "波利比乌斯《历史》",
+      "place": "迦太基",
+      "position": [
+        36.853,
+        10.326
+      ]
+    },
+    {
+      "id": "carthage-fall",
+      "snapshot": "-0146",
+      "date": "前 146 年",
+      "title": "迦太基陷落，罗马设立阿非利加行省",
+      "placeId": "carthage",
+      "category": "战争与外交",
+      "people": [
+        "scipio-aemilianus"
+      ],
+      "countries": [
+        1216,
+        1302,
+        1306
+      ],
+      "summary": "小西庇阿攻下并摧毁迦太基。罗马以部分迦太基旧领建立阿非利加行省，附近仍有独立的努米底亚王国。",
+      "article": "第三次布匿戰爭",
+      "source": "https://whc.unesco.org/en/list/37/",
+      "publisher": "联合国教科文组织",
+      "place": "迦太基",
+      "position": [
+        36.853,
+        10.326
+      ]
+    },
+    {
+      "id": "numantia-fall",
+      "snapshot": "-0133",
+      "date": "前 133 年",
+      "title": "小西庇阿攻下努曼提亚",
+      "placeId": "numantia",
+      "category": "战争与外交",
+      "people": [
+        "scipio-aemilianus"
+      ],
+      "countries": [
+        1304
+      ],
+      "summary": "努曼提亚在长期围困后投降。罗马向伊比利亚内陆扩张，西北和北部仍有大片地区处于罗马控制范围之外。",
+      "article": "努曼提亞戰爭",
+      "source": "https://www.spain.info/es/lugares-interes/yacimiento-arqueologico-numancia/",
+      "publisher": "西班牙国家旅游局",
+      "place": "努曼提亚遗址",
+      "position": [
+        41.81,
+        -2.444
+      ]
+    },
+    {
+      "id": "pergamon-succession",
+      "snapshot": "-0133",
+      "date": "前 133–129 年",
+      "title": "帕加马遗赠引发王位争夺",
+      "placeId": "pergamon",
+      "category": "政治与制度",
+      "people": [
+        "attalus3"
+      ],
+      "countries": [
+        1217,
+        1222
+      ],
+      "summary": "阿塔罗斯三世死后，阿里斯托尼库斯争夺王位并抵抗罗马接管。罗马最终取得王国的核心领地，组织亚细亚行省。",
+      "article": "阿里斯托尼库斯",
+      "source": "https://whc.unesco.org/en/list/1457/",
+      "publisher": "联合国教科文组织",
+      "place": "帕加马",
+      "position": [
+        39.131,
+        27.184
+      ]
+    },
+    {
+      "id": "italian-allies",
+      "snapshot": "-0089",
+      "date": "前 91–88 年",
+      "title": "意大利同盟者与罗马交战",
+      "placeId": "corfinium",
+      "category": "战争与外交",
+      "people": [],
+      "countries": [
+        1216,
+        1301,
+        1307
+      ],
+      "summary": "多个意大利共同体反抗罗马，一部分以科尔菲尼乌姆为政治中心。地图标出起事的部分核心区域。",
+      "article": "同盟者戰爭",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1*.html#39",
+      "publisher": "阿庇安《内战记》",
+      "place": "科尔菲尼乌姆",
+      "position": [
+        42.124,
+        13.84
+      ]
+    },
+    {
+      "id": "italian-citizenship",
+      "snapshot": "-0089",
+      "date": "前 90–89 年",
+      "title": "罗马扩大意大利居民的公民资格",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [],
+      "countries": [
+        1216,
+        1301,
+        1307
+      ],
+      "summary": "战争期间，罗马先后通过法案，向符合条件的意大利同盟者和居民开放公民权。登记及部族归属此后仍有争议。",
+      "article": "同盟者戰爭",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1*.html#49",
+      "publisher": "阿庇安《内战记》",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ]
+    },
+    {
+      "id": "syria-province",
+      "snapshot": "-0063",
+      "date": "前 64 年",
+      "title": "庞培在叙利亚建立罗马行省",
+      "placeId": "antioch",
+      "category": "政治与制度",
+      "people": [
+        "pompey"
+      ],
+      "countries": [
+        1309,
+        1310
+      ],
+      "summary": "庞培结束塞琉古王室在叙利亚残余的统治。安条克成为新行省的行政中心。",
+      "article": "叙利亚 (罗马行省)",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pompey*.html#39",
+      "publisher": "普鲁塔克《庞培传》",
+      "place": "安条克",
+      "position": [
+        36.203,
+        36.16
+      ]
+    },
+    {
+      "id": "pompey-jerusalem",
+      "snapshot": "-0063",
+      "date": "前 63 年",
+      "title": "庞培进入耶路撒冷",
+      "placeId": "jerusalem",
+      "category": "战争与外交",
+      "people": [
+        "pompey"
+      ],
+      "countries": [
+        1309,
+        1312
+      ],
+      "summary": "庞培介入哈斯蒙尼王室的争位之争。围攻之后，他恢复许尔卡努斯二世的大祭司地位，犹太地区从此受到罗马支配。",
+      "article": "@Siege of Jerusalem (63 BC)",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》",
+      "place": "耶路撒冷",
+      "position": [
+        31.778,
+        35.235
+      ]
+    },
+    {
+      "id": "alesia-siege",
+      "snapshot": "-0052",
+      "date": "前 52 年",
+      "title": "维钦托利在阿莱西亚投降",
+      "placeId": "alesia",
+      "category": "战争与外交",
+      "people": [
+        "caesar",
+        "vercingetorix"
+      ],
+      "countries": [
+        1308
+      ],
+      "summary": "凯撒围困阿莱西亚并击退前来解围的高卢军。维钦托利投降后，高卢仍有地方性的抵抗。",
+      "article": "阿萊西亞之戰",
+      "source": "https://alesia.com/histoire-du-site/",
+      "publisher": "阿莱西亚遗址博物馆",
+      "place": "阿莱西亚遗址",
+      "position": [
+        47.538,
+        4.5
+      ]
+    },
+    {
+      "id": "rubicon-crossing",
+      "snapshot": "-0044",
+      "date": "前 49 年",
+      "title": "凯撒越过卢比孔河",
+      "placeId": "rubicon",
+      "category": "战争与外交",
+      "people": [
+        "caesar",
+        "pompey"
+      ],
+      "countries": [
+        1216,
+        1308
+      ],
+      "summary": "凯撒率军从他的行省进入意大利，和以庞培为首的对手公开交战。",
+      "article": "盧比孔河",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html#32",
+      "publisher": "普鲁塔克《凯撒传》",
+      "place": "卢比孔河一带",
+      "position": [
+        44.142,
+        12.393
+      ]
+    },
+    {
+      "id": "pharsalus-battle",
+      "snapshot": "-0044",
+      "date": "前 48 年",
+      "title": "凯撒在法萨卢斯击败庞培",
+      "placeId": "pharsalus",
+      "category": "战争与外交",
+      "people": [
+        "caesar",
+        "pompey"
+      ],
+      "countries": [
+        1221
+      ],
+      "summary": "庞培战败后逃往埃及并在那里遇害。凯撒一方随后继续与其他对手交战。",
+      "article": "法薩盧斯戰役",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html#42",
+      "publisher": "普鲁塔克《凯撒传》",
+      "place": "法萨卢斯一带",
+      "position": [
+        39.307,
+        22.391
+      ]
+    },
+    {
+      "id": "caesar-assassination",
+      "snapshot": "-0044",
+      "date": "前 44 年 3 月 15 日",
+      "title": "凯撒在罗马遇刺",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "caesar",
+        "brutus"
+      ],
+      "countries": [
+        1216
+      ],
+      "summary": "布鲁图斯、卡西乌斯等人在元老院集会时刺杀凯撒。凯撒阵营与刺杀者之间的斗争随后发展为新一轮内战。",
+      "article": "刺殺尤利烏斯·凱撒",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html#66",
+      "publisher": "普鲁塔克《凯撒传》",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ]
+    },
+    {
+      "id": "philippi-battles",
+      "snapshot": "-0031",
+      "date": "前 42 年",
+      "title": "三头同盟在腓立比击败刺杀者阵营",
+      "placeId": "philippi",
+      "category": "战争与外交",
+      "people": [
+        "brutus",
+        "antony",
+        "octavian"
+      ],
+      "countries": [
+        1216,
+        1221
+      ],
+      "summary": "安东尼与屋大维在腓立比两次交战中先后击败卡西乌斯和布鲁图斯，之后三头同盟内部的矛盾继续扩大。",
+      "article": "腓立比战役",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/4*.html#105",
+      "publisher": "阿庇安《内战记》",
+      "place": "腓立比",
+      "position": [
+        41.013,
+        24.286
+      ]
+    },
+    {
+      "id": "augustan-settlement",
+      "snapshot": "-0027",
+      "date": "前 27 年 1 月",
+      "title": "屋大维获授奥古斯都称号",
+      "placeId": "rome",
+      "category": "政治与制度",
+      "people": [
+        "octavian"
+      ],
+      "countries": [
+        1216,
+        1219,
+        1304,
+        1308,
+        1309
+      ],
+      "summary": "屋大维将权力交回元老院及人民的安排公诸于世，元老院授予他奥古斯都称号，他继续统辖若干大行省。",
+      "article": "元首制",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/6*.html#34",
+      "publisher": "《奥古斯都功业录》",
+      "place": "罗马",
+      "position": [
+        41.893,
+        12.485
+      ]
+    }
+  ],
+  "sharedEvents": [
+    "heraclea-battle",
+    "cynoscephalae-battle",
+    "isthmian-proclamation",
+    "magnesia-battle",
+    "apamea-treaty",
+    "pydna-battle",
+    "delos-free-port",
+    "corinth-sack",
+    "actium-battle",
+    "egypt-annexed"
+  ]
+}

@@ -10,7 +10,7 @@ from build_england_snapshots import ROOT, clip, parts
 
 
 def groups(land):
-    # Historical coverage follows the sources in src/history/persia.js.
+    # Historical coverage follows the sources in atlas/regions/persia.json.
     # These envelopes indicate areas of rule, with the coastline clipped to Natural Earth.
     def region(*coordinates):
         return clip(land, *coordinates)

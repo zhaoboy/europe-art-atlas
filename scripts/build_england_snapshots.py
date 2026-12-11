@@ -40,7 +40,7 @@ def build():
     ]).intersection(box(-12, 42, 8, 61))
     britain = next(island for island in parts(land) if island.covers(Point(-2, 52)))
     mainland = next(island for island in parts(land) if island.covers(Point(2, 47)))
-    # Coordinates are broad editorial guides for the eras cited in src/england.js.
+    # Coordinates are broad editorial guides for the eras cited in atlas/regions/england.json.
     # Use one coastline for all periods. These lines are not surveyed boundaries.
     wall = [(-6, 55.00), (-3.12, 54.95), (-2.60, 54.99), (-1.54, 54.98), (4, 55.06)]
     forth_clyde = [(-9, 55.95), (-4.7, 55.94), (-3.8, 56.02), (-3.2, 56.06), (4, 56.07)]
