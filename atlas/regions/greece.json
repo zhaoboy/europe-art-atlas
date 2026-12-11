@@ -11,10 +11,73 @@
       "article": "基克拉泽斯文明"
     },
     {
+      "date": "-2900",
+      "year": -2900,
+      "title": "草原坟冢：亚姆纳文化",
+      "summary": "黑海—里海草原上的颜那亚人群留下坟冢与早期铜器，被视为印欧语系扩散的重要源头之一。",
+      "article": "颜那亚文化"
+    },
+    {
+      "date": "-2800",
+      "year": -2800,
+      "title": "西欧巨石村落与神庙",
+      "summary": "爱尔兰、奥克尼与马耳他相继建起通道墓、石屋村落与巨石神庙。",
+      "article": "颜那亚文化"
+    },
+    {
+      "date": "-2750",
+      "year": -2750,
+      "title": "钟杯文化兴起",
+      "summary": "伊比利亚半岛的钟杯文化兴起，以独特陶杯和铜器随葬品为标志，随后向欧洲腹地传播。",
+      "article": "钟形杯文化"
+    },
+    {
+      "date": "-2600",
+      "year": -2600,
+      "title": "爱琴海的跨岛祭祀",
+      "summary": "凯罗斯与达斯卡利奥出现跨岛祭祀与聚落，爱琴海航海网络逐渐成形。",
+      "article": "钟形杯文化"
+    },
+    {
+      "date": "-2500",
+      "year": -2500,
+      "title": "马耳他地宫与伊比利亚石墓",
+      "summary": "哈尔·萨夫列尼地宫与安特克拉石墓群建成，西欧巨石传统进入鼎盛。",
+      "article": "巨石阵"
+    },
+    {
+      "date": "-2400",
+      "year": -2400,
+      "title": "钟杯文化进入不列颠",
+      "summary": "钟杯人群渡海抵达不列颠，带来新的墓葬习俗与冶金技术，与当地巨石传统交汇。",
+      "article": "巨石阵"
+    },
+    {
+      "date": "-2300",
+      "year": -2300,
+      "title": "巨石阵主构与中欧青铜",
+      "summary": "巨石阵立起砂岩巨石，钟杯文化渡海进入不列颠，中欧兴起了乌涅蒂采文化。",
+      "article": "特洛伊"
+    },
+    {
+      "date": "-2200",
+      "year": -2200,
+      "title": "特洛伊早期城市",
+      "summary": "达达尼尔海峡口的特洛伊在青铜时代早期发展成设防城市，控制爱琴海与黑海之间的通道。",
+      "article": "特洛伊"
+    },
+    {
       "date": "-2000",
       "year": -2000,
       "title": "克里特岛的第一批宫殿",
       "summary": "以克诺索斯和斐斯托斯看米诺斯文明。色块示意考古文化分布，地点卡区分遗址与有明确日期的事件。",
+      "article": "米诺斯文明"
+    },
+    {
+      "date": "-1700",
+      "year": -1700,
+      "title": "宫殿重建与锡拉火山",
+      "summary": "克里特宫殿在破坏后重建，锡拉火山喷发掩埋阿克罗蒂里，年代仍有争议。",
       "article": "米诺斯文明"
     },
     {
@@ -32,11 +95,39 @@
       "article": "线形文字B"
     },
     {
+      "date": "-1350",
+      "year": -1350,
+      "title": "北欧青铜与太阳战车",
+      "summary": "北欧铸造太阳战车，埃格特维德少女下葬，青铜技术传播至斯堪的纳维亚。",
+      "article": "青铜时代"
+    },
+    {
+      "date": "-1250",
+      "year": -1250,
+      "title": "迈锡尼宫殿的鼎盛",
+      "summary": "迈锡尼狮子门与梯林斯防御工事显示宫殿体系的繁荣。",
+      "article": "迈锡尼文明"
+    },
+    {
       "date": "-1200",
       "year": -1200,
       "title": "宫殿体系崩解",
       "summary": "皮洛斯的泥板和兵火遗迹记录了晚期青铜时代末尾的变化。",
       "article": "青銅時代晚期崩潰"
+    },
+    {
+      "date": "-1100",
+      "year": -1100,
+      "title": "哈尔施塔特盐矿",
+      "summary": "青铜时代末至早期铁器时代，阿尔卑斯山区的哈尔施塔特盐矿持续开采，成为中欧重要贸易节点。",
+      "article": "哈尔施塔特文化"
+    },
+    {
+      "date": "-1050",
+      "year": -1050,
+      "title": "希腊黑暗时代",
+      "summary": "宫殿体系崩解后，希腊进入黑暗时代，书写与长途贸易一度衰退。",
+      "article": "希腊黑暗时代"
     },
     {
       "date": "-0950",
@@ -911,6 +1002,162 @@
       "article": "亞克興角",
       "source": "https://www.metmuseum.org/essays/art-of-the-hellenistic-age-and-the-hellenistic-tradition",
       "publisher": "大都会艺术博物馆"
+    },
+    {
+      "id": "ggantija",
+      "name": "季甘蒂亚神庙",
+      "position": [
+        36.0428,
+        14.2681
+      ],
+      "summary": "戈佐岛上的巨石神庙，以巨大的珊瑚石灰岩块垒砌。马耳他神庙建筑的早期代表之一。",
+      "article": "季甘蒂亞神廟",
+      "source": "https://whc.unesco.org/en/list/132/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "newgrange",
+      "name": "纽格莱奇墓",
+      "position": [
+        53.6947,
+        -6.4756
+      ],
+      "summary": "爱尔兰博因河河曲的通道墓，冬至日阳光可经入口通道照入墓室。",
+      "article": "纽格莱奇墓",
+      "source": "https://whc.unesco.org/en/list/659/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "skara-brae",
+      "name": "斯卡拉布雷",
+      "position": [
+        59.0489,
+        -3.3417
+      ],
+      "summary": "奥克尼群岛的新石器村落，石砌家具与屋舍保存完整，入驻约始于前 3100 年。",
+      "article": "斯卡拉布雷新石器时代遗迹",
+      "source": "https://whc.unesco.org/en/list/514/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "hal-saflieni",
+      "name": "哈尔·萨夫列尼地宫",
+      "position": [
+        35.8636,
+        14.5069
+      ],
+      "summary": "马耳他的地下多层墓窟，约前 2500 年开凿，后用作集体墓葬。",
+      "article": "哈尔萨夫列尼地宫",
+      "source": "https://whc.unesco.org/en/list/130/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "antequera",
+      "name": "安特克拉石墓遗址",
+      "position": [
+        37.1308,
+        -4.5358
+      ],
+      "summary": "安达卢西亚的门加、维拉支石墓与埃尔罗梅拉尔穹墓，是伊比利亚巨石建筑的代表。",
+      "article": "安特克拉石墓遗址",
+      "source": "https://whc.unesco.org/en/list/1501/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "menorca-talayot",
+      "name": "梅诺卡塔拉约特遗址",
+      "position": [
+        39.8886,
+        4.1637
+      ],
+      "summary": "巴利阿里群岛梅诺卡岛的巨石聚落与墓葬群，塔拉约特建筑自前 1600 年起持续发展。",
+      "article": "梅诺卡岛塔拉约特史前遗址",
+      "source": "https://whc.unesco.org/en/list/1528/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "stonehenge",
+      "name": "巨石阵",
+      "position": [
+        51.1789,
+        -1.8262
+      ],
+      "summary": "英格兰威尔特郡的环形巨石与土方遗迹，主体约建于前 3000—前 1500 年，轴线朝向至日。",
+      "article": "巨石阵",
+      "source": "https://whc.unesco.org/en/list/373/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "trundholm",
+      "name": "特伦德尔霍尔姆太阳战车",
+      "position": [
+        55.9347,
+        11.6125
+      ],
+      "summary": "丹麦西兰岛出土的青铜时代太阳战车，镀金圆盘象征太阳，约属前 14 世纪。",
+      "article": "特倫德霍姆太陽戰車",
+      "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-sun-chariot/",
+      "publisher": "丹麦国家博物馆"
+    },
+    {
+      "id": "hallstatt",
+      "name": "哈尔施塔特盐矿",
+      "position": [
+        47.5614,
+        13.65
+      ],
+      "summary": "上奥地利阿尔卑斯山区的盐矿与墓地，盐业自青铜时代中期延续千年，是哈尔施塔特文化的命名地。",
+      "article": "哈尔施塔特",
+      "source": "https://whc.unesco.org/en/list/806/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "egtved",
+      "name": "埃格特维德少女墓",
+      "position": [
+        55.3733,
+        9.3481
+      ],
+      "summary": "丹麦日德兰半岛的青铜时代墓葬，约前 1370 年，随葬的短裙与铜腰带保存了北欧纺织与服饰信息。",
+      "article": "Egtved Girl",
+      "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-egtved-girl/",
+      "publisher": "丹麦国家博物馆"
+    },
+    {
+      "id": "yamnaya-kurgan",
+      "name": "颜那亚坟冢（约略地点）",
+      "position": [
+        48.0,
+        37.0
+      ],
+      "summary": "黑海—里海北岸草原的坟冢（库尔干）分布区约略定位，用于示意颜那亚文化的活动范围。",
+      "article": "颜那亚文化",
+      "source": "https://en.wikipedia.org/wiki/Yamnaya_culture",
+      "publisher": "维基百科"
+    },
+    {
+      "id": "bell-beaker-core",
+      "name": "贝尔烧杯文化核心区（约略地点）",
+      "position": [
+        37.5,
+        -6.0
+      ],
+      "summary": "伊比利亚半岛西南部的铜石并用时代遗址群约略定位，贝尔烧杯文化的早期中心之一。",
+      "article": "钟形杯文化",
+      "source": "https://en.wikipedia.org/wiki/Bell_Beaker_culture",
+      "publisher": "维基百科"
+    },
+    {
+      "id": "unetice",
+      "name": "乌涅蒂采遗址（约略地点）",
+      "position": [
+        50.1,
+        14.4
+      ],
+      "summary": "波希米亚中部的青铜时代墓地与聚落约略定位，乌涅蒂采文化的命名地。",
+      "article": "@Únětice culture",
+      "source": "https://en.wikipedia.org/wiki/%C3%9An%C4%9Btice_culture",
+      "publisher": "维基百科"
     }
   ],
   "people": [
@@ -1408,12 +1655,52 @@
       "article": "基克拉泽斯文明",
       "note": "爱琴海中部诸岛共享若干器物风格、葬俗和航海联系。",
       "source": "https://www.metmuseum.org/essays/early-cycladic-art-and-culture"
+    },
+    {
+      "code": 1224,
+      "name": "马耳他神庙文化",
+      "color": "#b8a274",
+      "article": "马耳他巨石神庙",
+      "note": "示意马耳他群岛新石器时代晚期至铜石并用时代的神庙与地下墓窟分布。",
+      "source": "https://whc.unesco.org/en/list/132/"
+    },
+    {
+      "code": 1225,
+      "name": "大西洋巨石文化",
+      "color": "#8ea5a0",
+      "article": "巨石文化",
+      "note": "示意不列颠与爱尔兰的巨石墓、石圈和聚落。各地建筑传统并不相同。",
+      "source": "https://whc.unesco.org/en/list/373/"
+    },
+    {
+      "code": 1226,
+      "name": "西地中海巨石文化",
+      "color": "#a795a8",
+      "article": "巨石文化",
+      "note": "示意伊比利亚南部与巴利阿里群岛的巨石墓和塔拉约特建筑。",
+      "source": "https://whc.unesco.org/en/list/1501/"
+    },
+    {
+      "code": 1227,
+      "name": "北欧青铜时代",
+      "color": "#a2b19a",
+      "article": "北欧青铜时代",
+      "note": "示意斯堪的纳维亚与日德兰半岛的青铜时代墓葬与祭祀遗存。",
+      "source": "https://whc.unesco.org/en/list/806/"
+    },
+    {
+      "code": 1228,
+      "name": "哈尔施塔特文化",
+      "color": "#b58f7e",
+      "article": "哈尔施塔特文化",
+      "note": "示意以盐矿和墓地闻名的中欧早期铁器时代文化范围。",
+      "source": "https://whc.unesco.org/en/list/806/"
     }
   ],
   "events": [
     {
       "id": "keros-deposits",
-      "snapshot": "-3000",
+      "snapshot": "-2600",
       "date": "约前 2750–2300 年",
       "title": "凯罗斯岛出现跨岛祭祀活动",
       "placeId": "keros",
@@ -1434,7 +1721,7 @@
     },
     {
       "id": "dhaskalio-settlement",
-      "snapshot": "-3000",
+      "snapshot": "-2600",
       "date": "前 3 千纪中后期",
       "title": "达斯卡利奥聚落兴建梯台与建筑",
       "placeId": "dhaskalio",
@@ -1518,7 +1805,7 @@
     },
     {
       "id": "thera-eruption",
-      "snapshot": "-1600",
+      "snapshot": "-1700",
       "date": "前 17–16 世纪（年代有争议）",
       "title": "锡拉火山喷发掩埋阿克罗蒂里",
       "placeId": "akrotiri",
@@ -1582,7 +1869,7 @@
     },
     {
       "id": "lion-gate",
-      "snapshot": "-1450",
+      "snapshot": "-1250",
       "date": "前 1250 年左右",
       "title": "迈锡尼狮子门建成",
       "placeId": "mycenae",
@@ -1603,7 +1890,7 @@
     },
     {
       "id": "tiryns-fortification",
-      "snapshot": "-1450",
+      "snapshot": "-1250",
       "date": "前 13 世纪",
       "title": "梯林斯扩建防御工事",
       "placeId": "tiryns",
@@ -3489,6 +3776,471 @@
       "article": "埃及 (羅馬行省)",
       "source": "https://www.metmuseum.org/essays/art-of-the-hellenistic-age-and-the-hellenistic-tradition",
       "publisher": "大都会艺术博物馆"
+    },
+    {
+      "id": "ggantija-temples",
+      "snapshot": "-2800",
+      "date": "约前 3600—2500 年",
+      "title": "马耳他建起巨石神庙",
+      "placeId": "ggantija",
+      "place": "季甘蒂亚神庙",
+      "position": [
+        36.0428,
+        14.2681
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1224
+      ],
+      "summary": "戈佐岛的巨石神庙用巨大石块垒成，属于地中海中部岛屿在新石器时代晚期发展出的独特建筑传统。",
+      "article": "季甘蒂亞神廟",
+      "source": "https://whc.unesco.org/en/list/132/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "newgrange-passage-tomb",
+      "snapshot": "-3000",
+      "date": "约前 3200 年",
+      "title": "纽格莱奇通道墓建成",
+      "placeId": "newgrange",
+      "place": "纽格莱奇墓",
+      "position": [
+        53.6947,
+        -6.4756
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1225
+      ],
+      "summary": "爱尔兰的通道墓在冬至日迎来阳光穿入墓室。它与附近的诺斯、道斯一同构成欧洲重要的史前巨石艺术群。",
+      "article": "纽格莱奇墓",
+      "source": "https://whc.unesco.org/en/list/659/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "skara-brae-village",
+      "snapshot": "-2800",
+      "date": "约前 3100—2500 年",
+      "title": "斯卡拉布雷的石屋村落",
+      "placeId": "skara-brae",
+      "place": "斯卡拉布雷",
+      "position": [
+        59.0489,
+        -3.3417
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1225
+      ],
+      "summary": "奥克尼群岛的村落保留了石砌床榻、壁橱和火塘，展现不列颠北部新石器居民的日常生计。",
+      "article": "斯卡拉布雷新石器时代遗迹",
+      "source": "https://whc.unesco.org/en/list/514/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "hal-saflieni-hypogeum",
+      "snapshot": "-2500",
+      "date": "约前 2500 年",
+      "title": "哈尔·萨夫列尼地宫开凿",
+      "placeId": "hal-saflieni",
+      "place": "哈尔·萨夫列尼地宫",
+      "position": [
+        35.8636,
+        14.5069
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1224
+      ],
+      "summary": "马耳他的地下墓窟分层开凿，部分墓室仿照地面神庙的石构，出土有宝石饰品与「睡美人」陶俑。",
+      "article": "哈尔萨夫列尼地宫",
+      "source": "https://whc.unesco.org/en/list/130/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "antequera-dolmens",
+      "snapshot": "-2500",
+      "date": "约前 2500—1800 年",
+      "title": "安特克拉石墓群建成",
+      "placeId": "antequera",
+      "place": "安特克拉石墓遗址",
+      "position": [
+        37.1308,
+        -4.5358
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1226
+      ],
+      "summary": "伊比利亚南部出现带顶的支石墓与穹顶尖墓，墓室朝向附近山体，体现巨石建筑与地形的结合。",
+      "article": "安特克拉石墓遗址",
+      "source": "https://whc.unesco.org/en/list/1501/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "menorca-talayotic",
+      "snapshot": "-1600",
+      "date": "前 1600 年起",
+      "title": "梅诺卡岛出现塔拉约特建筑",
+      "placeId": "menorca-talayot",
+      "place": "梅诺卡塔拉约特遗址",
+      "position": [
+        39.8886,
+        4.1637
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1226
+      ],
+      "summary": "西地中海岛屿上的社群用巨石垒成塔楼、牛形墓与祭祀围场，建筑形式延续超过千年。",
+      "article": "梅诺卡岛塔拉约特史前遗址",
+      "source": "https://whc.unesco.org/en/list/1528/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "stonehenge-sarsens",
+      "snapshot": "-2300",
+      "date": "约前 2500—2000 年",
+      "title": "巨石阵立起砂岩巨石",
+      "placeId": "stonehenge",
+      "place": "巨石阵",
+      "position": [
+        51.1789,
+        -1.8262
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1225
+      ],
+      "summary": "不列颠南部的巨石阵在数百年间分期修建，砂岩横梁与蓝砂岩列成同心圆，主轴对准夏至日出。",
+      "article": "巨石阵",
+      "source": "https://whc.unesco.org/en/list/373/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "trundholm-sun-chariot",
+      "snapshot": "-1350",
+      "date": "约前 1400 年",
+      "title": "北欧铸造太阳战车",
+      "placeId": "trundholm",
+      "place": "特伦德尔霍尔姆太阳战车",
+      "position": [
+        55.9347,
+        11.6125
+      ],
+      "category": "文化与科学",
+      "people": [],
+      "countries": [
+        1227
+      ],
+      "summary": "丹麦出土的青铜战车以镀金圆盘表现太阳，反映北欧青铜时代的太阳崇拜与金属铸造技术。",
+      "article": "特倫德霍姆太陽戰車",
+      "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-sun-chariot/",
+      "publisher": "丹麦国家博物馆"
+    },
+    {
+      "id": "egtved-burial",
+      "snapshot": "-1350",
+      "date": "约前 1370 年",
+      "title": "埃格特维德少女下葬",
+      "placeId": "egtved",
+      "place": "埃格特维德少女墓",
+      "position": [
+        55.3733,
+        9.3481
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1227
+      ],
+      "summary": "日德兰半岛的橡木棺墓保存了羊毛短裙与青铜腰带。墓中 herbal 遗存为北欧青铜时代的服饰和农业提供证据。",
+      "article": "Egtved Girl",
+      "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-egtved-girl/",
+      "publisher": "丹麦国家博物馆"
+    },
+    {
+      "id": "hallstatt-salt-mines",
+      "snapshot": "-1100",
+      "date": "青铜时代中期起",
+      "title": "哈尔施塔特开采盐矿",
+      "placeId": "hallstatt",
+      "place": "哈尔施塔特盐矿",
+      "position": [
+        47.5614,
+        13.65
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1228
+      ],
+      "summary": "阿尔卑斯山区的盐矿支撑了当地社会的繁荣，千余座墓葬出土金饰、武器与来自远方的琥珀和象牙。",
+      "article": "哈尔施塔特",
+      "source": "https://whc.unesco.org/en/list/806/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "yamnaya-steppe",
+      "snapshot": "-2900",
+      "date": "前 3300—2600 年",
+      "title": "颜那亚文化在草原兴起",
+      "placeId": "yamnaya-kurgan",
+      "place": "颜那亚坟冢（约略地点）",
+      "position": [
+        48.0,
+        37.0
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [],
+      "summary": "黑海与里海北岸的草原人群以坟冢（库尔干）埋葬死者，随葬马车、铜器与武器。其向西扩张与马匹驯化、印欧语系扩散密切相关。",
+      "article": "颜那亚文化",
+      "source": "https://en.wikipedia.org/wiki/Yamnaya_culture",
+      "publisher": "维基百科"
+    },
+    {
+      "id": "stonehenge-earthwork",
+      "snapshot": "-2800",
+      "date": "约前 3000 年",
+      "title": "巨石阵最早的土垒与木构",
+      "placeId": "stonehenge",
+      "place": "巨石阵",
+      "position": [
+        51.1789,
+        -1.8262
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [],
+      "summary": "巨石阵最早阶段只是一圈土垒、壕沟与木柱，入口朝向夏至日出方向。砂岩巨石是数百年后才立起的。",
+      "article": "巨石阵",
+      "source": "https://whc.unesco.org/en/list/373/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "minoan-early",
+      "snapshot": "-3000",
+      "date": "前 3000—1900 年（前宫殿时期）",
+      "title": "米诺斯文明早期发展",
+      "placeId": "knossos",
+      "place": "克诺索斯",
+      "position": [
+        35.298,
+        25.163
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1200
+      ],
+      "summary": "克里特岛出现长住聚落与铜器使用，克诺索斯一带逐渐形成区域中心，为后来的宫殿文明打下基础。",
+      "article": "米诺斯文明",
+      "source": "https://whc.unesco.org/en/list/1733/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "cycladic-early",
+      "snapshot": "-3000",
+      "date": "前 3200—2000 年（早基克拉泽斯时期）",
+      "title": "基克拉泽斯文明发展",
+      "placeId": "keros",
+      "place": "凯罗斯岛卡沃斯遗址",
+      "position": [
+        36.895,
+        25.634
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1223
+      ],
+      "summary": "爱琴海诸岛形成以航海与大理石造像为特色的文化。抽象人形雕像与跨岛聚落反映了早期的海上联系。",
+      "article": "基克拉泽斯文明",
+      "source": "https://www.arch.cam.ac.uk/research/projects/recently-completed-projects/keros-project",
+      "publisher": "剑桥大学凯罗斯考古项目"
+    },
+    {
+      "id": "bell-beaker-origin",
+      "snapshot": "-2750",
+      "date": "前 2800 年起",
+      "title": "贝尔烧杯文化兴起",
+      "placeId": "bell-beaker-core",
+      "place": "贝尔烧杯文化核心区（约略地点）",
+      "position": [
+        37.5,
+        -6.0
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [],
+      "summary": "以翻唇陶杯、铜短剑与墓葬为标志的贝尔烧杯文化在伊比利亚与中欧一带出现，随后迅速向西欧扩散。",
+      "article": "钟形杯文化",
+      "source": "https://en.wikipedia.org/wiki/Bell_Beaker_culture",
+      "publisher": "维基百科"
+    },
+    {
+      "id": "bell-beaker-britain",
+      "snapshot": "-2400",
+      "date": "前 2400 年左右",
+      "title": "贝尔烧杯文化进入不列颠",
+      "placeId": "stonehenge",
+      "place": "巨石阵",
+      "position": [
+        51.1789,
+        -1.8262
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [],
+      "summary": "贝尔烧杯人群渡海抵达不列颠，带来新的陶器、铜器与墓葬习俗，与当地巨石建筑传统交汇。",
+      "article": "钟形杯文化",
+      "source": "https://en.wikipedia.org/wiki/Bell_Beaker_culture",
+      "publisher": "维基百科"
+    },
+    {
+      "id": "unetice-culture",
+      "snapshot": "-2300",
+      "date": "前 2300—1600 年",
+      "title": "乌涅蒂采文化兴起",
+      "placeId": "unetice",
+      "place": "乌涅蒂采遗址（约略地点）",
+      "position": [
+        50.1,
+        14.4
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [],
+      "summary": "中欧最早的青铜时代文化之一，以精美的青铜合金随葬品和定居聚落著称，开启了中欧的青铜冶金传统。",
+      "article": "@Únětice culture",
+      "source": "https://en.wikipedia.org/wiki/%C3%9An%C4%9Btice_culture",
+      "publisher": "维基百科"
+    },
+    {
+      "id": "troy-early-city",
+      "snapshot": "-2200",
+      "date": "前 3000—1700 年（特洛伊 I—V 层）",
+      "title": "特洛伊早期城市发展",
+      "placeId": "troy",
+      "place": "特洛伊（希萨尔勒克）",
+      "position": [
+        39.957,
+        26.239
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [],
+      "summary": "希萨尔勒克丘在青铜时代早期已形成设防城市，处在安纳托利亚、爱琴海与巴尔干交通的十字路口。",
+      "article": "特洛伊",
+      "source": "https://whc.unesco.org/en/list/849/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "aegean-trade-network",
+      "snapshot": "-2000",
+      "date": "前 1900 年左右",
+      "title": "爱琴海贸易网络发展",
+      "placeId": "dhaskalio",
+      "place": "达斯卡利奥聚落",
+      "position": [
+        36.895,
+        25.631
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1223
+      ],
+      "summary": "基克拉泽斯的岛屿据点与克里特、小亚细亚之间形成稳定的海上交换网络，流通铜、大理石与陶器。",
+      "article": "爱琴海",
+      "source": "https://www.arch.cam.ac.uk/research/projects/recently-completed-projects/keros-project",
+      "publisher": "剑桥大学凯罗斯考古项目"
+    },
+    {
+      "id": "minoan-palace-rebuild",
+      "snapshot": "-1700",
+      "date": "前 1700 年左右",
+      "title": "米诺斯宫殿遭破坏并重建",
+      "placeId": "phaistos",
+      "place": "斐斯托斯",
+      "position": [
+        35.051,
+        24.813
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [
+        1200
+      ],
+      "summary": "克里特多处宫殿在地震或冲突后受损，随后以更宏大的规模重建，开启米诺斯宫殿文明的鼎盛期。",
+      "article": "米诺斯文明",
+      "source": "https://whc.unesco.org/en/list/1733/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "bronze-age-collapse",
+      "snapshot": "-1200",
+      "date": "前 1200 年左右",
+      "title": "青铜时代崩溃",
+      "placeId": "troy",
+      "place": "特洛伊（希萨尔勒克）",
+      "position": [
+        39.957,
+        26.239
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [],
+      "summary": "东地中海的宫殿经济与城市体系大面积瓦解，贸易中断、文字失传。原因可能是气候、战争与迁徙交织所致，至今仍有争论。",
+      "article": "青銅時代晚期崩潰",
+      "source": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse",
+      "publisher": "维基百科"
+    },
+    {
+      "id": "greek-dark-ages",
+      "snapshot": "-1050",
+      "date": "前 1100—800 年",
+      "title": "希腊黑暗时代",
+      "placeId": "lefkandi",
+      "place": "勒夫坎迪图姆巴遗址",
+      "position": [
+        38.41,
+        23.67
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [],
+      "summary": "宫殿与线形文字消失后，希腊世界人口锐减、联系稀疏。勒夫坎迪等遗址仍保留了跨海交往与贵族宅邸的迹象。",
+      "article": "希腊黑暗时代",
+      "source": "https://en.wikipedia.org/wiki/Greek_Dark_Ages",
+      "publisher": "维基百科"
+    },
+    {
+      "id": "archaic-begin",
+      "snapshot": "-0950",
+      "date": "前 800 年起",
+      "title": "希腊古风时代开始",
+      "placeId": "olympia",
+      "place": "奥林匹亚",
+      "position": [
+        37.638,
+        21.63
+      ],
+      "category": "考古与遗址",
+      "people": [],
+      "countries": [],
+      "summary": "传统以首届古代奥林匹克运动会（前 776 年）为古风时代开端。城邦制度、海外殖民与希腊字母书写在此期逐渐成形。",
+      "article": "@Archaic Period",
+      "source": "https://en.wikipedia.org/wiki/Archaic_Period",
+      "publisher": "维基百科"
     }
   ]
 }

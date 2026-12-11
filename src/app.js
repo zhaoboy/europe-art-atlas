@@ -72,6 +72,8 @@ const element = (id) => document.getElementById(id);
 const slider = element("timeline-slider");
 const sliderWrap = document.querySelector(".timeline-slider-wrap");
 const details = element("detail-panel");
+// 右栏 aside 自身是滚动容器，点开相关事件后需要把滚动条拉回顶部。
+const storyContent = element("story-content");
 // 右栏是信息流：取景年卡常驻，当前选中详情另起一块，两张卡各自更新。
 const snapshotContext = element("snapshot-context");
 const selectionDetail = element("selection-detail");
@@ -1125,7 +1127,11 @@ function openEvent(event, fromList = false) {
   } else renderSelection();
   locate(event.position);
   if (!fromList) revealDetails();
-  else details.focus({ preventScroll: true });
+  else {
+    details.focus({ preventScroll: true });
+    // 从右栏「相关事件」列表点开时，详情更新在右栏顶部，把滚动条归零让新详情可见。
+    storyContent.scrollTop = 0;
+  }
 }
 
 function openPerson(id, event, location = null) {

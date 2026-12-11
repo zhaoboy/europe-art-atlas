@@ -30,6 +30,16 @@
       "src": "assets/history-images/event/aegates-battle.webp",
       "width": 690
     },
+    "aegean-trade-network": {
+      "article": "爱琴海",
+      "credit": "CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AAegean_Sea_map.png",
+      "height": 555,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "src": "assets/history-images/event/aegean-trade-network.webp",
+      "width": 500
+    },
     "aegospotami-battle": {
       "article": "伊哥斯波塔米戰役",
       "credit": "FlankerFF · CC BY-SA 3.0",
@@ -100,6 +110,16 @@
       "src": "assets/history-images/event/amphipolis-battle.webp",
       "width": 900
     },
+    "antequera-dolmens": {
+      "article": "安特克拉石墓遗址",
+      "credit": "ArqAV · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AMapa_Cueva_de_El_Toro%2C_Antequera.jpg",
+      "height": 353,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/event/antequera-dolmens.webp",
+      "width": 500
+    },
     "antikythera-device": {
       "article": "安迪基西拉机械装置",
       "credit": "No machine-readable author provided. Marsyas assumed (based on copyright claims). · CC BY 2.5",
@@ -149,6 +169,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "src": "assets/history-images/event/arabia-annexed.webp",
       "width": 900
+    },
+    "archaic-begin": {
+      "article": "@Archaic Period",
+      "credit": "Jebulon · CC0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AArchaic_period_head_of_lion_archmus_Heraklion.jpg",
+      "height": 484,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "src": "assets/history-images/event/archaic-begin.webp",
+      "width": 500
     },
     "aristotle-lyceum": {
       "article": "吕刻昂",
@@ -270,6 +300,26 @@
       "src": "assets/history-images/event/battle-frigidus.webp",
       "width": 500
     },
+    "bell-beaker-britain": {
+      "article": "钟形杯文化",
+      "credit": "Joshua Jonathan · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AIndo-European_migrations.gif",
+      "height": 249,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/event/bell-beaker-britain.webp",
+      "width": 500
+    },
+    "bell-beaker-origin": {
+      "article": "钟形杯文化",
+      "credit": "Junta de Castilla y León, Archivo Museo Numantino, Alejandro Plaza · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ABell_Beaker_artefacts%2C_Spain.jpg",
+      "height": 337,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/event/bell-beaker-origin.webp",
+      "width": 500
+    },
     "black-death": {
       "article": "@Black Death in England",
       "credit": "Dirk Jansz van Santen · Public domain",
@@ -319,6 +369,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "src": "assets/history-images/event/brittany-1485.webp",
       "width": 900
+    },
+    "bronze-age-collapse": {
+      "article": "青銅時代晚期崩潰",
+      "credit": "Alexikoua · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ABronze_Age_End.svg",
+      "height": 353,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "src": "assets/history-images/event/bronze-age-collapse.webp",
+      "width": 500
     },
     "caesar-assassination": {
       "article": "刺殺尤利烏斯·凱撒",
@@ -570,6 +630,16 @@
       "src": "assets/history-images/event/crete-palatial-destruction.webp",
       "width": 900
     },
+    "cycladic-early": {
+      "article": "基克拉泽斯文明",
+      "credit": "Louis Stanislas d'Arcy Delarochette · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AMap_of_Greece%2C_Archipelago_and_part_of_Anadoli%3B_Louis_Stanislas_d%27Arcy_Delarochette_1791.jpg",
+      "height": 351,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/event/cycladic-early.webp",
+      "width": 500
+    },
     "cynoscephalae-battle": {
       "article": "庫諾斯克法萊戰役",
       "credit": "The original uploader was Biŋhai at Chinese Wikipedia . · CC BY-SA 3.0",
@@ -760,6 +830,16 @@
       "src": "assets/history-images/event/edington.webp",
       "width": 535
     },
+    "egtved-burial": {
+      "article": "Egtved Girl",
+      "credit": "Nationalmuseet, Roberto Fortuna og Kira Ursem · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AKvindegrav_fra_Egtved_00057.tif",
+      "height": 189,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/event/egtved-burial.webp",
+      "width": 500
+    },
     "egypt-annexed": {
       "article": "埃及 (羅馬行省)",
       "credit": "Milenioscuro · CC BY-SA 4.0",
@@ -880,6 +960,16 @@
       "src": "assets/history-images/event/germanicus-rhine.webp",
       "width": 601
     },
+    "ggantija-temples": {
+      "article": "季甘蒂亞神廟",
+      "credit": "Zairon · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AXaghra_Ggantija-Tempel_1.JPG",
+      "height": 375,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "src": "assets/history-images/event/ggantija-temples.webp",
+      "width": 500
+    },
     "granicus-battle": {
       "article": "格拉尼庫斯河戰役",
       "credit": "Charles Le Brun / Abraham Genoels · Public domain",
@@ -900,6 +990,16 @@
       "src": "assets/history-images/event/great-fire-rome.webp",
       "width": 900
     },
+    "greek-dark-ages": {
+      "article": "希腊黑暗时代",
+      "credit": "Louis Stanislas d'Arcy Delarochette · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AMap_of_Greece%2C_Archipelago_and_part_of_Anadoli%3B_Louis_Stanislas_d%27Arcy_Delarochette_1791.jpg",
+      "height": 351,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/event/greek-dark-ages.webp",
+      "width": 500
+    },
     "hadrians-wall": {
       "article": "哈德良长城",
       "credit": "quisnovus from Gloucester, England · CC BY 2.0",
@@ -919,6 +1019,26 @@
       "licenseUrl": "",
       "src": "assets/history-images/event/hadrians-wall-built.webp",
       "width": 900
+    },
+    "hal-saflieni-hypogeum": {
+      "article": "哈尔萨夫列尼地宫",
+      "credit": "Richard Ellis · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3APhoto_Ellis_Hal_Salflieni.jpg",
+      "height": 328,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/event/hal-saflieni-hypogeum.webp",
+      "width": 500
+    },
+    "hallstatt-salt-mines": {
+      "article": "哈尔施塔特",
+      "credit": "Dimitry Anikin · CC0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AHallstatt_6.jpg",
+      "height": 333,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "src": "assets/history-images/event/hallstatt-salt-mines.webp",
+      "width": 500
     },
     "hastings": {
       "article": "黑斯廷斯之战",
@@ -1260,6 +1380,16 @@
       "src": "assets/history-images/event/melos-siege.webp",
       "width": 900
     },
+    "menorca-talayotic": {
+      "article": "梅诺卡岛塔拉约特史前遗址",
+      "credit": "A CENTURY OF THE EXCAVATIONS OF ANCIENT CITYS AND TOMBS；郑振铎（著） · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ACADAL09011783_%E8%BF%91%E7%99%BE%E5%B9%B4%E5%8F%A4%E5%9F%8E%E5%8F%A4%E5%A2%93%E7%99%BC%E6%8E%98%E5%8F%B2.djvu",
+      "height": 744,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/event/menorca-talayotic.webp",
+      "width": 500
+    },
     "miletus-falls": {
       "article": "@Battle of Lade",
       "credit": "Ionian_Revolt_Campaign_Map-fr.svg : Eric Gaba ( Sting - fr:Sting ) derivative work: MinisterForBadTimes ( talk ) · CC BY-SA 3.0",
@@ -1289,6 +1419,26 @@
       "licenseUrl": "",
       "src": "assets/history-images/event/milvian-victory.webp",
       "width": 900
+    },
+    "minoan-early": {
+      "article": "米诺斯文明",
+      "credit": "Jebulon · CC0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AAlabaster_flacon_archmus_Heraklion.jpg",
+      "height": 751,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "src": "assets/history-images/event/minoan-early.webp",
+      "width": 500
+    },
+    "minoan-palace-rebuild": {
+      "article": "米诺斯文明",
+      "credit": "User:Bibi Saint-Pol · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AMap_Minoan_Crete-en.svg",
+      "height": 301,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "src": "assets/history-images/event/minoan-palace-rebuild.webp",
+      "width": 500
     },
     "model-parliament": {
       "article": "模範議會",
@@ -1389,6 +1539,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "src": "assets/history-images/event/nerva-accession.webp",
       "width": 795
+    },
+    "newgrange-passage-tomb": {
+      "article": "纽格莱奇墓",
+      "credit": "Tjp finn · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AIrelands_history.jpg",
+      "height": 375,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/event/newgrange-passage-tomb.webp",
+      "width": 500
     },
     "nicaea-council": {
       "article": "第一次尼西亞公會議",
@@ -2050,6 +2210,16 @@
       "src": "assets/history-images/event/six-emperors.webp",
       "width": 341
     },
+    "skara-brae-village": {
+      "article": "斯卡拉布雷新石器时代遗迹",
+      "credit": "Wknight94 · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ASkara_Brae_12.jpg",
+      "height": 375,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "src": "assets/history-images/event/skara-brae-village.webp",
+      "width": 500
+    },
     "socrates-trial": {
       "article": "@Trial of Socrates",
       "credit": "Anna Lazou · CC BY-SA 4.0",
@@ -2088,6 +2258,26 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "src": "assets/history-images/event/sphacteria-surrender.webp",
+      "width": 500
+    },
+    "stonehenge-earthwork": {
+      "article": "巨石阵",
+      "credit": "garethwiscombe · CC BY 2.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AStonehenge2007_07_30.jpg",
+      "height": 375,
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "src": "assets/history-images/event/stonehenge-earthwork.webp",
+      "width": 500
+    },
+    "stonehenge-sarsens": {
+      "article": "巨石阵",
+      "credit": "garethwiscombe · CC BY 2.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AStonehenge2007_07_30.jpg",
+      "height": 375,
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "src": "assets/history-images/event/stonehenge-sarsens.webp",
       "width": 500
     },
     "syracuse-archimedes": {
@@ -2260,6 +2450,16 @@
       "src": "assets/history-images/event/trajan-parthia.webp",
       "width": 325
     },
+    "troy-early-city": {
+      "article": "特洛伊",
+      "credit": "CherryX · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AWalls_of_Troy_%282%29.jpg",
+      "height": 375,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "src": "assets/history-images/event/troy-early-city.webp",
+      "width": 500
+    },
     "troy-vii": {
       "article": "特洛伊",
       "credit": "CherryX · CC BY-SA 3.0",
@@ -2270,6 +2470,16 @@
       "src": "assets/history-images/event/troy-vii.webp",
       "width": 900
     },
+    "trundholm-sun-chariot": {
+      "article": "特倫德霍姆太陽戰車",
+      "credit": "National Museum of Denmark · CC BY-SA 2.5",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ATrundholm_sun_chariot_animation.gif",
+      "height": 373,
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "src": "assets/history-images/event/trundholm-sun-chariot.webp",
+      "width": 500
+    },
     "tyre-siege": {
       "article": "泰爾圍城戰",
       "credit": "Siege_tryre.gif : Frank Martini. Cartographer, Department of History, United States Military Academy · Public domain",
@@ -2278,6 +2488,16 @@
       "license": "Public domain",
       "licenseUrl": "",
       "src": "assets/history-images/event/tyre-siege.webp",
+      "width": 500
+    },
+    "unetice-culture": {
+      "article": "@Únětice culture",
+      "credit": "Davius · CC0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AUnetice_culture_map.png",
+      "height": 655,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "src": "assets/history-images/event/unetice-culture.webp",
       "width": 500
     },
     "unity": {
@@ -2369,6 +2589,16 @@
       "licenseUrl": "",
       "src": "assets/history-images/event/yalta.webp",
       "width": 900
+    },
+    "yamnaya-steppe": {
+      "article": "颜那亚文化",
+      "credit": "Joostik · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AYamna-en.svg",
+      "height": 391,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "src": "assets/history-images/event/yamnaya-steppe.webp",
+      "width": 500
     },
     "zama-battle": {
       "article": "扎馬戰役",
@@ -3924,6 +4154,296 @@
     }
   },
   "snapshots": {
+    "empire:-0009": {
+      "article": "奧古斯都",
+      "credit": "Justin Benttinen · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AAugustus_of_Prima_Porta.jpg",
+      "height": 750,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/snapshot/empire--0009.webp",
+      "width": 500
+    },
+    "empire:0009": {
+      "article": "條頓堡森林戰役",
+      "credit": "Wilhelm Lindenschmit the Elder · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AWilhelm_Lindenschmit_d._%C3%84lt._-_Die_Hermannsschlacht_im_Teutoburger_Wald_%28um_1840%29.jpg",
+      "height": 373,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/snapshot/empire-0009.webp",
+      "width": 500
+    },
+    "empire:0014": {
+      "article": "提比略",
+      "credit": "Didier Descouens · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3A%28Toulouse%29_Tib%C3%A8re_-_Mus%C3%A9e_Saint-Raymond_Ra_342_b.jpg",
+      "height": 750,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/snapshot/empire-0014.webp",
+      "width": 500
+    },
+    "empire:0040": {
+      "article": "儒略-克勞狄王朝",
+      "credit": "(清)成偔撰 · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3A%E8%A9%A9%E8%AA%AA%E8%80%83%E7%95%A5%28%E4%B8%80%29.djvu",
+      "height": 789,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/snapshot/empire-0040.webp",
+      "width": 500
+    },
+    "empire:0043": {
+      "article": "羅馬征服不列顛",
+      "credit": "my work · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ARoman.Britain.campaigns.43.to.84.jpg",
+      "height": 900,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "src": "assets/history-images/snapshot/empire-0043.webp",
+      "width": 482
+    },
+    "empire:0054": {
+      "article": "尼禄",
+      "credit": "cjh1452000 · CC0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ANero-black.png",
+      "height": 666,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "src": "assets/history-images/snapshot/empire-0054.webp",
+      "width": 500
+    },
+    "empire:0069": {
+      "article": "四帝之年",
+      "credit": "Vikarna · CC BY-SA 3.0 nl",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ARoman_Empire_69-zh.svg",
+      "height": 376,
+      "license": "CC BY-SA 3.0 nl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "src": "assets/history-images/snapshot/empire-0069.webp",
+      "width": 500
+    },
+    "empire:0080": {
+      "article": "弗拉維王朝",
+      "credit": "en:User:Steerpike · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AFlavian_family_tree.png",
+      "height": 379,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "src": "assets/history-images/snapshot/empire-0080.webp",
+      "width": 500
+    },
+    "empire:0096": {
+      "article": "涅尔瓦",
+      "credit": "Unknown artist Unknown artist · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ANerva_Tivoli_Massimo.jpg",
+      "height": 758,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/snapshot/empire-0096.webp",
+      "width": 500
+    },
+    "empire:0117": {
+      "article": "图拉真",
+      "credit": "Anonymous Italian · CC BY-SA 2.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ATraianus_%28Museo_del_Prado%29_01.jpg",
+      "height": 587,
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "src": "assets/history-images/snapshot/empire-0117.webp",
+      "width": 500
+    },
+    "empire:0122": {
+      "article": "哈德良",
+      "credit": "Marie-Lan Nguyen · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ABust_Hadrian_Musei_Capitolini_MC817.jpg",
+      "height": 625,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/snapshot/empire-0122.webp",
+      "width": 500
+    },
+    "empire:0161": {
+      "article": "安敦尼王朝",
+      "credit": "Carole Raddato from Frankfurt, Germany · CC BY-SA 2.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AFour_of_the_Five_Good_Emperors%3B_Trajan%2C_Hadrian%2C_Antoninus_Pius_and_Marcus_Aurelius%2C_Heraklion_Archaeological_Museum_%2830387654075%29.jpg",
+      "height": 277,
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "src": "assets/history-images/snapshot/empire-0161.webp",
+      "width": 500
+    },
+    "empire:0180": {
+      "article": "康茂德",
+      "credit": "Sailko · CC BY 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ACommodo%2C_180-192_dc%2C_collez._albani.JPG",
+      "height": 654,
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "src": "assets/history-images/snapshot/empire-0180.webp",
+      "width": 500
+    },
+    "empire:0193": {
+      "article": "五帝之年",
+      "credit": "Cakelot1 · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AYear_of_the_Five_Emperors.png",
+      "height": 457,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/snapshot/empire-0193.webp",
+      "width": 500
+    },
+    "empire:0212": {
+      "article": "安東尼努斯敕令",
+      "credit": "Frank Waldschmidt-Dietz · CC BY 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AConstitutio_Antoniniana_%28cropped%29.png",
+      "height": 327,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "src": "assets/history-images/snapshot/empire-0212.webp",
+      "width": 500
+    },
+    "empire:0235": {
+      "article": "三世紀危機",
+      "credit": "Rowyn flowerdew · CC0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AOdaenathus_and_Zenobia_of_Palmyra%2C_Roman_Palmyrene_king_and_queen.jpg",
+      "height": 695,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "src": "assets/history-images/snapshot/empire-0235.webp",
+      "width": 500
+    },
+    "empire:0260": {
+      "article": "三世紀危機",
+      "credit": "Blank map of South Europe and North Africa.svg : historicair 23:27, 8 August 2007 (UTC) · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AMap_of_Ancient_Rome_271_AD.svg",
+      "height": 296,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "src": "assets/history-images/snapshot/empire-0260.webp",
+      "width": 500
+    },
+    "empire:0272": {
+      "article": "帕爾米拉帝國",
+      "credit": "Moose1983 · CC BY 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ALucius_Domitius_Aurelianus.jpg",
+      "height": 247,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "src": "assets/history-images/snapshot/empire-0272.webp",
+      "width": 500
+    },
+    "empire:0274": {
+      "article": "奧勒良",
+      "credit": "Moose1983 · CC BY 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ALucius_Domitius_Aurelianus.jpg",
+      "height": 247,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "src": "assets/history-images/snapshot/empire-0274.webp",
+      "width": 500
+    },
+    "empire:0284": {
+      "article": "戴克里先",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AIstanbul_Archaeology_Museum_Bust_of_Diocletian%2C_from_Nikomedia%2C_Izmit%2C_end_3rd_century_AD_1536.jpg",
+      "height": 667,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/snapshot/empire-0284.webp",
+      "width": 500
+    },
+    "empire:0293": {
+      "article": "四帝共治制",
+      "credit": "Vikarna · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3APrima_tetrarchia_Diocletianus-zh.png",
+      "height": 347,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/snapshot/empire-0293.webp",
+      "width": 500
+    },
+    "empire:0312": {
+      "article": "米尔维安大桥战役",
+      "credit": "Giulio Romano · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ABattle_of_the_Milvian_Bridge_by_Giulio_Romano%2C_1520-24.jpg",
+      "height": 210,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/snapshot/empire-0312.webp",
+      "width": 500
+    },
+    "empire:0324": {
+      "article": "君士坦丁大帝",
+      "credit": "CC0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AMarble_portrait_head_of_the_Emperor_Constantine_I_MET_DP138715.jpg",
+      "height": 667,
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "src": "assets/history-images/snapshot/empire-0324.webp",
+      "width": 500
+    },
+    "empire:0330": {
+      "article": "君士坦丁堡",
+      "credit": "Cplakidas · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AByzantine_Constantinople-en.png",
+      "height": 451,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "src": "assets/history-images/snapshot/empire-0330.webp",
+      "width": 500
+    },
+    "empire:0337": {
+      "article": "君士坦丁王朝",
+      "credit": "Burkhard Mücke · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AR%C3%B6mische_Goldm%C3%BCnze_Gaudium_Romanorum.jpg",
+      "height": 471,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/snapshot/empire-0337.webp",
+      "width": 500
+    },
+    "empire:0363": {
+      "article": "尤利安",
+      "credit": "Classical Numismatic Group · CC BY-SA 2.5",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AJuliancng8851obverse.jpg",
+      "height": 472,
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "src": "assets/history-images/snapshot/empire-0363.webp",
+      "width": 500
+    },
+    "empire:0378": {
+      "article": "阿德里安堡戰役",
+      "credit": "Bitva_u_Adrianopole.gif : Elias84 derivative work: Dipa_1965 ( talk ) · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ABattle_of_Adrianople_378_en.svg",
+      "height": 683,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/snapshot/empire-0378.webp",
+      "width": 500
+    },
+    "empire:0380": {
+      "article": "帖撒羅尼迦敕令",
+      "credit": "www.livius.org · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ABust_of_Theodosius_I_%28cropped_4to3%2C_closeup%29.jpg",
+      "height": 667,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/snapshot/empire-0380.webp",
+      "width": 500
+    },
+    "empire:0394": {
+      "article": "狄奧多西一世",
+      "credit": "www.livius.org · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3ABust_of_Theodosius_I.jpg",
+      "height": 778,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/snapshot/empire-0394.webp",
+      "width": 500
+    },
     "england:0040": {
       "article": "不列颠铁器时代",
       "credit": "Somerset County Council, Ciorstaidh Hayward Trevarthen, 2014-03-26 11:55:25 · CC BY-SA 4.0",
@@ -4374,6 +4894,26 @@
       "src": "assets/history-images/snapshot/greece--0950.webp",
       "width": 500
     },
+    "greece:-1050": {
+      "article": "希腊黑暗时代",
+      "credit": "Louis Stanislas d'Arcy Delarochette · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AMap_of_Greece%2C_Archipelago_and_part_of_Anadoli%3B_Louis_Stanislas_d%27Arcy_Delarochette_1791.jpg",
+      "height": 351,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/snapshot/greece--1050.webp",
+      "width": 500
+    },
+    "greece:-1100": {
+      "article": "哈尔施塔特文化",
+      "credit": "Dbachmann · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AHallstatt_LaTene.png",
+      "height": 365,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "src": "assets/history-images/snapshot/greece--1100.webp",
+      "width": 500
+    },
     "greece:-1200": {
       "article": "青銅時代晚期崩潰",
       "credit": "Alexikoua · CC BY-SA 3.0",
@@ -4382,6 +4922,26 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "src": "assets/history-images/snapshot/greece--1200.webp",
+      "width": 500
+    },
+    "greece:-1250": {
+      "article": "迈锡尼文明",
+      "credit": "Louis Stanislas d'Arcy Delarochette · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AMap_of_Greece%2C_Archipelago_and_part_of_Anadoli%3B_Louis_Stanislas_d%27Arcy_Delarochette_1791.jpg",
+      "height": 351,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/snapshot/greece--1250.webp",
+      "width": 500
+    },
+    "greece:-1350": {
+      "article": "青铜时代",
+      "credit": "User:Hamelin de Guettelet · Public domain",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AMetallurgical_diffusion.png",
+      "height": 331,
+      "license": "Public domain",
+      "licenseUrl": "",
+      "src": "assets/history-images/snapshot/greece--1350.webp",
       "width": 500
     },
     "greece:-1450": {
@@ -4404,6 +4964,16 @@
       "src": "assets/history-images/snapshot/greece--1600.webp",
       "width": 500
     },
+    "greece:-1700": {
+      "article": "米诺斯文明",
+      "credit": "User:Bibi Saint-Pol · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AMap_Minoan_Crete-en.svg",
+      "height": 301,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "src": "assets/history-images/snapshot/greece--1700.webp",
+      "width": 500
+    },
     "greece:-2000": {
       "article": "米诺斯文明",
       "credit": "User:Bibi Saint-Pol · CC BY-SA 3.0",
@@ -4412,6 +4982,86 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "src": "assets/history-images/snapshot/greece--2000.webp",
+      "width": 500
+    },
+    "greece:-2200": {
+      "article": "特洛伊",
+      "credit": "CherryX · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AWalls_of_Troy_%282%29.jpg",
+      "height": 375,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "src": "assets/history-images/snapshot/greece--2200.webp",
+      "width": 500
+    },
+    "greece:-2300": {
+      "article": "特洛伊",
+      "credit": "CherryX · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AWalls_of_Troy_%282%29.jpg",
+      "height": 375,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "src": "assets/history-images/snapshot/greece--2300.webp",
+      "width": 500
+    },
+    "greece:-2400": {
+      "article": "巨石阵",
+      "credit": "garethwiscombe · CC BY 2.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AStonehenge2007_07_30.jpg",
+      "height": 375,
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "src": "assets/history-images/snapshot/greece--2400.webp",
+      "width": 500
+    },
+    "greece:-2500": {
+      "article": "巨石阵",
+      "credit": "garethwiscombe · CC BY 2.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AStonehenge2007_07_30.jpg",
+      "height": 375,
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "src": "assets/history-images/snapshot/greece--2500.webp",
+      "width": 500
+    },
+    "greece:-2600": {
+      "article": "钟形杯文化",
+      "credit": "Joshua Jonathan · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AIndo-European_migrations.gif",
+      "height": 249,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/snapshot/greece--2600.webp",
+      "width": 500
+    },
+    "greece:-2750": {
+      "article": "钟形杯文化",
+      "credit": "Joshua Jonathan · CC BY-SA 4.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AIndo-European_migrations.gif",
+      "height": 249,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "src": "assets/history-images/snapshot/greece--2750.webp",
+      "width": 500
+    },
+    "greece:-2800": {
+      "article": "颜那亚文化",
+      "credit": "Joostik · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AYamna-en.svg",
+      "height": 391,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "src": "assets/history-images/snapshot/greece--2800.webp",
+      "width": 500
+    },
+    "greece:-2900": {
+      "article": "颜那亚文化",
+      "credit": "Joostik · CC BY-SA 3.0",
+      "fileUrl": "https://commons.wikimedia.org/wiki/File%3AYamna-en.svg",
+      "height": 391,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "src": "assets/history-images/snapshot/greece--2900.webp",
       "width": 500
     },
     "greece:-3000": {

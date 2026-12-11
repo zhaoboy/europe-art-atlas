@@ -120,6 +120,16 @@
         62,
         97
       ]
+    ],
+    "prehistoric": [
+      [
+        35,
+        -11
+      ],
+      [
+        61,
+        42
+      ]
     ]
   },
   "palette": [
@@ -384,6 +394,10 @@
     ],
     "greece": [
       {
+        "maxYear": -800,
+        "bounds": "prehistoric"
+      },
+      {
         "maxYear": -335,
         "bounds": "aegean"
       },
@@ -434,6 +448,21 @@
         {
           "name": "爱琴文明",
           "at": -1600,
+          "focus": "greece"
+        },
+        {
+          "name": "迈锡尼文明",
+          "at": -1450,
+          "focus": "greece"
+        },
+        {
+          "name": "青铜时代崩溃",
+          "at": -1200,
+          "focus": "greece"
+        },
+        {
+          "name": "新文化兴起",
+          "at": -800,
           "focus": "greece"
         }
       ],
