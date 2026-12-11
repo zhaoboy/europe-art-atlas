@@ -1627,7 +1627,11 @@ function renderShortcutState() {
 function switchPeriod(period, target = null, preferred = null) {
   if (period !== activePeriod) renderHistoryPeriod(period);
   const available = periodSnapshots.get(period) ?? [];
-  const next = target ?? (available.includes(index) ? index : available[0]);
+  // 点阶段卡片时（未指定 target）总是落到本阶段首个取景点。阶段范围存在重叠
+  // （如 1303/1429/1453 同属中世纪与文艺复兴），若因当前年份碰巧也在新阶段内
+  // 就原地不动，切换后年份与画面毫无变化，看起来像时间线没切过来。显式快跳
+  // 传了 target，仍精确尊重指定年份。
+  const next = target ?? available[0];
   if (next === undefined) return;
   if (preferred) showSnapshot(next, false, preferred);
   else showSnapshot(next);
