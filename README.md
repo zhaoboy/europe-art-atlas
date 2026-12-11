@@ -1,62 +1,184 @@
-# 重绘欧洲
+# 重绘欧洲 · Europe Redrawn
 
-全图共有 104 个取景点。时间轴只显示所选历史阶段的取景点，并按取景点等距排列。古希腊的 25 张地图从前 3000 年到前 30 年。罗马共和国从前 280 年的皮洛士战争讲到前 27 年的元首制。罗马帝国从该取景点接续至 394 年弗里吉杜斯河之战，共 30 张地图，以 395 年东西分治为末界。波斯的 14 张地图覆盖阿契美尼德、塞琉古、帕提亚和早期萨珊的主要变化。同一取景点有多个视角时可在时间轴上方切换。40–1485 年还可查看英格兰和法国的十六个取景点。法国新增的七个取景点通常沿用最近一张英格兰快照的不列颠侧疆域，486 年的不列颠侧暂留空。1914–1993 年的六张快照继续展示波兰恢复独立、边界西移及欧洲的近现代变化。
+**一张能拖动时间、切换视角、点城读史的欧洲历史交互舆图 —— 从公元前 3000 年的巨石与宫殿，一路走到 1993 年的现代欧洲。**
+
+[源码与数据：github.com/zhaoboy/euro-redraw-atlas](https://github.com/zhaoboy/euro-redraw-atlas) · GPL-3.0
+
+<p align="center">
+  <img src="assets/preview/prehistory.webp" alt="重绘欧洲：公元前 3000 年，覆盖全欧的史前视野与右侧取景年卡片" width="100%" />
+</p>
+
+---
+
+## 这幅地图好玩在哪里？
+
+读欧洲史的时候，你有没有过这样的困惑：
+
+- *「伯里克利的雅典、汉尼拔翻越的阿尔卑斯、凯撒渡过的卢比孔河、贞德解围的奥尔良，放在同一张地图上，彼此到底隔多远？」*
+- *「罗马从一个台伯河畔的城邦，长成图拉真时代横跨三大洲的帝国，疆域是怎么一步步铺开的？」*
+- *「从米诺斯的宫殿、迈锡尼的狮子门，到希腊的城邦、罗马的行省、中世纪的王国，再到两次世界大战后的边界，这片大陆两千年里换了几次模样？」*
+
+**「重绘欧洲」** 把从**公元前 3000 年到 1993 年**、跨越 **8 个历史时期**、**104 个取景点**、**262 条历史事件**与 **150 余个人物**装进一张可以随手拖动的地图里。你不需要翻厚重的地图册——拉动时间轴、点开城邦、切换视角，就能在时空之间穿行。
+
+它不是静态图片：底图是带地形晕渲与河湖的当代欧洲，上面叠加按年代变化的政权疆域、文明区域、战役、人物行迹与古迹遗址；每一处标记都能点开，读到事件摘要、真实日期、配图、维基条目与出处。
+
+---
+
+### 玩法一：拖动时间轴，看两千年疆域流转
+
+底部的阶段条把历史切成八段：**史前与早期文明 → 古典时代 → 中世纪 → 文艺复兴与宗教改革 → 近代欧洲 → 现代欧洲 → 世界大战时代 → 战后欧洲**。点选一段，时间轴立刻只显示这一阶段的取景点；每段上方还有一排快速链接，一键跳到该时期的代表性瞬间。
+
+每段的第一张卡片是一幅**剪纸风格的时期插画**，点进去是这个时代的开场白。拖动滑块或按 `←` / `→`，镜头随着取景年平滑推进，地图上的疆域色块、河湖标注与事件图钉同步更新。
+
+> 快速体验（本地运行时把下列参数接到地址后面）：`?view=greece&date=-0480`（前 480 年 · 温泉关与萨拉米斯） · `?view=rome&date=0117`（117 年 · 图拉真时代的罗马帝国） · `?view=england&date=1086`（1086 年 · 诺曼征服后的英格兰）
+
+<p align="center">
+  <img src="assets/preview/classical.webp" alt="古典时代：公元前 480 年的希腊与爱琴海" width="100%" />
+</p>
+
+---
+
+### 玩法二：同一年，换一个视角看
+
+很多年份在多个专题里同时出现。时间轴上方会列出**当前可取景的视角**，点一下就能切换——同一年，从希腊、波斯、罗马、英格兰、法国或现代欧洲的眼睛里重新看这片大陆。
+
+比如公元 117 年，既能看**罗马视角**下图拉真时代帝国最广的疆界，也能切到**波斯视角**看罗马东征后的短期占领；1086 年的英格兰，则可在**英格兰视角**与**法国视角**之间对照海峡两岸的归属。
+
+<p align="center">
+  <img src="assets/preview/rome.webp" alt="罗马视角：公元 117 年图拉真时代的最大扩张" width="100%" />
+</p>
+
+---
+
+### 玩法三：点开任意城邦、战场或古迹，读它那一年发生了什么
+
+地图上不同图标代表不同内容：菱形是**城市与古迹**，方形是**历史事件**，人形是**历史人物**，还有战役与军事行动的专属标记。点开任意一个，右侧详情栏会展开一张卡片——
+
+- **事件卡**：真实日期（不是取景年份）、事件摘要、配图、相关人物与地点标签，以及指向维基百科或原始资料的链接；
+- **人物卡**：人物身份、当年所在地点与活动范围；
+- **地点与政权卡**：名称、说明，以及能跳到其他相关年份的标签。
+
+卡片的「相关事件」会把同一取景年的其他大事列在下方，点其中一条即可原地展开详情；标签则能直接带你跳到同一人物或地点出现的其他年份——沿着线索一路读下去，比翻书更直观。
+
+<p align="center">
+  <img src="assets/preview/medieval.webp" alt="中世纪：1086 年诺曼征服后的英格兰与《末日审判书》调查" width="100%" />
+</p>
+
+---
+
+### 玩法四：七个图层，按你想看的东西开关
+
+右上角的「图层」面板可以独立开关 **国家与帝国疆域、文明与文化区域、战争与军事行动、历史事件、历史人物、历史城市与古迹、贸易与迁徙路线** 七个历史图层，以及**地形**和**河湖**两张地理底图。
+
+默认只亮着疆域、文化区与地点三层，避免图钉过密；想看某一年的人物行迹或战役分布时，把对应图层打开即可。每个图层旁会提示当前取景年是否有数据，开关状态在切换年份和专题时会保留，也会写进网址。
+
+> 想看纯粹的疆域演变？关掉事件与人物图层，再按空格以外的方向键逐年推进，画面会清爽很多。
+
+---
+
+### 玩法五：史前阶段，一张覆盖全欧的地图
+
+「史前与早期文明」这段没有政治疆域，地图改用一张**东起黑海草原、西至爱尔兰**的全欧视野，色块示意的是**考古文化**而非国家：颜那亚坟冢、钟形杯文化、马耳他神庙、巨石阵、北欧青铜时代、哈尔施塔特盐矿各有自己的时间点。
+
+19 个取景点把 36 条史前事件按真实年代摊开，每个点通常只有 1–3 条事件——从米诺斯与基克拉泽斯的早期、特洛伊早期城市，到迈锡尼宫殿的兴起与崩解、希腊黑暗时代与古风时代开端，时间轴刻度密而清晰。
+
+<p align="center">
+  <img src="assets/preview/modern.webp" alt="现代欧洲：1937 年战间期的欧洲政权边界" width="100%" />
+</p>
+
+---
+
+## 实用操作与任意门（Deep Links）
+
+### 操作一览
+
+| 操作 | 作用 |
+| :--- | :--- |
+| 底部**阶段条** | 在 8 个历史时期之间跳转，时间轴只显示该阶段的取景点 |
+| 阶段内的**主题按钮** | 一键跳到该时期的代表性取景年 |
+| `←` / `→` | 上一个 / 下一个取景点 |
+| 时间轴**滑块** | 连续拖动或点击刻度切换取景年 |
+| 时间轴上方的**视角按钮** | 同年切换希腊 / 波斯 / 罗马 / 英格兰 / 法国 / 现代视角 |
+| 地图上的**图钉与色块** | 打开事件、人物、地点或政权详情；悬停疆域查看名称 |
+| 右上角**图层** | 开关 7 个历史图层与地形 / 河湖底图 |
+| 右上角**数据说明** | 查看各专题的年代范围、来源与数据缺口 |
+
+### 一键直达链接
+
+页面把当前取景年、视角、地图中心与缩放、图层开关、右栏状态和选中项都写进网址。复制地址即可分享当前画面，刷新后也会自动恢复。
+
+接到本地地址（如 `http://127.0.0.1:8000/`）后面即可直达对应画面：
+
+| 参数 | 画面 |
+| :--- | :--- |
+| `?view=greece&date=-3000` | 前 3000 年 · 全欧史前视野 |
+| `?view=greece&date=-0480` | 前 480 年 · 温泉关与萨拉米斯 |
+| `?view=rome&date=0117` | 117 年 · 图拉真时代的罗马帝国 |
+| `?view=england&date=1086` | 1086 年 · 诺曼征服后的英格兰 |
+| `?view=modern&date=1937-12-31` | 1937 年 · 战间期的欧洲 |
+
+主要参数：`date` 为取景年（负数表示公元前，现代专题用完整日期），`view` 为 `greece` / `rome` / `persia` / `england` / `france` / `modern`，`lat` / `lng` / `zoom` 为地图视野，`layers` 为已开启的图层，`panel=collapsed` 表示右栏收起，`sel` 记录当前选中的政权（`c`）、事件（`e`）、人物（`p`）或地点（`l`）。参数不合法时回退到首个取景点。
+
+---
 
 ## 本地运行
 
-在项目目录执行：
+纯静态网页，无需安装前端依赖或构建工具。克隆后在项目目录执行：
 
 ```bash
+git clone https://github.com/zhaoboy/euro-redraw-atlas.git
+cd euro-redraw-atlas
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-用浏览器打开 `http://127.0.0.1:8000/`。页面、地图引擎和数据都由本地服务器提供，运行时无需安装前端依赖。
+浏览器打开 `http://127.0.0.1:8000/` 即可。地图引擎与数据都由本地服务器提供。
 
-页面会把当前取景年、视角、地图中心与缩放、图层开关、右栏折叠状态和选中项写入 URL，刷新后自动恢复，也可以直接复制地址分享当前画面。`date` 为快照日期（负数表示公元前），`view` 为 `greece`／`rome`／`persia`／`england`／`france`，`lat`／`lng`／`zoom` 为地图视野，`layers` 列出已开启的图层，`panel=collapsed` 表示右栏收起，`sel` 记录当前选中的政权、事件、人物或地点。参数不合法时回退到首个取景点。
+---
 
-## 内容和数据
+## 内容、数据与维护
 
-### 标准数据格式（atlas）
-
-所有内容数据已收敛到 `atlas/` 这一个**社区可维护的数据源**，字段采用统一的具名 JSON 写法，关联全靠稳定 ID。页面运行时只加载一个构建产物 `data/atlas.json`，不再直接 import 散落的 JS 数据模块。完整格式说明见 [`docs/atlas-design.md`](docs/atlas-design.md)，实施步骤见 [`docs/atlas-plan.md`](docs/atlas-plan.md)。
+项目把全部内容数据收敛到 `atlas/` 这一个可维护的数据源，字段采用统一的具名 JSON 写法，关联全靠稳定 ID；页面运行时只加载一个构建产物 `data/atlas.json`。完整格式说明见 [`docs/atlas-design.md`](docs/atlas-design.md)，实施步骤见 [`docs/atlas-plan.md`](docs/atlas-plan.md)。
 
 ```
 atlas/
-  manifest.json        全局配置：视野边界、颜色、国名标注、按年改名规则、历史阶段、图层分类
+  manifest.json        全局配置：视野边界、颜色、国名标注、阶段、图层分类
   regions/*.json       七个视角的取景年、地点、人物、疆域、事件词条
-  geometry/            疆域与底图 GeoJSON（由下载脚本生成，字节不改）
+  geometry/            疆域与底图 GeoJSON（由下载脚本生成）
   layers.json          文化区、战区、路线、人物活动范围示意
   images.json          词条到配图的映射（作者、许可、原文件链接）
   wikipedia.json       词条到维基百科条目的映射与按年分支规则
 ```
 
-社区维护流程：编辑 `atlas/` 下的 JSON → 运行 `python3 scripts/validate_atlas.py` 校验（schema、ID 引用、日期格式、几何索引越界）→ 运行 `python3 scripts/build_atlas.py` 生成 `data/atlas.json` → 提交 PR。构建脚本会先校验再产出，数据不合法时不会生成产物。
+维护流程：编辑 `atlas/` 下的 JSON → `python3 scripts/validate_atlas.py` 校验 → `python3 scripts/build_atlas.py` 生成产物。数据派生逻辑集中在 `src/data-helpers.js`，`src/app.js` 负责渲染与交互，`src/map/` 是地形、水系与标注排版的纯渲染模块。
 
-数据派生逻辑集中在 `src/data-helpers.js`（`deriveAtlas()`），把 atlas 转成页面需要的快照、事件、人物、地点与规则函数；`src/app.js` 只负责渲染与交互。`src/map/` 下是地形、水系、标注排版等纯渲染模块。
+配图来自 Wikimedia Commons 的自由许可作品，`atlas/images.json` 记录了全部 **262 张事件图、153 张人物图与 156 张取景年主题图**的路径、作者、许可与原文件链接，页面统一施加旧纸色调滤镜。用 `python3 scripts/build_history_images.py` 可增量补齐新词条配图。
 
 ### 数据来源与口径
 
-- 七个视角的词条分别见 `atlas/regions/{greece,rome,empire,persia,england,france,modern}.json`。事件发生日期与地图取景日各自保存。事件以地点编号关联坐标和地点介绍，可从地点或人物跳转到其他取景年。青铜时代色块示意考古文化，后期色块示意主要城邦与王国。史前与早期文明阶段（前 3000—前 800 年）以 greece 视角收录同期全欧史料：除爱琴海外，还包括颜那亚草原坟冢、马耳他神庙、爱尔兰与苏格兰的巨石墓、伊比利亚石墓与贝尔烧杯文化、梅诺卡塔拉约特遗址、中欧乌涅蒂采文化、英格兰巨石阵、北欧青铜时代与哈尔施塔特盐矿；时间线自前 3000 年基克拉泽斯与米诺斯早期、贝尔烧杯文化兴起，下接前 2200 年特洛伊早期城市、前 1700 年米诺斯宫殿重建、前 1200 年青铜时代崩溃，至前 800 年古风时代开端。该阶段用 19 个取景点把 36 条事件按年代摊开，其中亚姆纳文化、钟杯文化兴起与入不列颠、特洛伊早期城市、哈尔施塔特盐矿各有独立时间点，每个取景点通常只显示 1—3 条事件，时间线刻度更密、单屏更易读。这些取景点改用覆盖全欧（东至黑海草原）的 `prehistoric` 视野，色块示意各地考古文化而非政治疆域。新增条目的来源包括联合国教科文组织世界遗产名录、剑桥大学凯罗斯考古项目、丹麦国家博物馆及维基百科（考古学文化综述条目）。
-- `atlas/geometry/europe-snapshots.json` 从 [CShapes 2.0](https://icr.ethz.ch/data/cshapes/) 按日期节选欧洲记录。原作者为 Schvitz、Rüegger、Girardin、Cederman、Weidmann 和 Gleditsch。生成数据适用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。取景点选择、来源口径和数据缺失说明见 [PLAN.md](PLAN.md) 及页面的「数据说明」。
-- `atlas/geometry/natural-earth-land.geojson` 来自 [Natural Earth 5.1.2 的 1:110m 陆地数据](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_land.geojson)，`aegean-land.geojson` 节选自 1:50m 陆地数据，均属[公共领域](https://www.naturalearthdata.com/about/terms-of-use/)。
-- `atlas/geometry/europe-water.geojson` 节选自 Natural Earth 5.1.2 的 1:50m [河流](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_rivers_lake_centerlines.geojson)和[湖泊](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_50m_lakes.geojson)，属于公共领域。有中文名时优先显示中文。标注随缩放和视野更新，并避让政权标注与事件标记。
-- `assets/terrain/index.json` 和 `assets/terrain/{z}/{x}/{y}.webp` 按[《江山时序》的地形瓦片结构](https://github.com/DeanChensj/jiangshan-map/blob/main/scripts/build_terrain_tiles.py)组织。地图按视野加载第 4–6 级的 512 像素 WebP 瓦片。在北纬 45°，最高原生级别的高程采样间距约为 0.86 公里。
-- 地图右上角的「图层」面板包含国家与帝国疆域、文明与文化区域、战争与军事行动、历史事件、历史人物、历史城市与古迹、贸易与迁徙路线七个历史图层。图层开关在切换取景年或专题时保留。
-- `atlas/images.json` 记录全部 262 张事件图、153 张人物图与 156 张取景年主题图的本地路径、作者、许可与原文件链接，来自 Wikimedia Commons 的自由许可作品，页面统一施加旧纸色调滤镜。`data/history-images-sources.json` 缓存词条到文件的映射，`scripts/history-image-overrides.json` 存放少量人工选定图片，缺图清单见 `data/history-images-missing.json`。
-- `vendor/leaflet/` 包含 [Leaflet 1.9.4](https://leafletjs.com/) 的发布文件及其 BSD-2-Clause 许可文本。
+- 七个视角的词条分别见 `atlas/regions/{greece,rome,empire,persia,england,france,modern}.json`；事件发生日期与地图取景日各自保存。
+- 史前阶段的史料来自联合国教科文组织世界遗产名录、剑桥大学凯罗斯考古项目、丹麦国家博物馆及维基百科的考古学文化综述条目。
+- `atlas/geometry/europe-snapshots.json` 从 [CShapes 2.0](https://icr.ethz.ch/data/cshapes/) 按日期节选欧洲记录，采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。近现代部分小国、历史占领区与争议边界尚待补充；1939 年奥地利与捷克斯洛伐克已并入德国，战前快照采用 1937 年末。
+- 陆地与河湖底图来自 [Natural Earth 5.1.2](https://github.com/nvkelso/natural-earth-vector)，属公共领域；地形晕渲按[《江山时序》的瓦片结构](https://github.com/DeanChensj/jiangshan-map/blob/main/scripts/build_terrain_tiles.py)组织。
+- 地图使用 [Leaflet 1.9.4](https://leafletjs.com/)（BSD-2-Clause）。
 
-### 重建命令
+**边界说明**：历史疆域、文化区域与路线均为示意性近似，用于直观呈现大致范围，并非测绘成果，请勿作为精确或权威的边界依据引用。取景点选择、来源口径与数据缺失详见 [PLAN.md](PLAN.md)、[`docs/atlas-design.md`](docs/atlas-design.md) 及页面内的「数据说明」。
 
-从 CShapes 官方下载 `CShapes-2.0.geojson` 后，执行 `python3 scripts/build_snapshots.py /path/to/CShapes-2.0.geojson` 可以重建近现代快照。
+### 重建数据
 
-重建英格兰及法国快照时，安装 Shapely 后依次执行 `python3 scripts/build_england_snapshots.py` 和 `python3 scripts/build_france_snapshots.py`。重建古希腊快照与海岸线时用 Natural Earth 5.1.2 的 `ne_50m_land.geojson` 执行 `python3 scripts/build_greece_snapshots.py /path/to/ne_50m_land.geojson`。用项目中的古希腊快照和海岸线执行 `python3 scripts/build_rome_snapshots.py` 可重建罗马共和国与帝国快照。重建波斯快照执行 `python3 scripts/build_persia_snapshots.py`。重建河湖执行 `python3 scripts/build_water.py <rivers.geojson> <lakes.geojson>`。
-
-上述下载脚本把几何数据写入 `data/`。更新几何后，把它们复制到 `atlas/geometry/`（或由维护者同步），再执行：
+从 CShapes 官方下载 `CShapes-2.0.geojson` 后运行 `python3 scripts/build_snapshots.py /path/to/CShapes-2.0.geojson` 可重建近现代快照；英格兰、法国、古希腊、罗马、波斯与河湖各有对应的 `build_*.py` 脚本。更新几何后执行：
 
 ```bash
 python3 scripts/validate_atlas.py          # 校验 atlas
 python3 scripts/build_atlas.py             # 生成 data/atlas.json
-python3 scripts/build_history_images.py    # 增量补齐配图，输出到 atlas/images.json
+python3 scripts/build_history_images.py    # 增量补齐配图
 ```
 
-重建地形时，安装 `curl` 及 Python 的 NumPy 和 Pillow，然后执行 `python3 scripts/build_relief.py`。可加 `--cache /path/to/dem`，便于续用已经下载的高程瓦片。
+重建地形需 `curl` 与 Python 的 NumPy、Pillow，运行 `python3 scripts/build_relief.py`，可加 `--cache /path/to/dem` 续用已下载的高程瓦片。
+
+---
+
+## 许可
+
+代码及本项目自行整理的数据采用 [GPL-3.0](LICENSE)。外部数据的授权见上文「数据来源与口径」，配图的作者与许可逐条记录在 `atlas/images.json`。
+
+Copyright © 2026 zhaoboy
