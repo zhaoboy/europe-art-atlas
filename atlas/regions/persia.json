@@ -1,0 +1,877 @@
+{
+  "id": "persia",
+  "label": "波斯",
+  "geometry": "persia-snapshots.json",
+  "snapshots": [
+    {
+      "year": -550,
+      "date": "-0550",
+      "title": "居鲁士击败米底",
+      "summary": "以居鲁士夺取米底王都后的格局示意早期阿契美尼德王朝。吕底亚与新巴比伦仍分别统治小亚细亚西部和两河流域。",
+      "article": "居鲁士二世",
+      "placeIds": [
+        "ecbatana",
+        "pasargadae",
+        "babylon",
+        "sardis"
+      ],
+      "source": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle",
+      "publisher": "《拿波尼度编年史》译文"
+    },
+    {
+      "year": -539,
+      "date": "-0539",
+      "title": "居鲁士进入巴比伦",
+      "summary": "巴比伦及其属地并入波斯。图上同时示意居鲁士统治下的吕底亚；吕底亚陷落的准确年份仍有争议。",
+      "article": "居鲁士二世",
+      "placeIds": [
+        "babylon",
+        "susa",
+        "pasargadae",
+        "sardis"
+      ],
+      "source": "https://www.livius.org/sources/content/cyrus-cylinder",
+      "publisher": "居鲁士圆柱铭文译文"
+    },
+    {
+      "year": -525,
+      "date": "-0525",
+      "title": "冈比西斯二世征服埃及",
+      "summary": "孟斐斯失守后，埃及进入第一段波斯统治时期。",
+      "article": "冈比西斯二世",
+      "placeIds": [
+        "persia-memphis",
+        "babylon",
+        "susa"
+      ],
+      "source": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-i--reperti-epigrafici/_naoforo-vaticano.html",
+      "publisher": "乌贾霍列斯涅特雕像铭文 · 梵蒂冈博物馆"
+    },
+    {
+      "year": -508,
+      "date": "-0508",
+      "title": "大流士一世治下的波斯帝国",
+      "summary": "色块综合示意大流士一世时期的帝国范围，包括埃及、安纳托利亚、两河流域和直至印度河的东方领地。依据不同年份的铭文与史料绘制。",
+      "article": "大流士一世",
+      "placeIds": [
+        "bisotun",
+        "persepolis",
+        "susa",
+        "babylon",
+        "sardis"
+      ],
+      "source": "https://www.livius.org/sources/content/achaemenid-royal-inscriptions/dna",
+      "publisher": "大流士一世墓铭文"
+    },
+    {
+      "year": -480,
+      "date": "-0480",
+      "title": "薛西斯一世远征希腊",
+      "summary": "薛西斯从小亚细亚渡海，沿色雷斯向希腊推进。地图着色以帝国范围为主，沿途短期军事占领未着色。",
+      "article": "薛西斯一世",
+      "placeIds": [
+        "hellespont",
+        "sardis",
+        "susa",
+        "persepolis"
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7A*.html",
+      "publisher": "希罗多德《历史》第七卷"
+    },
+    {
+      "year": -331,
+      "date": "-0331",
+      "title": "高加米拉会战前夕",
+      "summary": "亚历山大已经夺取安纳托利亚、黎凡特和埃及。底图取景在会战前，大流士三世尚控制巴比伦及伊朗高原。",
+      "article": "高加米拉戰役",
+      "placeIds": [
+        "babylon",
+        "susa",
+        "persepolis"
+      ],
+      "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0530:book=3:chapter=13",
+      "publisher": "阿里安《亚历山大远征记》第三卷"
+    },
+    {
+      "year": -301,
+      "date": "-0301",
+      "title": "塞琉古王国横跨西亚",
+      "summary": "伊普苏斯会战后，塞琉古王国控制从两河流域到伊朗高原和巴克特里亚的广大地区。",
+      "article": "塞琉古帝国",
+      "placeIds": [
+        "babylon",
+        "susa",
+        "ecbatana"
+      ],
+      "source": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/bchp-3-diadochi-chronicle",
+      "publisher": "《继业者编年史》"
+    },
+    {
+      "year": -238,
+      "date": "-0238",
+      "title": "帕提亚势力在伊朗东北立足",
+      "summary": "前 247 年是常用的阿尔萨息纪年起点。地图以约前 238 年示意早期帕提亚势力及大致同时期的巴克特里亚，前后数年的疆界难以确定。",
+      "article": "安息帝國",
+      "placeIds": [
+        "nisa",
+        "susa",
+        "tigris-seleucia"
+      ],
+      "source": "https://whc.unesco.org/en/list/1242/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "year": -141,
+      "date": "-0141",
+      "title": "帕提亚取得巴比伦尼亚",
+      "summary": "米特里达梯一世已经取得米底，帕提亚军继而进入巴比伦尼亚。当地控制随后仍有反复。",
+      "article": "安息帝國",
+      "placeIds": [
+        "babylon",
+        "tigris-seleucia",
+        "susa",
+        "ecbatana"
+      ],
+      "source": "https://repository.edition-topoi.org/collection/BDIA/single/3103/0",
+      "publisher": "巴比伦天文日记 −140 A"
+    },
+    {
+      "year": -53,
+      "date": "-0053",
+      "title": "卡莱战役与罗马东境",
+      "summary": "帕提亚与罗马在幼发拉底河附近对峙。罗马在叙利亚设省后，克拉苏从这里进入上美索不达米亚。",
+      "article": "卡萊戰役",
+      "placeIds": [
+        "carrhae",
+        "susa",
+        "tigris-seleucia"
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus*.html",
+      "publisher": "普鲁塔克《克拉苏传》"
+    },
+    {
+      "year": 117,
+      "date": "0117",
+      "title": "图拉真东征后的短期占领",
+      "summary": "罗马军于 116 年攻入泰西封。地图以 117 年初示意罗马在两河流域的部分军事占领，哈德良即位后撤出了新占地区。",
+      "article": "圖拉真",
+      "placeIds": [
+        "ctesiphon",
+        "tigris-seleucia",
+        "susa"
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》第六十八卷"
+    },
+    {
+      "year": 224,
+      "date": "0224",
+      "title": "阿尔达希尔一世建立萨珊王朝",
+      "summary": "霍尔米兹达甘战役后，法尔斯兴起的萨珊政权逐步取代阿尔萨息王朝。色块示意早期根据地和原帕提亚疆域。",
+      "article": "阿尔达希尔一世",
+      "placeIds": [
+        "firuzabad",
+        "ctesiphon",
+        "susa"
+      ],
+      "source": "https://whc.unesco.org/en/list/1568/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "year": 260,
+      "date": "0260",
+      "title": "沙普尔一世与罗马的东部边境",
+      "summary": "沙普尔俘获罗马皇帝瓦勒良。纳克什－鲁斯塔姆的三语铭文以萨珊王室视角记述此次战事。",
+      "article": "沙普爾一世",
+      "placeIds": [
+        "ctesiphon",
+        "naqsh-e-rostam",
+        "roman-edessa"
+      ],
+      "source": "https://isac.uchicago.edu/publications/third-century-iran-sapor-and-kartir",
+      "publisher": "沙普尔一世铭文 · 芝加哥大学"
+    },
+    {
+      "year": 363,
+      "date": "0363",
+      "title": "沙普尔二世取得尼西比斯",
+      "summary": "尤利安远征失败后，约维安以交出尼西比斯等地换取撤军。色块示意和约后的边疆变化。",
+      "article": "@Treaty of 363",
+      "placeIds": [
+        "ctesiphon",
+        "roman-nisibis",
+        "firuzabad"
+      ],
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ammian/25*.html",
+      "publisher": "阿米阿努斯《罗马史》第二十五卷"
+    }
+  ],
+  "places": [
+    {
+      "id": "ecbatana",
+      "name": "埃克巴坦那（哈马丹）",
+      "position": [
+        34.8,
+        48.521
+      ],
+      "summary": "米底王都。拿波尼度编年史记载，阿斯提阿格斯兵败被俘后，居鲁士取得这座城市。",
+      "article": "埃克巴坦那",
+      "source": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle",
+      "publisher": "《拿波尼度编年史》译文"
+    },
+    {
+      "id": "pasargadae",
+      "name": "帕萨尔加德",
+      "position": [
+        30.194,
+        53.167
+      ],
+      "summary": "阿契美尼德王朝早期都城，保存宫苑遗址与通常认定为居鲁士二世陵墓的建筑。",
+      "article": "帕薩爾加德",
+      "source": "https://whc.unesco.org/en/list/1106/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "susa",
+      "name": "苏萨",
+      "position": [
+        32.189,
+        48.255
+      ],
+      "summary": "扎格罗斯山脉西麓的古城，由埃兰时代延续至波斯时期。大流士一世在此营造宫殿。",
+      "article": "苏萨",
+      "source": "https://whc.unesco.org/en/list/1455/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "bisotun",
+      "name": "贝希斯敦（比索顿）",
+      "position": [
+        34.391,
+        47.436
+      ],
+      "summary": "山崖浮雕下的古波斯语、埃兰语和巴比伦语铭文，记录大流士一世对登位与平叛经过的叙述。",
+      "article": "贝希斯敦铭文",
+      "source": "https://whc.unesco.org/en/list/1222/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "persia-memphis",
+      "name": "孟斐斯",
+      "position": [
+        29.85,
+        31.254
+      ],
+      "summary": "尼罗河三角洲南端的古埃及政治中心。冈比西斯二世进军埃及时，埃及军队退守此地。",
+      "article": "孟斐斯 (埃及)",
+      "source": "https://whc.unesco.org/en/list/86/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "hellespont",
+      "name": "赫勒斯滂海峡（达达尼尔海峡）",
+      "position": [
+        40.196,
+        26.403
+      ],
+      "summary": "连接爱琴海和马尔马拉海。希罗多德记载波斯军从阿拜多斯一带架设浮桥渡海。",
+      "article": "达达尼尔海峡",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7A*.html",
+      "publisher": "希罗多德《历史》第七卷"
+    },
+    {
+      "id": "nisa",
+      "name": "尼萨",
+      "position": [
+        37.951,
+        58.212
+      ],
+      "summary": "科佩特山北麓的早期阿尔萨息王室中心。遗址分为老尼萨与新尼萨，可见伊朗和希腊化文化的交汇。",
+      "article": "尼薩",
+      "source": "https://whc.unesco.org/en/list/1242/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "tigris-seleucia",
+      "name": "底格里斯河畔塞琉西亚",
+      "position": [
+        33.094,
+        44.522
+      ],
+      "summary": "塞琉古时代兴起的都会。帕提亚取得巴比伦尼亚后，曾在此铸造带希腊铭文的王室钱币。",
+      "article": "@Seleucia",
+      "source": "https://repository.edition-topoi.org/collection/BDIA/single/3103/0",
+      "publisher": "巴比伦天文日记 −140 A"
+    },
+    {
+      "id": "carrhae",
+      "name": "卡莱（哈兰）",
+      "position": [
+        36.864,
+        39.032
+      ],
+      "summary": "上美索不达米亚城镇，前 53 年战事发生在附近。地图以古城位置代表战区。",
+      "article": "哈兰",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus*.html",
+      "publisher": "普鲁塔克《克拉苏传》"
+    },
+    {
+      "id": "firuzabad",
+      "name": "菲鲁扎巴德",
+      "position": [
+        28.853,
+        52.532
+      ],
+      "summary": "阿尔达希尔一世在法尔斯建立的早期都城，附近保存圆形城市遗址、宫殿和萨珊浮雕。",
+      "article": "菲鲁扎巴德",
+      "source": "https://whc.unesco.org/en/list/1568/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "naqsh-e-rostam",
+      "name": "纳克什－鲁斯塔姆",
+      "position": [
+        29.988,
+        52.874
+      ],
+      "summary": "阿契美尼德诸王陵墓与萨珊浮雕同处这片崖壁。附近的建筑上刻有沙普尔一世的铭文。",
+      "article": "納克什魯斯塔姆",
+      "source": "https://isac.uchicago.edu/publications/third-century-iran-sapor-and-kartir",
+      "publisher": "沙普尔一世铭文 · 芝加哥大学"
+    }
+  ],
+  "people": [
+    {
+      "id": "cyrus-ii",
+      "name": "居鲁士二世",
+      "original": "Cyrus II",
+      "summary": "阿契美尼德帝国的建立者。击败米底统治者，随后把小亚细亚西部和巴比伦纳入统治。",
+      "article": "居鲁士二世",
+      "source": "https://www.livius.org/sources/content/cyrus-cylinder",
+      "publisher": "居鲁士圆柱铭文译文"
+    },
+    {
+      "id": "cambyses-ii",
+      "name": "冈比西斯二世",
+      "original": "Cambyses II",
+      "summary": "居鲁士二世之子。征服埃及后采用法老称号，并保留当地的部分行政与宗教制度。",
+      "article": "冈比西斯二世",
+      "source": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-i--reperti-epigrafici/_naoforo-vaticano.html",
+      "publisher": "乌贾霍列斯涅特雕像铭文 · 梵蒂冈博物馆"
+    },
+    {
+      "id": "arsaces-i",
+      "name": "阿尔萨息一世",
+      "original": "Arsaces I",
+      "summary": "阿尔萨息王朝的奠基者。他领导的势力在伊朗东北部立足，逐步取得帕提亚地区。",
+      "article": "阿尔沙克一世",
+      "source": "https://whc.unesco.org/en/list/1242/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "mithridates-i-parthia",
+      "name": "米特里达梯一世",
+      "original": "Mithridates I",
+      "summary": "帕提亚君主。在位期间先后夺取米底和巴比伦尼亚，使王国扩展到底格里斯河与幼发拉底河流域。",
+      "article": "米特里达梯一世 (帕提亚)",
+      "source": "https://repository.edition-topoi.org/collection/BDIA/single/3103/0",
+      "publisher": "巴比伦天文日记 −140 A"
+    },
+    {
+      "id": "surena",
+      "name": "苏雷纳",
+      "original": "Surena",
+      "summary": "帕提亚贵族与统帅，在奥罗德斯二世统治下率军击败克拉苏。",
+      "article": "苏雷纳",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus*.html",
+      "publisher": "普鲁塔克《克拉苏传》"
+    },
+    {
+      "id": "persia-crassus",
+      "name": "马库斯·李锡尼·克拉苏",
+      "original": "Marcus Licinius Crassus",
+      "summary": "罗马共和国晚期的政治人物，出任叙利亚总督后远征帕提亚，在卡莱战败身亡。",
+      "article": "马库斯·李锡尼·克拉苏",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus*.html",
+      "publisher": "普鲁塔克《克拉苏传》"
+    },
+    {
+      "id": "ardashir-i",
+      "name": "阿尔达希尔一世",
+      "original": "Ardashir I",
+      "summary": "从波斯故地法尔斯兴起，在 224 年击败帕提亚君主阿尔塔巴努斯，建立萨珊王朝。",
+      "article": "阿尔达希尔一世",
+      "source": "https://whc.unesco.org/en/list/1568/",
+      "publisher": "联合国教科文组织"
+    }
+  ],
+  "territories": [
+    {
+      "code": 1500,
+      "name": "阿契美尼德王朝",
+      "color": "#b28a61",
+      "article": "阿契美尼德王朝",
+      "note": "帝国从法尔斯兴起。各时期的色块示意已纳入王朝的主要地区，行省、属邦与边远地区的治理方式并不相同。",
+      "source": "https://www.livius.org/sources/content/achaemenid-royal-inscriptions/dna",
+      "publisher": "大流士一世墓铭文"
+    },
+    {
+      "code": 1501,
+      "name": "帕提亚（安息）",
+      "color": "#9b86a7",
+      "article": "安息帝國",
+      "note": "阿尔萨息王朝从伊朗东北部扩展到巴比伦尼亚。色块概括其势力范围，各地直属程度不同。",
+      "source": "https://whc.unesco.org/en/list/1242/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "code": 1502,
+      "name": "萨珊王朝",
+      "color": "#b77862",
+      "article": "萨珊王朝",
+      "note": "阿尔达希尔一世在法尔斯兴起。王朝逐步取得伊朗高原和两河流域，并长期与罗马争夺西部边疆。",
+      "source": "https://whc.unesco.org/en/list/1568/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "code": 1503,
+      "name": "阿尔萨息旧领",
+      "color": "#b5a3b5",
+      "article": "安息帝國",
+      "note": "示意王朝更替时的原帕提亚范围。地方势力的归属在随后数年陆续改变。",
+      "source": "https://www.metmuseum.org/exhibitions/listings/2019/world-between-empires-art-and-identity-ancient-middle-east",
+      "publisher": "大都会艺术博物馆"
+    },
+    {
+      "code": 1504,
+      "name": "吕底亚",
+      "color": "#88a2a5",
+      "article": "吕底亚",
+      "note": "以萨第斯为都城的王国，控制小亚细亚西部广阔地区。克罗伊斯统治时期被居鲁士征服。",
+      "source": "https://www.sardisexpedition.org/en/essays/r2-ch2-hanfmann-lydian-overview",
+      "publisher": "萨第斯考古项目"
+    },
+    {
+      "code": 1505,
+      "name": "新巴比伦王国",
+      "color": "#9d9a72",
+      "article": "新巴比倫帝國",
+      "note": "以巴比伦为中心的王国，晚期控制两河流域南部和黎凡特的部分地区。",
+      "source": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle",
+      "publisher": "《拿波尼度编年史》译文"
+    },
+    {
+      "code": 1506,
+      "name": "埃及第二十六王朝",
+      "color": "#8d9b80",
+      "article": "古埃及第二十六王朝",
+      "note": "以尼罗河三角洲为统治中心的埃及王朝，于冈比西斯二世征服埃及后结束。",
+      "source": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-i--reperti-epigrafici/_naoforo-vaticano.html",
+      "publisher": "乌贾霍列斯涅特雕像铭文 · 梵蒂冈博物馆"
+    },
+    {
+      "code": 1507,
+      "name": "希腊－巴克特里亚",
+      "color": "#a69668",
+      "article": "希臘-巴克特里亞王國",
+      "note": "从塞琉古统治下分离、以兴都库什山北麓为中心的希腊化王国。色块为早期核心区示意。",
+      "source": "https://www.bips.ac.uk/case-study/gold-coins-of-the-kings-of-bactria/",
+      "publisher": "巴克特里亚王室钱币研究"
+    },
+    {
+      "code": 1508,
+      "name": "罗马东方边疆",
+      "color": "#8c9faa",
+      "article": "叙利亚 (罗马行省)",
+      "note": "示意罗马在叙利亚和北美索不达米亚方向的部分边地。",
+      "source": "https://www.metmuseum.org/exhibitions/listings/2019/world-between-empires-art-and-identity-ancient-middle-east",
+      "publisher": "大都会艺术博物馆"
+    },
+    {
+      "code": 1509,
+      "name": "罗马短期占领区",
+      "color": "#a4b7bb",
+      "article": "@Trajan's Parthian campaign",
+      "note": "取景示意图拉真东征后的部分短期占领区域。泰西封的攻克并未转化为稳定的行省统治。",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68*.html",
+      "publisher": "卡西乌斯·狄奥《罗马史》第六十八卷"
+    }
+  ],
+  "events": [
+    {
+      "id": "persia-media",
+      "snapshot": "-0550",
+      "date": "约前 550 年",
+      "title": "居鲁士击败阿斯提阿格斯",
+      "placeId": "ecbatana",
+      "place": "埃克巴坦那（哈马丹）",
+      "position": [
+        34.8,
+        48.521
+      ],
+      "category": "战争与外交",
+      "people": [
+        "cyrus-ii"
+      ],
+      "countries": [
+        1500
+      ],
+      "summary": "泥板编年史记载，阿斯提阿格斯的军队倒戈，交出国王，居鲁士随后进入米底的王都。",
+      "article": "居鲁士二世",
+      "source": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle",
+      "publisher": "《拿波尼度编年史》译文"
+    },
+    {
+      "id": "persia-pasargadae",
+      "snapshot": "-0550",
+      "date": "前 6 世纪中叶",
+      "title": "居鲁士兴建帕萨尔加德",
+      "placeId": "pasargadae",
+      "place": "帕萨尔加德",
+      "position": [
+        30.194,
+        53.167
+      ],
+      "category": "城市与文化",
+      "people": [
+        "cyrus-ii"
+      ],
+      "countries": [
+        1500
+      ],
+      "summary": "早期王都由宫殿、园林和礼仪建筑组成。遗址体现了波斯王室对不同地区建筑传统的吸收。",
+      "article": "帕薩爾加德",
+      "source": "https://whc.unesco.org/en/list/1106/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "persia-babylon",
+      "snapshot": "-0539",
+      "date": "前 539 年",
+      "title": "居鲁士取得巴比伦",
+      "placeId": "babylon",
+      "place": "巴比伦",
+      "position": [
+        32.543,
+        44.423
+      ],
+      "category": "战争与外交",
+      "people": [
+        "cyrus-ii"
+      ],
+      "countries": [
+        1500,
+        1505
+      ],
+      "summary": "新巴比伦王朝结束。居鲁士圆柱以巴比伦宗教和王权的语言描述征服后的新统治。",
+      "article": "居魯士文書",
+      "source": "https://www.livius.org/sources/content/cyrus-cylinder",
+      "publisher": "居鲁士圆柱铭文译文"
+    },
+    {
+      "id": "persia-egypt",
+      "snapshot": "-0525",
+      "date": "前 525 年",
+      "title": "冈比西斯二世控制孟斐斯",
+      "placeId": "persia-memphis",
+      "place": "孟斐斯",
+      "position": [
+        29.85,
+        31.254
+      ],
+      "category": "战争与外交",
+      "people": [
+        "cambyses-ii"
+      ],
+      "countries": [
+        1500,
+        1506
+      ],
+      "summary": "波斯军夺取埃及的主要行政中心。埃及官员乌贾霍列斯涅特的雕像铭文记述他在新政权下的职务。",
+      "article": "冈比西斯二世",
+      "source": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-i--reperti-epigrafici/_naoforo-vaticano.html",
+      "publisher": "乌贾霍列斯涅特雕像铭文 · 梵蒂冈博物馆"
+    },
+    {
+      "id": "persia-bisotun",
+      "snapshot": "-0508",
+      "date": "前 522–520 年",
+      "title": "大流士一世登位并平叛",
+      "placeId": "bisotun",
+      "place": "贝希斯敦（比索顿）",
+      "position": [
+        34.391,
+        47.436
+      ],
+      "category": "政权与制度",
+      "people": [
+        "darius1"
+      ],
+      "countries": [
+        1500
+      ],
+      "summary": "大流士随后命人把其登位和平定反抗的叙述刻在山崖上。铭文反映王室对这些事件的解释。",
+      "article": "贝希斯敦铭文",
+      "source": "https://whc.unesco.org/en/list/1222/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "persia-persepolis",
+      "snapshot": "-0508",
+      "date": "约前 518 年起",
+      "title": "波斯波利斯开始营建",
+      "placeId": "persepolis",
+      "place": "波斯波利斯",
+      "position": [
+        29.935,
+        52.891
+      ],
+      "category": "城市与文化",
+      "people": [
+        "darius1"
+      ],
+      "countries": [
+        1500
+      ],
+      "summary": "大流士开建宫殿台地，后继君主继续扩建。这里与苏萨等王室中心共同支撑帝国统治。",
+      "article": "波斯波利斯",
+      "source": "https://whc.unesco.org/en/list/114/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "persia-xerxes",
+      "snapshot": "-0480",
+      "date": "前 480 年",
+      "title": "薛西斯一世渡过赫勒斯滂",
+      "placeId": "hellespont",
+      "place": "赫勒斯滂海峡（达达尼尔海峡）",
+      "position": [
+        40.196,
+        26.403
+      ],
+      "category": "战争与外交",
+      "people": [
+        "xerxes"
+      ],
+      "countries": [
+        1500
+      ],
+      "summary": "按希罗多德记述，军队从阿拜多斯一带渡海，再沿爱琴海北岸进入希腊。",
+      "article": "第二次波希战争",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7A*.html",
+      "publisher": "希罗多德《历史》第七卷"
+    },
+    {
+      "id": "persia-gaugamela",
+      "snapshot": "-0331",
+      "date": "前 331 年",
+      "title": "大流士三世在高加米拉败退",
+      "placeId": "gaugamela",
+      "place": "高加米拉（约略地点）",
+      "position": [
+        36.559,
+        43.44
+      ],
+      "category": "战争与外交",
+      "people": [
+        "darius3",
+        "alexander"
+      ],
+      "countries": [
+        1500,
+        1210
+      ],
+      "summary": "大流士退向米底，马其顿军继而进入巴比伦。会战区域以今伊拉克北部的约略地点标记。",
+      "article": "高加米拉戰役",
+      "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0530:book=3:chapter=13",
+      "publisher": "阿里安《亚历山大远征记》第三卷"
+    },
+    {
+      "id": "persia-palace-burns",
+      "snapshot": "-0331",
+      "date": "前 330 年",
+      "title": "波斯波利斯王宫被焚",
+      "placeId": "persepolis",
+      "place": "波斯波利斯",
+      "position": [
+        29.935,
+        52.891
+      ],
+      "category": "战争与外交",
+      "people": [
+        "alexander"
+      ],
+      "countries": [
+        1500,
+        1210
+      ],
+      "summary": "马其顿军进入波斯王城后，宫殿遭到焚毁。同年大流士三世在东撤途中被部下杀害，阿契美尼德统治走向终结。",
+      "article": "波斯波利斯",
+      "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0530:book=3:chapter=18",
+      "publisher": "阿里安《亚历山大远征记》第三卷"
+    },
+    {
+      "id": "persia-seleucus",
+      "snapshot": "-0301",
+      "date": "前 312/311 年",
+      "title": "塞琉古重获巴比伦",
+      "placeId": "babylon",
+      "place": "巴比伦",
+      "position": [
+        32.543,
+        44.423
+      ],
+      "category": "政权与制度",
+      "people": [
+        "seleucus1"
+      ],
+      "countries": [
+        1212
+      ],
+      "summary": "巴比伦为塞琉古扩张到伊朗高原提供了政治和军事实力。后世的塞琉古纪年从这一时期开始。",
+      "article": "塞琉古一世",
+      "source": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/bchp-3-diadochi-chronicle",
+      "publisher": "《继业者编年史》"
+    },
+    {
+      "id": "persia-arsaces",
+      "snapshot": "-0238",
+      "date": "约前 3 世纪中叶",
+      "title": "阿尔萨息王朝在帕提亚兴起",
+      "placeId": "nisa",
+      "place": "尼萨",
+      "position": [
+        37.951,
+        58.212
+      ],
+      "category": "政权与制度",
+      "people": [
+        "arsaces-i"
+      ],
+      "countries": [
+        1501,
+        1212
+      ],
+      "summary": "原属塞琉古势力范围的帕提亚转入阿尔萨息王朝。尼萨标记代表早期王室据点。",
+      "article": "安息帝國",
+      "source": "https://whc.unesco.org/en/list/1242/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "persia-mithridates",
+      "snapshot": "-0141",
+      "date": "前 141 年",
+      "title": "帕提亚军取得巴比伦",
+      "placeId": "babylon",
+      "place": "巴比伦",
+      "position": [
+        32.543,
+        44.423
+      ],
+      "category": "战争与外交",
+      "people": [
+        "mithridates-i-parthia"
+      ],
+      "countries": [
+        1501,
+        1212
+      ],
+      "summary": "巴比伦天文日记记录帕提亚军进入此地。米特里达梯一世随后派人接掌当地行政。",
+      "article": "米特里达梯一世 (帕提亚)",
+      "source": "https://repository.edition-topoi.org/collection/BDIA/single/3103/0",
+      "publisher": "巴比伦天文日记 −140 A"
+    },
+    {
+      "id": "persia-carrhae",
+      "snapshot": "-0053",
+      "date": "前 53 年",
+      "title": "苏雷纳在卡莱击败克拉苏",
+      "placeId": "carrhae",
+      "place": "卡莱（哈兰）",
+      "position": [
+        36.864,
+        39.032
+      ],
+      "category": "战争与外交",
+      "people": [
+        "surena",
+        "persia-crassus"
+      ],
+      "countries": [
+        1501,
+        1508
+      ],
+      "summary": "罗马远征军在卡莱一带战败，克拉苏死亡。战后两国仍长期争夺两河流域及亚美尼亚的影响力。",
+      "article": "卡萊戰役",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus*.html",
+      "publisher": "普鲁塔克《克拉苏传》"
+    },
+    {
+      "id": "persia-ardashir",
+      "snapshot": "0224",
+      "date": "224 年",
+      "title": "萨珊王朝取代帕提亚",
+      "placeId": "firuzabad",
+      "place": "菲鲁扎巴德",
+      "position": [
+        28.853,
+        52.532
+      ],
+      "category": "政权与制度",
+      "people": [
+        "ardashir-i"
+      ],
+      "countries": [
+        1502,
+        1503
+      ],
+      "summary": "阿尔达希尔在霍尔米兹达甘击败阿尔塔巴努斯。标记落在他在法尔斯的根据地菲鲁扎巴德；战场具体位置有争议。",
+      "article": "@Battle of Hormozdgan",
+      "source": "https://whc.unesco.org/en/list/1568/",
+      "publisher": "联合国教科文组织"
+    },
+    {
+      "id": "persia-shapur-inscription",
+      "snapshot": "0260",
+      "date": "260 年后",
+      "title": "萨珊铭文记载沙普尔的西征",
+      "placeId": "naqsh-e-rostam",
+      "place": "纳克什－鲁斯塔姆",
+      "position": [
+        29.988,
+        52.874
+      ],
+      "category": "城市与文化",
+      "people": [
+        "shapur-i",
+        "valerian"
+      ],
+      "countries": [
+        1502
+      ],
+      "summary": "沙普尔一世在法尔斯留下中古波斯语、帕提亚语和希腊语铭文，将俘获瓦勒良写入自己的战功叙述。",
+      "article": "@Shapur I's inscription at the Ka'ba-ye Zartosht",
+      "source": "https://isac.uchicago.edu/publications/third-century-iran-sapor-and-kartir",
+      "publisher": "沙普尔一世铭文 · 芝加哥大学"
+    }
+  ],
+  "sharedEvents": {
+    "trajan-parthia": [
+      1501,
+      1508,
+      1509
+    ],
+    "valerian-captured": [
+      1502,
+      1508
+    ],
+    "julian-persia": [
+      1502,
+      1508
+    ],
+    "nisibis-ceded": [
+      1502,
+      1508
+    ]
+  }
+}
