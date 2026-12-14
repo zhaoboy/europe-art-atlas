@@ -407,6 +407,10 @@
     ],
     "medieval": [
       {
+        "minYear": 1454,
+        "bounds": "map"
+      },
+      {
         "focus": "france",
         "bounds": "france"
       },
@@ -572,19 +576,33 @@
       "themes": [
         {
           "name": "威斯特伐利亚体系",
-          "at": 1648
+          "at": 1648,
+          "focus": "france"
         },
         {
-          "name": "启蒙运动",
-          "at": 1750
+          "name": "太阳王时代",
+          "at": 1661,
+          "focus": "france"
+        },
+        {
+          "name": "七年战争",
+          "at": 1756,
+          "focus": "france"
         },
         {
           "name": "法国大革命",
-          "at": 1789
+          "at": 1789,
+          "focus": "france"
         },
         {
-          "name": "拿破仑战争",
-          "at": 1804
+          "name": "拿破仑帝国",
+          "at": 1804,
+          "focus": "france"
+        },
+        {
+          "name": "维也纳体系",
+          "at": 1815,
+          "focus": "france"
         }
       ],
       "motif": "巴黎凯旋门",
@@ -598,19 +616,23 @@
       "themes": [
         {
           "name": "民族主义",
-          "at": 1848
+          "at": 1848,
+          "focus": "modern"
         },
         {
           "name": "工业革命",
-          "at": 1850
+          "at": 1850,
+          "focus": "modern"
         },
         {
           "name": "帝国主义",
-          "at": 1880
+          "at": 1880,
+          "focus": "modern"
         },
         {
           "name": "国家统一",
-          "at": 1871
+          "at": 1871,
+          "focus": "modern"
         }
       ],
       "motif": "英式特快蒸汽机车（45° 视角车头）",
@@ -624,15 +646,18 @@
       "themes": [
         {
           "name": "一战",
-          "at": 1914
+          "at": 1914,
+          "focus": "modern"
         },
         {
           "name": "战间期",
-          "at": 1923
+          "at": 1923,
+          "focus": "modern"
         },
         {
           "name": "二战",
-          "at": 1939
+          "at": 1939,
+          "focus": "modern"
         }
       ],
       "motif": "虎式坦克",
@@ -646,19 +671,23 @@
       "themes": [
         {
           "name": "战后重组",
-          "at": 1945
+          "at": 1945,
+          "focus": "modern"
         },
         {
           "name": "冷战",
-          "at": 1975
+          "at": 1975,
+          "focus": "modern"
         },
         {
           "name": "欧洲一体化",
-          "at": 1957
+          "at": 1957,
+          "focus": "modern"
         },
         {
           "name": "冷战后的新国家",
-          "at": 1993
+          "at": 1993,
+          "focus": "modern"
         }
       ],
       "motif": "战后现代主义建筑",

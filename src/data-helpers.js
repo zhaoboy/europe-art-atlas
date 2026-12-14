@@ -109,6 +109,7 @@ export function deriveAtlas(atlas) {
     ...toObject(R.rome.places ?? [], "id"),
     ...toObject(R.empire.places ?? [], "id"),
     ...toObject(R.persia.places ?? [], "id"),
+    ...toObject(R.france.places ?? [], "id"),
     ...mapEventPlaces(events),
   };
   const ancientTerritories = {
@@ -159,6 +160,8 @@ export function deriveAtlas(atlas) {
     if (isMedieval) {
       for (const rule of rules.medieval ?? []) {
         if (rule.focus && rule.focus !== focus) continue;
+        if (rule.minYear !== undefined && year < rule.minYear) continue;
+        if (rule.maxYear !== undefined && year > rule.maxYear) continue;
         return resolve(rule.bounds);
       }
     }
