@@ -478,6 +478,3336 @@
           26.35
         ]
       ]
+    },
+    {
+      "id": "alexander-campaign",
+      "layer": "routes",
+      "regions": [
+        "greece",
+        "persia"
+      ],
+      "start": -334,
+      "end": -323,
+      "person": "alexander",
+      "title": "亚历山大东征 · 马其顿至印度河",
+      "date": "前 334–323 年",
+      "summary": "从马其顿出发，横渡小亚细亚，攻入埃及与阿契美尼德帝国腹地，最终抵达印度河流域；箭头表示远征的主要推进方向，路线为示意。",
+      "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0530",
+      "publisher": "阿里安《亚历山大远征记》",
+      "route": [
+        [
+          40.48,
+          22.32
+        ],
+        [
+          40.27,
+          27.23
+        ],
+        [
+          36.81,
+          36.18
+        ],
+        [
+          33.27,
+          35.2
+        ],
+        [
+          31.5,
+          34.45
+        ],
+        [
+          29.86,
+          31.25
+        ],
+        [
+          36.56,
+          43.44
+        ],
+        [
+          32.54,
+          44.42
+        ],
+        [
+          32.19,
+          48.25
+        ],
+        [
+          29.94,
+          52.89
+        ],
+        [
+          36.67,
+          48.49
+        ],
+        [
+          37.13,
+          68.42
+        ],
+        [
+          39.65,
+          66.96
+        ],
+        [
+          34.56,
+          72.64
+        ],
+        [
+          32.77,
+          73.5
+        ]
+      ]
+    },
+    {
+      "id": "hannibal-alpine-campaign",
+      "layer": "routes",
+      "title": "汉尼拔远征意大利 · 伊比利亚至波河平原",
+      "date": "前 218 年",
+      "summary": "迦太基军从伊比利亚出发，经高卢南部和阿尔卑斯山进入意大利。具体翻越山口仍有争论，线路按大致行军走廊示意。",
+      "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0160:book=21",
+      "publisher": "李维《罗马史》第二十一卷",
+      "route": [
+        [
+          37.17,
+          -3.6
+        ],
+        [
+          40.42,
+          -3.7
+        ],
+        [
+          41.39,
+          2.17
+        ],
+        [
+          42.7,
+          2.9
+        ],
+        [
+          43.3,
+          3.5
+        ],
+        [
+          43.6,
+          5.9
+        ],
+        [
+          44.1,
+          7.3
+        ],
+        [
+          44.5,
+          8.95
+        ],
+        [
+          45.07,
+          7.69
+        ],
+        [
+          45.46,
+          9.19
+        ]
+      ],
+      "start": -218,
+      "end": -201,
+      "regions": [
+        "rome"
+      ],
+      "person": "hannibal"
+    },
+    {
+      "id": "caesar-gaul-campaign",
+      "layer": "routes",
+      "title": "凯撒高卢战争行军走廊",
+      "date": "前 58–50 年",
+      "summary": "罗马军团从山南高卢进入高卢腹地，行军多次往返于莱茵河、英吉利海峡和中部高卢；此线概括主要战区与通道，并非单次连续行军。",
+      "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0001",
+      "publisher": "凯撒《高卢战记》",
+      "route": [
+        [
+          5.37,
+          6.17
+        ],
+        [
+          47.08,
+          2.4
+        ],
+        [
+          48.86,
+          2.35
+        ],
+        [
+          49.49,
+          0.11
+        ],
+        [
+          50.63,
+          3.06
+        ],
+        [
+          50.94,
+          6.96
+        ],
+        [
+          47.56,
+          7.59
+        ],
+        [
+          46.2,
+          6.14
+        ]
+      ],
+      "start": -58,
+      "end": -50,
+      "regions": [
+        "rome"
+      ],
+      "person": "caesar"
+    },
+    {
+      "id": "xerxes-greece-invasion",
+      "layer": "routes",
+      "title": "薛西斯一世远征希腊 · 萨第斯至雅典",
+      "date": "前 480 年",
+      "summary": "波斯军队由小亚细亚经赫勒斯滂进入色雷斯和希腊北部，继续南下至雅典。海陆军路线复杂，此线概括陆军推进方向。",
+      "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7",
+      "publisher": "希罗多德《历史》第七卷",
+      "route": [
+        [
+          38.49,
+          28.04
+        ],
+        [
+          40.43,
+          27.22
+        ],
+        [
+          40.98,
+          27.51
+        ],
+        [
+          41.0,
+          24.0
+        ],
+        [
+          40.64,
+          22.94
+        ],
+        [
+          39.64,
+          22.42
+        ],
+        [
+          38.25,
+          22.08
+        ],
+        [
+          37.98,
+          23.72
+        ]
+      ],
+      "start": -480,
+      "end": -480,
+      "regions": [
+        "greece",
+        "persia"
+      ]
+    },
+    {
+      "id": "via-appia",
+      "layer": "routes",
+      "title": "阿庇亚大道 · 罗马至布林迪西",
+      "date": "前 312 年起",
+      "summary": "阿庇亚大道从罗马向东南延伸，经卡普阿、贝内文托与塔兰托抵达布林迪西，是罗马连接希腊与东方的重要通道。线路为沿古道走向的概略示意。",
+      "source": "https://www.britannica.com/topic/Appian-Way",
+      "publisher": "大英百科全书",
+      "route": [
+        [
+          41.9,
+          12.5
+        ],
+        [
+          41.11,
+          14.78
+        ],
+        [
+          41.13,
+          14.78
+        ],
+        [
+          40.23,
+          15.56
+        ],
+        [
+          40.47,
+          17.23
+        ],
+        [
+          40.64,
+          17.95
+        ]
+      ],
+      "start": -312,
+      "end": 476,
+      "regions": [
+        "rome"
+      ]
+    },
+    {
+      "id": "roman-invasion-britain-route",
+      "layer": "routes",
+      "title": "罗马入侵不列颠 · 肯特至泰晤士河谷",
+      "date": "公元 43 年",
+      "summary": "克劳狄乌斯时期的罗马军队在肯特登陆，随后向卡姆洛杜努姆（今科尔切斯特）推进。精确登陆点存在不同说法。",
+      "source": "https://www.britishmuseum.org/collection/galleries/roman-britain",
+      "publisher": "大英博物馆",
+      "route": [
+        [
+          51.13,
+          1.31
+        ],
+        [
+          51.28,
+          1.08
+        ],
+        [
+          51.45,
+          0.98
+        ],
+        [
+          51.88,
+          0.9
+        ]
+      ],
+      "start": 43,
+      "end": 84,
+      "regions": [
+        "england"
+      ]
+    },
+    {
+      "id": "traian-dacia-campaign",
+      "layer": "routes",
+      "title": "图拉真达契亚战争推进方向",
+      "date": "公元 101–106 年",
+      "summary": "罗马军队由多瑙河边境越过喀尔巴阡山进入达契亚，经历两次战争后吞并该地区。箭头为主要进军方向示意。",
+      "source": "https://www.britannica.com/biography/Trajan-Roman-emperor",
+      "publisher": "大英百科全书",
+      "route": [
+        [
+          44.1,
+          22.55
+        ],
+        [
+          44.63,
+          22.66
+        ],
+        [
+          45.1,
+          22.8
+        ],
+        [
+          45.75,
+          22.9
+        ],
+        [
+          45.8,
+          24.15
+        ],
+        [
+          46.77,
+          23.59
+        ]
+      ],
+      "start": 101,
+      "end": 106,
+      "regions": [
+        "rome"
+      ],
+      "person": "trajan"
+    },
+    {
+      "id": "goth-migration",
+      "layer": "routes",
+      "title": "哥特人迁徙 · 黑海北岸至意大利",
+      "date": "376–410 年",
+      "summary": "哥特人越过多瑙河进入罗马帝国，西哥特势力随后经巴尔干、高卢进入伊比利亚；410 年阿拉里克军队攻陷罗马。迁徙并非单一直线，此线为概略路线。",
+      "source": "https://www.britannica.com/topic/Goth",
+      "publisher": "大英百科全书",
+      "route": [
+        [
+          46.48,
+          30.73
+        ],
+        [
+          45.25,
+          28.72
+        ],
+        [
+          44.43,
+          26.1
+        ],
+        [
+          42.7,
+          23.32
+        ],
+        [
+          41.9,
+          12.5
+        ],
+        [
+          45.76,
+          4.84
+        ],
+        [
+          40.42,
+          -3.7
+        ]
+      ],
+      "start": 376,
+      "end": 418,
+      "regions": [
+        "rome"
+      ]
+    },
+    {
+      "id": "vandal-migration",
+      "layer": "routes",
+      "title": "汪达尔人迁徙 · 中欧至北非",
+      "date": "406–439 年",
+      "summary": "汪达尔人越过莱茵河进入高卢，经伊比利亚前往北非，并于 439 年占领迦太基。线路为群体迁徙的概略示意。",
+      "source": "https://www.britannica.com/topic/Vandal",
+      "publisher": "大英百科全书",
+      "route": [
+        [
+          48.14,
+          11.58
+        ],
+        [
+          50.94,
+          6.96
+        ],
+        [
+          48.86,
+          2.35
+        ],
+        [
+          43.3,
+          -2.93
+        ],
+        [
+          36.72,
+          -4.42
+        ],
+        [
+          35.83,
+          10.64
+        ]
+      ],
+      "start": 406,
+      "end": 439,
+      "regions": [
+        "rome"
+      ]
+    },
+    {
+      "id": "hunnic-westward-migration",
+      "layer": "routes",
+      "title": "匈人西进与入侵中欧",
+      "date": "约 370–451 年",
+      "summary": "匈人由欧亚草原西进，进入黑海北岸和多瑙河流域，阿提拉时期势力深入高卢。早期迁徙路线和分阶段路径难以精确复原。",
+      "source": "https://www.britannica.com/topic/Hun-people",
+      "publisher": "大英百科全书",
+      "route": [
+        [
+          48.0,
+          67.0
+        ],
+        [
+          46.48,
+          30.73
+        ],
+        [
+          47.5,
+          19.04
+        ],
+        [
+          48.21,
+          16.37
+        ],
+        [
+          48.86,
+          2.35
+        ]
+      ],
+      "start": 370,
+      "end": 451,
+      "regions": [
+        "rome"
+      ]
+    },
+    {
+      "id": "viking-britain-raids",
+      "layer": "routes",
+      "title": "维京人进入不列颠 · 北海至林迪斯法恩",
+      "date": "793–865 年",
+      "summary": "维京船队从斯堪的纳维亚横渡北海，袭击不列颠东岸；此后定居和征服扩展到更广地区。线路仅示主要海上方向。",
+      "source": "https://www.britishmuseum.org/collection/galleries/vikings",
+      "publisher": "大英博物馆",
+      "route": [
+        [
+          60.39,
+          5.32
+        ],
+        [
+          58.97,
+          5.73
+        ],
+        [
+          57.15,
+          2.09
+        ],
+        [
+          56.34,
+          -2.79
+        ],
+        [
+          55.68,
+          -1.8
+        ],
+        [
+          55.67,
+          -1.8
+        ]
+      ],
+      "start": 793,
+      "end": 865,
+      "regions": [
+        "england"
+      ]
+    },
+    {
+      "id": "varangian-route",
+      "layer": "routes",
+      "title": "瓦良格人至希腊之路 · 波罗的海至君士坦丁堡",
+      "date": "约 9–11 世纪",
+      "summary": "北欧商旅经波罗的海、河流与陆上转运点抵达黑海，再前往君士坦丁堡。不同河道和季节会改变具体路线，图中为概略走廊。",
+      "source": "https://www.britannica.com/topic/Varangian",
+      "publisher": "大英百科全书",
+      "route": [
+        [
+          59.91,
+          10.75
+        ],
+        [
+          59.44,
+          24.75
+        ],
+        [
+          57.71,
+          11.97
+        ],
+        [
+          59.94,
+          30.31
+        ],
+        [
+          58.52,
+          31.27
+        ],
+        [
+          55.75,
+          37.62
+        ],
+        [
+          48.46,
+          35.05
+        ],
+        [
+          46.48,
+          30.73
+        ],
+        [
+          41.01,
+          28.98
+        ]
+      ],
+      "start": 800,
+      "end": 1100,
+      "regions": [
+        "england",
+        "france"
+      ]
+    },
+    {
+      "id": "first-crusade-route",
+      "layer": "routes",
+      "title": "第一次十字军东征 · 莱茵河流域至耶路撒冷",
+      "date": "1096–1099 年",
+      "summary": "十字军各队路线并不相同；图示主要队伍经过君士坦丁堡、小亚细亚和安条克，最终抵达耶路撒冷的总体推进方向。",
+      "source": "https://www.britannica.com/event/Crusades/The-First-Crusade",
+      "publisher": "大英百科全书",
+      "route": [
+        [
+          49.61,
+          6.13
+        ],
+        [
+          48.21,
+          16.37
+        ],
+        [
+          43.77,
+          11.25
+        ],
+        [
+          41.01,
+          28.98
+        ],
+        [
+          40.19,
+          29.06
+        ],
+        [
+          37.0,
+          35.32
+        ],
+        [
+          36.2,
+          36.16
+        ],
+        [
+          33.89,
+          35.5
+        ],
+        [
+          31.78,
+          35.23
+        ]
+      ],
+      "start": 1096,
+      "end": 1099,
+      "regions": [
+        "england",
+        "france"
+      ]
+    },
+    {
+      "id": "black-death-spread",
+      "layer": "routes",
+      "title": "黑死病传播 · 黑海港口至地中海与西欧",
+      "date": "1347–1351 年",
+      "summary": "瘟疫沿贸易与航运网络传播，1347 年前后抵达地中海港口，随后扩散至西欧与北欧。线路概括传播节点，不代表唯一传播路径。",
+      "source": "https://www.britannica.com/event/Black-Death",
+      "publisher": "大英百科全书",
+      "route": [
+        [
+          44.72,
+          37.77
+        ],
+        [
+          41.01,
+          28.98
+        ],
+        [
+          37.98,
+          23.73
+        ],
+        [
+          41.9,
+          12.5
+        ],
+        [
+          43.3,
+          5.37
+        ],
+        [
+          41.38,
+          2.17
+        ],
+        [
+          48.86,
+          2.35
+        ],
+        [
+          51.51,
+          -0.13
+        ],
+        [
+          55.68,
+          12.57
+        ]
+      ],
+      "start": 1347,
+      "end": 1351,
+      "regions": [
+        "england",
+        "france"
+      ]
+    },
+    {
+      "id": "napoleon-russia-campaign",
+      "layer": "routes",
+      "title": "拿破仑远征俄国 · 涅曼河至莫斯科",
+      "date": "1812 年",
+      "summary": "法军越过涅曼河进入俄罗斯，经维尔纽斯、斯摩棱斯克推进至莫斯科，撤退路线与进军路线不同。图示仅为东进主轴。",
+      "source": "https://www.britannica.com/event/French-invasion-of-Russia-1812",
+      "publisher": "大英百科全书",
+      "route": [
+        [
+          54.9,
+          23.9
+        ],
+        [
+          54.69,
+          25.28
+        ],
+        [
+          54.52,
+          30.42
+        ],
+        [
+          54.78,
+          32.05
+        ],
+        [
+          55.76,
+          37.62
+        ]
+      ],
+      "start": 1812,
+      "end": 1812,
+      "regions": [
+        "france",
+        "modern"
+      ],
+      "person": "napoleon"
+    },
+    {
+      "id": "normandy-allied-advance",
+      "layer": "routes",
+      "title": "诺曼底登陆后盟军向巴黎推进",
+      "date": "1944 年",
+      "summary": "盟军于诺曼底登陆后突破滩头阵地，向巴黎和法国北部推进。该线概括西欧战场的主要西向东推进方向。",
+      "source": "https://www.iwm.org.uk/history/what-happened-on-d-day",
+      "publisher": "帝国战争博物馆",
+      "route": [
+        [
+          49.34,
+          -0.55
+        ],
+        [
+          48.85,
+          2.35
+        ],
+        [
+          49.9,
+          2.3
+        ],
+        [
+          50.63,
+          3.06
+        ],
+        [
+          51.22,
+          4.4
+        ],
+        [
+          52.09,
+          5.12
+        ]
+      ],
+      "start": 1944,
+      "end": 1944,
+      "regions": [
+        "modern"
+      ]
+    },
+    {
+      "id": "activity-aristagoras",
+      "layer": "routes",
+      "regions": [
+        "greece"
+      ],
+      "start": -508,
+      "end": -508,
+      "person": "aristagoras",
+      "title": "阿里斯塔戈拉斯 · 军事与外交活动轨迹",
+      "date": "前 508 年—前 508 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "ionian-revolt",
+        "sardis-burns"
+      ],
+      "route": [
+        [
+          37.53,
+          27.279
+        ],
+        [
+          38.488,
+          28.04
+        ]
+      ]
+    },
+    {
+      "id": "activity-darius1",
+      "layer": "routes",
+      "regions": [
+        "greece"
+      ],
+      "start": -508,
+      "end": -490,
+      "person": "darius1",
+      "title": "大流士一世 · 军事与外交活动轨迹",
+      "date": "前 508 年—前 490 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "ionian-revolt",
+        "sardis-burns",
+        "marathon-battle"
+      ],
+      "route": [
+        [
+          37.53,
+          27.279
+        ],
+        [
+          38.488,
+          28.04
+        ],
+        [
+          38.115,
+          23.974
+        ]
+      ]
+    },
+    {
+      "id": "activity-xerxes",
+      "layer": "routes",
+      "regions": [
+        "greece",
+        "persia"
+      ],
+      "start": -480,
+      "end": -480,
+      "person": "xerxes",
+      "title": "薛西斯一世 · 军事与外交活动轨迹",
+      "date": "前 480 年—前 480 年",
+      "summary": "依据项目已标注的 6 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "mycale-battle",
+        "salamis-battle",
+        "athens-sacked",
+        "thermopylae-battle",
+        "artemisium-battle",
+        "persia-xerxes"
+      ],
+      "route": [
+        [
+          37.659,
+          27.116
+        ],
+        [
+          37.951,
+          23.566
+        ],
+        [
+          37.971,
+          23.726
+        ],
+        [
+          38.796,
+          22.537
+        ],
+        [
+          39.031,
+          23.324
+        ],
+        [
+          40.196,
+          26.403
+        ]
+      ]
+    },
+    {
+      "id": "activity-themistocles",
+      "layer": "routes",
+      "regions": [
+        "greece"
+      ],
+      "start": -480,
+      "end": -480,
+      "person": "themistocles",
+      "title": "地米斯托克利 · 军事与外交活动轨迹",
+      "date": "前 480 年—前 480 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "salamis-battle",
+        "artemisium-battle"
+      ],
+      "route": [
+        [
+          37.951,
+          23.566
+        ],
+        [
+          39.031,
+          23.324
+        ]
+      ]
+    },
+    {
+      "id": "activity-cleon",
+      "layer": "routes",
+      "regions": [
+        "greece"
+      ],
+      "start": -431,
+      "end": -431,
+      "person": "cleon",
+      "title": "克里昂 · 军事与外交活动轨迹",
+      "date": "前 431 年—前 431 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "sphacteria-surrender",
+        "amphipolis-battle"
+      ],
+      "route": [
+        [
+          36.924,
+          21.674
+        ],
+        [
+          40.824,
+          23.845
+        ]
+      ]
+    },
+    {
+      "id": "activity-nicias",
+      "layer": "routes",
+      "regions": [
+        "greece"
+      ],
+      "start": -431,
+      "end": -415,
+      "person": "nicias",
+      "title": "尼基阿斯 · 军事与外交活动轨迹",
+      "date": "前 431 年—前 415 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "peace-nicias",
+        "syracuse-defeat",
+        "sicilian-expedition"
+      ],
+      "route": [
+        [
+          37.082,
+          22.429
+        ],
+        [
+          37.063,
+          15.29
+        ],
+        [
+          37.975,
+          23.722
+        ]
+      ]
+    },
+    {
+      "id": "activity-lysander",
+      "layer": "routes",
+      "regions": [
+        "greece"
+      ],
+      "start": -415,
+      "end": -415,
+      "person": "lysander",
+      "title": "莱山德 · 军事与外交活动轨迹",
+      "date": "前 415 年—前 415 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "athens-surrender",
+        "aegospotami-battle"
+      ],
+      "route": [
+        [
+          37.975,
+          23.722
+        ],
+        [
+          40.376,
+          26.711
+        ]
+      ]
+    },
+    {
+      "id": "activity-epaminondas",
+      "layer": "routes",
+      "regions": [
+        "greece"
+      ],
+      "start": -399,
+      "end": -399,
+      "person": "epaminondas",
+      "title": "伊巴密浓达 · 军事与外交活动轨迹",
+      "date": "前 399 年—前 399 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "mantinea-battle",
+        "leuctra-battle"
+      ],
+      "route": [
+        [
+          37.619,
+          22.393
+        ],
+        [
+          38.251,
+          23.157
+        ]
+      ]
+    },
+    {
+      "id": "activity-darius3",
+      "layer": "routes",
+      "regions": [
+        "greece",
+        "persia"
+      ],
+      "start": -334,
+      "end": -331,
+      "person": "darius3",
+      "title": "大流士三世 · 军事与外交活动轨迹",
+      "date": "前 334 年—前 331 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "gaugamela-battle",
+        "issus-battle",
+        "persia-gaugamela"
+      ],
+      "route": [
+        [
+          36.559,
+          43.44
+        ],
+        [
+          36.814,
+          36.178
+        ],
+        [
+          36.559,
+          43.44
+        ]
+      ]
+    },
+    {
+      "id": "activity-seleucus1",
+      "layer": "routes",
+      "regions": [
+        "greece"
+      ],
+      "start": -323,
+      "end": -301,
+      "person": "seleucus1",
+      "title": "塞琉古一世 · 军事与外交活动轨迹",
+      "date": "前 323 年—前 301 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "seleucus-returns",
+        "ipsus-battle"
+      ],
+      "route": [
+        [
+          32.543,
+          44.423
+        ],
+        [
+          38.86,
+          30.91
+        ]
+      ]
+    },
+    {
+      "id": "activity-demetrius1",
+      "layer": "routes",
+      "regions": [
+        "greece"
+      ],
+      "start": -323,
+      "end": -301,
+      "person": "demetrius1",
+      "title": "德米特里一世 · 军事与外交活动轨迹",
+      "date": "前 323 年—前 301 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "rhodes-siege",
+        "ipsus-battle"
+      ],
+      "route": [
+        [
+          36.451,
+          28.226
+        ],
+        [
+          38.86,
+          30.91
+        ]
+      ]
+    },
+    {
+      "id": "activity-antiochus3",
+      "layer": "routes",
+      "regions": [
+        "greece"
+      ],
+      "start": -200,
+      "end": -200,
+      "person": "antiochus3",
+      "title": "安条克三世 · 军事与外交活动轨迹",
+      "date": "前 200 年—前 200 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "apamea-treaty",
+        "magnesia-battle"
+      ],
+      "route": [
+        [
+          38.064,
+          30.166
+        ],
+        [
+          38.6,
+          27.43
+        ]
+      ]
+    },
+    {
+      "id": "activity-antony",
+      "layer": "routes",
+      "regions": [
+        "greece",
+        "rome"
+      ],
+      "start": -31,
+      "end": -31,
+      "person": "antony",
+      "title": "马克·安东尼 · 军事与外交活动轨迹",
+      "date": "前 31 年—前 31 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "actium-battle",
+        "philippi-battles"
+      ],
+      "route": [
+        [
+          38.946,
+          20.765
+        ],
+        [
+          41.013,
+          24.286
+        ]
+      ]
+    },
+    {
+      "id": "activity-octavian",
+      "layer": "routes",
+      "regions": [
+        "greece",
+        "rome",
+        "empire"
+      ],
+      "start": -31,
+      "end": 9,
+      "person": "octavian",
+      "title": "屋大维 · 军事与外交活动轨迹",
+      "date": "前 31 年—9 年",
+      "summary": "依据项目已标注的 4 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "actium-battle",
+        "philippi-battles",
+        "alpine-campaigns",
+        "teutoburg"
+      ],
+      "route": [
+        [
+          38.946,
+          20.765
+        ],
+        [
+          41.013,
+          24.286
+        ],
+        [
+          49.999,
+          8.264
+        ],
+        [
+          52.407,
+          8.128
+        ]
+      ]
+    },
+    {
+      "id": "activity-scipio",
+      "layer": "routes",
+      "regions": [
+        "rome"
+      ],
+      "start": -201,
+      "end": -201,
+      "person": "scipio",
+      "title": "大西庇阿 · 军事与外交活动轨迹",
+      "date": "前 201 年—前 201 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "zama-battle",
+        "punic-peace"
+      ],
+      "route": [
+        [
+          36.1,
+          9.28
+        ],
+        [
+          36.853,
+          10.326
+        ]
+      ]
+    },
+    {
+      "id": "activity-scipio-aemilianus",
+      "layer": "routes",
+      "regions": [
+        "rome"
+      ],
+      "start": -146,
+      "end": -133,
+      "person": "scipio-aemilianus",
+      "title": "小西庇阿 · 军事与外交活动轨迹",
+      "date": "前 146 年—前 133 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "carthage-fall",
+        "numantia-fall"
+      ],
+      "route": [
+        [
+          36.853,
+          10.326
+        ],
+        [
+          41.81,
+          -2.444
+        ]
+      ]
+    },
+    {
+      "id": "activity-pompey",
+      "layer": "routes",
+      "regions": [
+        "rome"
+      ],
+      "start": -63,
+      "end": -44,
+      "person": "pompey",
+      "title": "庞培 · 军事与外交活动轨迹",
+      "date": "前 63 年—前 44 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "pompey-jerusalem",
+        "pharsalus-battle",
+        "rubicon-crossing"
+      ],
+      "route": [
+        [
+          31.778,
+          35.235
+        ],
+        [
+          39.307,
+          22.391
+        ],
+        [
+          44.142,
+          12.393
+        ]
+      ]
+    },
+    {
+      "id": "activity-arminius",
+      "layer": "routes",
+      "regions": [
+        "empire"
+      ],
+      "start": 9,
+      "end": 14,
+      "person": "arminius",
+      "title": "阿米尼乌斯 · 军事与外交活动轨迹",
+      "date": "9 年—14 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "teutoburg",
+        "germanicus-rhine"
+      ],
+      "route": [
+        [
+          52.407,
+          8.128
+        ],
+        [
+          49.999,
+          8.264
+        ]
+      ]
+    },
+    {
+      "id": "activity-vespasian",
+      "layer": "routes",
+      "regions": [
+        "empire"
+      ],
+      "start": 43,
+      "end": 80,
+      "person": "vespasian",
+      "title": "韦斯巴芗 · 军事与外交活动轨迹",
+      "date": "43 年—80 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "claudian-britain",
+        "second-temple-falls"
+      ],
+      "route": [
+        [
+          51.889,
+          0.9
+        ],
+        [
+          31.778,
+          35.236
+        ]
+      ]
+    },
+    {
+      "id": "activity-hadrian",
+      "layer": "routes",
+      "regions": [
+        "empire"
+      ],
+      "start": 117,
+      "end": 122,
+      "person": "hadrian",
+      "title": "哈德良 · 军事与外交活动轨迹",
+      "date": "117 年—122 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "trajan-parthia",
+        "bar-kokhba-revolt",
+        "hadrians-wall-built"
+      ],
+      "route": [
+        [
+          33.096,
+          44.581
+        ],
+        [
+          31.778,
+          35.236
+        ],
+        [
+          54.99,
+          -2.38
+        ]
+      ]
+    },
+    {
+      "id": "activity-septimius-severus",
+      "layer": "routes",
+      "regions": [
+        "empire"
+      ],
+      "start": 193,
+      "end": 212,
+      "person": "septimius-severus",
+      "title": "塞普蒂米乌斯·塞维鲁 · 军事与外交活动轨迹",
+      "date": "193 年—212 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "lugdunum-battle",
+        "severan-parthia"
+      ],
+      "route": [
+        [
+          45.76,
+          4.821
+        ],
+        [
+          33.096,
+          44.581
+        ]
+      ]
+    },
+    {
+      "id": "activity-gallienus",
+      "layer": "routes",
+      "regions": [
+        "empire"
+      ],
+      "start": 260,
+      "end": 272,
+      "person": "gallienus",
+      "title": "加里恩努斯 · 军事与外交活动轨迹",
+      "date": "260 年—272 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "valerian-captured",
+        "naissus-battle"
+      ],
+      "route": [
+        [
+          37.157,
+          38.789
+        ],
+        [
+          43.32,
+          21.895
+        ]
+      ]
+    },
+    {
+      "id": "activity-zenobia",
+      "layer": "routes",
+      "regions": [
+        "empire"
+      ],
+      "start": 272,
+      "end": 272,
+      "person": "zenobia",
+      "title": "芝诺比娅 · 军事与外交活动轨迹",
+      "date": "272 年—272 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "zenobia-egypt",
+        "palmyra-reconquered"
+      ],
+      "route": [
+        [
+          31.201,
+          29.918
+        ],
+        [
+          34.55,
+          38.268
+        ]
+      ]
+    },
+    {
+      "id": "activity-aurelian",
+      "layer": "routes",
+      "regions": [
+        "empire"
+      ],
+      "start": 272,
+      "end": 274,
+      "person": "aurelian",
+      "title": "奥勒良 · 军事与外交活动轨迹",
+      "date": "272 年—274 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "zenobia-egypt",
+        "palmyra-reconquered",
+        "gallic-reconquest"
+      ],
+      "route": [
+        [
+          31.201,
+          29.918
+        ],
+        [
+          34.55,
+          38.268
+        ],
+        [
+          48.956,
+          4.36
+        ]
+      ]
+    },
+    {
+      "id": "activity-constantine",
+      "layer": "routes",
+      "regions": [
+        "empire"
+      ],
+      "start": 312,
+      "end": 324,
+      "person": "constantine",
+      "title": "君士坦丁大帝 · 军事与外交活动轨迹",
+      "date": "312 年—324 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "milvian-victory",
+        "licinius-defeated"
+      ],
+      "route": [
+        [
+          41.936,
+          12.467
+        ],
+        [
+          41.009,
+          28.979
+        ]
+      ]
+    },
+    {
+      "id": "activity-jovian",
+      "layer": "routes",
+      "regions": [
+        "empire"
+      ],
+      "start": 363,
+      "end": 363,
+      "person": "jovian",
+      "title": "约维安 · 军事与外交活动轨迹",
+      "date": "363 年—363 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "julian-persia",
+        "nisibis-ceded"
+      ],
+      "route": [
+        [
+          33.096,
+          44.581
+        ],
+        [
+          37.071,
+          41.216
+        ]
+      ]
+    },
+    {
+      "id": "activity-gratian",
+      "layer": "routes",
+      "regions": [
+        "empire"
+      ],
+      "start": 378,
+      "end": 394,
+      "person": "gratian",
+      "title": "格拉提安 · 军事与外交活动轨迹",
+      "date": "378 年—394 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "adrianople-defeat",
+        "maximus-defeated"
+      ],
+      "route": [
+        [
+          41.676,
+          26.556
+        ],
+        [
+          45.88,
+          13.9
+        ]
+      ]
+    },
+    {
+      "id": "activity-cyrus-ii",
+      "layer": "routes",
+      "regions": [
+        "persia"
+      ],
+      "start": -550,
+      "end": -539,
+      "person": "cyrus-ii",
+      "title": "居鲁士二世 · 军事与外交活动轨迹",
+      "date": "前 550 年—前 539 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "persia-media",
+        "persia-babylon"
+      ],
+      "route": [
+        [
+          34.8,
+          48.521
+        ],
+        [
+          32.543,
+          44.423
+        ]
+      ]
+    },
+    {
+      "id": "activity-louis-xiv",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1661,
+      "end": 1702,
+      "person": "louis-xiv",
+      "title": "路易十四 · 军事与外交活动轨迹",
+      "date": "1661 年—1702 年",
+      "summary": "依据项目已标注的 8 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em-war-devolution",
+        "em3-devolution-end",
+        "em-dutch-war",
+        "em3-maastricht",
+        "em3-holland-invasion",
+        "em-grand-alliance",
+        "em-spanish-succession",
+        "em3-spanish-war-2"
+      ],
+      "route": [
+        [
+          50.85,
+          4.35
+        ],
+        [
+          52.1,
+          5.2
+        ],
+        [
+          50.85,
+          5.69
+        ],
+        [
+          52.37,
+          4.9
+        ],
+        [
+          50.0,
+          6.0
+        ],
+        [
+          40.4,
+          -3.7
+        ],
+        [
+          40.42,
+          -3.7
+        ]
+      ]
+    },
+    {
+      "id": "activity-vauban",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1661,
+      "end": 1678,
+      "person": "vauban",
+      "title": "沃邦 · 军事与外交活动轨迹",
+      "date": "1661 年—1678 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em-war-devolution",
+        "em-dutch-war",
+        "em3-maastricht"
+      ],
+      "route": [
+        [
+          50.85,
+          4.35
+        ],
+        [
+          52.1,
+          5.2
+        ],
+        [
+          50.85,
+          5.69
+        ]
+      ]
+    },
+    {
+      "id": "activity-marlborough",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1689,
+      "end": 1709,
+      "person": "marlborough",
+      "title": "马尔博罗公爵 · 军事与外交活动轨迹",
+      "date": "1689 年—1709 年",
+      "summary": "依据项目已标注的 4 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em-grand-alliance",
+        "em3-blenheim",
+        "em3-ramillies",
+        "em3-malplaquet"
+      ],
+      "route": [
+        [
+          50.0,
+          6.0
+        ],
+        [
+          48.62,
+          10.65
+        ],
+        [
+          50.63,
+          4.89
+        ],
+        [
+          50.43,
+          3.83
+        ]
+      ]
+    },
+    {
+      "id": "activity-eugene",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1689,
+      "end": 1709,
+      "person": "eugene",
+      "title": "欧根亲王 · 军事与外交活动轨迹",
+      "date": "1689 年—1709 年",
+      "summary": "依据项目已标注的 4 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em-grand-alliance",
+        "em3-blenheim",
+        "em3-turin",
+        "em3-malplaquet"
+      ],
+      "route": [
+        [
+          50.0,
+          6.0
+        ],
+        [
+          48.62,
+          10.65
+        ],
+        [
+          45.07,
+          7.69
+        ],
+        [
+          50.43,
+          3.83
+        ]
+      ]
+    },
+    {
+      "id": "activity-louis-xv",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1733,
+      "end": 1740,
+      "person": "louis-xv",
+      "title": "路易十五 · 军事与外交活动轨迹",
+      "date": "1733 年—1740 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em-poland-succession",
+        "em-austrian-succession"
+      ],
+      "route": [
+        [
+          52.0,
+          21.0
+        ],
+        [
+          50.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "id": "activity-maria-theresa",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1740,
+      "end": 1795,
+      "person": "maria-theresa",
+      "title": "玛丽亚·特蕾西亚 · 军事与外交活动轨迹",
+      "date": "1740 年—1795 年",
+      "summary": "依据项目已标注的 8 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em-austrian-succession",
+        "em3-austrian-war-2",
+        "em3-silesia-1",
+        "em3-silesia-2",
+        "em-seven-years",
+        "em3-leuthen",
+        "em-poland-1st",
+        "em-poland-3rd"
+      ],
+      "route": [
+        [
+          50.0,
+          15.0
+        ],
+        [
+          48.208,
+          16.373
+        ],
+        [
+          51.0,
+          17.0
+        ],
+        [
+          51.0,
+          10.0
+        ],
+        [
+          51.22,
+          16.85
+        ],
+        [
+          52.0,
+          23.0
+        ],
+        [
+          52.0,
+          21.0
+        ]
+      ]
+    },
+    {
+      "id": "activity-frederick-ii",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1740,
+      "end": 1795,
+      "person": "frederick-ii",
+      "title": "腓特烈二世 · 军事与外交活动轨迹",
+      "date": "1740 年—1795 年",
+      "summary": "依据项目已标注的 11 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em-austrian-succession",
+        "em3-austrian-war-2",
+        "em3-silesia-1",
+        "em3-silesia-2",
+        "em-seven-years",
+        "em3-rossbach",
+        "em3-leuthen",
+        "em3-minden",
+        "em-poland-1st",
+        "em-poland-2nd",
+        "em-poland-3rd"
+      ],
+      "route": [
+        [
+          50.0,
+          15.0
+        ],
+        [
+          48.208,
+          16.373
+        ],
+        [
+          51.0,
+          17.0
+        ],
+        [
+          51.0,
+          10.0
+        ],
+        [
+          51.13,
+          11.87
+        ],
+        [
+          51.22,
+          16.85
+        ],
+        [
+          52.29,
+          8.92
+        ],
+        [
+          52.0,
+          23.0
+        ],
+        [
+          52.0,
+          21.0
+        ]
+      ]
+    },
+    {
+      "id": "activity-catherine-ii",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1756,
+      "end": 1795,
+      "person": "catherine-ii",
+      "title": "叶卡捷琳娜二世 · 军事与外交活动轨迹",
+      "date": "1756 年—1795 年",
+      "summary": "依据项目已标注的 7 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em-catherine-coup",
+        "em3-catherine-coup-2",
+        "em3-russo-turkish",
+        "em3-navarino",
+        "em-poland-1st",
+        "em-poland-2nd",
+        "em-poland-3rd"
+      ],
+      "route": [
+        [
+          59.93,
+          30.33
+        ],
+        [
+          44.0,
+          34.0
+        ],
+        [
+          38.38,
+          26.13
+        ],
+        [
+          52.0,
+          23.0
+        ],
+        [
+          52.0,
+          21.0
+        ]
+      ]
+    },
+    {
+      "id": "activity-poniatowski",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1772,
+      "end": 1795,
+      "person": "poniatowski",
+      "title": "波尼亚托夫斯基 · 军事与外交活动轨迹",
+      "date": "1772 年—1795 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em-poland-1st",
+        "em-poland-2nd",
+        "em-poland-3rd"
+      ],
+      "route": [
+        [
+          52.0,
+          23.0
+        ],
+        [
+          52.0,
+          21.0
+        ]
+      ]
+    },
+    {
+      "id": "activity-murat",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1796,
+      "end": 1806,
+      "person": "murat",
+      "title": "缪拉 · 军事与外交活动轨迹",
+      "date": "1796 年—1806 年",
+      "summary": "依据项目已标注的 5 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em3-italy-1796",
+        "em-italy-campaign",
+        "em3-pyramids",
+        "em3-marengo-2",
+        "em-austerlitz"
+      ],
+      "route": [
+        [
+          45.0,
+          9.5
+        ],
+        [
+          45.46,
+          9.19
+        ],
+        [
+          30.04,
+          31.24
+        ],
+        [
+          44.9,
+          8.5
+        ],
+        [
+          49.15,
+          16.77
+        ]
+      ]
+    },
+    {
+      "id": "activity-alexander-i",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1805,
+      "end": 1812,
+      "person": "alexander-i",
+      "title": "亚历山大一世 · 军事与外交活动轨迹",
+      "date": "1805 年—1812 年",
+      "summary": "依据项目已标注的 5 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em3-austerlitz-2",
+        "em-austerlitz",
+        "em3-friedland-2",
+        "em-leipzig",
+        "em-invasion-russia"
+      ],
+      "route": [
+        [
+          49.15,
+          16.77
+        ],
+        [
+          54.5,
+          21.0
+        ],
+        [
+          51.34,
+          12.37
+        ],
+        [
+          55.0,
+          23.0
+        ]
+      ]
+    },
+    {
+      "id": "activity-ney",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1812,
+      "end": 1815,
+      "person": "ney",
+      "title": "内伊 · 军事与外交活动轨迹",
+      "date": "1812 年—1815 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em-invasion-russia",
+        "em-borodino",
+        "em-waterloo"
+      ],
+      "route": [
+        [
+          55.0,
+          23.0
+        ],
+        [
+          55.52,
+          35.82
+        ],
+        [
+          50.68,
+          4.41
+        ]
+      ]
+    },
+    {
+      "id": "activity-blucher",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1812,
+      "end": 1815,
+      "person": "blucher",
+      "title": "布吕歇尔 · 军事与外交活动轨迹",
+      "date": "1812 年—1815 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em-leipzig",
+        "em-waterloo"
+      ],
+      "route": [
+        [
+          51.34,
+          12.37
+        ],
+        [
+          50.68,
+          4.41
+        ]
+      ]
+    },
+    {
+      "id": "activity-cromwell",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1645,
+      "end": 1651,
+      "person": "cromwell",
+      "title": "克伦威尔 · 军事与外交活动轨迹",
+      "date": "1645 年—1651 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "ren-naseby",
+        "em3-worcester"
+      ],
+      "route": [
+        [
+          51.51,
+          -0.13
+        ],
+        [
+          52.19,
+          -2.22
+        ]
+      ]
+    },
+    {
+      "id": "activity-de-ruyter",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1665,
+      "end": 1666,
+      "person": "de-ruyter",
+      "title": "德·鲁伊特 · 军事与外交活动轨迹",
+      "date": "1665 年—1666 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em3-lowestoft",
+        "em3-four-days-battle"
+      ],
+      "route": [
+        [
+          52.48,
+          1.75
+        ],
+        [
+          50.8,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "activity-philip-v",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1702,
+      "end": 1720,
+      "person": "philip-v",
+      "title": "腓力五世 · 军事与外交活动轨迹",
+      "date": "1702 年—1720 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em3-spanish-war-2",
+        "em3-almanza",
+        "em3-war-quadruple-end"
+      ],
+      "route": [
+        [
+          40.42,
+          -3.7
+        ],
+        [
+          38.7,
+          -1.9
+        ],
+        [
+          40.42,
+          -3.7
+        ]
+      ]
+    },
+    {
+      "id": "activity-george-ii",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1742,
+      "end": 1745,
+      "person": "george-ii",
+      "title": "乔治二世 · 军事与外交活动轨迹",
+      "date": "1742 年—1745 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em3-dettingen",
+        "em3-culloden"
+      ],
+      "route": [
+        [
+          50.28,
+          8.85
+        ],
+        [
+          57.57,
+          -4.1
+        ]
+      ]
+    },
+    {
+      "id": "activity-charlie-edward",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1745,
+      "end": 1745,
+      "person": "charlie-edward",
+      "title": "查理·爱德华·斯图亚特 · 军事与外交活动轨迹",
+      "date": "1745 年—1745 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em3-jacobite-45",
+        "em3-culloden"
+      ],
+      "route": [
+        [
+          55.95,
+          -3.19
+        ],
+        [
+          57.57,
+          -4.1
+        ]
+      ]
+    },
+    {
+      "id": "activity-washington",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1775,
+      "end": 1778,
+      "person": "washington",
+      "title": "华盛顿 · 军事与外交活动轨迹",
+      "date": "1775 年—1778 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em3-battle-bunker",
+        "em3-trenton",
+        "em3-saratoga"
+      ],
+      "route": [
+        [
+          42.37,
+          -71.07
+        ],
+        [
+          40.22,
+          -74.76
+        ],
+        [
+          42.85,
+          -73.59
+        ]
+      ]
+    },
+    {
+      "id": "activity-archduke-charles",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1809,
+      "end": 1809,
+      "person": "archduke-charles",
+      "title": "卡尔大公 · 军事与外交活动轨迹",
+      "date": "1809 年—1809 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "em3-wagram-2",
+        "em3-asperpoll"
+      ],
+      "route": [
+        [
+          48.1,
+          16.5
+        ],
+        [
+          48.14,
+          16.42
+        ]
+      ]
+    },
+    {
+      "id": "activity-m-charles-martel",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 714,
+      "end": 732,
+      "person": "m-charles-martel",
+      "title": "查理·马特 · 军事与外交活动轨迹",
+      "date": "714 年—732 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-saxon-campaign",
+        "med-tours-battle"
+      ],
+      "route": [
+        [
+          50.94,
+          6.96
+        ],
+        [
+          47.39,
+          0.69
+        ]
+      ]
+    },
+    {
+      "id": "activity-m-charlemagne",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 768,
+      "end": 778,
+      "person": "m-charlemagne",
+      "title": "查理曼 · 军事与外交活动轨迹",
+      "date": "768 年—778 年",
+      "summary": "依据项目已标注的 4 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-alton-campaign",
+        "med-saxon-wars",
+        "med-pavia-siege",
+        "med-roncesvaux"
+      ],
+      "route": [
+        [
+          42.99,
+          -0.75
+        ],
+        [
+          50.94,
+          6.96
+        ],
+        [
+          45.18,
+          9.15
+        ],
+        [
+          42.99,
+          -0.75
+        ]
+      ]
+    },
+    {
+      "id": "activity-m-otto2",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 962,
+      "end": 962,
+      "person": "m-otto2",
+      "title": "奥托二世 · 军事与外交活动轨迹",
+      "date": "962 年—962 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-capo-colonna",
+        "med-slavic-uprising"
+      ],
+      "route": [
+        [
+          40.85,
+          14.27
+        ],
+        [
+          52.13,
+          11.64
+        ]
+      ]
+    },
+    {
+      "id": "activity-m-harold",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1066,
+      "end": 1066,
+      "person": "m-harold",
+      "title": "哈罗德二世 · 军事与外交活动轨迹",
+      "date": "1066 年—1066 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-hastings",
+        "med-stamford-bridge"
+      ],
+      "route": [
+        [
+          50.85,
+          0.57
+        ],
+        [
+          53.99,
+          -1.34
+        ]
+      ]
+    },
+    {
+      "id": "activity-m-innocent3",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1202,
+      "end": 1209,
+      "person": "m-innocent3",
+      "title": "英诺森三世 · 军事与外交活动轨迹",
+      "date": "1202 年—1209 年",
+      "summary": "依据项目已标注的 4 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-constantinople-sack",
+        "med-zara-siege",
+        "med-muret-battle",
+        "med-béziers-massacre"
+      ],
+      "route": [
+        [
+          41.01,
+          28.98
+        ],
+        [
+          45.44,
+          12.32
+        ],
+        [
+          43.55,
+          1.68
+        ],
+        [
+          43.93,
+          2.15
+        ]
+      ]
+    },
+    {
+      "id": "activity-m-louis8",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1209,
+      "end": 1215,
+      "person": "m-louis8",
+      "title": "路易八世 · 军事与外交活动轨迹",
+      "date": "1209 年—1215 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-toulouse-capture",
+        "med-baron-war"
+      ],
+      "route": [
+        [
+          43.6,
+          1.44
+        ],
+        [
+          51.507,
+          -0.128
+        ]
+      ]
+    },
+    {
+      "id": "activity-m-john-eng",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1214,
+      "end": 1215,
+      "person": "m-john-eng",
+      "title": "约翰王 · 军事与外交活动轨迹",
+      "date": "1214 年—1215 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-bouvines",
+        "med-baron-war"
+      ],
+      "route": [
+        [
+          50.51,
+          3.24
+        ],
+        [
+          51.507,
+          -0.128
+        ]
+      ]
+    },
+    {
+      "id": "activity-philip4",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1285,
+      "end": 1285,
+      "person": "philip4",
+      "title": "腓力四世 · 军事与外交活动轨迹",
+      "date": "1285 年—1285 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-philip-boniface-conflict",
+        "med-flanders-campaign"
+      ],
+      "route": [
+        [
+          41.9,
+          12.5
+        ],
+        [
+          51.05,
+          3.72
+        ]
+      ]
+    },
+    {
+      "id": "activity-m-edward3",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1337,
+      "end": 1356,
+      "person": "m-edward3",
+      "title": "爱德华三世 · 军事与外交活动轨迹",
+      "date": "1337 年—1356 年",
+      "summary": "依据项目已标注的 5 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-hundred-years-war",
+        "med-sluys-naval",
+        "med-crecy",
+        "med-calais-siege",
+        "med-poitiers"
+      ],
+      "route": [
+        [
+          48.857,
+          2.352
+        ],
+        [
+          51.21,
+          3.22
+        ],
+        [
+          50.11,
+          1.57
+        ],
+        [
+          50.95,
+          1.85
+        ],
+        [
+          46.58,
+          0.34
+        ]
+      ]
+    },
+    {
+      "id": "activity-m-philip6",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1337,
+      "end": 1346,
+      "person": "m-philip6",
+      "title": "腓力六世 · 军事与外交活动轨迹",
+      "date": "1337 年—1346 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-hundred-years-war",
+        "med-sluys-naval",
+        "med-crecy"
+      ],
+      "route": [
+        [
+          48.857,
+          2.352
+        ],
+        [
+          51.21,
+          3.22
+        ],
+        [
+          50.11,
+          1.57
+        ]
+      ]
+    },
+    {
+      "id": "activity-m-henry5",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1415,
+      "end": 1415,
+      "person": "m-henry5",
+      "title": "亨利五世 · 军事与外交活动轨迹",
+      "date": "1415 年—1415 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-agincourt",
+        "med-harfleur-siege"
+      ],
+      "route": [
+        [
+          50.13,
+          2.14
+        ],
+        [
+          50.95,
+          1.85
+        ]
+      ]
+    },
+    {
+      "id": "activity-charles7",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1435,
+      "end": 1453,
+      "person": "charles7",
+      "title": "查理七世 · 军事与外交活动轨迹",
+      "date": "1435 年—1453 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "med-castillon",
+        "med-formigny",
+        "med-war-end-1453"
+      ],
+      "route": [
+        [
+          44.78,
+          -0.05
+        ],
+        [
+          49.15,
+          -1.2
+        ],
+        [
+          44.84,
+          -0.58
+        ]
+      ]
+    },
+    {
+      "id": "activity-ren-charles5",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1525,
+      "end": 1555,
+      "person": "ren-charles5",
+      "title": "查理五世 · 军事与外交活动轨迹",
+      "date": "1525 年—1555 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "ren-pavia",
+        "ren-augsburg-peace"
+      ],
+      "route": [
+        [
+          45.46,
+          9.19
+        ],
+        [
+          48.37,
+          10.9
+        ]
+      ]
+    },
+    {
+      "id": "activity-ren-suleiman",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1526,
+      "end": 1529,
+      "person": "ren-suleiman",
+      "title": "苏莱曼一世 · 军事与外交活动轨迹",
+      "date": "1526 年—1529 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "ren-mohacs",
+        "ren-siege-vienna"
+      ],
+      "route": [
+        [
+          46.0,
+          18.7
+        ],
+        [
+          48.21,
+          16.37
+        ]
+      ]
+    },
+    {
+      "id": "activity-ren-philip2",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1559,
+      "end": 1615,
+      "person": "ren-philip2",
+      "title": "腓力二世 · 军事与外交活动轨迹",
+      "date": "1559 年—1615 年",
+      "summary": "依据项目已标注的 7 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "ren-cateau-cambresis",
+        "ren-eighty-years-war",
+        "ren-lepanto",
+        "ren-armada-gravelines",
+        "ren-franco-spanish-war",
+        "ren-peace-vervins",
+        "ren-treaty-pavia"
+      ],
+      "route": [
+        [
+          50.06,
+          3.41
+        ],
+        [
+          50.85,
+          4.35
+        ],
+        [
+          45.44,
+          12.32
+        ],
+        [
+          50.95,
+          1.85
+        ],
+        [
+          48.86,
+          2.35
+        ],
+        [
+          45.07,
+          7.69
+        ]
+      ]
+    },
+    {
+      "id": "activity-ren-catherine-medici",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1562,
+      "end": 1570,
+      "person": "ren-catherine-medici",
+      "title": "凯瑟琳·德·美第奇 · 军事与外交活动轨迹",
+      "date": "1562 年—1570 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "ren-vassy-massacre",
+        "ren-huguenot-wars",
+        "ren-peace-saint-germain"
+      ],
+      "route": [
+        [
+          48.85,
+          3.92
+        ],
+        [
+          48.86,
+          2.35
+        ],
+        [
+          48.9,
+          2.1
+        ]
+      ]
+    },
+    {
+      "id": "activity-ren-henry4",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1595,
+      "end": 1598,
+      "person": "ren-henry4",
+      "title": "亨利四世 · 军事与外交活动轨迹",
+      "date": "1595 年—1598 年",
+      "summary": "依据项目已标注的 3 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "ren-battle-fontaine",
+        "ren-franco-spanish-war",
+        "ren-peace-vervins"
+      ],
+      "route": [
+        [
+          47.32,
+          5.04
+        ],
+        [
+          48.86,
+          2.35
+        ]
+      ]
+    },
+    {
+      "id": "activity-ren-richelieu",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1627,
+      "end": 1627,
+      "person": "ren-richelieu",
+      "title": "黎塞留 · 军事与外交活动轨迹",
+      "date": "1627 年—1627 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "ren-siege-larochelle",
+        "ren-huguenot-privileges"
+      ],
+      "route": [
+        [
+          46.16,
+          -1.15
+        ],
+        [
+          48.86,
+          2.35
+        ]
+      ]
+    },
+    {
+      "id": "activity-ren-gustav-adolf",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 1630,
+      "end": 1631,
+      "person": "ren-gustav-adolf",
+      "title": "古斯塔夫二世·阿道夫 · 军事与外交活动轨迹",
+      "date": "1630 年—1631 年",
+      "summary": "依据项目已标注的 2 个战争与外交事件地点按年代串联。它展示人物活动节点之间的大致空间关系，不代表史料记载的连续行军路线；同年事件的先后与路线细节可能无法确定。",
+      "publisher": "依据项目事件条目地点串联；具体节点可打开查看各条史料来源。",
+      "evidenceEvents": [
+        "ren-gustavus-landing",
+        "ren-breitenfeld"
+      ],
+      "route": [
+        [
+          51.05,
+          13.74
+        ],
+        [
+          51.37,
+          12.2
+        ]
+      ]
+    },
+    {
+      "id": "activity-yamnaya-westward",
+      "layer": "routes",
+      "regions": [
+        "greece",
+        "rome"
+      ],
+      "start": -2900,
+      "end": -2300,
+      "title": "颜那亚草原人群西向扩散走廊",
+      "date": "约前 2900–前 2300 年",
+      "summary": "古 DNA 研究显示，草原相关祖源在第三千纪前半叶扩散进入欧洲多地。图示为宽泛的西向走廊，不应理解为单一族群的一次迁徙或确定道路。",
+      "source": "https://doi.org/10.1126/science.aat7650",
+      "publisher": "Haak 等，《Science》，2015",
+      "route": [
+        [
+          48,
+          37
+        ],
+        [
+          47,
+          30
+        ],
+        [
+          46,
+          24
+        ],
+        [
+          48,
+          19
+        ],
+        [
+          50,
+          14
+        ],
+        [
+          52,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "activity-bell-beaker-britain",
+      "layer": "routes",
+      "regions": [
+        "england",
+        "france"
+      ],
+      "start": -2500,
+      "end": -2200,
+      "title": "贝尔烧杯文化进入不列颠的海峡联系",
+      "date": "约前 2500–前 2200 年",
+      "summary": "贝尔烧杯文化及相关人口交流横跨欧洲。图示强调莱茵河下游至不列颠的海峡联系；考古文化传播并不等同于一条可精确复原的迁徙路线。",
+      "source": "https://doi.org/10.1038/nature25738",
+      "publisher": "Olalde 等，《Nature》，2018",
+      "route": [
+        [
+          50.08,
+          8.24
+        ],
+        [
+          51.22,
+          4.4
+        ],
+        [
+          51.05,
+          2.55
+        ],
+        [
+          50.95,
+          1.86
+        ],
+        [
+          51.51,
+          -0.12
+        ]
+      ]
+    },
+    {
+      "id": "activity-aegean-bronze-trade",
+      "layer": "routes",
+      "regions": [
+        "greece"
+      ],
+      "start": -3000,
+      "end": -1450,
+      "title": "青铜时代爱琴海岛屿航运与交换网络",
+      "date": "约前 3000–前 1450 年",
+      "summary": "克里特、基克拉泽斯群岛与希腊本土遗址体现持续的海上联系。该线是代表性航运网络示意，不表示已知的单一航程。",
+      "source": "https://www.metmuseum.org/toah/hd/mino/hd_mino.htm",
+      "publisher": "大都会艺术博物馆 · 米诺斯文明",
+      "route": [
+        [
+          35.3,
+          25.16
+        ],
+        [
+          36.9,
+          25.63
+        ],
+        [
+          37.69,
+          26.94
+        ],
+        [
+          36.4,
+          25.4
+        ],
+        [
+          37.98,
+          23.72
+        ],
+        [
+          37.06,
+          15.29
+        ]
+      ]
+    },
+    {
+      "id": "activity-phoenician-colonization",
+      "layer": "routes",
+      "regions": [
+        "greece",
+        "rome"
+      ],
+      "start": -1000,
+      "end": -500,
+      "title": "腓尼基人与西地中海殖民航线",
+      "date": "约前 1000–前 500 年",
+      "summary": "腓尼基商人与移民在地中海沿岸建立据点，迦太基成为重要枢纽。图示为东地中海至北非、伊比利亚的主要海上联系概略。",
+      "source": "https://www.metmuseum.org/toah/hd/phoe/hd_phoe.htm",
+      "publisher": "大都会艺术博物馆 · 腓尼基艺术",
+      "route": [
+        [
+          33.9,
+          35.5
+        ],
+        [
+          36.85,
+          11.1
+        ],
+        [
+          37.6,
+          14.02
+        ],
+        [
+          36.85,
+          10.33
+        ],
+        [
+          36.72,
+          -4.42
+        ],
+        [
+          37.17,
+          -3.6
+        ]
+      ]
+    },
+    {
+      "id": "activity-silk-road-europe",
+      "layer": "routes",
+      "regions": [
+        "persia",
+        "rome",
+        "france"
+      ],
+      "start": -200,
+      "end": 1500,
+      "title": "丝绸之路西段 · 中亚至地中海东岸",
+      "date": "前 2 世纪至 15 世纪",
+      "summary": "欧亚陆路贸易由多条路线和中转网络组成，随政局、季节与商品变化。此线只概括中亚经伊朗与两河流域通往东地中海的西段走廊。",
+      "source": "https://en.unesco.org/silkroad/about-silk-road",
+      "publisher": "联合国教科文组织 · 丝绸之路",
+      "route": [
+        [
+          41.31,
+          69.28
+        ],
+        [
+          39.65,
+          66.96
+        ],
+        [
+          37.13,
+          68.42
+        ],
+        [
+          36.56,
+          43.44
+        ],
+        [
+          32.54,
+          44.42
+        ],
+        [
+          33.27,
+          35.2
+        ],
+        [
+          41.01,
+          28.98
+        ]
+      ]
+    },
+    {
+      "id": "activity-amber-road",
+      "layer": "routes",
+      "regions": [
+        "rome",
+        "france"
+      ],
+      "start": -1000,
+      "end": 400,
+      "title": "琥珀之路 · 波罗的海至亚得里亚海",
+      "date": "约前 1000 年至公元 4 世纪",
+      "summary": "考古发现显示，波罗的海琥珀沿中欧多条陆路南运至罗马世界。图示为一条常见的南北向交流走廊，并非唯一道路。",
+      "source": "https://www.britannica.com/topic/Amber-Road",
+      "publisher": "大英百科全书 · 琥珀之路",
+      "route": [
+        [
+          54.35,
+          18.65
+        ],
+        [
+          52.23,
+          21.01
+        ],
+        [
+          50.08,
+          14.44
+        ],
+        [
+          48.21,
+          16.37
+        ],
+        [
+          46.05,
+          14.51
+        ],
+        [
+          45.44,
+          12.32
+        ]
+      ]
+    },
+    {
+      "id": "activity-greek-colonization",
+      "layer": "routes",
+      "regions": [
+        "greece",
+        "rome"
+      ],
+      "start": -750,
+      "end": -500,
+      "title": "古希腊海外移居 · 爱琴海至黑海与西西里",
+      "date": "约前 750–前 500 年",
+      "summary": "古希腊城邦在黑海、意大利南部与西西里建立殖民地。此线连接若干代表性区域，表达移居和海上交通方向，不表示单次航行。",
+      "source": "https://www.metmuseum.org/toah/hd/gcol/hd_gcol.htm",
+      "publisher": "大都会艺术博物馆 · 古希腊殖民",
+      "route": [
+        [
+          37.98,
+          23.72
+        ],
+        [
+          40.64,
+          22.94
+        ],
+        [
+          41.01,
+          28.98
+        ],
+        [
+          41.29,
+          36.33
+        ],
+        [
+          37.06,
+          15.29
+        ],
+        [
+          40.42,
+          14.25
+        ],
+        [
+          43.77,
+          11.25
+        ]
+      ]
+    },
+    {
+      "id": "activity-via-egratia",
+      "layer": "routes",
+      "regions": [
+        "rome",
+        "persia"
+      ],
+      "start": -146,
+      "end": 600,
+      "title": "埃格纳提亚大道 · 亚得里亚海至君士坦丁堡",
+      "date": "前 2 世纪起",
+      "summary": "罗马修建的埃格纳提亚大道连接亚得里亚海东岸与君士坦丁堡，是巴尔干的重要陆路通道。线路按主要城市概略绘制。",
+      "source": "https://www.britannica.com/topic/Via-Egnatia",
+      "publisher": "大英百科全书 · 埃格纳提亚大道",
+      "route": [
+        [
+          41.12,
+          20.08
+        ],
+        [
+          41.33,
+          19.82
+        ],
+        [
+          40.64,
+          22.94
+        ],
+        [
+          41.13,
+          24.88
+        ],
+        [
+          41.01,
+          28.98
+        ]
+      ]
+    },
+    {
+      "id": "activity-trans-saharan-to-maghreb",
+      "layer": "routes",
+      "regions": [
+        "france"
+      ],
+      "start": 700,
+      "end": 1600,
+      "title": "撒哈拉商路北段 · 西非至马格里布",
+      "date": "约 8–16 世纪",
+      "summary": "跨撒哈拉贸易由多条沙漠路线、绿洲与北非港口网络组成。图示仅显示西撒哈拉至马格里布的概略联系，涉及欧洲—非洲互动。",
+      "source": "https://www.britannica.com/topic/trans-Saharan-trade",
+      "publisher": "大英百科全书 · 跨撒哈拉贸易",
+      "route": [
+        [
+          16.77,
+          -3.01
+        ],
+        [
+          23.7,
+          -15.96
+        ],
+        [
+          27.15,
+          -13.2
+        ],
+        [
+          31.63,
+          -8.0
+        ],
+        [
+          34.02,
+          -6.84
+        ]
+      ]
+    },
+    {
+      "id": "activity-portuguese-atlantic",
+      "layer": "routes",
+      "regions": [
+        "france",
+        "modern"
+      ],
+      "start": 1400,
+      "end": 1600,
+      "title": "葡萄牙大西洋航路 · 伊比利亚至亚速尔与西非",
+      "date": "15–16 世纪",
+      "summary": "葡萄牙航海扩展依赖沿岸航行、岛屿补给与逐步拓展的远洋航线。图示概括伊比利亚至大西洋岛屿和西非沿岸的方向。",
+      "source": "https://www.britannica.com/topic/Portuguese-exploration",
+      "publisher": "大英百科全书 · 葡萄牙探险",
+      "route": [
+        [
+          38.72,
+          -9.14
+        ],
+        [
+          37.74,
+          -25.67
+        ],
+        [
+          32.65,
+          -16.91
+        ],
+        [
+          28.12,
+          -15.43
+        ],
+        [
+          14.69,
+          -17.45
+        ]
+      ]
     }
   ]
 }

@@ -7,7 +7,7 @@ const definitions = {
   events: ["历史事件", "革命、条约、政变、文物条目", false],
   people: ["历史人物", "出生地、活动区域、重要地点", false],
   places: ["历史城市与古迹", "城市、遗址、历史建筑", true],
-  routes: ["贸易与迁徙路线", "商路、民族迁徙、文化传播", false],
+  routes: ["贸易、迁徙与人物行动路线", "商路、民族迁徙、文化传播", false],
 };
 
 const iconPaths = {
@@ -163,15 +163,39 @@ export function renderHistoryMarkers(layers, map, entries) {
   return markers;
 }
 
+function addRouteEndpoint(position, kind, title, pane, group) {
+  const label = kind === "start" ? "起点" : "终点";
+  const marker = L.marker(position, {
+    pane,
+    interactive: false,
+    keyboard: false,
+    icon: L.divIcon({
+      className: `history-route-endpoint history-route-${kind}`,
+      html: `<span aria-hidden="true"></span>`,
+      iconSize: [18, 18],
+      iconAnchor: [9, 9],
+    }),
+    title: `${label} · ${title}`,
+  });
+  marker.addTo(group);
+}
+
 export function addHistoricalShape(shape, group, open) {
+  const isRoute = !!shape.route;
+  const routeStyle = isRoute && shape.layer === "routes";
   const style = {
     pane: `history-${shape.layer}`,
-    className: `history-shape layer-${shape.layer}`,
-    color: "currentColor",
+    className: `history-shape layer-${shape.layer}${routeStyle ? " history-route-line" : ""}`,
+    color: routeStyle ? "#b9362b" : "currentColor",
     fillColor: "currentColor",
-    dashArray: shape.route ? "7 5" : "4 4",
-    weight: shape.route ? 2.5 : 1.4,
+    dashArray: isRoute && !routeStyle ? "7 5" : shape.area ? "4 4" : null,
+    weight: routeStyle ? 4 : isRoute ? 2.5 : 1.4,
+    opacity: routeStyle ? 1 : 0.9,
     fillOpacity: shape.layer === "culture" ? 0.22 : 0.12,
+    ...(routeStyle ? {
+      // SVG paint-order keeps the white casing beneath the red route stroke.
+      className: "history-shape layer-routes history-route-line",
+    } : {}),
   };
   const geometry = shape.area
     ? L.polygon(shape.area, style)
@@ -193,6 +217,17 @@ export function addHistoricalShape(shape, group, open) {
     })
     .addTo(group);
   if (!shape.route) return;
+
+  if (routeStyle && shape.route.length > 1) {
+    addRouteEndpoint(shape.route[0], "start", shape.title, style.pane, group);
+    addRouteEndpoint(
+      shape.route[shape.route.length - 1],
+      "end",
+      shape.title,
+      style.pane,
+      group,
+    );
+  }
 
   const positions = shape.route.map((point) =>
     L.CRS.EPSG3857.project(L.latLng(point)),

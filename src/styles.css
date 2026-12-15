@@ -274,8 +274,8 @@ h1 {
 }
 .layer-routes .history-layer-name::after {
   height: 0;
-  border-width: 2px 0 0;
-  border-style: dashed;
+  border-width: 3px 0 0;
+  border-style: solid;
 }
 .map-controls {
   position: absolute;
@@ -561,7 +561,7 @@ h1 {
 .layer-events { --layer-color: #903456; }
 .layer-people { --layer-color: #79591c; }
 .layer-places { --layer-color: #38505a; }
-.layer-routes { --layer-color: #1c7169; }
+.layer-routes { --layer-color: #b9362b; }
 .history-icon {
   display: block;
   color: var(--layer-color);
@@ -607,6 +607,17 @@ h1 {
   border: 4px solid transparent;
   border-right: 0;
   border-left: 8px solid currentColor;
+  filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 1px #fff);
+}
+.map .history-shape.history-route-line.leaflet-interactive {
+  stroke: #b9362b;
+  stroke-width: 4px;
+  paint-order: stroke;
+  filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 1px #fff);
+}
+.history-route-arrow.layer-routes {
+  color: #b9362b;
+  filter: drop-shadow(0 0 2px #fff);
 }
 .legend-item::before {
   content: "";
@@ -2774,4 +2785,27 @@ h1 {
    内部按钮的焦点环不受影响。 */
 .story-content #detail-panel:focus-visible {
   outline: none;
+}
+.history-route-endpoint {
+  display: grid;
+  place-items: center;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #b9362b;
+  box-shadow: 0 1px 4px #17202380;
+}
+.history-route-endpoint span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #fff;
+}
+.history-route-start {
+  width: 16px !important;
+  height: 16px !important;
+  margin: 1px;
+  background: #fff;
+}
+.history-route-start span {
+  background: #b9362b;
 }

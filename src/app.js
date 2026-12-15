@@ -346,6 +346,8 @@ const tagIconPaths = {
     "M12 2.2c-3.9 0-7 3.08-7 6.88 0 4.92 5.9 11.35 6.38 11.85a.87.87 0 0 0 1.24 0c.48-.5 6.38-6.93 6.38-11.85 0-3.8-3.1-6.88-7-6.88Zm0 9.45a2.57 2.57 0 1 1 0-5.14 2.57 2.57 0 0 1 0 5.14Z",
   person:
     "M12 3a4.1 4.1 0 1 1 0 8.2A4.1 4.1 0 0 1 12 3Zm0 10c4.9 0 8 2.6 8 6v2H4v-2c0-3.4 3.1-6 8-6Z",
+  event:
+    "M7 3h2v2h6V3h2v2h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2V3Zm-2 7v9h14v-9H5Zm2 2h4v2H7v-2Z",
   back: "M10.4 5 3.4 12l7 7 1.4-1.4-4.6-4.6H20v-2H7.2l4.6-4.6L10.4 5Z",
 };
 
@@ -560,8 +562,35 @@ function renderSelectionDetail() {
       item("h3", title),
       summaryParagraph(summary, sourceLink(selectedShape)),
     );
+    const evidence = (selectedShape.evidenceEvents ?? [])
+      .map((id) => events.find((record) => record.id === id))
+      .filter(Boolean);
+    if (evidence.length) {
+      const controls = evidence.slice(0, 4).map((record) =>
+        action(`${record.date} · ${record.title}`, "event", () =>
+          openEvent(record, true),
+        ),
+      );
+      if (evidence.length > 4) {
+        controls.push(
+          relatedMoreButton(
+            "event",
+            evidence.slice(4).map((record) => ({
+              name: `${record.date} · ${record.title}`,
+              note: record.place,
+              open: () => openEvent(record, true),
+            })),
+          ),
+        );
+      }
+      selectionDetail.append(
+        item("p", "路线依据 · 已标注事件地点", "eyebrow"),
+        tags(...controls),
+      );
+    }
     if (person) {
-      const relatedEvent = eventsAtSnapshot().find(({ id }) => id === eventId);
+      const relatedEvent =
+        evidence[0] ?? events.find(({ id }) => id === eventId);
       selectionDetail.append(
         tags(
           action(people[person].name, "person", () =>
@@ -772,7 +801,9 @@ function positionRelatedPopover(popover, anchor) {
 
 function openRelatedPopover(anchor, kind, entries) {
   closeRelatedPopover();
-  const title = kind === "place" ? "其他相关地点" : "其他相关人物";
+  const title =
+    { place: "其他相关地点", person: "其他相关人物", event: "路线依据事件" }[kind] ??
+    "相关条目";
   const popover = document.createElement("div");
   popover.className = "related-popover";
   popover.setAttribute("role", "dialog");
@@ -1098,6 +1129,15 @@ function locate(position) {
   map.setView(position, Math.max(map.getZoom(), 4.75), { animate: false });
 }
 
+function locatePersonRoute(personId) {
+  const route = historicalShapes.find(
+    (shape) => shape.person === personId && shape.route?.length,
+  )?.route;
+  if (!route) return false;
+  map.fitBounds(L.latLngBounds(route), { padding: [48, 48], animate: false });
+  return true;
+}
+
 function openPlace(id) {
   selectedShape = null;
   selectedPlace = id;
@@ -1116,6 +1156,14 @@ function openEvent(event, fromList = false) {
   }
   selectedEvent = event;
   selectedPerson = null;
+  if (historicalShapes.some(
+    (shape) =>
+      shape.person &&
+      event.people?.includes(shape.person) &&
+      shape.layer === "routes",
+  )) {
+    historyLayers.routes.group.addTo(map);
+  }
   selectedPersonLocation = null;
   selectedCountry = eventCountries(event).includes(selectedCountry)
     ? selectedCountry
@@ -1125,7 +1173,9 @@ function openEvent(event, fromList = false) {
   if (event.snapshot !== index || region !== focus) {
     showSnapshot(event.snapshot, true, region);
   } else renderSelection();
-  locate(event.position);
+  if (!locatePersonRoute(event.people?.find((id) =>
+    historicalShapes.some((shape) => shape.person === id && shape.layer === "routes"),
+  ))) locate(event.position);
   if (!fromList) revealDetails();
   else {
     details.focus({ preventScroll: true });
@@ -1141,7 +1191,14 @@ function openPerson(id, event, location = null) {
   selectedEvent = event;
   selectedPerson = id;
   selectedPersonLocation = location;
-  renderSelection();
+  if (historicalShapes.some(
+    (shape) => shape.person === id && shape.layer === "routes",
+  )) {
+    historyLayers.routes.group.addTo(map);
+  }
+  // Re-render shapes so person-specific activity routes appear immediately.
+  showSnapshot(index, true, focus);
+  locatePersonRoute(id);
   revealDetails();
 }
 
@@ -1152,6 +1209,9 @@ function openShape(shape) {
   selectedPerson = null;
   selectedShape = shape;
   renderSelection();
+  if (shape.route?.length) {
+    map.fitBounds(L.latLngBounds(shape.route), { padding: [48, 48], animate: false });
+  }
   revealDetails();
 }
 
@@ -1600,11 +1660,17 @@ function showSnapshot(next, preserveEvent = false, preferred = focus) {
   }
   const snapshotEventIds = new Set(eventsAtSnapshot().map(({ id }) => id));
   for (const shape of historicalShapes) {
+    const routePersonVisible =
+      shape.person &&
+      (selectedPerson === shape.person ||
+        selectedEvent?.people?.includes(shape.person));
+    const regions = shape.regions ?? (shape.region ? [shape.region] : []);
     const visible = shape.event
       ? snapshotEventIds.has(shape.event)
-      : shape.region === focus &&
-        years[index] >= shape.start &&
-        years[index] <= shape.end;
+      : routePersonVisible ||
+        regions.includes(focus) &&
+          years[index] >= shape.start &&
+          years[index] <= shape.end;
     if (visible) {
       addHistoricalShape(shape, historyLayers[shape.layer].group, () => openShape(shape));
     }
