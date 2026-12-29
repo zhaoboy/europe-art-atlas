@@ -1,236 +1,35 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>重绘欧洲 · 公元前 3000 年至 1993 年</title>
-    <meta
-      name="description"
-      content="按历史阶段查看古希腊、波斯、罗马、英法及近现代欧洲的疆域、事件与人物。"
-    />
-    <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
-    <link rel="stylesheet" href="src/styles.css" />
-  </head>
-  <body>
-    <main class="app-shell">
-      <header class="topbar">
-        <div class="brand-lockup">
-          <div class="brand-mark" aria-hidden="true">
-            <span></span><span></span><span></span>
-          </div>
-          <div class="brand-titles">
-            <p class="eyebrow">EUROPE REDRAWN</p>
-            <div class="brand-title-row">
-              <h1>重绘欧洲</h1>
-              <span class="brand-subtitle">
-                疆域变迁 <span class="brand-period">前 3000 年–1993 年</span>
-              </span>
-            </div>
-          </div>
-        </div>
-        <div class="topbar-actions">
-          <details class="map-layers">
-            <summary>图层</summary>
-            <div class="map-layer-panel">
-              <fieldset id="history-layer-controls">
-                <legend>历史图层</legend>
-              </fieldset>
-              <fieldset>
-                <legend>地理底图</legend>
-                <label>
-                  <input type="checkbox" id="toggle-terrain" disabled />
-                  地形
-                </label>
-                <label>
-                  <input type="checkbox" id="toggle-water" disabled />
-                  河湖
-                </label>
-              </fieldset>
-            </div>
-          </details>
-          <button class="about-button" id="about-button" type="button">
-            数据说明 <span>↗</span>
-          </button>
-        </div>
-      </header>
-
-      <div class="atlas-grid" id="atlas-grid">
-        <section class="map-section" aria-label="欧洲历史地图">
-          <div id="map" class="map" aria-label="可交互欧洲历史地图"></div>
-          <button
-            class="detail-toggle"
-            id="detail-toggle"
-            type="button"
-            aria-expanded="true"
-            aria-controls="story-content"
-            title="切换右侧详情栏"
-          >查看全图</button>
-          <div class="map-overlay map-caption">
-            <span class="caption-dot"></span
-            ><span id="snapshot-label"
-              >公元前 3000 年 · 爱琴海的早期青铜时代</span
-            >
-          </div>
-          <div class="map-controls" aria-label="地图控制">
-            <button type="button" id="zoom-in" aria-label="放大">+</button>
-            <button type="button" id="zoom-out" aria-label="缩小">−</button>
-            <button type="button" id="reset-view" aria-label="重置视野">
-              ⌂
-            </button>
-          </div>
-          <div class="map-legend" id="map-legend"></div>
-          <p class="load-error" id="load-error" hidden>
-            地图数据加载失败。请通过本地服务器打开后重试。
-          </p>
-        </section>
-
-        <section class="timeline-panel" aria-label="时间轴">
-          <nav class="history-periods" aria-label="历史阶段">
-            <div class="history-period-controls" id="history-period-controls"></div>
-            <p class="history-period-summary" id="history-period-summary" aria-live="polite"></p>
-          </nav>
-          <div class="timeline-heading">
-            <div>
-              <div class="timeline-date" aria-live="polite">
-                <time id="date-year">公元前 3000 年</time
-                ><span class="date-divider">—</span
-                ><span id="date-name">爱琴海的早期青铜时代</span>
-              </div>
-            </div>
-            <div class="timeline-heading-actions">
-              <div
-                class="period-shortcuts"
-                id="period-shortcuts"
-                role="group"
-                aria-label="阶段内快速切换"
-              ></div>
-              <div
-                class="snapshot-views"
-                id="snapshot-views"
-                role="group"
-                aria-label="当前取景点的地图视角"
-                hidden
-              ></div>
-              <div class="timeline-arrows">
-                <button
-                  id="prev-snapshot"
-                  type="button"
-                  aria-label="上一个时间点"
-                >
-                  ←
-                </button>
-                <button
-                  id="next-snapshot"
-                  type="button"
-                  aria-label="下一个时间点"
-                >
-                  →
-                </button>
-              </div>
-            </div>
-          </div>
-          <div class="timeline-track-wrap">
-            <div class="timeline-slider-wrap">
-              <input
-                id="timeline-slider"
-                class="timeline-slider"
-                type="range"
-                min="0"
-                value="0"
-                aria-label="地图取景年份"
-              />
-              <span
-                class="timeline-thumb"
-                id="timeline-thumb"
-                aria-hidden="true"
-              ></span>
-            </div>
-            <div class="timeline-ticks" id="timeline-ticks"></div>
-          </div>
-        </section>
-
-        <aside class="story-content" id="story-content" aria-label="历史详情">
-          <div
-            class="detail-panel"
-            id="detail-panel"
-            tabindex="-1"
-            aria-live="polite"
-          >
-            <div class="snapshot-context" id="snapshot-context"></div>
-            <div class="selection-detail" id="selection-detail"></div>
-          </div>
-          <h3 class="event-list-title" id="event-list-title">相关事件</h3>
-          <div class="event-list" id="event-list"></div>
-        </aside>
-      </div>
-
-    </main>
-
-    <dialog class="about-modal" id="about-modal" aria-labelledby="about-title">
-      <form method="dialog">
-        <button class="modal-close" type="submit" aria-label="关闭">×</button>
-      </form>
-      <h2 id="about-title">地图数据说明</h2>
-      <p>
-        古希腊专题覆盖公元前 3000–30
-        年。青铜时代色块示意考古文化分布，后期色块示意主要城邦和王国的范围。事件、人物和地点使用各自的标记，详情列出相关事件及实际日期。
-      </p>
-      <p>
-        波斯视角从约前 550 年的居鲁士二世延伸到 363 年的罗马与萨珊和约。色块示意主要统治范围，争议边界和王朝更替时的地方归属只作概略处理。取景、事件和地点详情收录原始文献、铭文或考古资料。
-      </p>
-      <p>
-        地图右上角可独立开关七个历史图层。文化区域、部分战区和路线使用示意画法。人物标记来自已收录的活动地点及少量出生地。面板会标出当前取景缺少的数据。
-      </p>
-      <p>
-        罗马专题从公元前 280 年的皮洛士战争延续到公元 394
-        年的弗里吉杜斯河之战。帝国从前 27 年的元首制讲起，以 395
-        年东西分治为末界。色块概略示意罗马领地、部分行省、盟邦及周边政权。与古希腊、英格兰和法国专题重叠的年份可切换地图视角。
-      </p>
-      <p>
-        40–1485
-        年的快照覆盖英格兰与法国。法国新增取景点通常沿用最近一张英格兰快照的不列颠侧疆域。486
-        年暂留空。 色块与虚线示意政权、部族或势力的大致范围，
-        灰色陆地表示当前快照未绘制该地的归属。各图使用同一套当代海岸线、河湖和地形底图。
-        历史背景可在政权和事件卡中查看。
-      </p>
-      <p>
-        1914–1993 年的快照采用 CShapes 2.0
-        的政权边界，按日期节选欧洲记录。灰色陆地表示边界层未覆盖的地区。部分小国、历史占领区及争议边界有待补充。
-      </p>
-      <p>
-        CShapes 的 1939 年记录仍保留了奥地利和捷克斯洛伐克。本版采用 1937
-        年末作为战前快照，保留独立标注日期的 1939 年事件。
-      </p>
-      <p>
-        历史边界经 Schvitz、Rüegger、Girardin、Cederman、Weidmann 与 Gleditsch
-        的
-        <a href="https://icr.ethz.ch/data/cshapes/">CShapes 2.0</a> 节选，采用
-        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
-          >CC BY-NC-SA 4.0</a
-        >。
-      </p>
-      <p>
-        各期共用
-        <a href="https://www.naturalearthdata.com/about/terms-of-use/"
-          >Natural Earth</a
-        >
-        （公共领域）的当代河湖底图。图层按钮可分别开关地形与河湖，放大后可查看更多河湖名称。
-      </p>
-      <p>
-        事件与人物配图取自
-        <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>
-        的自由许可图片，统一转为本地 WebP 并叠加旧纸色调滤镜；每张详情图的「图源」链接可查看原文件、作者与许可。
-      </p>
-      <p>
-        山体阴影使用
-        <a
-          href="https://github.com/tilezen/joerd/blob/master/docs/data-sources.md"
-          >Mapzen 地形瓦片</a
-        >的高程数据生成，按缩放级别分块加载。
-      </p>
-    </dialog>
-
-    <script src="vendor/leaflet/leaflet.js"></script>
-    <script type="module" src="src/app.js"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>艺术的旅程 · 意大利文艺复兴</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="src/styles.css">
+<script src="vendor/leaflet/leaflet.js"></script>
+<script type="module" src="src/app.js"></script>
+</head>
+<body>
+<header>
+<button id="home" aria-label="回到首页"><svg width="36" height="39" viewBox="0 0 36 39" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 8 18 2l17 6v3H1zM4 14h28M5 32h26M2 36h32M7 15v14m4-14v14m5-14v14m4-14v14m5-14v14m4-14v14"/></svg><span>艺术的旅程<small>A JOURNEY THROUGH ART</small></span></button>
+<nav id="kinds" aria-label="艺术门类"></nav>
+<div class="tools"><button id="tour">专题旅程 ⌄</button><button id="catalog">作品目录</button></div>
+</header>
+<main>
+<section id="atlas">
+<div id="map" aria-label="意大利艺术地图"></div>
+<div class="caption"><small>ITALIA &nbsp; / &nbsp; 1300 — 1600</small><h1>意大利文艺复兴</h1><div id="summary"></div></div>
+<div id="zoom"><button id="reset" title="查看全图" aria-label="查看全图">⌖</button><button id="plus" aria-label="放大地图">+</button><button id="minus" aria-label="缩小地图">−</button></div>
+<div class="attr">Natural Earth · Leaflet</div>
+</section>
+<article id="card" aria-live="polite"></article>
+</main>
+<footer>
+<div id="scope"></div>
+<div class="track"><output id="year"></output><button id="prev" aria-label="上一件">←</button><div class="axis"><input type="range" id="time" aria-label="按创作年代浏览"><div id="ticks"></div></div><button id="next" aria-label="下一件">→</button></div>
+<nav id="periods" aria-label="艺术阶段"></nav>
+</footer>
+<dialog id="panel"><form method="dialog"><button aria-label="关闭">×</button></form><section id="body"></section></dialog>
+</body>
 </html>
