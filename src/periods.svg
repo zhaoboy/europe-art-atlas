@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Amphora -->
+  <g id="greece">
+    <path d="M15 4h18v3H15zM18 7v6C18 17 9 16 10 25s10 11 10 15l-4 3v1h16v-1l-4-3c0-4 9-6 10-15s-8-8-8-12V7M18 10C5 3 4 18 11 20m19-10c13-7 14 8 7 10M14 17q10 3 20 0M10 22q14 3 28 0M11 29q13 3 26 0M15 34q9 2 18 0M20 40h8"/>
+    <path d="m12 25 3 3 3-2 3 3 3-3 3 3 3-3 3 2 3-3M21 9v5m3-5v5m3-5v5"/>
+  </g>
+  <!-- Colosseum -->
+  <g id="rome">
+    <path d="M3 41V17Q6 9 27 6v9l6 1v6l12 3v16ZM3 24q7-8 24-9M3 32q10-11 30-10M3 37q11-12 42-7M27 6v16M7 17v2m5-5v2m6-4v2m5-4v2M7 25v2m5-5v2m6-4v2m5-4v2"/>
+    <path d="M7 41v-4q1-4 2-1v5m3 0v-7q2-5 4-1v8m3 0v-9q2.5-5 5-1v10m3 0V31q3-5 6 0v10m3 0v-9q2.5-5 5 1v8"/>
+  </g>
+  <!-- Domed basilica -->
+  <g id="byzantium">
+    <path d="M24 2v7m-3-4h6M12 20a12 11 0 0 1 24 0zM18 20q0-8 6-11 6 3 6 11M13 20v11m22-11v11M3 32q0-7 10-8m22 0q10 1 10 8M2 32h11l11-8 11 8h11M4 32v11h40V32M13 32v11m22-11v11M20 43v-8a4 4 0 0 1 8 0v8M8 36v3m32-3v3M17 23v2m14-2v2"/>
+  </g>
+  <!-- Round portal -->
+  <g id="romanesque">
+    <path d="M4 43V23a20 20 0 0 1 40 0v20ZM8 43V23a16 16 0 0 1 32 0v20M13 43V23a11 11 0 0 1 22 0v20M17 43V23a7 7 0 0 1 14 0v20M3 23h42M3 26h14m14 0h14M3 40h14m14 0h14M24 3v4m-10-1 2 3m16 0 2-3M7 13l3 2m28 0 3-2M24 23v20"/>
+  </g>
+  <!-- Rose window -->
+  <g id="gothic">
+    <circle cx="24" cy="24" r="21"/><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="4"/>
+    <path id="petal" d="M24 20Q16 10 24 6q8 4 0 14Z"/>
+    <use href="#petal" transform="rotate(45 24 24)"/><use href="#petal" transform="rotate(90 24 24)"/><use href="#petal" transform="rotate(135 24 24)"/><use href="#petal" transform="rotate(180 24 24)"/><use href="#petal" transform="rotate(225 24 24)"/><use href="#petal" transform="rotate(270 24 24)"/><use href="#petal" transform="rotate(315 24 24)"/>
+  </g>
+  <!-- Florence -->
+  <g id="italy">
+    <path d="M24 2v4m-2-2h4m-6 10V9l4-3 4 3v5M18 14h12M6 33q2-13 14-19m22 19Q40 20 28 14M14 33q1-12 8-19m12 19q-1-12-8-19M24 14v19M4 33h40M6 36h36M5 44h38M8 36v8m8-8v8m8-8v8m8-8v8m8-8v8"/>
+  </g>
+  <!-- Stepped gables -->
+  <g id="north">
+    <path d="M3 43V22h4v-5h4v-5h4V7h4v5h4v5h4v5h4v21ZM31 22v-4h4v-5h4v5h3v5h3v20H31M15 43v-8q2-4 4 0v8M8 26v4m6-4v4m6-4v4m6-4v4M14 19v3m6-3v3M8 35v4m18-4v4m10-13v4m5-4v4m-5 5v4m5-4v4M3 32h42"/>
+  </g>
+  <!-- Scroll façade -->
+  <g id="baroque">
+    <path d="M24 2v7m-3-4h6M12 16l12-7 12 7ZM15 16v12m18-12v12M12 19C13 27 2 20 3 26c1 4 7 1 4-1m29-6c-1 8 10 1 9 7-1 4-7 1-4-1M3 29h42M4 32h40M3 44h42M6 32v12m5-12v12m5-12v12m16-12v12m5-12v12m5-12v12M20 44v-7q4-6 8 0v7"/>
+    <circle cx="24" cy="22" r="3.5"/>
+  </g>
+</svg>

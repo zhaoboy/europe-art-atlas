@@ -1,0 +1,501 @@
+[
+  {
+    "id": 836,
+    "reference": "https://en.wikipedia.org/wiki/Abbey_Church_of_Sainte-Foy",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Reliquaire_de_sainte_foy.jpg/1280px-Reliquaire_de_sainte_foy.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Reliquaire_de_sainte_foy.jpg",
+    "credit": "Wikimedia Commons · Public domain",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      2977
+    ],
+    "sha256": "3317c875be21a851c3ce4da87434825c8cc0e611ca261f449036da63910f288c"
+  },
+  {
+    "id": 801,
+    "reference": "https://en.wikipedia.org/wiki/Speyer_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Speyer_dom_11.jpg/1280px-Speyer_dom_11.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Speyer_dom_11.jpg",
+    "credit": "Sail over",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL 1.2",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "sha256": "c44b17cd31600a539e058754ff57828a7ca9f619910363df11e9499c2b38ac74"
+  },
+  {
+    "id": 802,
+    "reference": "https://en.wikipedia.org/wiki/Abbey_Church_of_Sainte-Foy",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Conques_JPG02.jpg/1280px-Conques_JPG02.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Conques_JPG02.jpg",
+    "credit": "Jean-Pol GRANDMONT",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      1280,
+      1707
+    ],
+    "sha256": "13e865da62c52a2acab29c3309bfa781b3fee64f24008e88b6ff0ea87e188383"
+  },
+  {
+    "id": 820,
+    "reference": "https://en.wikipedia.org/wiki/Abbaye_aux_Hommes",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Chevet_abbHommes.JPG/1280px-Chevet_abbHommes.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Chevet_abbHommes.JPG",
+    "credit": "Urban",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      938
+    ],
+    "sha256": "2255ebb81f1546ed4c32d8e0a85ea8dc65d1508cd1627d1717b10ef068f721f5"
+  },
+  {
+    "id": 826,
+    "reference": "https://en.wikipedia.org/wiki/Florence_Baptistery",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Baptistery%2C_Florence.jpg/1280px-Baptistery%2C_Florence.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Baptistery%2C_Florence.jpg",
+    "credit": "Bradley Weber",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      1280,
+      1049
+    ],
+    "sha256": "fc1067c92d9b03bc1ab0407f86b84ffa5480e8c6a6901e89346603867bd8d3df"
+  },
+  {
+    "id": 806,
+    "reference": "https://en.wikipedia.org/wiki/Pisa_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/View_of_the_Cathedral_facade_from_the_Baptistry_%28Pisa%29.jpg/1280px-View_of_the_Cathedral_facade_from_the_Baptistry_%28Pisa%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:View_of_the_Cathedral_facade_from_the_Baptistry_%28Pisa%29.jpg",
+    "credit": "PaestumPaestum",
+    "license": "CC BY 4.0",
+    "offered": [
+      "CC BY 4.0"
+    ],
+    "size": [
+      1280,
+      1153
+    ],
+    "sha256": "acf6c10df4d5300b23b903833d4325421b86791d7e9c43eb698fa85af8556923"
+  },
+  {
+    "id": 815,
+    "reference": "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Odo_bayeux_tapestry.png/1280px-Odo_bayeux_tapestry.png",
+    "photo": "https://commons.wikimedia.org/wiki/File:Odo_bayeux_tapestry.png",
+    "credit": "Wikimedia Commons · Public domain",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM",
+      "Public domain"
+    ],
+    "size": [
+      1650,
+      1196
+    ],
+    "sha256": "3cfc11f5ab04266ce4ccf8fcbd1bb6e2bd3c5785bed3eb16a79861679ec68866"
+  },
+  {
+    "id": 803,
+    "reference": "https://en.wikipedia.org/wiki/Santiago_de_Compostela_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/1280px-Santiago_cathedral_2021.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg",
+    "credit": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1600
+    ],
+    "sha256": "29a40f0ede75490948bc3a7a2c8b8ddbb598f762f46ea272c5c26355cb34a82f"
+  },
+  {
+    "id": 805,
+    "reference": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Sernin,_Toulouse",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Basilique_Saint-Sernin_de_Toulouse_-_exposition_ouest-1-.jpg/1280px-Basilique_Saint-Sernin_de_Toulouse_-_exposition_ouest-1-.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Basilique_Saint-Sernin_de_Toulouse_-_exposition_ouest-1-.jpg",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      715
+    ],
+    "sha256": "84b87ffce8de85f998b06444123e3ac9db4a3cc1feb3de21fa6a5e13c99cb4b9"
+  },
+  {
+    "id": 808,
+    "reference": "https://en.wikipedia.org/wiki/Basilica_of_Sant'Ambrogio",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/San_Ambrosio_00.jpg/1280px-San_Ambrosio_00.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:San_Ambrosio_00.jpg",
+    "credit": "Novellón",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1056
+    ],
+    "sha256": "297c61e08c530dc50013323a523d8db59d0957d5a5e72afc93bc5ec1fbd2f064"
+  },
+  {
+    "id": 809,
+    "reference": "https://en.wikipedia.org/wiki/Cluny_Abbey",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Cluny_-_B%C3%A2timents_abbatiaux_-_08.jpg/1280px-Cluny_-_B%C3%A2timents_abbatiaux_-_08.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Cluny_-_B%C3%A2timents_abbatiaux_-_08.jpg",
+    "credit": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      854
+    ],
+    "sha256": "3a233e792204609fd90ca9e9dd78a0c9a744bb0a2eb3d46609c6d4f951758959"
+  },
+  {
+    "id": 804,
+    "reference": "https://en.wikipedia.org/wiki/Durham_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Durham_MMB_02_Cathedral.jpg/1280px-Durham_MMB_02_Cathedral.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Durham_MMB_02_Cathedral.jpg",
+    "credit": "mattbuck",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0",
+      "CC BY-SA 3.0",
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      772
+    ],
+    "sha256": "86fa42cf62d254a9a763c5957701013f9ebc86230986bfbb098cc3b1aa8a5b6d"
+  },
+  {
+    "id": 828,
+    "reference": "https://en.wikipedia.org/wiki/Maria_Laach_Abbey",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Maria_Laach_02.jpg/1280px-Maria_Laach_02.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Maria_Laach_02.jpg",
+    "credit": "Nikanos",
+    "license": "CC BY-SA 2.5",
+    "offered": [
+      "CC BY-SA 2.5"
+    ],
+    "size": [
+      1280,
+      1742
+    ],
+    "sha256": "74193b2b3e828337dd23a6c48a71ce66d58446774b2a22efaae69a033f989d61"
+  },
+  {
+    "id": 807,
+    "reference": "https://en.wikipedia.org/wiki/Modena_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Modena_Cathedral_Duomo_Exterior.jpg/1280px-Modena_Cathedral_Duomo_Exterior.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Modena_Cathedral_Duomo_Exterior.jpg",
+    "credit": "Chris Olszewski",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1707
+    ],
+    "sha256": "aba6b44d1c9693a679f3f5a8513dc1b3b87ccf70b7bb595cc7323533ae126254"
+  },
+  {
+    "id": 810,
+    "reference": "https://en.wikipedia.org/wiki/Abbey_of_Saint-Pierre,_Moissac",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Moissac_4.jpg/1280px-Moissac_4.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Moissac_4.jpg",
+    "credit": "Membeth",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "f840ab877d9c871753e31f95e80fc64e1b79dce3b75c95f86c79db1672b06dc9"
+  },
+  {
+    "id": 837,
+    "reference": "https://en.wikipedia.org/wiki/Abbey_of_Saint-Pierre,_Moissac",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Moissac_Tympan-Portal.jpg/1280px-Moissac_Tympan-Portal.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Moissac_Tympan-Portal.jpg",
+    "credit": "Séraphin-Médéric Mieusement",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      924
+    ],
+    "sha256": "f45520479697882a7053ad9108899d3127bd70178253e8ee39c0323105a50e52"
+  },
+  {
+    "id": 838,
+    "reference": "https://en.wikipedia.org/wiki/Abbey_of_Saint-Pierre,_Moissac",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Moissac%2C_Jeremiah.JPG/1280px-Moissac%2C_Jeremiah.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Moissac%2C_Jeremiah.JPG",
+    "credit": "Cancre",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      2059
+    ],
+    "sha256": "5c39bd58d7875ba31aceb166a0b42390cde92ed7fa7d07899db1151c8a1ede2d"
+  },
+  {
+    "id": 831,
+    "reference": "https://en.wikipedia.org/wiki/Baptismal_font_at_St_Bartholomew's_Church,_Li%C3%A8ge",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Renier_de_Huy_JPG0.jpg/1280px-Renier_de_Huy_JPG0.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Renier_de_Huy_JPG0.jpg",
+    "credit": "Jean-Pol GRANDMONT",
+    "license": "CC BY 2.5",
+    "offered": [
+      "CC BY 2.5"
+    ],
+    "size": [
+      1280,
+      837
+    ],
+    "sha256": "7dd00f5b5d162b125144c159708b051c4d0f20d6fe7275e607b49a08866c0491"
+  },
+  {
+    "id": 817,
+    "reference": "https://en.wikipedia.org/wiki/Gloucester_Candlestick",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Gloucester_candlestick.jpg/1280px-Gloucester_candlestick.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Gloucester_candlestick.jpg",
+    "credit": "Victoria and Albert Museum / VAwebteam",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "Public domain",
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      1858
+    ],
+    "sha256": "55a5f97fcdd1e9ef7c203e60f0ca3e6dd0305d01fd45ec7473be9f1b8e166128"
+  },
+  {
+    "id": 814,
+    "reference": "https://en.wikipedia.org/wiki/Apse_of_Sant_Climent,_Ta%C3%BCll",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/%28Barcelona%29_Frescos_of_Sant_Climent_de_Ta%C3%BCll.jpg/1280px-%28Barcelona%29_Frescos_of_Sant_Climent_de_Ta%C3%BCll.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:%28Barcelona%29_Frescos_of_Sant_Climent_de_Ta%C3%BCll.jpg",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "Public domain",
+      "PDM",
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1920
+    ],
+    "sha256": "955c903a2e362787b5c63e3fd9546221a6c43ac9456e701304993a929ebc8b32"
+  },
+  {
+    "id": 811,
+    "reference": "https://en.wikipedia.org/wiki/V%C3%A9zelay_Abbey",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/V%C3%A9zelay_-_Basilique_Sainte-Marie-Madeleine_-_Ext%C3%A9rieur_-_10.jpg/1280px-V%C3%A9zelay_-_Basilique_Sainte-Marie-Madeleine_-_Ext%C3%A9rieur_-_10.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:V%C3%A9zelay_-_Basilique_Sainte-Marie-Madeleine_-_Ext%C3%A9rieur_-_10.jpg",
+    "credit": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1792
+    ],
+    "sha256": "ec3c9761ab3f7e81805fe982a89ddaa53482f37d6955ace3a14536a4193bbf13"
+  },
+  {
+    "id": 816,
+    "reference": "https://en.wikipedia.org/wiki/Batll%C3%B3_Majesty",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Majestad_Batll%C3%B3_%2848995864901%29.jpg/1280px-Majestad_Batll%C3%B3_%2848995864901%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Majestad_Batll%C3%B3_%2848995864901%29.jpg",
+    "credit": "Ángel M. Felicísimo",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      1280,
+      1628
+    ],
+    "sha256": "fe11a3710b9b87205853b6e26ca055eefc185b13e1b0b8ad3318640da0954631"
+  },
+  {
+    "id": 818,
+    "reference": "https://en.wikipedia.org/wiki/Winchester_Bible",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Llyfr_Caniad_Solomon_-_Caerwynt_2.jpg/1280px-Llyfr_Caniad_Solomon_-_Caerwynt_2.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Llyfr_Caniad_Solomon_-_Caerwynt_2.jpg",
+    "credit": "Wikimedia Commons · Public domain",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1208
+    ],
+    "sha256": "ba0e139f1f8bca2eed999c02f44c29c789065590edd35b3745f4135e9b78abde"
+  },
+  {
+    "id": 819,
+    "reference": "https://en.wikipedia.org/wiki/St_Albans_Psalter",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Maria_Magdalena_berichtet_den_J%C3%BCngern.jpg/1280px-Maria_Magdalena_berichtet_den_J%C3%BCngern.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Maria_Magdalena_berichtet_den_J%C3%BCngern.jpg",
+    "credit": "Wikimedia Commons · Public domain",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1640
+    ],
+    "sha256": "cd242fcd80c4bf0cc5bcabae066910f5b921c2ff78c21f1adc18bda0a9863234"
+  },
+  {
+    "id": 821,
+    "reference": "https://en.wikipedia.org/wiki/Abbey_of_Santo_Domingo_de_Silos",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/FP_Burgos_2026_-_Monastery_of_Santo_Domingo_de_Silos_View_2.jpg/1280px-FP_Burgos_2026_-_Monastery_of_Santo_Domingo_de_Silos_View_2.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:FP_Burgos_2026_-_Monastery_of_Santo_Domingo_de_Silos_View_2.jpg",
+    "credit": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "sha256": "13bf46b3a19b701b32db709f087c0f11d311b67e782ed43e27d02ec2a39a173b"
+  },
+  {
+    "id": 823,
+    "reference": "https://en.wikipedia.org/wiki/Fontenay_Abbey",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Abbaye_de_Fontenay_R01.jpg/960px-Abbaye_de_Fontenay_R01.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Abbaye_de_Fontenay_R01.jpg",
+    "credit": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      960,
+      655
+    ],
+    "sha256": "49456317835955384b44cbc4fd32a40d87c066253fc622c798e0325b5f7938ea"
+  },
+  {
+    "id": 824,
+    "reference": "https://en.wikipedia.org/wiki/Basilica_of_San_Zeno,_Verona",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Basilica_di_san_zeno_01.JPG/1280px-Basilica_di_san_zeno_01.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Basilica_di_san_zeno_01.JPG",
+    "credit": "Sailko",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY 2.5"
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "0410fa7fee4c66da8ddf0a53fcfc4ba5378058016f7f06cee57ca75c27c67a75"
+  },
+  {
+    "id": 833,
+    "reference": "https://en.wikipedia.org/wiki/Stavelot_Triptych",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Stavelot.Triptych.jpg/1280px-Stavelot.Triptych.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Stavelot.Triptych.jpg",
+    "credit": "Stbalbach",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      985
+    ],
+    "sha256": "ba1395c07515c11c0de6019cf86eb2d433c5d2999191c9e62b277a9bcdf9aed2"
+  },
+  {
+    "id": 835,
+    "reference": "https://en.wikipedia.org/wiki/Kilpeck",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/KilpeckChurch%28PhilipHalling%29Feb2006.jpg/960px-KilpeckChurch%28PhilipHalling%29Feb2006.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:KilpeckChurch%28PhilipHalling%29Feb2006.jpg",
+    "credit": "Philip Halling",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "size": [
+      960,
+      639
+    ],
+    "sha256": "b996bb0dfbe37f2afeff80b384e288422a2cca318c4a02d278d1931364c39a0f"
+  },
+  {
+    "id": 839,
+    "reference": "https://en.wikipedia.org/wiki/Abbey_Church_of_Sainte-Foy",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Great_door%2C_Conques_%28Felicity%29.jpg/1280px-Great_door%2C_Conques_%28Felicity%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Great_door%2C_Conques_%28Felicity%29.jpg",
+    "credit": "Phillip Capper",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      1280,
+      831
+    ],
+    "sha256": "949677fcf4b8688f9a9acb902eba1f05f76514df5a2396c62be7dba862f3f110"
+  }
+]

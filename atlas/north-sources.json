@@ -1,0 +1,802 @@
+[
+  {
+    "id": 151,
+    "reference": "https://en.wikipedia.org/wiki/Ghent_Altarpiece",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Ghent_Altarpiece_Google_Art_Project.jpg/1280px-Ghent_Altarpiece_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      944
+    ],
+    "sha256": "ab2544dcd33d5a8ab411d0df0037a4fe27ceed9eae656ca68a466e15e070dbf1"
+  },
+  {
+    "id": 152,
+    "reference": "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/The_Arnolfini_portrait_%281434%29.jpg/1280px-The_Arnolfini_portrait_%281434%29.jpg",
+    "size": [
+      1280,
+      1751
+    ],
+    "sha256": "4014314a2f2dd0c14daa1d642c3e71fd281715019794db5b7c6c7831c397f0df"
+  },
+  {
+    "id": 153,
+    "reference": "https://en.wikipedia.org/wiki/Portrait_of_a_Man_(Self_Portrait%3F)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg/1280px-Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg",
+    "size": [
+      1280,
+      1761
+    ],
+    "sha256": "3dcdc8ed41dbb48c944dfa1ccc43656c797f5efcaa1b4e4e473172def7a0294f"
+  },
+  {
+    "id": 154,
+    "reference": "https://en.wikipedia.org/wiki/Madonna_of_Chancellor_Rolin",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Jan_van_Eyck_072.jpg/1280px-Jan_van_Eyck_072.jpg",
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "5b5f86d0e4eccfaf58b762cb88924f7d5585019dd83d74ce2735c32d71db5891"
+  },
+  {
+    "id": 156,
+    "reference": "https://en.wikipedia.org/wiki/Annunciation_(van_Eyck,_Washington)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Annunciation_-_Jan_van_Eyck_-_1434_-_NG_Wash_DC.jpg/1280px-Annunciation_-_Jan_van_Eyck_-_1434_-_NG_Wash_DC.jpg",
+    "size": [
+      1280,
+      3377
+    ],
+    "sha256": "1732fe89f660eb70d56d17b569a2e04450c01ed5fd43420642874cec0a797cdc"
+  },
+  {
+    "id": 157,
+    "reference": "https://en.wikipedia.org/wiki/Dresden_Triptych",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Jan_van_Eyck_-_Triptych_of_Mary_and_Child%2C_St._Michael%2C_and_the_Catherine_-_Google_Art_Project.jpg/960px-Jan_van_Eyck_-_Triptych_of_Mary_and_Child%2C_St._Michael%2C_and_the_Catherine_-_Google_Art_Project.jpg",
+    "size": [
+      960,
+      707
+    ],
+    "sha256": "52960288f85a5da9a74f683e8502b3af6ae907528bae518f9ced8f4e1df4cc34"
+  },
+  {
+    "id": 158,
+    "reference": "https://en.wikipedia.org/wiki/Lucca_Madonna",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Jan_van_Eyck_-_Lucca_Madonna_-_Google_Art_Project.jpg/1280px-Jan_van_Eyck_-_Lucca_Madonna_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      1682
+    ],
+    "sha256": "e3c472f389e82c37a5ed6e76443e54df3d3ed392c480c2e47a825ace4bde2b37"
+  },
+  {
+    "id": 159,
+    "reference": "https://en.wikipedia.org/wiki/Portrait_of_Margaret_van_Eyck",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Jan_van_Eyck_-_Portrait_of_Margaret_van_Eyck_%281439%29.jpg/1280px-Jan_van_Eyck_-_Portrait_of_Margaret_van_Eyck_%281439%29.jpg",
+    "size": [
+      1280,
+      1635
+    ],
+    "sha256": "54b12a79cd6a03e0b3256cb25677644445cf294e838a924a0afee27e384890ef"
+  },
+  {
+    "id": 160,
+    "reference": "https://en.wikipedia.org/wiki/Saint_Barbara_(van_Eyck)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Heilige_Barbara_van_Nicomedi%C3%AB%2C_Jan_van_Eyck%2C_1437%2C_Koninklijk_Museum_voor_Schone_Kunsten_Antwerpen%2C_410.jpg/1280px-Heilige_Barbara_van_Nicomedi%C3%AB%2C_Jan_van_Eyck%2C_1437%2C_Koninklijk_Museum_voor_Schone_Kunsten_Antwerpen%2C_410.jpg",
+    "size": [
+      1280,
+      2246
+    ],
+    "sha256": "b042c2bc6b2e791c11f1de550dbcc463b38e06d37c7330ff393d339ea6afd00c"
+  },
+  {
+    "id": 161,
+    "reference": "https://en.wikipedia.org/wiki/M%C3%A9rode_Altarpiece",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Annunciation_Triptych_%28Merode_Altarpiece%29_MET_DP273206.jpg/1280px-Annunciation_Triptych_%28Merode_Altarpiece%29_MET_DP273206.jpg",
+    "size": [
+      1280,
+      651
+    ],
+    "sha256": "bb74f32643779a41fbf48b9c14eca6bbe8615a9e5d2750548fcd27a75675748b"
+  },
+  {
+    "id": 162,
+    "reference": "https://en.wikipedia.org/wiki/The_Descent_from_the_Cross_(van_der_Weyden)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg/1280px-El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg",
+    "size": [
+      1280,
+      993
+    ],
+    "sha256": "123df1f19aadabac436883ec3fc22db67743ff5320c942566b33d299ce39dafe"
+  },
+  {
+    "id": 163,
+    "reference": "https://en.wikipedia.org/wiki/Saint_Luke_Drawing_the_Virgin",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Saint_Luke_Drawing_the_Virgin_MFA_Boston.jpg/1280px-Saint_Luke_Drawing_the_Virgin_MFA_Boston.jpg",
+    "size": [
+      1280,
+      1583
+    ],
+    "sha256": "bb4e0710f8b7c0d4ec3f9a3c719e196e378ba5c28bb9dca8479067b3cb1d743d"
+  },
+  {
+    "id": 164,
+    "reference": "https://en.wikipedia.org/wiki/Beaune_Altarpiece",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Rogier_van_der_Weyden_-_Beaune_Altarpiece_%281443%29.jpg/960px-Rogier_van_der_Weyden_-_Beaune_Altarpiece_%281443%29.jpg",
+    "size": [
+      960,
+      397
+    ],
+    "sha256": "9f5892ed609675363152f2ce73d4d64af87a314728efb8428476faab19ef21fe"
+  },
+  {
+    "id": 165,
+    "reference": "https://en.wikipedia.org/wiki/The_Magdalen_Reading",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Magdalen_Reading_-_Rogier_van_der_Weyden.jpg/960px-The_Magdalen_Reading_-_Rogier_van_der_Weyden.jpg",
+    "size": [
+      960,
+      1123
+    ],
+    "sha256": "693918b54f1a823645d11788f5dbfda062c361e3fcc30d249113450055bebf2d"
+  },
+  {
+    "id": 166,
+    "reference": "https://en.wikipedia.org/wiki/Portrait_of_a_Lady_(van_der_Weyden)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Rogier_van_der_Weyden_-_Portrait_of_a_Lady_-_Google_Art_Project.jpg/1280px-Rogier_van_der_Weyden_-_Portrait_of_a_Lady_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      1754
+    ],
+    "sha256": "c82136aa9e4284653ab3c96c1e7c4b57f2a05f440f4e2475c1f43d97b8b1f176"
+  },
+  {
+    "id": 167,
+    "reference": "https://en.wikipedia.org/wiki/Seven_Sacraments_Altarpiece",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Seven_Sacraments_Rogier.jpg/1280px-Seven_Sacraments_Rogier.jpg",
+    "size": [
+      1280,
+      1119
+    ],
+    "sha256": "b4649151700d1f661d15c2e5ca8b852a8377c9859f1f53e84abb2cb4179051aa"
+  },
+  {
+    "id": 169,
+    "reference": "https://en.wikipedia.org/wiki/Altarpiece_of_the_Holy_Sacrament",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Dieric_Bouts_-_Altaarstuk_van_het_Heilig_Sacrament.jpg/960px-Dieric_Bouts_-_Altaarstuk_van_het_Heilig_Sacrament.jpg",
+    "size": [
+      960,
+      590
+    ],
+    "sha256": "216968dc39c55d57f7883ce117bbd4daa630fa5d410f0309390941fc8b0c1250"
+  },
+  {
+    "id": 171,
+    "reference": "https://en.wikipedia.org/wiki/Portinari_Altarpiece",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Hugo_van_der_Goes_-_Portinari_Triptych_%28c._1477%29.jpg/1280px-Hugo_van_der_Goes_-_Portinari_Triptych_%28c._1477%29.jpg",
+    "size": [
+      1280,
+      531
+    ],
+    "sha256": "c2fb6dc9d8a9fbb4a7101cad33c1d45490a13288196c5ea63fd6047263bd4def"
+  },
+  {
+    "id": 172,
+    "reference": "https://en.wikipedia.org/wiki/Death_of_the_Virgin_(van_der_Goes)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Hugo_van_der_Goes_-_Death_of_the_Virgin_%28c._1475-1482%29.jpg/1280px-Hugo_van_der_Goes_-_Death_of_the_Virgin_%28c._1475-1482%29.jpg",
+    "size": [
+      1280,
+      1545
+    ],
+    "sha256": "829024b2e36d2a993bb18dc32708305f87300225c6b507da10532f25d5dbf5c5"
+  },
+  {
+    "id": 173,
+    "reference": "https://en.wikipedia.org/wiki/The_Last_Judgment_(Memling)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Das_J%C3%BCngste_Gericht_%28Memling%29.jpg/960px-Das_J%C3%BCngste_Gericht_%28Memling%29.jpg",
+    "size": [
+      960,
+      639
+    ],
+    "sha256": "01c1a00a086e45c4b807a90e728c753028cd62dddc5570804bd8816532fb293e"
+  },
+  {
+    "id": 174,
+    "reference": "https://en.wikipedia.org/wiki/St_John_Altarpiece_(Memling)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Hans_Memling_Triptych_of_John_the_Baptist_and_John_the_Evangelist.png/1280px-Hans_Memling_Triptych_of_John_the_Baptist_and_John_the_Evangelist.png",
+    "size": [
+      1650,
+      826
+    ],
+    "sha256": "e9d2fba94911256e2864c07f4328c6c0087096f8163a07a3cab80f4e12661106"
+  },
+  {
+    "id": 175,
+    "reference": "https://en.wikipedia.org/wiki/Moreel_Triptych",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Memling_Triptych_of_Family_Moreel.jpg/1280px-Memling_Triptych_of_Family_Moreel.jpg",
+    "size": [
+      1280,
+      538
+    ],
+    "sha256": "c1802f261f7e0618a6fa655d43cd1d24ba6fa0428eff1f5a02c3772d70c3b4e6"
+  },
+  {
+    "id": 178,
+    "reference": "https://en.wikipedia.org/wiki/A_Goldsmith_in_His_Shop",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/A_Goldsmith_in_his_Shop_MET_DT711.jpg/1280px-A_Goldsmith_in_his_Shop_MET_DT711.jpg",
+    "size": [
+      1280,
+      1471
+    ],
+    "sha256": "d5d8fb862796c299b4bc2e321f4629e8abc9f58052fc929481593cfc3eb58476"
+  },
+  {
+    "id": 180,
+    "reference": "https://en.wikipedia.org/wiki/The_Virgin_and_Child_with_Canon_van_der_Paele",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Eyck%2C_Jan_van_-_Madonna_with_Canon_van_der_Paele.jpeg/1280px-Eyck%2C_Jan_van_-_Madonna_with_Canon_van_der_Paele.jpeg",
+    "size": [
+      1280,
+      994
+    ],
+    "sha256": "6d4d46d616f0e8bfa0da2121db50023c58a773ab320fa5d1438c20313a87ad3f"
+  },
+  {
+    "id": 181,
+    "reference": "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/The_Garden_of_earthly_delights.jpg/1280px-The_Garden_of_earthly_delights.jpg",
+    "size": [
+      1280,
+      729
+    ],
+    "sha256": "7113a760aad84caa8a1fa12f13623e0efaca47c2eedf4513225cd8ffe258f76e"
+  },
+  {
+    "id": 182,
+    "reference": "https://en.wikipedia.org/wiki/The_Haywain_Triptych",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Bosch_-_Haywain_Triptych_%281512-1515%29.jpg/1280px-Bosch_-_Haywain_Triptych_%281512-1515%29.jpg",
+    "size": [
+      1280,
+      897
+    ],
+    "sha256": "6dd1cfa980f44a24faaacface9399ef5001129a4d13f3a637796d5a3bc8afc8a"
+  },
+  {
+    "id": 183,
+    "reference": "https://en.wikipedia.org/wiki/The_Temptation_of_St_Anthony_(Bosch)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Temptation_of_St_Anthony_%28Bosch%29.jpg/1280px-The_Temptation_of_St_Anthony_%28Bosch%29.jpg",
+    "size": [
+      1280,
+      1789
+    ],
+    "sha256": "f5b2b4f3f33468eb088a6d709508bc9b97c2406fa77da17c3d5d89c8fa9d4fc2"
+  },
+  {
+    "id": 185,
+    "reference": "https://en.wikipedia.org/wiki/Death_and_the_Miser",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Hieronymus_Bosch_-_Death_and_the_Miser_-_Google_Art_Project.jpg/1280px-Hieronymus_Bosch_-_Death_and_the_Miser_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      3856
+    ],
+    "sha256": "a76d0df31cdba1ef6090c16ce2fba06bc98689d7d7c4b66d0c8b43bca3aa6d81"
+  },
+  {
+    "id": 187,
+    "reference": "https://en.wikipedia.org/wiki/The_Last_Judgment_(Bosch,_Vienna)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Hieronymus_Bosch_-_The_Last_Judgment_%28Academy_of_Fine_Arts_Vienna%29.jpg/1280px-Hieronymus_Bosch_-_The_Last_Judgment_%28Academy_of_Fine_Arts_Vienna%29.jpg",
+    "size": [
+      1280,
+      841
+    ],
+    "sha256": "d643e2f407aaacddc60048f320ca39e8914fb261c0ef49288689906f5bc207f9"
+  },
+  {
+    "id": 188,
+    "reference": "https://en.wikipedia.org/wiki/The_Seven_Deadly_Sins_and_the_Four_Last_Things",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Hieronymus_Bosch-_The_Seven_Deadly_Sins_and_the_Four_Last_Things.JPG/1280px-Hieronymus_Bosch-_The_Seven_Deadly_Sins_and_the_Four_Last_Things.JPG",
+    "size": [
+      1280,
+      1091
+    ],
+    "sha256": "1d9084e4ea9ac253fff5b259359bb9c9afa4559feba7eed5c38476edb2d80aab"
+  },
+  {
+    "id": 190,
+    "reference": "https://en.wikipedia.org/wiki/The_Conjurer_(painting)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Hieronymus_Bosch_051.jpg/1280px-Hieronymus_Bosch_051.jpg",
+    "size": [
+      1280,
+      1064
+    ],
+    "sha256": "0bd412758d802bbbb1f776a846cf4a9ba7c9535caf7d846c9d8421e02312767a"
+  },
+  {
+    "id": 191,
+    "reference": "https://en.wikipedia.org/wiki/The_Tower_of_Babel_(Bruegel)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg/1280px-Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg",
+    "size": [
+      1280,
+      937
+    ],
+    "sha256": "bf702a51526f068bd981d503666d6db9deed74e9c832d51c9f69a1bcd0d435eb"
+  },
+  {
+    "id": 192,
+    "reference": "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      911
+    ],
+    "sha256": "4bacca0934ad71b0456b37d653e00841fde1c73668032244caffdcb9c52b90b4"
+  },
+  {
+    "id": 193,
+    "reference": "https://en.wikipedia.org/wiki/The_Peasant_Wedding",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg/1280px-Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg",
+    "size": [
+      1280,
+      885
+    ],
+    "sha256": "c89ef0ef2c6f7300ce333109264e0d180b1c3472435d7b988cce7ee9be57d013"
+  },
+  {
+    "id": 194,
+    "reference": "https://en.wikipedia.org/wiki/Netherlandish_Proverbs",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Pieter_Bruegel_the_Elder_-_Netherlandish_Proverbs_%281559%29_-_Gem%C3%A4ldegalerie_Berlin.jpg/1280px-Pieter_Bruegel_the_Elder_-_Netherlandish_Proverbs_%281559%29_-_Gem%C3%A4ldegalerie_Berlin.jpg",
+    "size": [
+      1280,
+      917
+    ],
+    "sha256": "4f3145f989fa86e815ccb98474e68a31c55be7c704cc57d1bf113fd24f202928"
+  },
+  {
+    "id": 195,
+    "reference": "https://en.wikipedia.org/wiki/Children's_Games_(Bruegel)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      930
+    ],
+    "sha256": "d83885e8364f67d4d664933849305eeb56e3ea899d7c7e5b76af8a57ddbcd054"
+  },
+  {
+    "id": 196,
+    "reference": "https://en.wikipedia.org/wiki/The_Harvesters_(painting)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      932
+    ],
+    "sha256": "878f0c53d38583dde431227f0e4bc3fcbb743eadf7fb53df5e9040f9ef78efdb"
+  },
+  {
+    "id": 197,
+    "reference": "https://en.wikipedia.org/wiki/The_Gloomy_Day",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/The_Gloomy_Day_%28Bruegel%29.jpg/1280px-The_Gloomy_Day_%28Bruegel%29.jpg",
+    "size": [
+      1280,
+      932
+    ],
+    "sha256": "723c83e8fac508147ebc069896945bb3728b6ebee3010bfdca2c50a61dd248d1"
+  },
+  {
+    "id": 198,
+    "reference": "https://en.wikipedia.org/wiki/The_Return_of_the_Herd",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Pieter_Bruegel_%28I%29_-_The_Return_of_the_Herd_%281565%29.jpg/960px-Pieter_Bruegel_%28I%29_-_The_Return_of_the_Herd_%281565%29.jpg",
+    "size": [
+      960,
+      695
+    ],
+    "sha256": "510b10d515c4202c116fb5c10b3827005ec551f3339f2800a63aef623b4ca09e"
+  },
+  {
+    "id": 199,
+    "reference": "https://en.wikipedia.org/wiki/The_Hay_Harvest",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Haymaking%2C_1565.jpg/1280px-Haymaking%2C_1565.jpg",
+    "size": [
+      1280,
+      919
+    ],
+    "sha256": "04f7459544431dac2c6085649b2de1e5b0012a86036b78e9f4ab040e0c742239"
+  },
+  {
+    "id": 200,
+    "reference": "https://en.wikipedia.org/wiki/The_Peasant_Dance",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Pieter_Bruegel_the_Elder_-_The_Peasant_Dance_-_WGA3499.jpg/1280px-Pieter_Bruegel_the_Elder_-_The_Peasant_Dance_-_WGA3499.jpg",
+    "size": [
+      1280,
+      891
+    ],
+    "sha256": "80015e864d75852804b62f432788f9df388812f68fa4d3156c000afe4445a9d8"
+  },
+  {
+    "id": 201,
+    "reference": "https://en.wikipedia.org/wiki/The_Blind_Leading_the_Blind",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/%D0%9F%D1%80%D0%B8%D1%82%D1%87%D0%B0_%D0%BE_%D1%81%D0%BB%D0%B5%D0%BF%D1%8B%D1%85.jpeg/1280px-%D0%9F%D1%80%D0%B8%D1%82%D1%87%D0%B0_%D0%BE_%D1%81%D0%BB%D0%B5%D0%BF%D1%8B%D1%85.jpeg",
+    "size": [
+      1280,
+      721
+    ],
+    "sha256": "637f05050b2c9f0fefb4e70f52b3d03c4a6e9ae61c40ca201edf132d80685700"
+  },
+  {
+    "id": 203,
+    "reference": "https://en.wikipedia.org/wiki/Dull_Gret",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Dulle_Griet%2C_by_Pieter_Brueghel_%28I%29.jpg/1280px-Dulle_Griet%2C_by_Pieter_Brueghel_%28I%29.jpg",
+    "size": [
+      1280,
+      925
+    ],
+    "sha256": "d98d143b496984a645fb3199dc0c0c5df54bc9c45f918f9f398e72c1e3be010c"
+  },
+  {
+    "id": 204,
+    "reference": "https://en.wikipedia.org/wiki/The_Fall_of_the_Rebel_Angels",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Pieter_Bruegel_the_Elder_-_The_Fall_of_the_Rebel_Angels_-_RMFAB_584_%28derivative_work%29.jpg",
+    "size": [
+      1650,
+      1191
+    ],
+    "sha256": "c616afe2456807058fb6790c1937ca536ca04498fa869584a1ff95fc23329f13"
+  },
+  {
+    "id": 205,
+    "reference": "https://en.wikipedia.org/wiki/The_Census_at_Bethlehem",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Pieter_Bruegel_der_%C3%84ltere_-_Volksz%C3%A4hlung_zu_Bethlehem.jpg/1280px-Pieter_Bruegel_der_%C3%84ltere_-_Volksz%C3%A4hlung_zu_Bethlehem.jpg",
+    "size": [
+      1280,
+      887
+    ],
+    "sha256": "4479d40c5d8344775684f47705f5e4385311042cc0ffe2fe66271282599ad1b2"
+  },
+  {
+    "id": 209,
+    "reference": "https://en.wikipedia.org/wiki/The_Misanthrope_(Bruegel)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Pieter_Bruegel_d._%C3%84._035.jpg/1280px-Pieter_Bruegel_d._%C3%84._035.jpg",
+    "size": [
+      1280,
+      1264
+    ],
+    "sha256": "24f0179971f0796748124bc28b1bff012e13d805d2f66af37a4521bfe3b2f636"
+  },
+  {
+    "id": 211,
+    "reference": "https://en.wikipedia.org/wiki/Self-Portrait_(D%C3%BCrer,_Munich)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/D%C3%BCrer_Alte_Pinakothek.jpg/960px-D%C3%BCrer_Alte_Pinakothek.jpg",
+    "size": [
+      960,
+      1353
+    ],
+    "sha256": "53faebdbffb512f8a46893f9fa31b6092b770468d9ca72291f9d948f4b303dc9"
+  },
+  {
+    "id": 212,
+    "reference": "https://en.wikipedia.org/wiki/Self-Portrait_(D%C3%BCrer,_Madrid)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Selbstportr%C3%A4t%2C_by_Albrecht_D%C3%BCrer%2C_from_Prado_in_Google_Earth.jpg/960px-Selbstportr%C3%A4t%2C_by_Albrecht_D%C3%BCrer%2C_from_Prado_in_Google_Earth.jpg",
+    "size": [
+      960,
+      1212
+    ],
+    "sha256": "07694a1793a6bbf8eb4bf77750049e593421aa22d735cda3451aca0ff3d6cf42"
+  },
+  {
+    "id": 213,
+    "reference": "https://en.wikipedia.org/wiki/Young_Hare",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      1414
+    ],
+    "sha256": "7e93435ad53de8fd9f44538a7089eab810db592f3909de9baf170f97bd492618"
+  },
+  {
+    "id": 214,
+    "reference": "https://en.wikipedia.org/wiki/Great_Piece_of_Turf",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Albrecht_D%C3%BCrer_-_The_Large_Piece_of_Turf%2C_1503_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_The_Large_Piece_of_Turf%2C_1503_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      1644
+    ],
+    "sha256": "40eb401d3efb18ac46458fcf5bdae45faf4d72418588f5ce84251093c8812b0e"
+  },
+  {
+    "id": 215,
+    "reference": "https://en.wikipedia.org/wiki/Praying_Hands_(D%C3%BCrer)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      1863
+    ],
+    "sha256": "f4f9eb181d8e8137c25474f18e4f1b956cfe929383d123d7988d1bf773e5e23d"
+  },
+  {
+    "id": 216,
+    "reference": "https://en.wikipedia.org/wiki/Melencolia_I",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_%28_AGDdr3EHmNGyA%29.jpg/1280px-Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_%28_AGDdr3EHmNGyA%29.jpg",
+    "size": [
+      1280,
+      1617
+    ],
+    "sha256": "fab21f132728c20b6d22fc38c8aba165cb2b20715f5e6e09ecd5f65be09c09d8"
+  },
+  {
+    "id": 217,
+    "reference": "https://en.wikipedia.org/wiki/Knight,_Death_and_the_Devil",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Albrecht_D%C3%BCrer%2C_Knight%2C_Death_and_Devil%2C_1513%2C_NGA_6637.jpg/1280px-Albrecht_D%C3%BCrer%2C_Knight%2C_Death_and_Devil%2C_1513%2C_NGA_6637.jpg",
+    "size": [
+      1280,
+      1659
+    ],
+    "sha256": "044f21e5cd0b58e5205ec53cafc2c342e66e3ff3bd00a13e1ec0320bf52f164a"
+  },
+  {
+    "id": 218,
+    "reference": "https://en.wikipedia.org/wiki/Saint_Jerome_in_His_Study_(D%C3%BCrer)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/D%C3%BCrer-Hieronymus-im-Geh%C3%A4us.jpg/1280px-D%C3%BCrer-Hieronymus-im-Geh%C3%A4us.jpg",
+    "size": [
+      1280,
+      1667
+    ],
+    "sha256": "bbe072d36f68fe13eeedb3f06c6e9a58841c198f30da62391f860c4bee9b3f4f"
+  },
+  {
+    "id": 219,
+    "reference": "https://en.wikipedia.org/wiki/Adam_and_Eve_(D%C3%BCrer)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg/1280px-Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg",
+    "size": [
+      1280,
+      1626
+    ],
+    "sha256": "c6dc5a4c165f12ffd3e3924d9c2711c0d9a25816775d185358047657393284b0"
+  },
+  {
+    "id": 222,
+    "reference": "https://en.wikipedia.org/wiki/Apocalypse_(D%C3%BCrer)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/D%C3%BCrer_Apocalypse_0.jpg/1280px-D%C3%BCrer_Apocalypse_0.jpg",
+    "size": [
+      1280,
+      1913
+    ],
+    "sha256": "c019819d3a8d98b4ef226aefb1a2fa6dfd5f7593b9074c92f8272c66302cc275"
+  },
+  {
+    "id": 224,
+    "reference": "https://en.wikipedia.org/wiki/Feast_of_the_Rosary",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Albrecht_D%C3%BCrer_-_Feast_of_Rose_Garlands_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_Feast_of_Rose_Garlands_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      1083
+    ],
+    "sha256": "506ec40d8fbf282c6a67ca28982bf1a17c9d0bc52824a2ed5b6b8e0af95275ed"
+  },
+  {
+    "id": 225,
+    "reference": "https://en.wikipedia.org/wiki/Landauer_Altarpiece",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Albrecht_D%C3%BCrer_-_Adoration_of_the_Trinity_%28Landauer_Altar%29_-_Google_Art_Project.jpg/960px-Albrecht_D%C3%BCrer_-_Adoration_of_the_Trinity_%28Landauer_Altar%29_-_Google_Art_Project.jpg",
+    "size": [
+      960,
+      1050
+    ],
+    "sha256": "425f536fb6b5dabb9910e7c36510980e2dcacdb4bba4e9a89729544413ce1eed"
+  },
+  {
+    "id": 226,
+    "reference": "https://en.wikipedia.org/wiki/Portrait_of_Hieronymus_Holzschuher",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/a/a9/D%C3%BCrer_-_Hieronymus_Holzschuher_%281469-1529%29_mit_Deckel%2C_1526%2C_557E.jpg",
+    "size": [
+      1193,
+      1650
+    ],
+    "sha256": "7ca9793e68b8c1882ebc86ffa2eca82b3e2299ebe1d85e08cb798fe5586f3820"
+  },
+  {
+    "id": 230,
+    "reference": "https://en.wikipedia.org/wiki/The_Sea_Monster",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Albrecht_D%C3%BCrer_-_Sea_Monster_%28Das_Meerwunder%29_%28NGA_1943.3.3483%29.jpg/1280px-Albrecht_D%C3%BCrer_-_Sea_Monster_%28Das_Meerwunder%29_%28NGA_1943.3.3483%29.jpg",
+    "size": [
+      1280,
+      1697
+    ],
+    "sha256": "d5d864a6b4f765ef552100f707172ac95c02febc347c2b50ff72bde3705c5825"
+  },
+  {
+    "id": 231,
+    "reference": "https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      1261
+    ],
+    "sha256": "d847297b05bcb853ee809aff608197bd6c36171dada804941a236af32045ec63"
+  },
+  {
+    "id": 232,
+    "reference": "https://en.wikipedia.org/wiki/The_Body_of_the_Dead_Christ_in_the_Tomb",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Holbein_%E2%80%94_Dead_Christ.jpg/1280px-Holbein_%E2%80%94_Dead_Christ.jpg",
+    "size": [
+      1280,
+      191
+    ],
+    "sha256": "70088206003ace37fcc4a01702076247738ec34e549cd7beeda463cf35a3494c"
+  },
+  {
+    "id": 233,
+    "reference": "https://en.wikipedia.org/wiki/Darmstadt_Madonna",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Darmstadtmadonna.jpg/1280px-Darmstadtmadonna.jpg",
+    "size": [
+      1280,
+      1812
+    ],
+    "sha256": "2bb9929ffd7434c562cbfb49b531da8b5284926e9657ca20dfa64ee301a9dc9f"
+  },
+  {
+    "id": 234,
+    "reference": "https://en.wikipedia.org/wiki/Portrait_of_Erasmus_of_Rotterdam",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Holbein-erasmus.jpg/1280px-Holbein-erasmus.jpg",
+    "size": [
+      1280,
+      1812
+    ],
+    "sha256": "1ca61aac0d5479f6643e0080d0d3581e6d4d6a280e57940b824c7426ab1a9e3c"
+  },
+  {
+    "id": 235,
+    "reference": "https://en.wikipedia.org/wiki/Portrait_of_Sir_Thomas_More",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg/1280px-Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      1593
+    ],
+    "sha256": "d8863752cee334c86a562f008ffbbd9b498b0a3e8e812f69f90e411f6c2d1cc8"
+  },
+  {
+    "id": 237,
+    "reference": "https://en.wikipedia.org/wiki/A_Lady_with_a_Squirrel_and_a_Starling",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Lady_with_a_Squirrel_by_Hans_Holbein_the_Younger_in_the_National_Gallery.jpg/1280px-Lady_with_a_Squirrel_by_Hans_Holbein_the_Younger_in_the_National_Gallery.jpg",
+    "size": [
+      1280,
+      1866
+    ],
+    "sha256": "31ca8d801db549bbbd0b959e7d4dbccf1e61279c40a51808cfd53837707c0288"
+  },
+  {
+    "id": 240,
+    "reference": "https://en.wikipedia.org/wiki/The_Battle_of_Alexander_at_Issus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Albrecht_Altdorfer_-_Schlacht_bei_Issus_%28Alte_Pinakothek%2C_M%C3%BCnchen%29_-_Google_Art_Project.jpg/1280px-Albrecht_Altdorfer_-_Schlacht_bei_Issus_%28Alte_Pinakothek%2C_M%C3%BCnchen%29_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      1672
+    ],
+    "sha256": "62b6baa35322c8fe3e300811b3c316f0c8871e70f3fb942073d15406aaab06f7"
+  },
+  {
+    "id": 243,
+    "reference": "https://en.wikipedia.org/wiki/Isenheim_Altarpiece",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Isenheim_Altarpiece_-_In_situ_%28cropped%29.jpg/1280px-Isenheim_Altarpiece_-_In_situ_%28cropped%29.jpg",
+    "size": [
+      1280,
+      1002
+    ],
+    "sha256": "491ca179cc339ee6a6c3633c4a083763cd93bc02136d58b6bdfa4e53e72b5f76"
+  },
+  {
+    "id": 245,
+    "reference": "https://en.wikipedia.org/wiki/The_Fountain_of_Youth_(Cranach)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Lucas_Cranach_-_Der_Jungbrunnen_%28Gem%C3%A4ldegalerie_Berlin%29.jpg/960px-Lucas_Cranach_-_Der_Jungbrunnen_%28Gem%C3%A4ldegalerie_Berlin%29.jpg",
+    "size": [
+      960,
+      621
+    ],
+    "sha256": "7c81928bc9d6060db3a9dca9765ef5a4c0bba104a07f401dead2df6aba698c99"
+  },
+  {
+    "id": 246,
+    "reference": "https://en.wikipedia.org/wiki/Venus_and_Cupid_with_a_Honeycomb",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Lucas_Cranach_d.%C3%84._-_Venus_mit_Cupid_als_Honigdieb_%28Galleria_Borghese%29.jpg/960px-Lucas_Cranach_d.%C3%84._-_Venus_mit_Cupid_als_Honigdieb_%28Galleria_Borghese%29.jpg",
+    "size": [
+      960,
+      2374
+    ],
+    "sha256": "9a30209b989efa5bb29b9dcc067f976ce8c107f09e847c21d80ca744e8cf0fc4"
+  },
+  {
+    "id": 251,
+    "reference": "https://en.wikipedia.org/wiki/The_Money_Changer_and_His_Wife",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Le_pr%C3%AAteur_et_sa_femme_-_Quentin_Metsys_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1444_%3B_MR_821.jpg/1280px-Le_pr%C3%AAteur_et_sa_femme_-_Quentin_Metsys_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1444_%3B_MR_821.jpg",
+    "size": [
+      1280,
+      1347
+    ],
+    "sha256": "de072b2bcd4e8e87c470dabafb579b15f965786344df9b4b1f09f43a727adef9"
+  },
+  {
+    "id": 252,
+    "reference": "https://en.wikipedia.org/wiki/The_Ugly_Duchess",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Quentin_Matsys_-_A_Grotesque_old_woman.jpg/960px-Quentin_Matsys_-_A_Grotesque_old_woman.jpg",
+    "size": [
+      960,
+      1263
+    ],
+    "sha256": "83f3d4c95bcc0e41b526c0a076d5abfd0b797a54da4fb3ee64f68aa7d5e9f735"
+  },
+  {
+    "id": 253,
+    "reference": "https://en.wikipedia.org/wiki/Landscape_with_Charon_Crossing_the_Styx",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Crossing_the_River_Styx.jpg/1280px-Crossing_the_River_Styx.jpg",
+    "size": [
+      1280,
+      792
+    ],
+    "sha256": "fdf1bb066389ca26f2e61f134db1a7a3b175688d3773754066b79944986b7fbe"
+  },
+  {
+    "id": 255,
+    "reference": "https://en.wikipedia.org/wiki/A_Meat_Stall_with_the_Holy_Family_Giving_Alms",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/46/A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg",
+    "size": [
+      1650,
+      1149
+    ],
+    "sha256": "5f8a11e4cc638033129824daa1f6446f312f370d38a1d29e5c9e97f335ad608d"
+  },
+  {
+    "id": 267,
+    "reference": "https://en.wikipedia.org/wiki/The_Annunciation_(Memling)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Annunciation_Memling.jpg/960px-Annunciation_Memling.jpg",
+    "size": [
+      960,
+      1331
+    ],
+    "sha256": "a60d04f057ad662ba8e301cb6b3ddecda43526e577791eb176d3dcd7e61243ef"
+  },
+  {
+    "id": 270,
+    "reference": "https://en.wikipedia.org/wiki/The_Adoration_of_the_Kings_(Bruegel)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Anbetung_der_K%C3%B6nige_%28Bruegel%2C_1564%29_%E2%80%93_cropped.jpg/960px-Anbetung_der_K%C3%B6nige_%28Bruegel%2C_1564%29_%E2%80%93_cropped.jpg",
+    "size": [
+      960,
+      1285
+    ],
+    "sha256": "3588d79d84e469f942a23e18f508400071114d400b1da54b2ca351e3f8c527b0"
+  },
+  {
+    "id": 271,
+    "reference": "https://en.wikipedia.org/wiki/D%C3%BCrer's_Rhinoceros",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/The_Rhinoceros_%28NGA_1964.8.697%29_enhanced.png/960px-The_Rhinoceros_%28NGA_1964.8.697%29_enhanced.png",
+    "size": [
+      1650,
+      1303
+    ],
+    "sha256": "ed7206a0eaf1a0c1a6836bb0f198ace722e38babe57344f2507bdfc8133e4687"
+  },
+  {
+    "id": 281,
+    "reference": "https://en.wikipedia.org/wiki/Georg_Giese",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Hans_Holbein_der_J%C3%BCngere_-_Der_Kaufmann_Georg_Gisze_-_Google_Art_Project.jpg/1280px-Hans_Holbein_der_J%C3%BCngere_-_Der_Kaufmann_Georg_Gisze_-_Google_Art_Project.jpg",
+    "size": [
+      1280,
+      1461
+    ],
+    "sha256": "84ab137f673f7dff7e09deabaaf751fae4171df9fdc5063a7a838ea2f9ad6bb9"
+  },
+  {
+    "id": 297,
+    "reference": "https://en.wikipedia.org/wiki/The_Beggars",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Pieter_Bruegel_the_Elder_-_The_Beggars_%281568%29.jpg/960px-Pieter_Bruegel_the_Elder_-_The_Beggars_%281568%29.jpg",
+    "size": [
+      960,
+      814
+    ],
+    "sha256": "b4f5ef0f159755a15b1e726a7582b6f645468ed3e6447198f909735492d07a9c"
+  },
+  {
+    "id": 299,
+    "reference": "https://en.wikipedia.org/wiki/The_Wine_of_Saint_Martin's_Day",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Bruegelsanmartin.jpg/960px-Bruegelsanmartin.jpg",
+    "size": [
+      960,
+      519
+    ],
+    "sha256": "185c29c0dbfa70db23dffa0d96c67450a795e88fd78bcfd0c0943fda06fca656"
+  }
+]

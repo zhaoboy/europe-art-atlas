@@ -1,0 +1,824 @@
+[
+  {
+    "id": 601,
+    "reference": "https://en.wikipedia.org/wiki/Temple_of_Portunus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/L06_709e_Tempel_des_Portunus.jpg/1280px-L06_709e_Tempel_des_Portunus.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:L06_709e_Tempel_des_Portunus.jpg",
+    "credit": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      867
+    ],
+    "sha256": "b29e8f18bb7ae096c1053a893da91e334af206b61f7dc3453adcbfc1ee47c383"
+  },
+  {
+    "id": 603,
+    "reference": "https://en.wikipedia.org/wiki/Sanctuary_of_Fortuna_Primigenia",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Sanctuary_of_Fortuna_Primigenia_30.JPG/1280px-Sanctuary_of_Fortuna_Primigenia_30.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Fortuna_Primigenia_30.JPG",
+    "credit": "Camelia.boban",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      857
+    ],
+    "sha256": "cf604754fe18b1146092d57d0d2ee3aaba623842a16edbf26e1fb9818df88c12"
+  },
+  {
+    "id": 605,
+    "reference": "https://en.wikipedia.org/wiki/The_Orator",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Arringatore.jpg/960px-Arringatore.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Arringatore.jpg",
+    "credit": "corneliagraco",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      960,
+      1646
+    ],
+    "sha256": "b03956c010c7d0f63d8caa18eafafce0cd2c1e048ce9c69a5cbcc34441d96a00"
+  },
+  {
+    "id": 607,
+    "reference": "https://en.wikipedia.org/wiki/Alexander_Mosaic",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg/1280px-Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg",
+    "credit": "Wikimedia Commons · Public domain",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "Public domain",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      766
+    ],
+    "sha256": "1130a40010ea2539bb08ee5bb61590a4830723afc15bda47e012cfc117cc4bf6"
+  },
+  {
+    "id": 608,
+    "reference": "https://en.wikipedia.org/wiki/Villa_of_the_Mysteries",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Villa_of_the_Mysteries_in_Pompeii.jpg/1280px-Villa_of_the_Mysteries_in_Pompeii.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Villa_of_the_Mysteries_in_Pompeii.jpg",
+    "credit": "ElfQrin",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "f1521e132b484b80a0bde124a1d277c8c2677717b7e1bfd6ffcde410e6e9ef95"
+  },
+  {
+    "id": 609,
+    "reference": "https://en.wikipedia.org/wiki/Theatre_of_Pompey",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/16/Theatre_of_Pompey_3D_cut_out.png",
+    "photo": "https://commons.wikimedia.org/wiki/File:Theatre_of_Pompey_3D_cut_out.png",
+    "credit": "Lasha Tskhondia - L.VII.C.",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1650,
+      848
+    ],
+    "sha256": "c15589c06fd5e8f9acd0a8d2ef93cb93a110d6a4ae0289984866b783b958c120"
+  },
+  {
+    "id": 610,
+    "reference": "https://en.wikipedia.org/wiki/Pons_Fabricius",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Ponte_Quattro_Capi.jpg/1280px-Ponte_Quattro_Capi.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ponte_Quattro_Capi.jpg",
+    "credit": "Pascal Reusch",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0",
+      "GFDL"
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "sha256": "b7f4b2d2c7976fac54bb28fa097e69a39f50bab4d3e374460f1fbea4feb9956d"
+  },
+  {
+    "id": 611,
+    "reference": "https://en.wikipedia.org/wiki/Tomb_of_Caecilia_Metella",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Cecilia_metella_e_castrum.JPG/1280px-Cecilia_metella_e_castrum.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Cecilia_metella_e_castrum.JPG",
+    "credit": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      851
+    ],
+    "sha256": "3c244ce2b13ed50fca7719276810c6d26920a59ac0405f443beab31d037cd4fc"
+  },
+  {
+    "id": 612,
+    "reference": "https://en.wikipedia.org/wiki/Tomb_of_Eurysaces_the_Baker",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/14/Tomb_of_Eurysaces_the_Baker.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Tomb_of_Eurysaces_the_Baker.jpg",
+    "credit": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1236,
+      1650
+    ],
+    "sha256": "62087242d15ec717cfec238239ca081827b14a23c76f8d8dc908ee3f4b32687c"
+  },
+  {
+    "id": 602,
+    "reference": "https://en.wikipedia.org/wiki/Temple_of_Hercules_Victor",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Hercules_Victor_Rome_April_2019.jpg/1280px-Temple_of_Hercules_Victor_Rome_April_2019.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Temple_of_Hercules_Victor_Rome_April_2019.jpg",
+    "credit": "ChromosomeGun",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "sha256": "dd8f3e3e287e449127a6d3d9e465519575a9ba87fbc6a9671f436c4e1869c4e6"
+  },
+  {
+    "id": 613,
+    "reference": "https://en.wikipedia.org/wiki/Ara_Pacis",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Ara_Pacis_%28SW%29.jpg/1280px-Ara_Pacis_%28SW%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ara_Pacis_%28SW%29.jpg",
+    "credit": "Rabax63",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      815
+    ],
+    "sha256": "0ce6d6b24458e8a267a9a38af84e0c0046cd156e35f470d8d05b34e66b439171"
+  },
+  {
+    "id": 614,
+    "reference": "https://en.wikipedia.org/wiki/Augustus_of_Prima_Porta",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/960px-Statue-Augustus.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg",
+    "credit": "Till Niermann",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "Public domain",
+      "PD-1923",
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY-SA 2.5"
+    ],
+    "size": [
+      960,
+      1440
+    ],
+    "sha256": "ce006635cf2a42fc172593d45575fb38ea29ad30b523f33f0ca3c1ed591476d5"
+  },
+  {
+    "id": 616,
+    "reference": "https://en.wikipedia.org/wiki/Pont_du_Gard",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/960px-Pont_du_Gard_BLS.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
+    "credit": "Benh LIEU SONG",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      960,
+      371
+    ],
+    "sha256": "0fbdedb82e08d16359f842dfd43ffee3ad5191177ed57323dc11d878a37e040d"
+  },
+  {
+    "id": 617,
+    "reference": "https://en.wikipedia.org/wiki/Theatre_of_Marcellus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Teatro_di_Marcello_intero.jpg/1280px-Teatro_di_Marcello_intero.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Teatro_di_Marcello_intero.jpg",
+    "credit": "Fiat 500e",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      864
+    ],
+    "sha256": "3043dd05c1b5ea186f2a90143184290b90650a6fc8ef4df33aa4cdb53aaf4619"
+  },
+  {
+    "id": 619,
+    "reference": "https://en.wikipedia.org/wiki/Arch_of_Augustus_(Rimini)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Arco_d%27Augusto%2C_Rimini_Italy.jpg/1280px-Arco_d%27Augusto%2C_Rimini_Italy.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Arco_d%27Augusto%2C_Rimini_Italy.jpg",
+    "credit": "Il Malatestiano",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      944
+    ],
+    "sha256": "8b26761401f831475fa5e07d3ecc82367be32669c04acea63fc817f2d909c3f1"
+  },
+  {
+    "id": 621,
+    "reference": "https://en.wikipedia.org/wiki/Gemma_Augustea",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Gemma_Augustea.jpg/960px-Gemma_Augustea.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Gemma_Augustea.jpg",
+    "credit": "James Steakley",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      960,
+      1170
+    ],
+    "sha256": "7784f3fc20bbf288822c5f24712fcf8674e01a57aa4211310278f21e8b128118"
+  },
+  {
+    "id": 622,
+    "reference": "https://en.wikipedia.org/wiki/Villa_of_Livia",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Livia_Prima_Porta_10.JPG/1280px-Livia_Prima_Porta_10.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Livia_Prima_Porta_10.JPG",
+    "credit": "Miguel Hermoso Cuesta",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "sha256": "89add2fa2d6fcf83a6ea7f9012e67689428a82504ec3a370e61ac9663180c031"
+  },
+  {
+    "id": 623,
+    "reference": "https://en.wikipedia.org/wiki/Portrait_of_Terentius_Neo",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Pompeii-couple.jpg/1280px-Pompeii-couple.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pompeii-couple.jpg",
+    "credit": "Wikimedia Commons · Public domain",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1407
+    ],
+    "sha256": "2f0bcb35106fc518a512cd3457a439f4df373beac40d363a2f6b04be9042a675"
+  },
+  {
+    "id": 625,
+    "reference": "https://en.wikipedia.org/wiki/Colosseum",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/1280px-Colosseo_2020.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "credit": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      897
+    ],
+    "sha256": "fb1f2f8bdaa7cbc4afbc287de2a9ca7fd84ccaafb1ed02f9dd9786289048d4fd"
+  },
+  {
+    "id": 626,
+    "reference": "https://en.wikipedia.org/wiki/Arch_of_Titus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Arch_Titus%2C_Forum_Romanum%2C_Rome%2C_Italy.jpg/1280px-Arch_Titus%2C_Forum_Romanum%2C_Rome%2C_Italy.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Arch_Titus%2C_Forum_Romanum%2C_Rome%2C_Italy.jpg",
+    "credit": "Jebulon",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      1188
+    ],
+    "sha256": "d4849fe8a0037890cffccfe41ad568258003348be6e2eb8a20b5e2cd79ddd702"
+  },
+  {
+    "id": 658,
+    "reference": "https://en.wikipedia.org/wiki/Amphitheatre_of_Pompeii",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Pompeji_-_Arena.jpg/1280px-Pompeji_-_Arena.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pompeji_-_Arena.jpg",
+    "credit": "Buckeye~commonswiki (assumed)",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY-SA 2.5"
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "2a5096ef50ac3a57726643f60053aab135cdbc5c2fc4b4b4af48a270f11da58f"
+  },
+  {
+    "id": 615,
+    "reference": "https://en.wikipedia.org/wiki/Maison_Carr%C3%A9e",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Maison_Carree_in_Nimes_%2816%29.jpg/1280px-Maison_Carree_in_Nimes_%2816%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Maison_Carree_in_Nimes_%2816%29.jpg",
+    "credit": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      899
+    ],
+    "sha256": "f0f3445a5efed2ec6ce8aa55e86bcefd36c4ef5effc149362b94a003a1920ad2"
+  },
+  {
+    "id": 618,
+    "reference": "https://en.wikipedia.org/wiki/Pyramid_of_Cestius",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Piramide_Cestia.jpg/1280px-Piramide_Cestia.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Piramide_Cestia.jpg",
+    "credit": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1200
+    ],
+    "sha256": "dde3cc7c8fe10f90674b71f32b5486685adea41544f454696ae877aa51ba5e59"
+  },
+  {
+    "id": 628,
+    "reference": "https://en.wikipedia.org/wiki/Amphitheatre_of_El_Jem",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/The_Amphitheatre_of_El_Jem%2C_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis%2C_the_estimated_capacity_is_35%2C000%2C_Tunisia_-_52717762494.jpg/960px-The_Amphitheatre_of_El_Jem%2C_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis%2C_the_estimated_capacity_is_35%2C000%2C_Tunisia_-_52717762494.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Amphitheatre_of_El_Jem%2C_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis%2C_the_estimated_capacity_is_35%2C000%2C_Tunisia_-_52717762494.jpg",
+    "credit": "Carole Raddato",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "size": [
+      960,
+      720
+    ],
+    "sha256": "593f60e884c2592e2cfa2d15639527512d46c5608c89791e87bc6265ad05957d"
+  },
+  {
+    "id": 629,
+    "reference": "https://en.wikipedia.org/wiki/Trajan's_Column",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Trajan%27s_Column_HD.jpg/960px-Trajan%27s_Column_HD.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Trajan%27s_Column_HD.jpg",
+    "credit": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      960,
+      2238
+    ],
+    "sha256": "d7d6ab8df51ed02739926c5a2c99c97fe607f12f4d069022f0e6501a463d7fe2"
+  },
+  {
+    "id": 630,
+    "reference": "https://en.wikipedia.org/wiki/Trajan's_Market",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Mercati_di_Traiano_-_Roma.jpg/1280px-Mercati_di_Traiano_-_Roma.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Mercati_di_Traiano_-_Roma.jpg",
+    "credit": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      818
+    ],
+    "sha256": "1fcc9ff02afe40f8c04fc6a49d9b39898776e58b649f9ec661a421f0c2f75ade"
+  },
+  {
+    "id": 631,
+    "reference": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/960px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pantheon_%28Rome%29_-_Right_side_and_front.jpg",
+    "credit": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      960,
+      773
+    ],
+    "sha256": "d0c0f272fbf0da49adde5739822773909237ace1c5a0a1b4a43a6ef96c2df27e"
+  },
+  {
+    "id": 632,
+    "reference": "https://en.wikipedia.org/wiki/Hadrian's_Villa",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Villa_Hadriana_%28Villa_Adriana_Tivoli%29_1000_03.jpg/1280px-Villa_Hadriana_%28Villa_Adriana_Tivoli%29_1000_03.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Villa_Hadriana_%28Villa_Adriana_Tivoli%29_1000_03.jpg",
+    "credit": "FrDr",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "sha256": "ab40b22def2d12d5e0580cbd713e48dcbd610c186ca86b37d852959eb18f468a"
+  },
+  {
+    "id": 633,
+    "reference": "https://en.wikipedia.org/wiki/Hadrian's_Wall",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Section_of_Hadrian%27s_Wall_1.jpg/1280px-Section_of_Hadrian%27s_Wall_1.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Section_of_Hadrian%27s_Wall_1.jpg",
+    "credit": "quisnovus",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      1280,
+      958
+    ],
+    "sha256": "50d38906a7259d4f5df2b926933295b4ada15e886edac80298cc2db853c9c08d"
+  },
+  {
+    "id": 635,
+    "reference": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/1280px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+    "credit": "Benh LIEU SONG",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      992
+    ],
+    "sha256": "8bcb5588ae1988e57f5618ceb01b12ce23f77f4034d8547b0c758894abac21e6"
+  },
+  {
+    "id": 636,
+    "reference": "https://en.wikipedia.org/wiki/Aqueduct_of_Segovia",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Aqueduct_of_Segovia_08.jpg/960px-Aqueduct_of_Segovia_08.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Aqueduct_of_Segovia_08.jpg",
+    "credit": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      960,
+      720
+    ],
+    "sha256": "6f3e456e53b671ce61dd5483bf3f3125210a8b66053476476ba91f8060434bcb"
+  },
+  {
+    "id": 638,
+    "reference": "https://en.wikipedia.org/wiki/Arch_of_Trajan_(Benevento)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Arch_of_Trajan_%28Benevento%29_01.jpg/1280px-Arch_of_Trajan_%28Benevento%29_01.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Arch_of_Trajan_%28Benevento%29_01.jpg",
+    "credit": "Bernard Gagnon",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      857
+    ],
+    "sha256": "f038a976d8660534d44db826da939b06225b36d42e482345ec4e6846dd07bab2"
+  },
+  {
+    "id": 639,
+    "reference": "https://en.wikipedia.org/wiki/Equestrian_Statue_of_Marcus_Aurelius",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Equestrian_statue_of_Marcus_Aurelius_%28Rome%29.jpg/1280px-Equestrian_statue_of_Marcus_Aurelius_%28Rome%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Equestrian_statue_of_Marcus_Aurelius_%28Rome%29.jpg",
+    "credit": "Merulana",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      2324
+    ],
+    "sha256": "51cbf4b93172111539e0d70dab31592b228e3e52ef12942e0f815d7b1170b5f8"
+  },
+  {
+    "id": 640,
+    "reference": "https://en.wikipedia.org/wiki/Column_of_Marcus_Aurelius",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Colonna_di_Marco_aurelio_-_Frontale.jpg/1280px-Colonna_di_Marco_aurelio_-_Frontale.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Colonna_di_Marco_aurelio_-_Frontale.jpg",
+    "credit": "WikiRomaWiki",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      2889
+    ],
+    "sha256": "1be8a55c561e842ccbe24b4b95924fb68c4d4627bf84f8e847aa381f2eb6e4b1"
+  },
+  {
+    "id": 641,
+    "reference": "https://en.wikipedia.org/wiki/Commodus_as_Hercules",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Commodus_Musei_Capitolini_MC1120.jpg/1280px-Commodus_Musei_Capitolini_MC1120.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Commodus_Musei_Capitolini_MC1120.jpg",
+    "credit": "Jastrow",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1920
+    ],
+    "sha256": "66fe2ba810c0b03bf0c8cf5ef0b33870a82a32581608315dadd6cdcb010b3cf6"
+  },
+  {
+    "id": 642,
+    "reference": "https://en.wikipedia.org/wiki/Baths_of_Caracalla",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Baths_of_Caracalla%2C_facing_Caldarium.jpg/960px-Baths_of_Caracalla%2C_facing_Caldarium.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Baths_of_Caracalla%2C_facing_Caldarium.jpg",
+    "credit": "Ethan Doyle White",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      960,
+      575
+    ],
+    "sha256": "bfcaef16518488d0ba5ccfe9f01f969c925551aad8f41c8b89083651a1816795"
+  },
+  {
+    "id": 643,
+    "reference": "https://en.wikipedia.org/wiki/Arch_of_Septimius_Severus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Arch_of_Septimius_Severus_East.jpg/1280px-Arch_of_Septimius_Severus_East.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Arch_of_Septimius_Severus_East.jpg",
+    "credit": "A. Hunter Wright",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY-SA 2.5"
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "03c266a1371a4c69d50983bd62f7686a90c41df34cafb64a98f1c98f243f311c"
+  },
+  {
+    "id": 644,
+    "reference": "https://en.wikipedia.org/wiki/Severan_Tondo",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Portrait_of_family_of_Septimius_Severus_-_Altes_Museum_-_Berlin_-_Germany_2017.jpg/960px-Portrait_of_family_of_Septimius_Severus_-_Altes_Museum_-_Berlin_-_Germany_2017.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Portrait_of_family_of_Septimius_Severus_-_Altes_Museum_-_Berlin_-_Germany_2017.jpg",
+    "credit": "© José Luiz Bernardes Ribeiro",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "Public domain",
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      960,
+      960
+    ],
+    "sha256": "278831c31a0991af3572859b81dde4039a3447d399958309d3b87be5b6fe7e5f"
+  },
+  {
+    "id": 645,
+    "reference": "https://en.wikipedia.org/wiki/Ludovisi_Battle_sarcophagus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/10_2023_-_Palazzo_Altemps%2C_Roma%2C_Lazio%2C_00186%2C_Italia_-_Sarcofago_Grande_Ludovisi_%28Grande_Ludovisi_sarcophagus%29_-_Arte_Romana_-_Photo_Paolo_Villa_FO232047_ombre_gimp_bis.jpg/1280px-10_2023_-_Palazzo_Altemps%2C_Roma%2C_Lazio%2C_00186%2C_Italia_-_Sarcofago_Grande_Ludovisi_%28Grande_Ludovisi_sarcophagus%29_-_Arte_Romana_-_Photo_Paolo_Villa_FO232047_ombre_gimp_bis.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:10_2023_-_Palazzo_Altemps%2C_Roma%2C_Lazio%2C_00186%2C_Italia_-_Sarcofago_Grande_Ludovisi_%28Grande_Ludovisi_sarcophagus%29_-_Arte_Romana_-_Photo_Paolo_Villa_FO232047_ombre_gimp_bis.jpg",
+    "credit": "Paolo Villa",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      848
+    ],
+    "sha256": "d695171bbd686abe2163cba84f656d9180ba04a45a746e18fa7d626f018fbb28"
+  },
+  {
+    "id": 646,
+    "reference": "https://en.wikipedia.org/wiki/Portrait_of_the_Four_Tetrarchs",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Venice_%E2%80%93_The_Tetrarchs_03.jpg/1280px-Venice_%E2%80%93_The_Tetrarchs_03.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Venice_%E2%80%93_The_Tetrarchs_03.jpg",
+    "credit": "Nino Barbieri",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY 2.5",
+      "Public domain",
+      "PDM",
+      "Public domain",
+      "PD-1923"
+    ],
+    "size": [
+      1280,
+      1920
+    ],
+    "sha256": "7d59cb44ca0d16bb968ea25c315373c06eec8bf6505cc2da5ca1e1fb0dd71d19"
+  },
+  {
+    "id": 647,
+    "reference": "https://en.wikipedia.org/wiki/Diocletian's_Palace",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Croatia-01239_-_The_Peristil_%289551533404%29.jpg/1280px-Croatia-01239_-_The_Peristil_%289551533404%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Croatia-01239_-_The_Peristil_%289551533404%29.jpg",
+    "credit": "Dennis G. Jarvis",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "size": [
+      1280,
+      1920
+    ],
+    "sha256": "cbbbf42116dafbf1a690a3f152342268007dde64e0c18d1ddcd9c82eec2446ea"
+  },
+  {
+    "id": 648,
+    "reference": "https://en.wikipedia.org/wiki/Basilica_of_Maxentius",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Largest_Arches_02.jpg/1280px-Largest_Arches_02.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Largest_Arches_02.jpg",
+    "credit": "MumblerJamie",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "bca9be3558bb6d1f5a1b682083d2d2896085d686bf6da87e1fa0a2d1815a4475"
+  },
+  {
+    "id": 649,
+    "reference": "https://en.wikipedia.org/wiki/Colossus_of_Constantine",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Statua_colossale_di_Costantino_I.jpg/1280px-Statua_colossale_di_Costantino_I.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Statua_colossale_di_Costantino_I.jpg",
+    "credit": "СССР",
+    "license": "CC BY-SA 2.5 ca",
+    "offered": [
+      "CC BY-SA 2.5 ca"
+    ],
+    "size": [
+      1280,
+      488
+    ],
+    "sha256": "5dc1e89efeabb24b3af0602fb4be10ecf0736c9486c17ff709671f812cb51950"
+  },
+  {
+    "id": 650,
+    "reference": "https://en.wikipedia.org/wiki/Arch_of_Constantine",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Arch_of_Constantine_%28Rome%29_-_South_side%2C_from_Via_triumphalis.jpg/1280px-Arch_of_Constantine_%28Rome%29_-_South_side%2C_from_Via_triumphalis.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_%28Rome%29_-_South_side%2C_from_Via_triumphalis.jpg",
+    "credit": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1080
+    ],
+    "sha256": "2a6090656b45d906a65eb6166f92d99fce4ea6096bc4800c5ef1620d59bb46dd"
+  },
+  {
+    "id": 651,
+    "reference": "https://en.wikipedia.org/wiki/Aula_Palatina",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Trier_-_Aula_Palatina.JPG/1280px-Trier_-_Aula_Palatina.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Trier_-_Aula_Palatina.JPG",
+    "credit": "Pudelek (Marcin Szala)",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      899
+    ],
+    "sha256": "8aa14298ba532c46d4fb479e8e6e1e415e055ce137bdc953220feea9191c59b8"
+  },
+  {
+    "id": 652,
+    "reference": "https://en.wikipedia.org/wiki/Villa_Romana_del_Casale",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Villa_romana_di_Piazza_Armerina_-_Sicilia_-_tigre.JPG/960px-Villa_romana_di_Piazza_Armerina_-_Sicilia_-_tigre.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Villa_romana_di_Piazza_Armerina_-_Sicilia_-_tigre.JPG",
+    "credit": "Robur.q",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      960,
+      720
+    ],
+    "sha256": "78dfc9792cc2a592cdfa1dbcb34a30d19c29c2451b82f60e57e608b83a0296df"
+  },
+  {
+    "id": 653,
+    "reference": "https://en.wikipedia.org/wiki/Sarcophagus_of_Junius_Bassus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Sarcophagus_of_Junius_Bassus.jpg/1280px-Sarcophagus_of_Junius_Bassus.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Sarcophagus_of_Junius_Bassus.jpg",
+    "credit": "MatthiasKabel",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "sha256": "5e6ce354d5601837999e308f3925113bb983d5a9434ff3c0ed6cf27af92ed681"
+  },
+  {
+    "id": 655,
+    "reference": "https://en.wikipedia.org/wiki/Missorium_of_Theodosius_I",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Disco_de_Teodosio.jpg/1280px-Disco_de_Teodosio.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Disco_de_Teodosio.jpg",
+    "credit": "Ángel M. Felicísimo",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "size": [
+      1280,
+      1133
+    ],
+    "sha256": "59fd7dbc66ae94610da6c6f3ac22fc7554a7f9cf4736ca46597a6e9e5e72c714"
+  },
+  {
+    "id": 660,
+    "reference": "https://en.wikipedia.org/wiki/Roman_Theatre_(M%C3%A9rida)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Ancient_Roman_theatre_in_M%C3%A9rida_2023.jpg/1280px-Ancient_Roman_theatre_in_M%C3%A9rida_2023.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_theatre_in_M%C3%A9rida_2023.jpg",
+    "credit": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "cb29d7d27616e3709546a4c6b93498b59d296f626f01867e3045823f61f40849"
+  },
+  {
+    "id": 661,
+    "reference": "https://en.wikipedia.org/wiki/Villa_of_the_Mysteries",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Roman_fresco_Villa_dei_Misteri_Pompeii_008.jpg/1280px-Roman_fresco_Villa_dei_Misteri_Pompeii_008.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Roman_fresco_Villa_dei_Misteri_Pompeii_008.jpg",
+    "credit": "WolfgangRieger",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PD-1923"
+    ],
+    "size": [
+      1280,
+      977
+    ],
+    "sha256": "11e5b50a63a5476a48f23e51fd6abfc262372100ace1e7dcda23e0c912899347"
+  }
+]

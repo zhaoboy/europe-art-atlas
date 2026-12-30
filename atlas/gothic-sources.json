@@ -1,0 +1,497 @@
+[
+  {
+    "id": 901,
+    "reference": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Denis",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Saint-Denis_-_Fa%C3%A7ade.jpg/1280px-Saint-Denis_-_Fa%C3%A7ade.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Saint-Denis_-_Fa%C3%A7ade.jpg",
+    "credit": "Thomas Clouet",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1940
+    ],
+    "sha256": "d43680417a1140facb9ee5650d6f083d233f8977e2d00c9ea7aeb73c04efee09"
+  },
+  {
+    "id": 941,
+    "reference": "https://en.wikipedia.org/wiki/Chartres_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Cenral_tympanum_Chartres.jpg/1280px-Cenral_tympanum_Chartres.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Cenral_tympanum_Chartres.jpg",
+    "credit": "Cancre",
+    "license": "CC BY-SA 2.5",
+    "offered": [
+      "CC BY-SA 2.5"
+    ],
+    "size": [
+      1280,
+      1906
+    ],
+    "sha256": "8d8d04bb3237a245962422abb920cf44f53228c27f6c1c09d5a1de92e00a102e"
+  },
+  {
+    "id": 903,
+    "reference": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/1280px-Notre-Dame_de_Paris%2C_4_October_2017.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris%2C_4_October_2017.jpg",
+    "credit": "Ali Sabbagh",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      845
+    ],
+    "sha256": "e21d8f6817cc5c203745cdc032a448cf7732489fc44b340c0c74527a7b5f2f6b"
+  },
+  {
+    "id": 902,
+    "reference": "https://en.wikipedia.org/wiki/Chartres_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Chartres_JBU01.JPG/1280px-Chartres_JBU01.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Chartres_JBU01.JPG",
+    "credit": "Jörg Bittner Unna",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      1707
+    ],
+    "sha256": "8fc8c1086d5bae6c38967991f7e57628e3d301e799c2a7b7a5e402e59f09a557"
+  },
+  {
+    "id": 938,
+    "reference": "https://en.wikipedia.org/wiki/Shrine_of_the_Three_Kings",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Cologne_Cathedral_Shrine_of_Magi.jpg/960px-Cologne_Cathedral_Shrine_of_Magi.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Cologne_Cathedral_Shrine_of_Magi.jpg",
+    "credit": "Arminia",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      960,
+      662
+    ],
+    "sha256": "2919c10c6ce903d6f9b679cfb25e6da4260b49dd3c6ef0d82cbd2aafd1f30a7d"
+  },
+  {
+    "id": 904,
+    "reference": "https://en.wikipedia.org/wiki/Reims_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Exterior_view_of_the_west_facade_of_Notre-Dame_Cathedral_in_Reims.jpg/1280px-Exterior_view_of_the_west_facade_of_Notre-Dame_Cathedral_in_Reims.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_west_facade_of_Notre-Dame_Cathedral_in_Reims.jpg",
+    "credit": "Gennadii Saus i Segura",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1991
+    ],
+    "sha256": "4ea9945873fe5febaba97226f2a6da6840276879c04938908793bfcef3c12148"
+  },
+  {
+    "id": 905,
+    "reference": "https://en.wikipedia.org/wiki/Amiens_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/0_Amiens_-_Cath%C3%A9drale_Notre-Dame_%281%29.JPG/1280px-0_Amiens_-_Cath%C3%A9drale_Notre-Dame_%281%29.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:0_Amiens_-_Cath%C3%A9drale_Notre-Dame_%281%29.JPG",
+    "credit": "Jean-Pol GRANDMONT",
+    "license": "CC BY 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY 3.0"
+    ],
+    "size": [
+      1280,
+      1964
+    ],
+    "sha256": "c9bc749f27731199357b56ca76b8546e6a9d812c07af0fda27e02c4e8620352e"
+  },
+  {
+    "id": 909,
+    "reference": "https://en.wikipedia.org/wiki/Salisbury_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/SalisburyCathedral-wyrdlight-EastExt.jpg/960px-SalisburyCathedral-wyrdlight-EastExt.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:SalisburyCathedral-wyrdlight-EastExt.jpg",
+    "credit": "Antony McCallum",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "Attribution",
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      960,
+      792
+    ],
+    "sha256": "aac66337adf46d02194cf3a76a417393a5779fb5c2dfeac961615ac91a7cb4d7"
+  },
+  {
+    "id": 922,
+    "reference": "https://en.wikipedia.org/wiki/Bamberg_Horseman",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Bamberger_Reiter_Dom_Bamberg_P1330479.jpg/1280px-Bamberger_Reiter_Dom_Bamberg_P1330479.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bamberger_Reiter_Dom_Bamberg_P1330479.jpg",
+    "credit": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1707
+    ],
+    "sha256": "1e6921535e7c785a1dd5bedb04f91bea154e2253b2dd192b491af794d145524a"
+  },
+  {
+    "id": 943,
+    "reference": "https://en.wikipedia.org/wiki/Chartres_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Chartres_RosetteNord_121_DSC08241.jpg/1280px-Chartres_RosetteNord_121_DSC08241.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Chartres_RosetteNord_121_DSC08241.jpg",
+    "credit": "PtrQs",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      2145
+    ],
+    "sha256": "ec6660a935a8528e68cebc3ee7949d3d249c9f9565466f48fe0ffc0224136a5c"
+  },
+  {
+    "id": 937,
+    "reference": "https://en.wikipedia.org/wiki/Smiling_Angel",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Ange-au-sourire-reims.png/1280px-Ange-au-sourire-reims.png",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ange-au-sourire-reims.png",
+    "credit": "Eric SANTOS",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "size": [
+      1650,
+      1099
+    ],
+    "sha256": "26acfd23d8677d6af80f95a755c75c0d5e65e4a069fdee892ceb6ad0c89ab42d"
+  },
+  {
+    "id": 906,
+    "reference": "https://en.wikipedia.org/wiki/Sainte-Chapelle",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sainte_Chapelle_-_Upper_level_1.jpg/1280px-Sainte_Chapelle_-_Upper_level_1.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg",
+    "credit": "Didier B (Sam67fr)",
+    "license": "CC BY-SA 2.5",
+    "offered": [
+      "CC BY-SA 2.5"
+    ],
+    "size": [
+      1280,
+      2538
+    ],
+    "sha256": "cc25fee194611293542b4d8bfd48f0a88c681bc1a121a940cb58795c710b5fb6"
+  },
+  {
+    "id": 911,
+    "reference": "https://en.wikipedia.org/wiki/Westminster_Abbey",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Westminster_Abbey%2C_Westminster.jpg/1280px-Westminster_Abbey%2C_Westminster.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Westminster_Abbey%2C_Westminster.jpg",
+    "credit": "Antiquary",
+    "license": "CC BY 4.0",
+    "offered": [
+      "GFDL",
+      "CC BY 4.0"
+    ],
+    "size": [
+      1280,
+      2573
+    ],
+    "sha256": "272cf61e1a081ef105a1e68ab20260a9cd7c9f0d5ca48480c02dd01ef854e3f6"
+  },
+  {
+    "id": 908,
+    "reference": "https://en.wikipedia.org/wiki/Cologne_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg/1280px-K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg",
+    "credit": "Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      2077
+    ],
+    "sha256": "4a6758c6186934494b9078db8a8d278b87accc62b6d690871e39bc546f45d73a"
+  },
+  {
+    "id": 915,
+    "reference": "https://en.wikipedia.org/wiki/Le%C3%B3n_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Catedral_G%C3%B3tica_de_Le%C3%B3n.jpg/1280px-Catedral_G%C3%B3tica_de_Le%C3%B3n.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Catedral_G%C3%B3tica_de_Le%C3%B3n.jpg",
+    "credit": "David Jiménez Llanes",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      1889
+    ],
+    "sha256": "548cd541fefda169180f6ec821615b82ac56e44f87d4de53772f309a7c5e0395"
+  },
+  {
+    "id": 919,
+    "reference": "https://en.wikipedia.org/wiki/Siena_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Duomo_di_Siena-9635.jpg/1280px-Duomo_di_Siena-9635.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Duomo_di_Siena-9635.jpg",
+    "credit": "Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1151
+    ],
+    "sha256": "6a20b1c183f0e60569665c9e6e8284ee96305888f14bdf694de443934866d346"
+  },
+  {
+    "id": 931,
+    "reference": "https://en.wikipedia.org/wiki/Rucellai_Madonna",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Duccio_-_Rucellai_Madonna.jpg/1280px-Duccio_-_Rucellai_Madonna.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Duccio_-_Rucellai_Madonna.jpg",
+    "credit": "Gleb Simonov",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1827
+    ],
+    "sha256": "016486fb7cda4692a6011cf00467da9c3a5083620ff7ee8128ff935be682b4d1"
+  },
+  {
+    "id": 918,
+    "reference": "https://en.wikipedia.org/wiki/Orvieto_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Orvieto_-_Duomo_di_Orvieto_-_2023-10-01_01-15-01_001.JPG/1280px-Orvieto_-_Duomo_di_Orvieto_-_2023-10-01_01-15-01_001.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Orvieto_-_Duomo_di_Orvieto_-_2023-10-01_01-15-01_001.JPG",
+    "credit": "Justinawind",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1445
+    ],
+    "sha256": "4a0ac86cadd4b2e80e8454625c62d3f469fc3d09f36d2f01adda0fe38ff28bdf"
+  },
+  {
+    "id": 920,
+    "reference": "https://en.wikipedia.org/wiki/Palazzo_Pubblico",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/552SienaPalPubblico.JPG/1280px-552SienaPalPubblico.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:552SienaPalPubblico.JPG",
+    "credit": "MarkusMark",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1707
+    ],
+    "sha256": "0af031a6620c65d4fb656102eab4201f96000171e8f82aeefc37856d9be863a1"
+  },
+  {
+    "id": 935,
+    "reference": "https://en.wikipedia.org/wiki/Book_of_Hours_of_Jeanne_d'Evreux",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/4_Jean_Pucelle._Hours_of_Jeanne_d%27Evreux._1325-28%2C_Metropolitan_Museum%2C_New-York.jpg/1280px-4_Jean_Pucelle._Hours_of_Jeanne_d%27Evreux._1325-28%2C_Metropolitan_Museum%2C_New-York.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:4_Jean_Pucelle._Hours_of_Jeanne_d%27Evreux._1325-28%2C_Metropolitan_Museum%2C_New-York.jpg",
+    "credit": "Jean Pucelle / Wikimedia Commons",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      948
+    ],
+    "sha256": "08b112ab87618952f7d0d197bdd4d69a5c119f30ce7b6fd6252028abf429d6ab"
+  },
+  {
+    "id": 921,
+    "reference": "https://en.wikipedia.org/wiki/Doge's_Palace",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/%28Venice%29_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg/1280px-%28Venice%29_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:%28Venice%29_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      884
+    ],
+    "sha256": "8b81a6531474681910ee9c42437f14d1a2a6917a97eed90b4c037d4d9ebba9e8"
+  },
+  {
+    "id": 940,
+    "reference": "https://en.wikipedia.org/wiki/St._Vitus_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/PragueCathedral03.jpg/1280px-PragueCathedral03.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:PragueCathedral03.jpg",
+    "credit": "MathKnight and Zachi Evenor",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY 2.5",
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      953
+    ],
+    "sha256": "9188aafd6c18f3d6b4ff586b5f47ca33068a86f03f1c94b3d886b75a8a5ddd74"
+  },
+  {
+    "id": 927,
+    "reference": "https://en.wikipedia.org/wiki/Apocalypse_Tapestry",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Angers_-_Ch%C3%A2teau_d%27Angers_006.jpg/1280px-Angers_-_Ch%C3%A2teau_d%27Angers_006.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Angers_-_Ch%C3%A2teau_d%27Angers_006.jpg",
+    "credit": "GoginkLobabi",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "6d2042761efca83c6f80f716bd4d53216a940f4deefb8d3bf4f7bb4fc0b32cd6"
+  },
+  {
+    "id": 939,
+    "reference": "https://en.wikipedia.org/wiki/Royal_Gold_Cup",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/British_Museum_Royal_Gold_Cup.jpg/1280px-British_Museum_Royal_Gold_Cup.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:British_Museum_Royal_Gold_Cup.jpg",
+    "credit": "BabelStone",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      1791
+    ],
+    "sha256": "b67a6280dbf63c806c84fe4424d64a5ba0a4b379cc8f6853d38c46ae8bc57fbc"
+  },
+  {
+    "id": 917,
+    "reference": "https://en.wikipedia.org/wiki/Milan_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Milan_Cathedral_from_Piazza_del_Duomo.jpg/1280px-Milan_Cathedral_from_Piazza_del_Duomo.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg",
+    "credit": "Jiuguang Wang",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0",
+      "GFDL"
+    ],
+    "size": [
+      1280,
+      962
+    ],
+    "sha256": "b4540eef036c1ce346b0852305436d0dcb0636cc12cc5c0e2f47c01c7c4154e7"
+  },
+  {
+    "id": 925,
+    "reference": "https://en.wikipedia.org/wiki/Wilton_Diptych",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wilton_Diptych.jpg/1280px-Wilton_Diptych.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Wilton_Diptych.jpg",
+    "credit": "Wikimedia Commons · Public domain",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      993
+    ],
+    "sha256": "4bea5eedae53e6c3cf6e8e64eaa8a74a7d177c1cf95a9333e82ae2151cb4e63f"
+  },
+  {
+    "id": 924,
+    "reference": "https://en.wikipedia.org/wiki/Well_of_Moses",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Dijon_-_Puits_de_Mo%C3%AFse_-_01.jpg/1280px-Dijon_-_Puits_de_Mo%C3%AFse_-_01.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Dijon_-_Puits_de_Mo%C3%AFse_-_01.jpg",
+    "credit": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      2013
+    ],
+    "sha256": "ca6b9694d7940c46ff76c10ad10c0f0e96fef7341825841dc59728e4be7e54d5"
+  },
+  {
+    "id": 926,
+    "reference": "https://en.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures_du_Duc_de_Berry",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Anatomical_Man.jpg/960px-Anatomical_Man.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Anatomical_Man.jpg",
+    "credit": "林堡兄弟 / Wikimedia Commons",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      960,
+      1247
+    ],
+    "sha256": "d3af53e6fb335982d102c08883acc63be1fefc98e08ce3bd88c2d39556198435"
+  },
+  {
+    "id": 928,
+    "reference": "https://en.wikipedia.org/wiki/The_Lady_and_the_Unicorn",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/%28Toulouse%29_Mon_seul_d%C3%A9sir_%28La_Dame_%C3%A0_la_licorne%29_-_Mus%C3%A9e_de_Cluny_Paris.jpg/1280px-%28Toulouse%29_Mon_seul_d%C3%A9sir_%28La_Dame_%C3%A0_la_licorne%29_-_Mus%C3%A9e_de_Cluny_Paris.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:%28Toulouse%29_Mon_seul_d%C3%A9sir_%28La_Dame_%C3%A0_la_licorne%29_-_Mus%C3%A9e_de_Cluny_Paris.jpg",
+    "credit": "Wikimedia Commons · Public domain",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1033
+    ],
+    "sha256": "2017fcee0c25410219ce4da56eab3bdb8a587af25e8ca7909cc8ae3a8011ce7c"
+  },
+  {
+    "id": 907,
+    "reference": "https://en.wikipedia.org/wiki/Strasbourg_Cathedral",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Strasbourg_Cathedral_Exterior_-_Diliff.jpg/1280px-Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+    "credit": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0",
+      "GFDL"
+    ],
+    "size": [
+      1280,
+      1636
+    ],
+    "sha256": "8cc4347fe7a4af9f4f491fc161152b5e51c2f13705d9790a07c11dc92f6b2a64"
+  }
+]

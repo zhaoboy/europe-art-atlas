@@ -1,0 +1,829 @@
+[
+  {
+    "id": 1,
+    "photo": "https://commons.wikimedia.org/wiki/File:Padova_Cappella_degli_Scrovegni_Innen_Langhaus_West_5.jpg",
+    "credit": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Padova Cappella degli Scrovegni Innen Langhaus West 5.jpg - Wikimedia Commons",
+    "sha256": "f243d79139bbd7ecbae09c56acfc5a4448862bdbf2f48876c635a35982608f76"
+  },
+  {
+    "id": 2,
+    "photo": "https://commons.wikimedia.org/wiki/File:Giotto%2C_1267_Around-1337_-_Maest%C3%A0_-_Google_Art_Project.jpg",
+    "credit": "乔托",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Giotto, 1267 Around-1337 - Maestà - Google Art Project.jpg - Wikimedia Commons",
+    "sha256": "2b484354cb2fa510854c3d430d051ebdfbf44214611eeca6f5df4be07433e3d9"
+  },
+  {
+    "id": 3,
+    "photo": "https://commons.wikimedia.org/wiki/File:Duccio_maesta1021.jpg",
+    "credit": "杜乔",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Duccio maesta1021.jpg - Wikimedia Commons",
+    "sha256": "ad08b6b1f1072f9dcab215096e342ed09563689442f8b70e8b9f2f72e1010a60"
+  },
+  {
+    "id": 4,
+    "photo": "https://commons.wikimedia.org/wiki/File:Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg",
+    "credit": "西莫内·马蒂尼、利波·梅米",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "fileTitle": "File:Simone Martini — Annunciation with St. Margaret and St. Ansanus.jpg - Wikimedia Commons",
+    "sha256": "3dcd5dada80bef50f0fc95e999aaa3c701334dfe85f1bde93966cbd39fdb30e6"
+  },
+  {
+    "id": 5,
+    "photo": "https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_Allegory_of_the_Good_Government_%28detail%29_-_WGA13487.jpg",
+    "credit": "安布罗焦·洛伦泽蒂",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Ambrogio Lorenzetti - Allegory of the Good Government (detail) - WGA13487.jpg - Wikimedia Commons",
+    "sha256": "caa62d719a9ca3dec5f6b50010ecffaaa0bc2635ffa7e720a6c6c18374e318b8"
+  },
+  {
+    "id": 6,
+    "photo": "https://commons.wikimedia.org/wiki/File:Masaccio%2C_trinit%C3%A0.jpg",
+    "credit": "马萨乔",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Masaccio, trinità.jpg - Wikimedia Commons",
+    "sha256": "43a66405d876de0f5ce453f8a7c6e6962339048879ce775e505023c4170e01dc"
+  },
+  {
+    "id": 7,
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Tribute_Money_by_Masaccio.jpg",
+    "credit": "马萨乔",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:The Tribute Money by Masaccio.jpg - Wikimedia Commons",
+    "sha256": "33fb8002d622574ecfa4dc295b79192a18b085592a2fc15fb6f8d1c7a3aa31b9"
+  },
+  {
+    "id": 8,
+    "photo": "https://commons.wikimedia.org/wiki/File:Masaccio-TheExpulsionOfAdamAndEveFromEden-Restoration.jpg",
+    "credit": "马萨乔",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Masaccio-TheExpulsionOfAdamAndEveFromEden-Restoration.jpg - Wikimedia Commons",
+    "sha256": "a31033f5a241072fc616eb80ba1bedff38d8dbe6f9a8d8829d6b7ea0cc89b0a9"
+  },
+  {
+    "id": 9,
+    "photo": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Annunciation.jpg",
+    "credit": "安杰利科修士",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Fra Angelico - Annunciation.jpg - Wikimedia Commons",
+    "sha256": "2112b07a273131f591735c8e196031b5da00b1d8667fe43842344ed03cb7311f"
+  },
+  {
+    "id": 10,
+    "photo": "https://commons.wikimedia.org/wiki/File:San_Romano_Battle_%28Paolo_Uccello%2C_London%29_01.jpg",
+    "credit": "保罗·乌切洛",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:San Romano Battle (Paolo Uccello, London) 01.jpg - Wikimedia Commons",
+    "sha256": "77c4962dc42f6473d1707da2649f2563fd2ce158b5635077c53d2d7365847236"
+  },
+  {
+    "id": 11,
+    "photo": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_Baptism_of_Christ_-_WGA17595.jpg",
+    "credit": "皮耶罗·德拉·弗朗切斯卡",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Piero della Francesca - Baptism of Christ - WGA17595.jpg - Wikimedia Commons",
+    "sha256": "5f9b147e5988c07f07f1ebbf0a49f0a3cdd01c990da67d721003f3f7a1e845f3"
+  },
+  {
+    "id": 12,
+    "photo": "https://commons.wikimedia.org/wiki/File:Arezzo_Piero_general_04.JPG",
+    "credit": "Miguel Hermoso Cuesta",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Arezzo Piero general 04.JPG - Wikimedia Commons",
+    "sha256": "bf4883f798d03e49ba766ed618ae49bf0b10ebab3f80843d2ffd934e834aa977"
+  },
+  {
+    "id": 13,
+    "photo": "https://commons.wikimedia.org/wiki/File:Mantegna_-_Camera_degli_Sposi.jpg",
+    "credit": "Gonzaloferjar",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Mantegna - Camera degli Sposi.jpg - Wikimedia Commons",
+    "sha256": "56dc6ea27c54ac0f1a590fccc44ce392a91eb7ac22ed60cb2cc105157409cc3e"
+  },
+  {
+    "id": 14,
+    "photo": "https://commons.wikimedia.org/wiki/File:The_dead_Christ_and_three_mourners%2C_by_Andrea_Mantegna.jpg",
+    "credit": "曼特尼亚",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:The dead Christ and three mourners, by Andrea Mantegna.jpg - Wikimedia Commons",
+    "sha256": "dce7401041f3f0fade934704cee0564432fb000b5a35f62966c0f9c4fd68a42b"
+  },
+  {
+    "id": 15,
+    "photo": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg",
+    "credit": "波提切利",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Botticelli-primavera.jpg - Wikimedia Commons",
+    "sha256": "e171835b8797da9f3f7887351ecfc1a9129399f3dfa99a11ac09808e040688a9"
+  },
+  {
+    "id": 16,
+    "photo": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+    "credit": "波提切利",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg - Wikimedia Commons",
+    "sha256": "efec796914b5a9dd182b7ae32870bc2ae10073dfd4bc02a6cb401b8292056083"
+  },
+  {
+    "id": 17,
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Baptism_of_Christ_%28Verrocchio_and_Leonardo%29.jpg",
+    "credit": "Justin Benttinen",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:The Baptism of Christ (Verrocchio and Leonardo).jpg - Wikimedia Commons",
+    "sha256": "b3e185596ee9f08d58efe4e21338ab3a86674c3fe41a9e639fbd1fc717827e81"
+  },
+  {
+    "id": 18,
+    "photo": "https://commons.wikimedia.org/wiki/File:Adoration_of_the_Magi_%28Leonardo%29.jpg",
+    "credit": "Justin Benttinen",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Adoration of the Magi (Leonardo).jpg - Wikimedia Commons",
+    "sha256": "13fd79e90197bd48efec147e2661e42fb79e73fff8214b26774a7b2cadf24d25"
+  },
+  {
+    "id": 19,
+    "photo": "https://commons.wikimedia.org/wiki/File:Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg",
+    "credit": "达·芬奇",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Leonardo Da Vinci - Vergine delle Rocce (Louvre).jpg - Wikimedia Commons",
+    "sha256": "5dcb67ce86bf676eb2090050d35c94f6f446eb33b446892185f435188caec9b1"
+  },
+  {
+    "id": 20,
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+    "credit": "达·芬奇",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM",
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:The Last Supper - Leonardo Da Vinci - High Resolution 32x16.jpg - Wikimedia Commons",
+    "sha256": "66136b1cb5eea35bbd22530184ee5255e4089f0c02e9d68c0945bf0ac2ceaf86"
+  },
+  {
+    "id": 21,
+    "photo": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+    "credit": "达·芬奇",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg - Wikimedia Commons",
+    "sha256": "8056105c343c16563f8afd4615b4653067e168ec41f344ef5b7e8aaea97463ad"
+  },
+  {
+    "id": 22,
+    "photo": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+    "credit": "米开朗基罗",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Michelangelo - Creation of Adam (cropped).jpg - Wikimedia Commons",
+    "sha256": "74716132d49f0e6fbc02c9b3d28a7a3f7e87fca51f91d86c8c9ae27bb734a2ef"
+  },
+  {
+    "id": 23,
+    "photo": "https://commons.wikimedia.org/wiki/File:Last_Judgement_%28Michelangelo%29.jpg",
+    "credit": "米开朗基罗",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Last Judgement (Michelangelo).jpg - Wikimedia Commons",
+    "sha256": "9807d5f5d7e6aeb91004940f86d69022d32fba9b34fd7f51aa3b7777fff037d0"
+  },
+  {
+    "id": 24,
+    "photo": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "credit": "拉斐尔",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg - Wikimedia Commons",
+    "sha256": "1829356bfdc17bc0f0a1cae83438acf47b7e21d961c91771d385cc74d6ae38dc"
+  },
+  {
+    "id": 25,
+    "photo": "https://commons.wikimedia.org/wiki/File:Disputa_del_Sacramento_%28Rafael%29.jpg",
+    "credit": "拉斐尔",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Disputa del Sacramento (Rafael).jpg - Wikimedia Commons",
+    "sha256": "e2a94496cbca5f8d40efff54b09a591e76b9e1cea135e8c69c14c9df0c0b40a9"
+  },
+  {
+    "id": 26,
+    "photo": "https://commons.wikimedia.org/wiki/File:Galatea_Raphael.jpg",
+    "credit": "拉斐尔",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Galatea Raphael.jpg - Wikimedia Commons",
+    "sha256": "50a965b8b0f5d4308302068e8f876b6f76d058e98c326b5a183c712d4cb34d3d"
+  },
+  {
+    "id": 27,
+    "photo": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg",
+    "credit": "拉斐尔",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Transfiguration Raphael.jpg - Wikimedia Commons",
+    "sha256": "7afa75b879150ca2c70886879a2887fdaf184534241cde4f6ff54f40291a5743"
+  },
+  {
+    "id": 28,
+    "photo": "https://commons.wikimedia.org/wiki/File:Pala_di_San_Zaccaria_%28Venezia%29.jpg",
+    "credit": "乔瓦尼·贝利尼",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM",
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Pala di San Zaccaria (Venezia).jpg - Wikimedia Commons",
+    "sha256": "c8be6b161a2805c408a481a68faf3c61e0b21db2bdb0e6d1f1cf014cb0f297d6"
+  },
+  {
+    "id": 29,
+    "photo": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Das_Gewitter.jpg",
+    "credit": "乔尔乔内",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Giorgione - Das Gewitter.jpg - Wikimedia Commons",
+    "sha256": "75785012253a7bc108f5cdea2574f6cdf8e63d599983e4e330e3a7c811243cec"
+  },
+  {
+    "id": 30,
+    "photo": "https://commons.wikimedia.org/wiki/File:Tizian_041.jpg",
+    "credit": "提香",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Tizian 041.jpg - Wikimedia Commons",
+    "sha256": "782fa7e3f10d3801b3869e53f0d4213bb604475b49acfe5ec1bedea6a5c2b124"
+  },
+  {
+    "id": 31,
+    "photo": "https://commons.wikimedia.org/wiki/File:Frari_%28Venice%29_nave_left_-_Altar_of_Madona_di_Ca%27Pesaro.jpg",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Frari (Venice) nave left - Altar of Madona di Ca'Pesaro.jpg - Wikimedia Commons",
+    "sha256": "4e1d37763e5a3edf89ad9abfc86f3bf98f54d0c01fc29d56260d49df602b5ad9"
+  },
+  {
+    "id": 32,
+    "photo": "https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg",
+    "credit": "提香",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Tiziano - Venere di Urbino - Google Art Project.jpg - Wikimedia Commons",
+    "sha256": "12a0b67058a0884b80c136325a9848ace999171ae576bc13940452681365b614"
+  },
+  {
+    "id": 33,
+    "photo": "https://commons.wikimedia.org/wiki/File:Paolo_Veronese_008.jpg",
+    "credit": "委罗内塞",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Paolo Veronese 008.jpg - Wikimedia Commons",
+    "sha256": "414cd7b55a9d3fff391ba5830aab26d46477266ead04844a91fab78634ba322c"
+  },
+  {
+    "id": 34,
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_%28edited_2%29.jpg",
+    "credit": "委罗内塞",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:The Feast in the House of Levi by Paolo Veronese (edited 2).jpg - Wikimedia Commons",
+    "sha256": "0b215a8a8c801ad2458bb0eae74071c4ad5904634a048004c2a974951632cf8a"
+  },
+  {
+    "id": 35,
+    "photo": "https://commons.wikimedia.org/wiki/File:Tintoretto_-_Miracle_of_the_Slave.jpg",
+    "credit": "丁托列托",
+    "license": "CC0",
+    "offered": [
+      "CC0",
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Tintoretto - Miracle of the Slave.jpg - Wikimedia Commons",
+    "sha256": "bcfc080d28b17b0e505323abc5907ef2245c0b018ef3321e5319961932352ecc"
+  },
+  {
+    "id": 36,
+    "photo": "https://commons.wikimedia.org/wiki/File:Jacopo_Tintoretto_-_The_Last_Supper_-_WGA22649.jpg",
+    "credit": "丁托列托",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Jacopo Tintoretto - The Last Supper - WGA22649.jpg - Wikimedia Commons",
+    "sha256": "eb2bb9bb564ddf29205f152483177c72356ad6da8bd6f0417d8ce1015198b9d6"
+  },
+  {
+    "id": 37,
+    "photo": "https://commons.wikimedia.org/wiki/File:Cathedral_%28Parma%29_-_Assumption_by_Correggio.jpg",
+    "credit": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Cathedral (Parma) - Assumption by Correggio.jpg - Wikimedia Commons",
+    "sha256": "37acf326573177eebd7cfa518401fc64671bf049bbf12be25f2f5ba888f38bb8"
+  },
+  {
+    "id": 38,
+    "photo": "https://commons.wikimedia.org/wiki/File:Parmigianino_-_Madonna_and_Child_with_Angels%2C_known_as_the_Madonna_with_the_Long_Neck.jpg",
+    "credit": "帕尔米贾尼诺",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Parmigianino - Madonna and Child with Angels, known as the Madonna with the Long Neck.jpg - Wikimedia Commons",
+    "sha256": "4596e867a1f1b99193a50e7a7dc7c4b821ecb7b0a3d9704a17406635602a8074"
+  },
+  {
+    "id": 39,
+    "photo": "https://commons.wikimedia.org/wiki/File:Jacopo_Pontormo_-_Kreuzabnahme_Christi.jpg",
+    "credit": "蓬托尔莫",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Jacopo Pontormo - Kreuzabnahme Christi.jpg - Wikimedia Commons",
+    "sha256": "a49fabc85c89466f48c7be6f792ab985492b3711153cb0bb4e6f1a9d28e01a2b"
+  },
+  {
+    "id": 40,
+    "photo": "https://commons.wikimedia.org/wiki/File:Bacchus_by_Caravaggio_1.jpg",
+    "credit": "卡拉瓦乔",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM",
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Bacchus by Caravaggio 1.jpg - Wikimedia Commons",
+    "sha256": "abe821e934d664986517f7b9cbe1022f9e9fd9d60c53e53cb0c34c4d18e53e05"
+  },
+  {
+    "id": 41,
+    "photo": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+    "credit": "Gary Campbell-Hall",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "fileTitle": "File:Cattedrale di Santa Maria del Fiore – Il Duomo di Firenze.jpg - Wikimedia Commons",
+    "sha256": "f8e477629828737de5fc322dc247ac30cf27fa755dd9ca311b39f00f79edcef3"
+  },
+  {
+    "id": 42,
+    "photo": "https://commons.wikimedia.org/wiki/File:Florence%2C_Piazza_SS_Annunziata_with_Ospedale_degli_Innocenti_%281419-39%29_and_part_of_SS_Annunziata_%281601%29.jpg",
+    "credit": "MenkinAlRire",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Florence, Piazza SS Annunziata with Ospedale degli Innocenti (1419-39) and part of SS Annunziata (1601).jpg - Wikimedia Commons",
+    "sha256": "ae805d00f61425dac323bfbf45f9278b3c53e7a619f1cca7d2b4e7cf0ef8edd5"
+  },
+  {
+    "id": 43,
+    "photo": "https://commons.wikimedia.org/wiki/File:Sagrestia_vecchia%2C_veduta_00.jpg",
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "fileTitle": "File:Sagrestia vecchia, veduta 00.jpg - Wikimedia Commons",
+    "sha256": "92bbf00c33f6317364295f3f131ddf0ed44ea582bc8c3e1b0da6c6031a0e6a1a"
+  },
+  {
+    "id": 44,
+    "photo": "https://commons.wikimedia.org/wiki/File:Florence%2C_Santa_Croce%2C_Cappella_dei_Pazzi%2C_1440s-70s.jpg",
+    "credit": "MenkinAlRire",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Florence, Santa Croce, Cappella dei Pazzi, 1440s-70s.jpg - Wikimedia Commons",
+    "sha256": "6a00bf7f75fe6fd699aa662d8b8940f7b8ae401d5ac660532edec103f1cf1217"
+  },
+  {
+    "id": 45,
+    "photo": "https://commons.wikimedia.org/wiki/File:Chiesa_Santo_Spirito%2C_Firenze.jpg",
+    "credit": "Lucarelli",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0",
+      "GFDL"
+    ],
+    "fileTitle": "File:Chiesa Santo Spirito, Firenze.jpg - Wikimedia Commons",
+    "sha256": "a5c813aaba3c7f79ad3644777ff255f10dd3bc1371db3f1d2b627c06f838652d"
+  },
+  {
+    "id": 46,
+    "photo": "https://commons.wikimedia.org/wiki/File:Palazzo_Medici_Riccardi-Florence.jpg",
+    "credit": "Yair Haklai",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0",
+      "GFDL"
+    ],
+    "fileTitle": "File:Palazzo Medici Riccardi-Florence.jpg - Wikimedia Commons",
+    "sha256": "7d8d74aef9bfa650cecce437f95bbaed3fa6f875d9bec0787251008064ee3e35"
+  },
+  {
+    "id": 47,
+    "photo": "https://commons.wikimedia.org/wiki/File:Via_della_Vigna_Nuova_18%2C_palazzo_rucellai%2C_02%2C0.jpg",
+    "credit": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Via della Vigna Nuova 18, palazzo rucellai, 02,0.jpg - Wikimedia Commons",
+    "sha256": "8d9dbebc7a856ddcfca5aad4b9220ff3f24e4ce98a07475d5126a80c519341a6"
+  },
+  {
+    "id": 48,
+    "photo": "https://commons.wikimedia.org/wiki/File:Florence%2C_Santa_Maria_Novella%2C_facade.jpg",
+    "credit": "Armin Kleiner",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Florence, Santa Maria Novella, facade.jpg - Wikimedia Commons",
+    "sha256": "8e6504ba120b201b2273306f9096059e84ab0d1b40f1711599dae24ad56695ca"
+  },
+  {
+    "id": 49,
+    "photo": "https://commons.wikimedia.org/wiki/File:MantovaBasilicaSantAndrea_cutnpaste_over_intrusions.jpg",
+    "credit": "Sebi1",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "fileTitle": "File:MantovaBasilicaSantAndrea cutnpaste over intrusions.jpg - Wikimedia Commons",
+    "sha256": "cdfc1dd073006e31bc5ea805a5cc65fe996f8822ae890828c249f4e98317fb5f"
+  },
+  {
+    "id": 50,
+    "photo": "https://commons.wikimedia.org/wiki/File:Tempietto_di_San_Pietro_in_Montorio.jpg",
+    "credit": "Labicanense",
+    "license": "CC BY 4.0",
+    "offered": [
+      "CC BY 4.0"
+    ],
+    "fileTitle": "File:Tempietto di San Pietro in Montorio.jpg - Wikimedia Commons",
+    "sha256": "cd78f3f71b32220176d688b1cf6b6362216a7aa746819bcf04094acfa738dab6"
+  },
+  {
+    "id": 51,
+    "photo": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+    "credit": "Alvesgaspar",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Basilica di San Pietro in Vaticano September 2015-1a.jpg - Wikimedia Commons",
+    "sha256": "b6a8d730447f85c4e4011a64fcdbb53acbb4da7f81dd5bd55b0516a676e83034"
+  },
+  {
+    "id": 52,
+    "photo": "https://commons.wikimedia.org/wiki/File:Mantova_104.jpg",
+    "credit": "FrDr",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Mantova 104.jpg - Wikimedia Commons",
+    "sha256": "61d97be1b4c3b81369823b07aa2344d0d5f84f564ea1351d65e0f8b2eebe024e"
+  },
+  {
+    "id": 53,
+    "photo": "https://commons.wikimedia.org/wiki/File:Biblioteca_medicea_laurenziana%2C_vestibolo_e_scala_di_michelangelo%2C_07.jpg",
+    "credit": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Biblioteca medicea laurenziana, vestibolo e scala di michelangelo, 07.jpg - Wikimedia Commons",
+    "sha256": "36d03c9e74d28371f6aaffe685516fb88145d6a0750e0dd7f53b0f7a39871d2e"
+  },
+  {
+    "id": 54,
+    "photo": "https://commons.wikimedia.org/wiki/File:Larotonda2009.JPG",
+    "credit": "Marco Bagarella",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0",
+      "GFDL"
+    ],
+    "fileTitle": "File:Larotonda2009.JPG - Wikimedia Commons",
+    "sha256": "08ea36b80d55258035ac5bbc224132c7737c7f9b0b73da598b1a4c7ed12871fd"
+  },
+  {
+    "id": 55,
+    "photo": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Giorgio_Maggiore_%28Venice%29.jpg",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Basilica di San Giorgio Maggiore (Venice).jpg - Wikimedia Commons",
+    "sha256": "a949d4008708a0342e1820c2a2f96248fd064028221a56b877c4d6324657311a"
+  },
+  {
+    "id": 56,
+    "photo": "https://commons.wikimedia.org/wiki/File:Lorenzo_ghiberti%2C_porta_del_paradiso%2C_1425-52%2C_00.JPG",
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "fileTitle": "File:Lorenzo ghiberti, porta del paradiso, 1425-52, 00.JPG - Wikimedia Commons",
+    "sha256": "9973a6e853163ffabc0dde36c00b834402e5cb351eb16f34a8a99860508a1d6d"
+  },
+  {
+    "id": 57,
+    "photo": "https://commons.wikimedia.org/wiki/File:St._Georg%2C_Donatello%2C_1416-17%2C_Bargello_Florenz-01.jpg",
+    "credit": "Rufus46",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "fileTitle": "File:St. Georg, Donatello, 1416-17, Bargello Florenz-01.jpg - Wikimedia Commons",
+    "sha256": "1503aa3ed95d79c5e32cba89e2567fb8d9fa8c541bb8139d5bc907165d7c716e"
+  },
+  {
+    "id": 58,
+    "photo": "https://commons.wikimedia.org/wiki/File:David%2C_Donatello%2C_ca._1440%2C_Bargello_Florenz-02.jpg",
+    "credit": "Rufus46",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "fileTitle": "File:David, Donatello, ca. 1440, Bargello Florenz-02.jpg - Wikimedia Commons",
+    "sha256": "9af9852a9fd655be64487ad11ecadca033c12c829dacc14a3354e7397f42cca7"
+  },
+  {
+    "id": 59,
+    "photo": "https://commons.wikimedia.org/wiki/File:Statue_of_Gattamelata_by_Donatello_-_Padua_2016_%282%29.jpg",
+    "credit": "José Luiz / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Statue of Gattamelata by Donatello - Padua 2016 (2).jpg - Wikimedia Commons",
+    "sha256": "eac9e1d347acd30ac5e0cbf2c28ca758c570ea11041619c2e3e0612231e7e433"
+  },
+  {
+    "id": 60,
+    "photo": "https://commons.wikimedia.org/wiki/File:Donatello%2C_maria_maddalena_02.JPG",
+    "credit": "Sailko",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY 2.5"
+    ],
+    "fileTitle": "File:Donatello, maria maddalena 02.JPG - Wikimedia Commons",
+    "sha256": "7955bd81f477452d5685e9e6ca1700fee6bb83ce124c3b78aa1ae320239a6ae8"
+  },
+  {
+    "id": 61,
+    "photo": "https://commons.wikimedia.org/wiki/File:Giuditta_di_donatello_04.JPG",
+    "credit": "sailko",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "fileTitle": "File:Giuditta di donatello 04.JPG - Wikimedia Commons",
+    "sha256": "0a36dde956ec4716ab31f7930ef3c446affb2ed942548ee90a3dad89ab7fafb9"
+  },
+  {
+    "id": 62,
+    "photo": "https://commons.wikimedia.org/wiki/File:David%2C_Andrea_del_Verrocchio%2C_ca._1466-69%2C_Bargello_Florenz-01.jpg",
+    "credit": "Rufus46",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "fileTitle": "File:David, Andrea del Verrocchio, ca. 1466-69, Bargello Florenz-01.jpg - Wikimedia Commons",
+    "sha256": "094b08bc4e0dd5518247f421d110cd85ea0abb2402ae8edda89e180cd17b9e32"
+  },
+  {
+    "id": 63,
+    "photo": "https://commons.wikimedia.org/wiki/File:Bartolomeo_Colleoni_by_Andrea_del_Verrocchio.jpg",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Bartolomeo Colleoni by Andrea del Verrocchio.jpg - Wikimedia Commons",
+    "sha256": "19e8904ea717165e94d94bf5b1f0dec2de8cc6f63afaa3bfd7c947ebe0f0c69f"
+  },
+  {
+    "id": 64,
+    "photo": "https://commons.wikimedia.org/wiki/File:Pieta_de_Michelangelo_-_Vaticano.jpg",
+    "credit": "original file by Stanislav Traykov",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY 2.5"
+    ],
+    "fileTitle": "File:Pieta de Michelangelo - Vaticano.jpg - Wikimedia Commons",
+    "sha256": "4adf507e66333be162a2cbd104f1fe1f5580fe9cfa3faf0d53695663dc4aa3ee"
+  },
+  {
+    "id": 65,
+    "photo": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David_-_right_view_2.jpg",
+    "credit": "Commonists",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Michelangelo's David - right view 2.jpg - Wikimedia Commons",
+    "sha256": "28735d088da2500dc1c54fb75d986c7ad884e006b3d253410ca2fa8745885b9b"
+  },
+  {
+    "id": 66,
+    "photo": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Moses_%28Rome%29.jpg",
+    "credit": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Michelangelo's Moses (Rome).jpg - Wikimedia Commons",
+    "sha256": "33e5111d38ec1e105f4f962d453088f9bbd79ad1aa9fd38bc5f14f92d3fc812c"
+  },
+  {
+    "id": 67,
+    "photo": "https://commons.wikimedia.org/wiki/File:Tomba_di_lorenzo_de%27_medici%2C_1531%2C_aurora_02.jpg",
+    "credit": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Tomba di lorenzo de' medici, 1531, aurora 02.jpg - Wikimedia Commons",
+    "sha256": "8d5fa2d5ee35256f6d257c6bfe62b5fe89b866c51dce37335e5d0eab8fa8ef22"
+  },
+  {
+    "id": 68,
+    "photo": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_%28Firenze%2C_1975%29_-_BEIC_6349055.jpg",
+    "credit": "Paolo Monti / BEIC",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "fileTitle": "File:Paolo Monti - Servizio fotografico (Firenze, 1975) - BEIC 6349055.jpg - Wikimedia Commons",
+    "sha256": "4473e8875aad4d3c43f17b2a50e1bee778efec88418f326a8d28a0fda8598872"
+  },
+  {
+    "id": 69,
+    "photo": "https://commons.wikimedia.org/wiki/File:Firenze.Loggia.Perseus02.JPG",
+    "credit": "JoJan",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Firenze.Loggia.Perseus02.JPG - Wikimedia Commons",
+    "sha256": "2a8f543cc492ccb85f94a1d920bb17a3d46ff292312859d2d12aa525ce4fa39a"
+  },
+  {
+    "id": 70,
+    "photo": "https://commons.wikimedia.org/wiki/File:Giambologna_raptodasabina.jpg",
+    "credit": "Ricardo André Frantz",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "fileTitle": "File:Giambologna raptodasabina.jpg - Wikimedia Commons",
+    "sha256": "341f9658c661554be94a4e787d2f79d6df12a1659418a63e70ac91844090c48d"
+  },
+  {
+    "id": "lamentation",
+    "photo": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_%28The_Mourning_of_Christ%29_adj.jpg",
+    "credit": "乔托",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "fileTitle": "File:Giotto - Scrovegni - -36- - Lamentation (The Mourning of Christ) adj.jpg - Wikimedia Commons",
+    "sha256": "4a2cd6732b58926d9561f21ac2096ae019076da2e9fc859eb1293fda2f53b6d0"
+  }
+]

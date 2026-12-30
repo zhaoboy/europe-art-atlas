@@ -1,0 +1,38 @@
+.life-link{display:block;color:var(--red);font-size:11px;pointer-events:auto;margin-top:4px}
+.folio-text:has(.life-link){pointer-events:auto;overflow:auto;scrollbar-width:thin;max-height:100%}
+.life-link+p{margin-top:5px}
+#connections{color:var(--red)}
+.relations{background:var(--wall);width:min(960px,95vw)}
+.relations h2{margin:10px 28px 0 0}
+.relations-layout{display:grid;grid-template-columns:4fr 5fr;gap:32px}
+.relations-layout section{min-width:0}
+.relations h3{font:600 17px var(--serif);border-bottom:1px solid var(--rule);padding:0 0 8px;margin:19px 0 10px}
+.relations article{margin:14px 0;border-left:2px solid var(--trim);padding:0 12px}
+.relations-layout p{font:14px/1.8 var(--serif);margin:5px 0}
+.relations-layout a{font-size:11px;color:var(--muted);display:block;margin-bottom:9px}
+.relations-layout b,.relations-layout button{color:var(--red)}
+.relations-layout b{font-size:12px}
+.relations-layout button{padding:4px 0;text-align:left}
+.relations-layout button:hover{text-decoration:underline;text-underline-offset:4px}
+.relations-layout [data-tour]{margin-right:14px}
+.rel-list{max-height:46dvh;overflow:auto;scrollbar-width:thin}
+.rel-list>div{display:flex;align-items:center;gap:12px;border-top:1px solid var(--rule);padding:4px 0}
+.rel-list [data-go]{display:flex;align-items:center;gap:12px;flex:1;color:var(--ink);font:600 14px var(--serif)}
+.rel-list img{width:52px;height:56px;object-fit:cover}
+.rel-list small{margin-top:4px;letter-spacing:0;color:var(--muted);font:11px/1.6 system-ui}
+.rel-list [data-compare]{flex:none;font-size:12px}
+@media(max-width:720px){
+  .relations-layout{display:block}
+  .rel-list{max-height:none}
+  .actions{gap:12px}
+}
+#city-index{pointer-events:auto;padding:3px 0;text-align:left}
+#city-index:hover{text-decoration:underline;text-underline-offset:4px}
+.cities-panel{background:var(--wall)}
+.cities-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 26px;margin-top:16px}
+.cities-list button{display:flex;align-items:center;gap:14px;border-top:1px solid var(--rule);padding:9px 0;text-align:left;font:600 15px var(--serif)}
+.cities-list img{height:44px;width:44px;object-fit:cover}
+.cities-list small{font:italic 13px var(--roman);letter-spacing:.4px;color:var(--muted)}
+.cities-list em{margin-left:auto;font:12px system-ui;color:var(--red)}
+@media(max-width:740px){.cities-list{grid-template-columns:1fr 1fr}}
+@media(max-width:535px){.cities-list{grid-template-columns:1fr}}

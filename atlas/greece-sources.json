@@ -1,0 +1,819 @@
+[
+  {
+    "id": 501,
+    "reference": "https://en.wikipedia.org/wiki/Dipylon_Amphora",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Grave_amphora._8th_cent._B.C.jpg/1280px-Grave_amphora._8th_cent._B.C.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Grave_amphora._8th_cent._B.C.jpg",
+    "credit": "George E. Koronaios",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1920
+    ],
+    "sha256": "5e2908be3cb0e5c74d84100c5cc6c6e879e53659a057bbd6864a7ddce98f2eb5"
+  },
+  {
+    "id": 502,
+    "reference": "https://en.wikipedia.org/wiki/Hirschfeld_Krater",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Terracotta_krater_MET_DT263097.jpg/1280px-Terracotta_krater_MET_DT263097.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Terracotta_krater_MET_DT263097.jpg",
+    "credit": "The Metropolitan Museum of Art",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      1601
+    ],
+    "sha256": "57ec96e5690f47e3fb89362dd9dbe94ca0911d65c4a365e485476ae7caeb030b"
+  },
+  {
+    "id": 505,
+    "reference": "https://en.wikipedia.org/wiki/Chigi_vase",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Pittore_chigi%2C_olpe_chigi_%28corinto%29%2C_formello%2C_tumulo_di_monte_aguzzo%2C_640_ac_ca._01.jpg/1280px-Pittore_chigi%2C_olpe_chigi_%28corinto%29%2C_formello%2C_tumulo_di_monte_aguzzo%2C_640_ac_ca._01.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pittore_chigi%2C_olpe_chigi_%28corinto%29%2C_formello%2C_tumulo_di_monte_aguzzo%2C_640_ac_ca._01.jpg",
+    "credit": "Sailko",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      2049
+    ],
+    "sha256": "317e37aa1c09907c71b433dd888f2d2e5ef094ae72ede312fd7fdc23514ab6a6"
+  },
+  {
+    "id": 506,
+    "reference": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Vase",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Attic_Black-Figure_Volute-Krater%2C_known_as_the_Francois_vase%2C_ca._570-565_BCE.jpg/1280px-Attic_Black-Figure_Volute-Krater%2C_known_as_the_Francois_vase%2C_ca._570-565_BCE.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Attic_Black-Figure_Volute-Krater%2C_known_as_the_Francois_vase%2C_ca._570-565_BCE.jpg",
+    "credit": "Fiona Willis",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      1259
+    ],
+    "sha256": "43be7545aca382d4570ed1b581f512bf53489682d2b9a6dab135a4ae8ad58dd5"
+  },
+  {
+    "id": 507,
+    "reference": "https://en.wikipedia.org/wiki/Exekias",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Dionysos_Oinopion_BM_B210.jpg/1280px-Dionysos_Oinopion_BM_B210.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Dionysos_Oinopion_BM_B210.jpg",
+    "credit": "Marie-Lan Nguyen (Jastrow)",
+    "license": "CC BY 2.5",
+    "offered": [
+      "CC BY 2.5"
+    ],
+    "size": [
+      1280,
+      1347
+    ],
+    "sha256": "3dcb7c9153169ef4993894b6175f71284b31e48f8568376c97abad9897d931e6"
+  },
+  {
+    "id": 508,
+    "reference": "https://en.wikipedia.org/wiki/Euphronios_Krater",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Eufronio%2C_cratere_modellato_da_euxitheos_con_morte_di_sarpedone%2C_520-510_ac_ca.%2C_dalla_necropoli_di_greppe_sant%27angelo_01.jpg/1280px-Eufronio%2C_cratere_modellato_da_euxitheos_con_morte_di_sarpedone%2C_520-510_ac_ca.%2C_dalla_necropoli_di_greppe_sant%27angelo_01.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Eufronio%2C_cratere_modellato_da_euxitheos_con_morte_di_sarpedone%2C_520-510_ac_ca.%2C_dalla_necropoli_di_greppe_sant%27angelo_01.jpg",
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "size": [
+      1280,
+      1308
+    ],
+    "sha256": "85f9990c85f342983d51f0ed8bffa1a0246bbfbc0443356f51030667d34e13b6"
+  },
+  {
+    "id": 510,
+    "reference": "https://en.wikipedia.org/wiki/Pitsa_panels",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Pitsa_panel_NAMA_16464_1.jpg/960px-Pitsa_panel_NAMA_16464_1.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pitsa_panel_NAMA_16464_1.jpg",
+    "credit": "Schuppi",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      960,
+      458
+    ],
+    "sha256": "c3327ece66ea23e8128fb2ad9df9cc9efe9048ff368ef5ecd9254f8d131ac664"
+  },
+  {
+    "id": 511,
+    "reference": "https://en.wikipedia.org/wiki/New_York_Kouros",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Marble_statue_of_a_kouros_%28youth%29_MET_DT263.jpg/1280px-Marble_statue_of_a_kouros_%28youth%29_MET_DT263.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Marble_statue_of_a_kouros_%28youth%29_MET_DT263.jpg",
+    "credit": "The Metropolitan Museum of Art",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      2016
+    ],
+    "sha256": "09e060cb7f8bc60d062474d8bafb610814b7464c056ef48464d5616c24c436a0"
+  },
+  {
+    "id": 514,
+    "reference": "https://en.wikipedia.org/wiki/Peplos_Kore",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/ACMA_679_Kore_1.JPG/1280px-ACMA_679_Kore_1.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:ACMA_679_Kore_1.JPG",
+    "credit": "Marsyas",
+    "license": "CC BY-SA 2.5",
+    "offered": [
+      "CC BY-SA 2.5"
+    ],
+    "size": [
+      1280,
+      3442
+    ],
+    "sha256": "857209fe601f3128e42f8764f5ae7936221065235620b8f5fca822a280547f44"
+  },
+  {
+    "id": 515,
+    "reference": "https://en.wikipedia.org/wiki/Moschophoros",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/ACMA_Moschophoros.jpg/1280px-ACMA_Moschophoros.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:ACMA_Moschophoros.jpg",
+    "credit": "Marsyas",
+    "license": "CC BY-SA 2.5",
+    "offered": [
+      "CC BY-SA 2.5"
+    ],
+    "size": [
+      1280,
+      2175
+    ],
+    "sha256": "27437794cd40a31d334302f0113c4925f7e909c19072028acf4c43390cf97d6d"
+  },
+  {
+    "id": 517,
+    "reference": "https://en.wikipedia.org/wiki/Phrasikleia_Kore",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Aristone_di_paros%2C_kore_per_la_tomba_di_phrasikleia%2C_da_merenda_%28myrrhinous%29_in_attica%2C_550-540_ac_ca._01%2C_n._4889.jpg/1280px-Aristone_di_paros%2C_kore_per_la_tomba_di_phrasikleia%2C_da_merenda_%28myrrhinous%29_in_attica%2C_550-540_ac_ca._01%2C_n._4889.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Aristone_di_paros%2C_kore_per_la_tomba_di_phrasikleia%2C_da_merenda_%28myrrhinous%29_in_attica%2C_550-540_ac_ca._01%2C_n._4889.jpg",
+    "credit": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      3499
+    ],
+    "sha256": "27766badea0c88559774968896b4381f88b14c35ad9fc37da366996b6b612fac"
+  },
+  {
+    "id": 519,
+    "reference": "https://en.wikipedia.org/wiki/Sphinx_of_Naxos",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/028MAD_Sphinx.jpg/1280px-028MAD_Sphinx.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:028MAD_Sphinx.jpg",
+    "credit": "Tetraktys",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0",
+      "GFDL"
+    ],
+    "size": [
+      1280,
+      1772
+    ],
+    "sha256": "8000a23b578410614d534aeafc63a104df59e154b6dae2b3687c8c89666f7908"
+  },
+  {
+    "id": 521,
+    "reference": "https://en.wikipedia.org/wiki/Temple_of_Hera,_Olympia",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Olympia_-_Temple_of_Hera_3.jpg/1280px-Olympia_-_Temple_of_Hera_3.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Olympia_-_Temple_of_Hera_3.jpg",
+    "credit": "Matěj Baťha",
+    "license": "CC BY-SA 2.5",
+    "offered": [
+      "CC BY-SA 2.5"
+    ],
+    "size": [
+      1280,
+      639
+    ],
+    "sha256": "b94644aab2ec27462d91b002692c025d1fc12f8e1d4e781373c5c8776f71d973"
+  },
+  {
+    "id": 525,
+    "reference": "https://en.wikipedia.org/wiki/Temple_of_Aphaea",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Aegina_-_Temple_of_Aphaia_03.jpg/960px-Aegina_-_Temple_of_Aphaia_03.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Aegina_-_Temple_of_Aphaia_03.jpg",
+    "credit": "Paweł “pbm” Szubert",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      960,
+      676
+    ],
+    "sha256": "b73e8e170bab24fee09172b7795324cd69aa4ed7ed9c37dc34ead7902609a0a5"
+  },
+  {
+    "id": 527,
+    "reference": "https://en.wikipedia.org/wiki/Athenian_Treasury",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Treasury_of_Athens_at_Delphi.jpg/960px-Treasury_of_Athens_at_Delphi.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Treasury_of_Athens_at_Delphi.jpg",
+    "credit": "Smoddy",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0",
+      "GFDL"
+    ],
+    "size": [
+      960,
+      1440
+    ],
+    "sha256": "2dfbaa246aac3d49f4c5d2120d93d529898168b51e8b53581326ea3b48816c67"
+  },
+  {
+    "id": 528,
+    "reference": "https://en.wikipedia.org/wiki/Charioteer_of_Delphi",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Sculpture_Eyelashes.jpg/960px-Sculpture_Eyelashes.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Sculpture_Eyelashes.jpg",
+    "credit": "Dottie Day",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      960,
+      720
+    ],
+    "sha256": "03a63770e647ae052729af0fe0af241edb19228f19adf5661152591a86ca708b"
+  },
+  {
+    "id": 529,
+    "reference": "https://en.wikipedia.org/wiki/Kritios_Boy",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/009MA_Kritios.jpg/1280px-009MA_Kritios.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:009MA_Kritios.jpg",
+    "credit": "Tetraktys",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0",
+      "GFDL"
+    ],
+    "size": [
+      1280,
+      3131
+    ],
+    "sha256": "ddfb32c0164366c3f43b0e4b37d65bbffaef735c8b0986276f1edd62761f321c"
+  },
+  {
+    "id": 530,
+    "reference": "https://en.wikipedia.org/wiki/Artemision_Bronze",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Artemision_in_Museum.jpg/1280px-Artemision_in_Museum.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Artemision_in_Museum.jpg",
+    "credit": "Nikos Kitsakis",
+    "license": "CC BY 4.0",
+    "offered": [
+      "CC BY 4.0"
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "1b96526bc45dd54430e91be090048183500cbc02c68f17902d1d2716bc881ca7"
+  },
+  {
+    "id": 531,
+    "reference": "https://en.wikipedia.org/wiki/Riace_bronzes",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Reggio_calabria_museo_nazionale_bronzi_di_riace.jpg/1280px-Reggio_calabria_museo_nazionale_bronzi_di_riace.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Reggio_calabria_museo_nazionale_bronzi_di_riace.jpg",
+    "credit": "Salli~commonswiki",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      2655
+    ],
+    "sha256": "24180e5af749b3909424f6dc1c9670c4d1e37b36364797f8660cab01d0c05a5c"
+  },
+  {
+    "id": 534,
+    "reference": "https://en.wikipedia.org/wiki/Discobolus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Roman_bronze_copy_of_Myron%E2%80%99s_Discobolos%2C_2nd_century_CE_%28Glyptothek_Munich%29.jpg/1280px-Roman_bronze_copy_of_Myron%E2%80%99s_Discobolos%2C_2nd_century_CE_%28Glyptothek_Munich%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Roman_bronze_copy_of_Myron%E2%80%99s_Discobolos%2C_2nd_century_CE_%28Glyptothek_Munich%29.jpg",
+    "credit": "MatthiasKabel",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY 2.5"
+    ],
+    "size": [
+      1280,
+      2064
+    ],
+    "sha256": "8ba568f42e68d4099e7d0ec5ada18c8373ff06501008b47c3e243e9ea3a39874"
+  },
+  {
+    "id": 535,
+    "reference": "https://en.wikipedia.org/wiki/Doryphoros",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg/1280px-02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg",
+    "credit": "Paolo Villa",
+    "license": "CC BY 4.0",
+    "offered": [
+      "CC BY 4.0"
+    ],
+    "size": [
+      1280,
+      2120
+    ],
+    "sha256": "95be76e2ddfcfab00c244bcca432b79c8c96d256bafcef5f843aae76f735b410"
+  },
+  {
+    "id": 537,
+    "reference": "https://en.wikipedia.org/wiki/Parthenon",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/The_Parthenon_in_Athens.jpg/1280px-The_Parthenon_in_Athens.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+    "credit": "Steve Swayne",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      1280,
+      900
+    ],
+    "sha256": "8afd570f54a01b1431a440afdaf8d6971ed4cfb56a2ff2e32b5d3db4554749aa"
+  },
+  {
+    "id": 538,
+    "reference": "https://en.wikipedia.org/wiki/Parthenon_frieze",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Cavalcade_west_frieze_Parthenon_BM.jpg/1280px-Cavalcade_west_frieze_Parthenon_BM.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Cavalcade_west_frieze_Parthenon_BM.jpg",
+    "credit": "Jastrow",
+    "license": "CC BY 2.0",
+    "offered": [
+      "Public domain",
+      "CC BY 2.0"
+    ],
+    "size": [
+      1280,
+      746
+    ],
+    "sha256": "5f2b9a446d749171a612cb200fb0ea360cf61e45cc49e8c786e38ac5e7285322"
+  },
+  {
+    "id": 539,
+    "reference": "https://en.wikipedia.org/wiki/Metopes_of_the_Parthenon",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/South_metope_27_Parthenon_BM.jpg/1280px-South_metope_27_Parthenon_BM.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:South_metope_27_Parthenon_BM.jpg",
+    "credit": "Marie-Lan Nguyen (Jastrow)",
+    "license": "CC BY 2.5",
+    "offered": [
+      "CC BY 2.5"
+    ],
+    "size": [
+      1280,
+      1219
+    ],
+    "sha256": "ee48c44e8863af2cb71692162058ed39b85a17a63e43d8881b171008fc186750"
+  },
+  {
+    "id": 541,
+    "reference": "https://en.wikipedia.org/wiki/Propylaea_(Acropolis_of_Athens)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Acropolis_in_Athens%2C_Propylaea.jpg/960px-Acropolis_in_Athens%2C_Propylaea.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Acropolis_in_Athens%2C_Propylaea.jpg",
+    "credit": "Jsalatas",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      960,
+      640
+    ],
+    "sha256": "42d6b16cbbe0597e0a78640621356b65df365647792b2220a6029b073f2f2af0"
+  },
+  {
+    "id": 542,
+    "reference": "https://en.wikipedia.org/wiki/Erechtheion",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Erechtheum_Acropolis_Athens.jpg/1280px-Erechtheum_Acropolis_Athens.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg",
+    "credit": "Jebulon",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      852
+    ],
+    "sha256": "00f61a14faab5a824a25f287f6246adb35950a40e2dfad48e13b753c41e22f91"
+  },
+  {
+    "id": 543,
+    "reference": "https://en.wikipedia.org/wiki/Caryatid",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Ath%C3%A8nes_Acropole_Caryatides.JPG/1280px-Ath%C3%A8nes_Acropole_Caryatides.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ath%C3%A8nes_Acropole_Caryatides.JPG",
+    "credit": "Harrieta171",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY-SA 2.5"
+    ],
+    "size": [
+      1280,
+      923
+    ],
+    "sha256": "bd614c87b9b23f7770e98eae231cd4e5e4ed1ed28028734d6a651d8e4ff610a2"
+  },
+  {
+    "id": 544,
+    "reference": "https://en.wikipedia.org/wiki/Temple_of_Athena_Nike",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Temple_of_Athena_Nik%C3%A8_from_Propylaea%2C_Acropolis%2C_Athens%2C_Greece.jpg/1280px-Temple_of_Athena_Nik%C3%A8_from_Propylaea%2C_Acropolis%2C_Athens%2C_Greece.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Temple_of_Athena_Nik%C3%A8_from_Propylaea%2C_Acropolis%2C_Athens%2C_Greece.jpg",
+    "credit": "Jebulon",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      890
+    ],
+    "sha256": "30441a5548ddc11d154423d492e019e977c4843053403f6077ddefc3d8bd165b"
+  },
+  {
+    "id": 545,
+    "reference": "https://en.wikipedia.org/wiki/Temple_of_Hephaestus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Temple_of_Hephaestus_viewed_from_the_Stoa_of_Attalos_in_Athens%2C_Greece.jpg/1280px-Temple_of_Hephaestus_viewed_from_the_Stoa_of_Attalos_in_Athens%2C_Greece.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Temple_of_Hephaestus_viewed_from_the_Stoa_of_Attalos_in_Athens%2C_Greece.jpg",
+    "credit": "Julian Lupyan",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      888
+    ],
+    "sha256": "ffc97c2e8f3c30431e4f14d1b8d72a1ce9303f963214b52a459944ed2a0543f4"
+  },
+  {
+    "id": 547,
+    "reference": "https://en.wikipedia.org/wiki/Temple_of_Apollo_Epicurius",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Temple_of_Apollo_Bassae_1982.jpg/1280px-Temple_of_Apollo_Bassae_1982.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Temple_of_Apollo_Bassae_1982.jpg",
+    "credit": "Mark Landon",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      682
+    ],
+    "sha256": "07b5213f48a3427a04e72f43c1745f53fd40916242aa59c37be690aa3f5293bb"
+  },
+  {
+    "id": 548,
+    "reference": "https://en.wikipedia.org/wiki/Temple_of_Concordia,_Agrigento",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Agrigent_BW_2012-10-07_12-52-27.JPG/1280px-Agrigent_BW_2012-10-07_12-52-27.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Agrigent_BW_2012-10-07_12-52-27.JPG",
+    "credit": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      857
+    ],
+    "sha256": "e329150fcabc2f8d57cd8f7f286fc2f7610c60f62b06c6eda96e67bf90566668"
+  },
+  {
+    "id": 551,
+    "reference": "https://en.wikipedia.org/wiki/Nike_of_Paionios",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Nike_of_Paionios%2C_Olympia_Archaeological_Museum_%2816309967616%29.jpg/1280px-Nike_of_Paionios%2C_Olympia_Archaeological_Museum_%2816309967616%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Nike_of_Paionios%2C_Olympia_Archaeological_Museum_%2816309967616%29.jpg",
+    "credit": "Carole Raddato",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "size": [
+      1280,
+      2044
+    ],
+    "sha256": "5b626e1ffc98f297cf8f220ff279dd162299cba6c1d55035d0caa1a9c6d36aac"
+  },
+  {
+    "id": 552,
+    "reference": "https://en.wikipedia.org/wiki/Grave_Stele_of_Hegeso",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/NAMA_St%C3%A8le_d%27H%C3%A8g%C3%A8s%C3%B4.jpg/1280px-NAMA_St%C3%A8le_d%27H%C3%A8g%C3%A8s%C3%B4.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:NAMA_St%C3%A8le_d%27H%C3%A8g%C3%A8s%C3%B4.jpg",
+    "credit": "Marsyas",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY 2.5"
+    ],
+    "size": [
+      1280,
+      1862
+    ],
+    "sha256": "737da0fb6780dc862bb79cc09c729bd7d26fe1910e4dc230bff4c768def821fb"
+  },
+  {
+    "id": 553,
+    "reference": "https://en.wikipedia.org/wiki/Grave_Stele_of_Dexileos",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Grave_relief_of_Dexileos_son_of_Lysanias_of_Thorikos.jpg/1280px-Grave_relief_of_Dexileos_son_of_Lysanias_of_Thorikos.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Grave_relief_of_Dexileos_son_of_Lysanias_of_Thorikos.jpg",
+    "credit": "Andrzej Barabasz (Chepry)",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1280
+    ],
+    "sha256": "f03830fdb9ccbfefde7deaac867e5dcd2262db4b5b120fe90bf04b2683e7fc4d"
+  },
+  {
+    "id": 556,
+    "reference": "https://en.wikipedia.org/wiki/Apollo_Sauroktonos",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Apollo_Saurocton_Louvre.jpg/1280px-Apollo_Saurocton_Louvre.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Apollo_Saurocton_Louvre.jpg",
+    "credit": "Baldiri",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      2334
+    ],
+    "sha256": "b860e339531af278f3329f80de2a15d1661d51fc9a131c5de16843429e8b0a8c"
+  },
+  {
+    "id": 558,
+    "reference": "https://en.wikipedia.org/wiki/Apoxyomenos",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Apoxyomenos_Pio-Clementino_Inv1185_n2.jpg/1280px-Apoxyomenos_Pio-Clementino_Inv1185_n2.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Apoxyomenos_Pio-Clementino_Inv1185_n2.jpg",
+    "credit": "Marie-Lan Nguyen",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      854
+    ],
+    "sha256": "5647f70a7f9ce6904f960a776764b1bbfbf87b717db6da0445b4a9bc6a131985"
+  },
+  {
+    "id": 560,
+    "reference": "https://en.wikipedia.org/wiki/Marathon_Boy",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/The_Marathon_Youth.jpg/1280px-The_Marathon_Youth.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Marathon_Youth.jpg",
+    "credit": "Nikos Kitsakis",
+    "license": "CC BY 4.0",
+    "offered": [
+      "CC BY 4.0"
+    ],
+    "size": [
+      1280,
+      1706
+    ],
+    "sha256": "258405155bf9f73470099e05987533014044c238a57b3a9ecfac47a46d506945"
+  },
+  {
+    "id": 561,
+    "reference": "https://en.wikipedia.org/wiki/Ancient_Theatre_of_Epidaurus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814015010416%29.jpg/1280px-The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814015010416%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814015010416%29.jpg",
+    "credit": "Carole Raddato",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "size": [
+      1280,
+      848
+    ],
+    "sha256": "3344b0fed8fe69345684791238a477f0e9ecdfdf82c21eab6238aba2e8b182ba"
+  },
+  {
+    "id": 562,
+    "reference": "https://en.wikipedia.org/wiki/Theatre_of_Dionysus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Athen_Akropolis_%2818512008726%29.jpg/1280px-Athen_Akropolis_%2818512008726%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Athen_Akropolis_%2818512008726%29.jpg",
+    "credit": "dronepicr",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "e389cba2a592f67225d8a87160e4675494286623aea57cf9dfd1dd61b7f2bdf9"
+  },
+  {
+    "id": 563,
+    "reference": "https://en.wikipedia.org/wiki/Choragic_Monument_of_Lysicrates",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/%CE%9C%CE%BD%CE%B7%CE%BC%CE%B5%CE%AF%CE%BF_%CF%84%CE%BF%CF%85_%CE%9B%CF%85%CF%83%CE%B9%CE%BA%CF%81%CE%AC%CF%84%CE%B7_6122.jpg/1280px-%CE%9C%CE%BD%CE%B7%CE%BC%CE%B5%CE%AF%CE%BF_%CF%84%CE%BF%CF%85_%CE%9B%CF%85%CF%83%CE%B9%CE%BA%CF%81%CE%AC%CF%84%CE%B7_6122.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%BD%CE%B7%CE%BC%CE%B5%CE%AF%CE%BF_%CF%84%CE%BF%CF%85_%CE%9B%CF%85%CF%83%CE%B9%CE%BA%CF%81%CE%AC%CF%84%CE%B7_6122.jpg",
+    "credit": "C messier",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1712
+    ],
+    "sha256": "fc42cc3ba9fb59a6a1f0dce29fb2b831935cb2ea9c28dfec51e434a14090bce9"
+  },
+  {
+    "id": 564,
+    "reference": "https://en.wikipedia.org/wiki/Mausoleum_at_Halicarnassus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Mausoleum_at_Halicarnassus_at_the_Bodrum_Museum_of_Underwater_Archaeology.jpg/1280px-Mausoleum_at_Halicarnassus_at_the_Bodrum_Museum_of_Underwater_Archaeology.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Mausoleum_at_Halicarnassus_at_the_Bodrum_Museum_of_Underwater_Archaeology.jpg",
+    "credit": "Jona Lendering",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      1369
+    ],
+    "sha256": "2717ab52c3c33c1fb192b8c6c1117f84c2ca1e113a5aae0da3a44019a9389076"
+  },
+  {
+    "id": 569,
+    "reference": "https://en.wikipedia.org/wiki/Vergina",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Facade_of_Philip_II_tomb_Vergina_Greece.jpg/960px-Facade_of_Philip_II_tomb_Vergina_Greece.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Facade_of_Philip_II_tomb_Vergina_Greece.jpg",
+    "credit": "Sarah Murray (Panegyrics of Granovetter)",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0",
+      "Public domain",
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      960,
+      643
+    ],
+    "sha256": "10eb1d141405f6af7b303be75cf9a1f35f51a923a7e7657569faaac5828eb187"
+  },
+  {
+    "id": 571,
+    "reference": "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg/960px-Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg",
+    "credit": "Shonagon",
+    "license": "CC0",
+    "offered": [
+      "CC0",
+      "CC0"
+    ],
+    "size": [
+      960,
+      1274
+    ],
+    "sha256": "c285ddcd6fd21ad2bf26dce34126c0f61c59f8703ce06fd7487984124e2d06e8"
+  },
+  {
+    "id": 572,
+    "reference": "https://en.wikipedia.org/wiki/Venus_de_Milo",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/a/af/V%C3%A9nus_de_Milo_-_Mus%C3%A9e_du_Louvre_AGER_LL_299_%3B_N_527_%3B_Ma_399.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:V%C3%A9nus_de_Milo_-_Mus%C3%A9e_du_Louvre_AGER_LL_299_%3B_N_527_%3B_Ma_399.jpg",
+    "credit": "Shonagon",
+    "license": "CC0",
+    "offered": [
+      "CC0",
+      "CC0"
+    ],
+    "size": [
+      976,
+      1650
+    ],
+    "sha256": "0e2ae8bd7a5199bb0921103e23d7aef619526c58c84d81b2f9e1cfb6445edd63"
+  },
+  {
+    "id": 574,
+    "reference": "https://en.wikipedia.org/wiki/Dying_Gaul",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Dying_gaul.jpg/1280px-Dying_gaul.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Dying_gaul.jpg",
+    "credit": "antmoose",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      1280,
+      1041
+    ],
+    "sha256": "234947ecf909e3c6db9fa471dc7f2fc360d164bb54dd84b4c0b16252c0f5a55f"
+  },
+  {
+    "id": 575,
+    "reference": "https://en.wikipedia.org/wiki/Ludovisi_Gaul",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/10_2023_-_Palazzo_Altemps%2C_Roma%2C_Lazio%2C_00186%2C_Italia_-_Galata_suicida_%28Ludovisi_Gaul%29_-_Arte_Ellenistica_Greca_-_Copia_Romana_-_Photo_Paolo_Villa_FO232046_ombre_gimp_bis.jpg/1280px-10_2023_-_Palazzo_Altemps%2C_Roma%2C_Lazio%2C_00186%2C_Italia_-_Galata_suicida_%28Ludovisi_Gaul%29_-_Arte_Ellenistica_Greca_-_Copia_Romana_-_Photo_Paolo_Villa_FO232046_ombre_gimp_bis.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:10_2023_-_Palazzo_Altemps%2C_Roma%2C_Lazio%2C_00186%2C_Italia_-_Galata_suicida_%28Ludovisi_Gaul%29_-_Arte_Ellenistica_Greca_-_Copia_Romana_-_Photo_Paolo_Villa_FO232046_ombre_gimp_bis.jpg",
+    "credit": "Paolo Villa",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1958
+    ],
+    "sha256": "f2fb8b46947fc1b9d416f867f2c5b1edf77241b4de7512cca0e397f91a9f9724"
+  },
+  {
+    "id": 576,
+    "reference": "https://en.wikipedia.org/wiki/Pergamon_Altar",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Athena_and_Nike_fight_Alkyoneus%2C_Gaia_rises_up_from_the_ground_%285336871341%29.jpg/1280px-Athena_and_Nike_fight_Alkyoneus%2C_Gaia_rises_up_from_the_ground_%285336871341%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Athena_and_Nike_fight_Alkyoneus%2C_Gaia_rises_up_from_the_ground_%285336871341%29.jpg",
+    "credit": "Miia Ranta",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "ab2cb6483d869fe728c312ba0c9a8d0c4b28c41e9890f639f46ef90feb3b24ee"
+  },
+  {
+    "id": 581,
+    "reference": "https://en.wikipedia.org/wiki/Jockey_of_Artemision",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Jockey_of_Artemision_on_Red.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Jockey_of_Artemision_on_Red.jpg",
+    "credit": "Nikos Kitsakis",
+    "license": "CC BY 4.0",
+    "offered": [
+      "CC BY 4.0"
+    ],
+    "size": [
+      1650,
+      1126
+    ],
+    "sha256": "3c1ec089bfb52852feb601075789b6dfc9bfd190d13cb775b89eea1e79da3b44"
+  },
+  {
+    "id": 584,
+    "reference": "https://en.wikipedia.org/wiki/Tower_of_the_Winds",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/b/be/The_Clocktower_of_Andronicus_Cyrrhestes_in_Athens_on_May_6%2C_2021.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Clocktower_of_Andronicus_Cyrrhestes_in_Athens_on_May_6%2C_2021.jpg",
+    "credit": "George E. Koronaios",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "size": [
+      1100,
+      1650
+    ],
+    "sha256": "d78b88d7f4d8f9cecac1ae40419c6fcde10a472c1d2e248e35f6e5569ab7bc09"
+  },
+  {
+    "id": 599,
+    "reference": "https://en.wikipedia.org/wiki/Temple_of_Athena_(Paestum)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Paestum_BW_2013-05-17_13-58-28.jpg/1280px-Paestum_BW_2013-05-17_13-58-28.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Paestum_BW_2013-05-17_13-58-28.jpg",
+    "credit": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      877
+    ],
+    "sha256": "964a4aa3d11ff3cd93c4afb2db0ea8ba947149a97b5b87cbed1d243cc47b5bac"
+  }
+]

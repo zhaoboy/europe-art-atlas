@@ -1,0 +1,812 @@
+[
+  {
+    "id": 111,
+    "article": "https://en.wikipedia.org/wiki/Ducal_Palace,_Urbino",
+    "source": "https://www.italia.it/en/marche/pesaro-urbino/ducal-palace-urbino",
+    "photo": "https://commons.wikimedia.org/wiki/File:Palazzo_Ducale_(Urbino).jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Palazzo_Ducale_%28Urbino%29.jpg/1280px-Palazzo_Ducale_%28Urbino%29.jpg",
+    "credit": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      1280,
+      853
+    ],
+    "sha256": "9870d49cf7c0ad1f2363cf591fa04fa55ba0ff7bcb2176cb51a68a5100bbf9ba"
+  },
+  {
+    "id": 112,
+    "article": "https://en.wikipedia.org/wiki/Pienza_Cathedral",
+    "source": "https://it.wikipedia.org/wiki/Bernardo_Rossellino",
+    "photo": "https://commons.wikimedia.org/wiki/File:Dom_Fassade3-_s.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Dom_Fassade3-_s.jpg/960px-Dom_Fassade3-_s.jpg",
+    "credit": "Beckstet",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "licenseLinks": [
+      "http://www.gnu.org/copyleft/fdl.html",
+      "http://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "pixels": [
+      960,
+      1326
+    ],
+    "sha256": "fa4dd4daf0e16d74799c88d829da4c10dae4fb444e5a4c95d4bc29c32a9ddd9f"
+  },
+  {
+    "id": 113,
+    "article": "https://en.wikipedia.org/wiki/Palazzo_Piccolomini,_Pienza",
+    "source": "https://en.wikipedia.org/wiki/Palazzo_Piccolomini,_Pienza",
+    "photo": "https://commons.wikimedia.org/wiki/File:Palazzo_Piccolomini_Pienza.JPG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Palazzo_Piccolomini_Pienza.JPG/1280px-Palazzo_Piccolomini_Pienza.JPG",
+    "credit": "Pierreci",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "licenseLinks": [],
+    "pixels": [
+      1280,
+      960
+    ],
+    "sha256": "91e92198dc2e8e7742fcc06c2b1fef7a076609e35a1bb001afe1d978e4b25415"
+  },
+  {
+    "id": 114,
+    "article": "https://en.wikipedia.org/wiki/Tempio_Malatestiano",
+    "source": "https://www.italia.it/it/emilia-romagna/rimini/tempio-malatestiano",
+    "photo": "https://commons.wikimedia.org/wiki/File:Tempio_Malatestiano_Rimini.jpg",
+    "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Tempio_Malatestiano_Rimini.jpg/960px-Tempio_Malatestiano_Rimini.jpg",
+    "credit": "Michele1978rimini",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "licenseLinks": [],
+    "pixels": [
+      960,
+      720
+    ],
+    "sha256": "e214d5a319f757707f7a296dc4f329ec43209bcde0886a9568b65317e10c9584"
+  },
+  {
+    "id": 115,
+    "article": "https://en.wikipedia.org/wiki/Palazzo_dei_Diamanti",
+    "source": "https://www.palazzodiamanti.it/en/about-us/",
+    "photo": "https://commons.wikimedia.org/wiki/File:04_Palazzo_dei_Diamanti_-_Ferrara.jpg",
+    "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/04_Palazzo_dei_Diamanti_-_Ferrara.jpg/960px-04_Palazzo_dei_Diamanti_-_Ferrara.jpg",
+    "credit": "Lungoleno",
+    "license": "CC BY-SA 2.5",
+    "offered": [
+      "CC BY-SA 2.5"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/2.5"
+    ],
+    "pixels": [
+      960,
+      1280
+    ],
+    "sha256": "1e7e59726793c3701076d1a61c55aa3a619e780fb9f87cdd4d952abd68874ff1"
+  },
+  {
+    "id": 116,
+    "article": "https://en.wikipedia.org/wiki/San_Petronio_Basilica",
+    "source": "https://www.bolognawelcome.com/en/places/religious-buildings/basilica-of-san-petronio-eng",
+    "photo": "https://commons.wikimedia.org/wiki/File:1107_-_Bologna_-_Facciata_di_San_Petronio_-_Foto_Giovanni_Dall%27Orto,_9-Feb-2008.jpg",
+    "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/1107_-_Bologna_-_Facciata_di_San_Petronio_-_Foto_Giovanni_Dall%27Orto%2C_9-Feb-2008.jpg/960px-1107_-_Bologna_-_Facciata_di_San_Petronio_-_Foto_Giovanni_Dall%27Orto%2C_9-Feb-2008.jpg",
+    "credit": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "offered": [
+      "Attribution"
+    ],
+    "licenseLinks": [],
+    "pixels": [
+      960,
+      720
+    ],
+    "sha256": "35211cfaedefdf327d7f9f32befb5ba7c0f96cfcd896e0488296d2af05ec1b01"
+  },
+  {
+    "id": 117,
+    "article": "https://en.wikipedia.org/wiki/Cappella_Colleoni",
+    "source": "https://www.visitbergamo.net/en/oggetto/colleoni-chapel/",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bergamo,_Cappella_Colleoni_2021.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Bergamo%2C_Cappella_Colleoni_2021.jpg/960px-Bergamo%2C_Cappella_Colleoni_2021.jpg",
+    "credit": "Daniele Napolitano",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      1439
+    ],
+    "sha256": "a46e2947736e8b1e423fc6f6a410319b0bc683893eb43bf590b7e3dfff677e50"
+  },
+  {
+    "id": 118,
+    "article": "https://en.wikipedia.org/wiki/Certosa_di_Pavia",
+    "source": "https://www.certosadipavia.it/history/",
+    "photo": "https://commons.wikimedia.org/wiki/File:2014-01-01-Pavia_Certosa.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/2014-01-01-Pavia_Certosa.jpg/960px-2014-01-01-Pavia_Certosa.jpg",
+    "credit": "Sergio D’Afflitto",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      640
+    ],
+    "sha256": "dbded88f75ca954378c17a83ebb385ed4079d03df980cc85ecabd43b7a9c1b40"
+  },
+  {
+    "id": 119,
+    "article": "https://en.wikipedia.org/wiki/Palazzo_Doria-Tursi",
+    "source": "https://www.museidigenova.it/en/palazzo-tursi-1",
+    "photo": "https://commons.wikimedia.org/wiki/File:Il_Palazzo_Doria-_Tursi_splendente.JPG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Il_Palazzo_Doria-_Tursi_splendente.JPG/960px-Il_Palazzo_Doria-_Tursi_splendente.JPG",
+    "credit": "Mazzucco S. Maurizio",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "pixels": [
+      960,
+      1280
+    ],
+    "sha256": "d13fb029fc2f65eea9f7394e43beb9a021296117eb855459f546d55b88f610e8"
+  },
+  {
+    "id": 120,
+    "article": "https://it.wikipedia.org/wiki/Arco_trionfale_del_Castel_Nuovo",
+    "source": "https://it.wikipedia.org/wiki/Arco_trionfale_del_Castel_Nuovo",
+    "photo": "https://commons.wikimedia.org/wiki/File:NapoliMaschioAngioinoIngresso.jpg",
+    "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/NapoliMaschioAngioinoIngresso.jpg/960px-NapoliMaschioAngioinoIngresso.jpg",
+    "credit": "MM",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "licenseLinks": [],
+    "pixels": [
+      960,
+      1005
+    ],
+    "sha256": "409827691f5e9dec729750a47ad349341d052e08d7f12211c775b2ef4c124a41"
+  },
+  {
+    "id": 121,
+    "article": "https://it.wikipedia.org/wiki/Loggia_del_Consiglio",
+    "source": "https://www.visitverona.it/it/luoghi/loggia-del-consiglio",
+    "photo": "https://commons.wikimedia.org/wiki/File:Loggia_del_Consiglio_AB2.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Loggia_del_Consiglio_AB2.jpg/960px-Loggia_del_Consiglio_AB2.jpg",
+    "credit": "Andrea Bertozzi",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      640
+    ],
+    "sha256": "362026bc0df7fbf662cffd0fec049e319cd2a6e095493c8198c3bf6fffbb638a"
+  },
+  {
+    "id": 122,
+    "article": "https://en.wikipedia.org/wiki/Oratory_of_San_Bernardino,_Perugia",
+    "source": "https://en.wikipedia.org/wiki/Oratory_of_San_Bernardino,_Perugia",
+    "photo": "https://commons.wikimedia.org/wiki/File:Oratorio_di_San_Bernardino_2-edit.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Oratorio_di_San_Bernardino_2-edit.jpg/1280px-Oratorio_di_San_Bernardino_2-edit.jpg",
+    "credit": "Bibopg79 / MenkinAlRire（裁切、编辑）",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by/3.0"
+    ],
+    "pixels": [
+      1280,
+      1422
+    ],
+    "sha256": "70a2321723ca26b59590319625570a97e512879c98854d05f967022c7742b80b"
+  },
+  {
+    "id": 123,
+    "article": "https://en.wikipedia.org/wiki/Orvieto_Cathedral",
+    "source": "https://duomodiorvieto.it/duomo-di-orvieto/la-facciata",
+    "photo": "https://commons.wikimedia.org/wiki/File:Orvieto_-_Duomo_di_Orvieto_-_2023-10-01_01-15-01_001.JPG",
+    "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Orvieto_-_Duomo_di_Orvieto_-_2023-10-01_01-15-01_001.JPG/960px-Orvieto_-_Duomo_di_Orvieto_-_2023-10-01_01-15-01_001.JPG",
+    "credit": "Justinawind",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      1084
+    ],
+    "sha256": "145c27276a180d533988e5455c2a5d9c144067a72c515dac9be5fb87867f1123"
+  },
+  {
+    "id": 124,
+    "article": "https://en.wikipedia.org/wiki/Palazzo_Bernardini,_Lucca",
+    "source": "https://en.wikipedia.org/wiki/Palazzo_Bernardini,_Lucca",
+    "photo": "https://commons.wikimedia.org/wiki/File:Lucca,_palazzo_bernardini,_esterno_02.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Lucca%2C_palazzo_bernardini%2C_esterno_02.jpg/960px-Lucca%2C_palazzo_bernardini%2C_esterno_02.jpg",
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by/3.0"
+    ],
+    "pixels": [
+      960,
+      615
+    ],
+    "sha256": "3e204c90cfda0f5648500a16bafdb532ce49f8ea304cabe6bdbcd3b875d2fafc"
+  },
+  {
+    "id": 125,
+    "article": "https://en.wikipedia.org/wiki/Santa_Maria_delle_Carceri,_Prato",
+    "source": "https://www.pratoturismo.it/it/cosa/luoghi-da-vedere/luoghi-di-culto/basilica-di-santa-maria-delle-carceri/",
+    "photo": "https://commons.wikimedia.org/wiki/File:Santa_maria_delle_carceri,_esterno,_02.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Santa_maria_delle_carceri%2C_esterno%2C_02.jpg/960px-Santa_maria_delle_carceri%2C_esterno%2C_02.jpg",
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by/3.0"
+    ],
+    "pixels": [
+      960,
+      730
+    ],
+    "sha256": "f7d2f780214475f626823f9da291664df844413380f766f464c3ad00470741ab"
+  },
+  {
+    "id": 126,
+    "article": "https://en.wikipedia.org/wiki/Santa_Maria_presso_San_Satiro",
+    "source": "https://en.wikipedia.org/wiki/Santa_Maria_presso_San_Satiro",
+    "photo": "https://commons.wikimedia.org/wiki/File:SanSatiroInteriors.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/SanSatiroInteriors.jpg/960px-SanSatiroInteriors.jpg",
+    "credit": "Goldmund100",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "licenseLinks": [
+      "http://www.gnu.org/copyleft/fdl.html",
+      "http://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "pixels": [
+      960,
+      638
+    ],
+    "sha256": "65ca5133eb081db9ae8acd9142721136da4c411ec69629a0be1f63461c29ffbe"
+  },
+  {
+    "id": 127,
+    "article": "https://en.wikipedia.org/wiki/Santa_Maria_dei_Miracoli,_Venice",
+    "source": "https://en.wikipedia.org/wiki/Santa_Maria_dei_Miracoli,_Venice",
+    "photo": "https://commons.wikimedia.org/wiki/File:Santa_Maria_dei_Miracoli_(facciata).jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Santa_Maria_dei_Miracoli_%28facciata%29.jpg/960px-Santa_Maria_dei_Miracoli_%28facciata%29.jpg",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      1443
+    ],
+    "sha256": "d286076cc63115d329db0b19ac145d2fd33faf0e25f6ed33899c4fdfa22c8d19"
+  },
+  {
+    "id": 128,
+    "article": "https://en.wikipedia.org/wiki/Palazzo_Farnese",
+    "source": "https://en.wikipedia.org/wiki/Palazzo_Farnese",
+    "photo": "https://commons.wikimedia.org/wiki/File:Palais_Farnese.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Palais_Farnese.jpg/1280px-Palais_Farnese.jpg",
+    "credit": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "licenseLinks": [
+      "http://www.gnu.org/copyleft/fdl.html",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "pixels": [
+      1280,
+      960
+    ],
+    "sha256": "bc91035be088eb8fa447fd6939407f9dfcc0d9620f28913d424112f5cf181080"
+  },
+  {
+    "id": 129,
+    "article": "https://en.wikipedia.org/wiki/Teatro_Olimpico",
+    "source": "https://en.wikipedia.org/wiki/Teatro_Olimpico",
+    "photo": "https://commons.wikimedia.org/wiki/File:Interior_of_Teatro_Olimpico_(Vicenza)_scena_.jpg",
+    "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Interior_of_Teatro_Olimpico_%28Vicenza%29_scena_.jpg/960px-Interior_of_Teatro_Olimpico_%28Vicenza%29_scena_.jpg",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      821
+    ],
+    "sha256": "6d3a4617a5e6ca08140806e2654951f2a6236dc822c2ece547b42194f0cf2165"
+  },
+  {
+    "id": 130,
+    "article": "https://en.wikipedia.org/wiki/Santa_Maria_delle_Grazie,_Milan",
+    "source": "https://en.wikipedia.org/wiki/Santa_Maria_delle_Grazie,_Milan",
+    "photo": "https://commons.wikimedia.org/wiki/File:Santa_Maria_delle_Grazie_Milan_2013.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Santa_Maria_delle_Grazie_Milan_2013.jpg/960px-Santa_Maria_delle_Grazie_Milan_2013.jpg",
+    "credit": "Marcin Białek",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "pixels": [
+      960,
+      518
+    ],
+    "sha256": "197f8a79f3e7e5c4bab4d1b3f032f0aee2a662514e187c1989527749bd73bfd6"
+  },
+  {
+    "id": 131,
+    "article": "https://it.wikipedia.org/wiki/Monumento_funebre_a_Ilaria_del_Carretto",
+    "source": "https://www.museocattedralelucca.it/ilaria-del-carretto/",
+    "photo": "https://commons.wikimedia.org/wiki/File:Jacopo_della_quercia,_monumento_funebre_a_ilaria_del_carretto,_1406-1408_circa,_02.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Jacopo_della_quercia%2C_monumento_funebre_a_ilaria_del_carretto%2C_1406-1408_circa%2C_02.jpg/960px-Jacopo_della_quercia%2C_monumento_funebre_a_ilaria_del_carretto%2C_1406-1408_circa%2C_02.jpg",
+    "credit": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      836
+    ],
+    "sha256": "a005841afb5a3309bb302448f757f7db6d53f045dab7172c984f142e233919eb"
+  },
+  {
+    "id": 132,
+    "article": "https://it.wikipedia.org/wiki/Pulpito_del_duomo_di_Prato",
+    "source": "https://it.wikipedia.org/wiki/Pulpito_del_duomo_di_Prato",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pulpito_di_donatello_(prato).JPG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Pulpito_di_donatello_%28prato%29.JPG/960px-Pulpito_di_donatello_%28prato%29.JPG",
+    "credit": "Sailko",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY 2.5"
+    ],
+    "licenseLinks": [
+      "http://www.gnu.org/copyleft/fdl.html",
+      "http://creativecommons.org/licenses/by-sa/3.0/",
+      "https://creativecommons.org/licenses/by/2.5"
+    ],
+    "pixels": [
+      960,
+      1280
+    ],
+    "sha256": "1d69ec4cc32c5d930297761be3dbbc714218800748282808eae67dbc8da3eea3"
+  },
+  {
+    "id": 133,
+    "article": "https://it.wikipedia.org/wiki/Banchetto_di_Erode_(Donatello_Siena)",
+    "source": "https://it.wikipedia.org/wiki/Banchetto_di_Erode_(Donatello_Siena)",
+    "photo": "https://commons.wikimedia.org/wiki/File:Baptismal_font_of_the_Siena_Baptistry_la-test_battista_presenta.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Baptismal_font_of_the_Siena_Baptistry_la-test_battista_presenta.jpg/1280px-Baptismal_font_of_the_Siena_Baptistry_la-test_battista_presenta.jpg",
+    "credit": "MatthiasKabel",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "licenseLinks": [
+      "http://www.gnu.org/copyleft/fdl.html",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "pixels": [
+      1280,
+      1264
+    ],
+    "sha256": "df6bc4cb27d05acde0ef9ee3b085b89b54beaf5bb4a7a0417ae9a7dc1d1edc68"
+  },
+  {
+    "id": 134,
+    "article": "https://it.wikipedia.org/wiki/Fonte_battesimale_del_battistero_di_Siena",
+    "source": "https://it.wikipedia.org/wiki/Fonte_battesimale_del_battistero_di_Siena",
+    "photo": "https://commons.wikimedia.org/wiki/File:Battistero_siena_07.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Battistero_siena_07.jpg/960px-Battistero_siena_07.jpg",
+    "credit": "gaspa",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/2.0"
+    ],
+    "pixels": [
+      960,
+      1440
+    ],
+    "sha256": "23ad9bff28ec41b2d6f77a9e7351c16aa0a7ca381f16dda58b6e2e467b920937"
+  },
+  {
+    "id": 135,
+    "article": "https://en.wikipedia.org/wiki/Madonna_of_the_Stairs",
+    "source": "https://en.wikipedia.org/wiki/Madonna_of_the_Stairs",
+    "photo": "https://commons.wikimedia.org/wiki/File:Michelangelo,_madonna_della_scala,_1491_ca,_01.JPG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Michelangelo%2C_madonna_della_scala%2C_1491_ca%2C_01.JPG/960px-Michelangelo%2C_madonna_della_scala%2C_1491_ca%2C_01.JPG",
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by/3.0"
+    ],
+    "pixels": [
+      960,
+      1336
+    ],
+    "sha256": "77ad9701f3c165a0a8f1eac679b41846fbc744e7508cbcb78168d2281e47dc8c"
+  },
+  {
+    "id": 136,
+    "article": "https://en.wikipedia.org/wiki/Battle_of_the_Centaurs_(Michelangelo)",
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Centaurs_(Michelangelo)",
+    "photo": "https://commons.wikimedia.org/wiki/File:Michelangelo,_centauromachia,_1492_ca._01.JPG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Michelangelo%2C_centauromachia%2C_1492_ca._01.JPG/960px-Michelangelo%2C_centauromachia%2C_1492_ca._01.JPG",
+    "credit": "Sailko",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "licenseLinks": [
+      "http://www.gnu.org/copyleft/fdl.html",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "pixels": [
+      960,
+      917
+    ],
+    "sha256": "4fdfabeedb0dab1aecd19d15a405b9bf55adab5e7629f6f7bb4bb5d3defca2cb"
+  },
+  {
+    "id": 137,
+    "article": "https://en.wikipedia.org/wiki/Bacchus_(Michelangelo)",
+    "source": "https://en.wikipedia.org/wiki/Bacchus_(Michelangelo)",
+    "photo": "https://commons.wikimedia.org/wiki/File:Michelangelo_Bacchus.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Michelangelo_Bacchus.jpg/960px-Michelangelo_Bacchus.jpg",
+    "credit": "Attilios",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "licenseLinks": [],
+    "pixels": [
+      960,
+      1667
+    ],
+    "sha256": "dbb25b562501caa6c05ec3a0722de37766e87032c0cd633c8baf1b6c920f3469"
+  },
+  {
+    "id": 138,
+    "article": "https://en.wikipedia.org/wiki/Brutus_(Michelangelo)",
+    "source": "https://en.wikipedia.org/wiki/Brutus_(Michelangelo)",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bruto_Miguel_%C3%81ngel_02_(cropped).JPG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Bruto_Miguel_%C3%81ngel_02_%28cropped%29.JPG/960px-Bruto_Miguel_%C3%81ngel_02_%28cropped%29.JPG",
+    "credit": "Miguel Hermoso Cuesta",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      1279
+    ],
+    "sha256": "f1d33c2236020384eb93cddee1cd7998420e1b0001be587449190d55d036ef8f"
+  },
+  {
+    "id": 139,
+    "article": "https://en.wikipedia.org/wiki/Rondanini_Piet%C3%A0",
+    "source": "https://en.wikipedia.org/wiki/Rondanini_Piet%C3%A0",
+    "photo": "https://commons.wikimedia.org/wiki/File:Piet%C3%A0_Rondanini.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Piet%C3%A0_Rondanini.jpg/960px-Piet%C3%A0_Rondanini.jpg",
+    "credit": "Julius Barclay",
+    "license": "CC BY 4.0",
+    "offered": [
+      "CC BY 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by/4.0"
+    ],
+    "pixels": [
+      960,
+      1280
+    ],
+    "sha256": "7997ba1280b605c43ce352f780e049a9bc40dac66c0110c3190ad5fe0f2b0ebb"
+  },
+  {
+    "id": 140,
+    "article": "https://en.wikipedia.org/wiki/The_Deposition_(Michelangelo)",
+    "source": "https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/tribuna-di-michelangelo/8619/michelangelo-buonarroti-pieta-deposizione-di-cristo-tra-la-madonna-maria-maddalena-e-nicodemo-1547-1555-ca_",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pieta_Bandini_Opera_Duomo_Florence_n01.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Pieta_Bandini_Opera_Duomo_Florence_n01.jpg/960px-Pieta_Bandini_Opera_Duomo_Florence_n01.jpg",
+    "credit": "© Marie-Lan Nguyen / Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "offered": [
+      "CC BY 2.5"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by/2.5"
+    ],
+    "pixels": [
+      960,
+      1445
+    ],
+    "sha256": "ee4d73a09d221e5f5c2648d4be2b32eb15b792f8dceb64b11e32b45fa9a07fd4"
+  },
+  {
+    "id": 141,
+    "article": "https://it.wikipedia.org/wiki/Giorno_(Michelangelo)",
+    "source": "https://it.wikipedia.org/wiki/Giorno_(Michelangelo)",
+    "photo": "https://commons.wikimedia.org/wiki/File:Michelangelo,_tomba_di_Giuliano_de%27_Medici_duca_di_Nemours,_1526-1534,_giorno_01.jpg",
+    "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Michelangelo%2C_tomba_di_Giuliano_de%27_Medici_duca_di_Nemours%2C_1526-1534%2C_giorno_01.jpg/960px-Michelangelo%2C_tomba_di_Giuliano_de%27_Medici_duca_di_Nemours%2C_1526-1534%2C_giorno_01.jpg",
+    "credit": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      728
+    ],
+    "sha256": "cb646c724c1a5ee7107decdf927850dfe9994cc35f7448d66344265fb32d3de0"
+  },
+  {
+    "id": 142,
+    "article": "https://it.wikipedia.org/wiki/Crepuscolo_(Michelangelo)",
+    "source": "https://it.wikipedia.org/wiki/Crepuscolo_(Michelangelo)",
+    "photo": "https://commons.wikimedia.org/wiki/File:Tomba_di_lorenzo_de%27_medici,_1531-32,_crepuscolo_02.jpg",
+    "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Tomba_di_lorenzo_de%27_medici%2C_1531-32%2C_crepuscolo_02.jpg/960px-Tomba_di_lorenzo_de%27_medici%2C_1531-32%2C_crepuscolo_02.jpg",
+    "credit": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      899
+    ],
+    "sha256": "3d4ac46111fb961ab5d7fd1d364a327d0b29515baaa511f775addf24ca41f2df"
+  },
+  {
+    "id": 143,
+    "article": "https://en.wikipedia.org/wiki/Fountain_of_Neptune,_Bologna",
+    "source": "https://en.wikipedia.org/wiki/Fountain_of_Neptune,_Bologna",
+    "photo": "https://commons.wikimedia.org/wiki/File:(Bologna)_-_Fontana_del_Nettuno.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/%28Bologna%29_-_Fontana_del_Nettuno.jpg/960px-%28Bologna%29_-_Fontana_del_Nettuno.jpg",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      1188
+    ],
+    "sha256": "f6a5278145351ae552b19a04b36a97b2903ed3ac0403ef1ff4c01078185ea7b6"
+  },
+  {
+    "id": 144,
+    "article": "https://en.wikipedia.org/wiki/Fountain_of_Neptune,_Florence",
+    "source": "https://en.wikipedia.org/wiki/Fountain_of_Neptune,_Florence",
+    "photo": "https://commons.wikimedia.org/wiki/File:Firenze,_fontana_del_nettuno_(dopo_il_restauro_del_2020)_di_giorno,_01.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Firenze%2C_fontana_del_nettuno_%28dopo_il_restauro_del_2020%29_di_giorno%2C_01.jpg/960px-Firenze%2C_fontana_del_nettuno_%28dopo_il_restauro_del_2020%29_di_giorno%2C_01.jpg",
+    "credit": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      572
+    ],
+    "sha256": "77458b4fffe1ee7598a10b03c2179c0e27469a74bb2438e60a5bb0c09ec3c02a"
+  },
+  {
+    "id": 145,
+    "article": "https://en.wikipedia.org/wiki/Hercules_and_Cacus",
+    "source": "https://en.wikipedia.org/wiki/Hercules_and_Cacus",
+    "photo": "https://commons.wikimedia.org/wiki/File:Baccio_bandinelli,_ercole_e_caco_01.JPG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Baccio_bandinelli%2C_ercole_e_caco_01.JPG/1280px-Baccio_bandinelli%2C_ercole_e_caco_01.JPG",
+    "credit": "Sailko",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "licenseLinks": [
+      "http://www.gnu.org/copyleft/fdl.html",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "pixels": [
+      1280,
+      3139
+    ],
+    "sha256": "c31100b4ea9ac3a613701d04f3d0bdd0270e47d1fffba12fa3c2b3df2e1a4be0"
+  },
+  {
+    "id": 146,
+    "article": "https://en.wikipedia.org/wiki/Equestrian_statue_of_Cosimo_I",
+    "source": "https://en.wikipedia.org/wiki/Equestrian_statue_of_Cosimo_I",
+    "photo": "https://commons.wikimedia.org/wiki/File:Giambologna,_monumento_equestre_a_cosimo_I,_1587-1594,_01.jpg",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Giambologna%2C_monumento_equestre_a_cosimo_I%2C_1587-1594%2C_01.jpg/960px-Giambologna%2C_monumento_equestre_a_cosimo_I%2C_1587-1594%2C_01.jpg",
+    "credit": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "pixels": [
+      960,
+      1089
+    ],
+    "sha256": "6af33eeeb91df82990acb6f9990ffb2670840a8f5a612cb897051cd7c943771c"
+  },
+  {
+    "id": 147,
+    "article": "https://en.wikipedia.org/wiki/Christ_and_St._Thomas_(Verrocchio)",
+    "source": "https://en.wikipedia.org/wiki/Christ_and_St._Thomas_(Verrocchio)",
+    "photo": "https://commons.wikimedia.org/wiki/File:Museo_di_orsanmichele,_verrocchio,_incredulit%C3%A0_di_s._tommaso_03.JPG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Museo_di_orsanmichele%2C_verrocchio%2C_incredulit%C3%A0_di_s._tommaso_03.JPG/960px-Museo_di_orsanmichele%2C_verrocchio%2C_incredulit%C3%A0_di_s._tommaso_03.JPG",
+    "credit": "Sailko",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "pixels": [
+      960,
+      1251
+    ],
+    "sha256": "84f7263dc59e43062fb621e54723af395c9a0a0ed615e8051fd86b5775e7b9ba"
+  },
+  {
+    "id": 148,
+    "article": "https://en.wikipedia.org/wiki/Saint_Mark_(Donatello)",
+    "source": "https://en.wikipedia.org/wiki/Saint_Mark_(Donatello)",
+    "photo": "https://commons.wikimedia.org/wiki/File:Donatello,_san_marco,_1411-13,_01.JPG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Donatello%2C_san_marco%2C_1411-13%2C_01.JPG/960px-Donatello%2C_san_marco%2C_1411-13%2C_01.JPG",
+    "credit": "Sailko",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "pixels": [
+      960,
+      2670
+    ],
+    "sha256": "110bd078a9a0da71db8d9ba2af72197d85031f4ae2d3534ebef5f4c66e87f62b"
+  },
+  {
+    "id": 149,
+    "article": "https://it.wikipedia.org/wiki/Cantoria_di_Luca_della_Robbia",
+    "source": "https://it.wikipedia.org/wiki/Cantoria_di_Luca_della_Robbia",
+    "photo": "https://commons.wikimedia.org/wiki/File:Cantoria_di_luca_della_robbia_01.JPG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Cantoria_di_luca_della_robbia_01.JPG/960px-Cantoria_di_luca_della_robbia_01.JPG",
+    "credit": "Sailko",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY 2.5"
+    ],
+    "licenseLinks": [
+      "http://www.gnu.org/copyleft/fdl.html",
+      "http://creativecommons.org/licenses/by-sa/3.0/",
+      "https://creativecommons.org/licenses/by/2.5"
+    ],
+    "pixels": [
+      960,
+      832
+    ],
+    "sha256": "3b37d5f9355d7849faa22620d384f6e06106023c0f02c9df4d4a86ba019e7a53"
+  },
+  {
+    "id": 150,
+    "article": "https://it.wikipedia.org/wiki/Cantoria_di_Donatello",
+    "source": "https://catalogo.duomo.firenze.it/operedarte/894",
+    "photo": "https://commons.wikimedia.org/wiki/File:Donatello,_cantoria,_veduta,_1433-39,_01.JPG",
+    "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Donatello%2C_cantoria%2C_veduta%2C_1433-39%2C_01.JPG/960px-Donatello%2C_cantoria%2C_veduta%2C_1433-39%2C_01.JPG",
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "licenseLinks": [
+      "https://creativecommons.org/licenses/by/3.0"
+    ],
+    "pixels": [
+      960,
+      760
+    ],
+    "sha256": "46f490d58ecb189755eeae3b0501c45c74b5b5a8a21cbd9f7268263c6ba82e10"
+  }
+]

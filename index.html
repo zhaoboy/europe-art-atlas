@@ -4,32 +4,64 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>艺术的旅程 · 意大利文艺复兴</title>
+<title>艺术的旅程 · 古希腊艺术</title>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="src/styles.css">
+<link rel="stylesheet" href="src/styles.css?v=periods-10">
 <script src="vendor/leaflet/leaflet.js"></script>
-<script type="module" src="src/app.js"></script>
+<script type="module" src="src/app.js?v=atlas-8-9"></script>
+<link rel="stylesheet" href="src/period-index.css">
+<link rel="stylesheet" href="src/catalog.css">
+<link rel="stylesheet" href="src/exhibition.css?v=3">
+<link rel="stylesheet" href="src/study-views.css">
+<link rel="stylesheet" href="src/history.css">
+<link rel="stylesheet" href="src/history-index.css">
+<link rel="stylesheet" href="src/connections.css">
 </head>
 <body>
 <header>
-<button id="home" aria-label="回到首页"><svg width="36" height="39" viewBox="0 0 36 39" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 8 18 2l17 6v3H1zM4 14h28M5 32h26M2 36h32M7 15v14m4-14v14m5-14v14m4-14v14m5-14v14m4-14v14"/></svg><span>艺术的旅程<small>A JOURNEY THROUGH ART</small></span></button>
-<nav id="kinds" aria-label="艺术门类"></nav>
-<div class="tools"><button id="tour">专题旅程 ⌄</button><button id="catalog">作品目录</button></div>
+<button id="home" aria-label="回到首页"><svg width="32" height="38" viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="1.45">
+<path d="M20 0v5m-2-3h4m-5 9V7l3-3 3 3v4m-7 0h8M4 32Q6 18 17 11m19 21Q34 18 23 11M11 32q1-14 7-21m11 21q-1-14-7-21m-2 0v21M3 32h34M5 35h30M4 43h32M7 36v5m6-5v5m7-5v5m7-5v5m6-5v5"/></svg><span>艺术的旅程<small>ATLANTE D’ARTE</small></span></button>
+
+<nav id="period-nav" aria-label="艺术史时期">
+<button id="earlier" aria-label="浏览更早的时期" aria-controls="edition"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+<div id="edition" class="period-links"></div>
+<button id="later" aria-label="浏览更晚的时期" aria-controls="edition"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+<button id="all-periods" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M3 4h7v7H3zM14 4h7v7h-7zM3 15h7v6H3zM14 15h7v6h-7z"/></svg>全部时期</button>
+</nav>
+<div class="tools"><button id="tour">专题旅程</button><button id="catalog">作品目录</button></div>
 </header>
 <main>
 <section id="atlas">
-<div id="map" aria-label="意大利艺术地图"></div>
-<div class="caption"><small>ITALIA &nbsp; / &nbsp; 1300 — 1600</small><h1>意大利文艺复兴</h1><div id="summary"></div></div>
+<div id="exhibit-stage"></div>
+<button id="view-mode" hidden></button>
+<div id="map" aria-label="艺术地图"></div>
+<div class="caption"><small>HELLAS　·　公元前800 — 31</small><h1>古希腊艺术</h1><div id="tour-cue"></div><div id="summary"></div></div>
+<svg id="compass" viewBox="-45 -58 90 105" aria-hidden="true">
+<text x="0" y="-44" text-anchor="middle" fill="currentColor" stroke="none">N</text>
+<circle r="31"/><circle r="27" stroke-dasharray="1 2.53" stroke-width="3"/>
+<path d="M-21-21 21 21M21-21 -21 21"/>
+<path id="point" d="M0-40 6-6 0 0-6-6Z M0-40V0L6-6Z" fill="currentColor" fill-rule="evenodd"/>
+<use href="#point" transform="rotate(90)"/><use href="#point" transform="rotate(180)"/><use href="#point" transform="rotate(270)"/>
+<circle r="4" fill="#faf4de"/></svg>
+<div id="history-bar"></div>
 <div id="zoom"><button id="reset" title="查看全图" aria-label="查看全图">⌖</button><button id="plus" aria-label="放大地图">+</button><button id="minus" aria-label="缩小地图">−</button></div>
 <div class="attr">Natural Earth · Leaflet</div>
 </section>
-<article id="card" aria-live="polite"></article>
-</main>
+<aside>
+<nav id="kinds" aria-label="艺术门类"></nav>
+<div id="exhibit-title"></div><article id="card" aria-live="polite"></article><nav id="strip" aria-label="相邻作品"></nav></aside>
 <footer>
 <div id="scope"></div>
-<div class="track"><output id="year"></output><button id="prev" aria-label="上一件">←</button><div class="axis"><input type="range" id="time" aria-label="按创作年代浏览"><div id="ticks"></div></div><button id="next" aria-label="下一件">→</button></div>
+<div class="track"><button id="year" title="浏览跨篇时间线" aria-haspopup="dialog"></button><button id="prev" aria-label="上一件">←</button><div class="axis"><div id="marks"></div><input type="range" id="time" aria-label="按创作年代浏览"><div id="ticks"></div></div><button id="next" aria-label="下一件">→</button></div>
+<nav id="exhibit-steps" aria-label="专题作品"></nav>
 <nav id="periods" aria-label="艺术阶段"></nav>
 </footer>
-<dialog id="panel"><form method="dialog"><button aria-label="关闭">×</button></form><section id="body"></section></dialog>
+</main>
+<dialog id="panel">
+<form method="dialog"><button aria-label="关闭">
+  <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 3 13 13M13 3 3 13"/></svg>
+</button></form>
+<section id="body"></section><section id="viewer" hidden></section>
+</dialog>
 </body>
 </html>

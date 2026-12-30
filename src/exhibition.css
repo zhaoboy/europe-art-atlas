@@ -1,0 +1,232 @@
+/* The doors, the three arches and the outer page use the same stone and brass. */
+.hall{width:min(1000px,95vw);max-height:94dvh;background:var(--wall)}
+.hall form{top:16px;margin-right:16px;z-index:5}
+.hall #body{
+  padding:clamp(24px,4dvh,48px) 6% clamp(29px,5dvh,58px);
+  position:relative;overflow:hidden;isolation:isolate
+}
+.hall #body:after,.studying #exhibit-stage:before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:url("compass-rose.svg") center / cover no-repeat;
+  mask-image:linear-gradient(transparent 9%,#000 25%,#000 68%,transparent 90%)
+}
+.hall #body:after{
+  background-size:108% auto;mask-image:linear-gradient(transparent 14%,#000 30%,#000 57%,transparent 76%)
+}
+.hall #body:before{content:"";position:absolute;inset:8px;border:1px solid #b59b6c70;pointer-events:none}
+.hall-heading{text-align:center;margin-bottom:clamp(30px,5dvh,52px)}
+.hall-heading small,.study-heading small{font:10px var(--roman);letter-spacing:3px;color:var(--brass)}
+.hall-heading h2{
+  display:flex;gap:18px;justify-content:center;align-items:center;
+  font:600 25px var(--serif);letter-spacing:6px;margin:9px 0 0
+}
+.hall-heading h2:before,.hall-heading h2:after,.study-heading small:before,.study-heading small:after{
+  content:"";display:inline-block;vertical-align:middle;height:1px;width:88px;
+  background:linear-gradient(90deg,transparent,var(--brass))
+}
+.hall-heading h2:after,.study-heading small:after{transform:rotate(180deg)}
+.portals{display:grid;grid-template-columns:minmax(0,1fr)}
+.hall-page{
+  grid-area:1/1;display:grid;grid-template-columns:repeat(3,1fr);gap:7%;align-self:start;
+  visibility:hidden;opacity:0;transform:translateX(20px)
+}
+.hall-page[data-position=before]{transform:translateX(-20px)}
+.hall-page[data-position=current]{visibility:visible;opacity:1;transform:none}
+@media(prefers-reduced-motion:no-preference){
+  .hall-page{transition:opacity .24s ease,transform .26s ease-out,visibility .26s}
+}
+.route{display:flex;flex-direction:column;align-items:center;min-width:0;color:inherit}
+.route:is(:hover,:focus-visible,.chosen,[aria-pressed=true]){color:var(--red)}
+.arch{
+  position:relative;display:block;width:100%;height:clamp(198px,38dvh,335px);
+  border-radius:200px 200px 1px 1px;border:1px solid #b8a684;background:var(--stone);
+  box-shadow:var(--arch-trim);transition:transform .45s,box-shadow .45s
+}
+.arch img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.arch img[src$="/65.jpg"]{object-position:50% 12%}
+.arch img[src$="/41.jpg"]{object-position:73% center}
+.arch i{
+  position:absolute;top:-18px;left:50%;transform:translateX(-50%);font:italic 14px/29px var(--roman);
+  color:var(--brass);background:var(--sheet);border:1px solid #b29b74;width:31px;height:31px;border-radius:50%;
+  box-shadow:0 0 0 3px var(--paper),0 0 0 4px #b29b748a;transition:color .3s,background-color .3s
+}
+.inscription{
+  position:absolute;bottom:0;left:50%;transform:translateX(-50%);padding:7px 18px 4px;
+  white-space:nowrap;background:var(--paper);color:var(--brass);font:11px var(--serif);letter-spacing:3px;
+  outline:1px solid #b29b746b;outline-offset:-3px;border-bottom:0
+}
+.route strong{font:600 20px var(--serif);letter-spacing:1.2px;margin:26px 0 8px}
+.synopsis{color:#675f52;font:13px/1.8 var(--serif);max-width:17em;margin-bottom:16px;text-wrap:pretty}
+.admit{margin-top:auto;color:var(--red);font-size:11px;letter-spacing:1px;border-top:1px solid var(--trim);padding:11px 5px 0}
+.route:is(:hover,:focus-visible,.chosen) .arch{transform:translateY(-5px);box-shadow:var(--arch-trim),0 20px 28px #70542e1a}
+.route:is(:hover,:focus-visible,.chosen,[aria-pressed=true]) .arch i{background:var(--red);border-color:var(--red);color:var(--sheet)}
+.route[aria-pressed=true] .admit{border-color:currentColor}
+.hall.entering .route:not(.chosen){opacity:.18;transition:opacity .34s}
+.doors{position:absolute;inset:0;perspective:1150px;pointer-events:none;display:flex;z-index:2}
+.leaf{
+  position:relative;width:50%;padding:3%;display:grid;grid-template-rows:1fr .52fr;gap:7%;
+  background:linear-gradient(90deg,#dfd7c6,#fbf8ef 60%,#e7e0cf);
+  border:3px double #b49a69;transform-origin:left;
+  box-shadow:inset 0 0 32px #674c2321,0 0 36px #5b43273b;
+  animation:reveal 1.18s cubic-bezier(.64,.02,.22,1) both;
+}
+.leaf.right{transform-origin:right;animation-name:reveal-right;background:linear-gradient(270deg,#dfd7c6,#fbf8ef 60%,#e7e0cf)}
+.leaf div{border:4px double #b49a69;box-shadow:inset 0 4px 20px #674c2326,0 0 0 7px #f7f3ea,0 0 0 8px #bca478}
+.leaf div:first-child{border-radius:50% 50% 0 0;background:url("compass-rose.svg") center / 87% auto no-repeat}
+.leaf i{position:absolute;top:50%;right:3%;width:10%;aspect-ratio:1;border:4px ridge #c29754;border-radius:50%;box-shadow:0 6px 9px #66431557}
+.right i{right:auto;left:3%}
+.leaf i:before{content:"";position:absolute;top:-36%;left:25%;width:50%;height:50%;border-radius:50%;background:radial-gradient(at 30% 20%,#ffdd9a,#87612e 60%,#5a4022)}
+@keyframes reveal{0%,13%{transform:rotateY(0)}100%{transform:rotateY(-104deg);visibility:hidden}}
+@keyframes reveal-right{0%,13%{transform:rotateY(0)}100%{transform:rotateY(104deg);visibility:hidden}}
+@keyframes come-in{from{transform:scale(.945);opacity:.25}to{transform:none;opacity:1}}
+.hall:not(.entering) .portals{animation:come-in 1.1s ease-out both}
+
+/* Keep the tour identity independent of the map, city stops and work timeline. */
+#exhibit-title,#exhibit-steps,#exhibit-stage,#tour-cue,.exhibiting #periods,.exhibiting .caption h1,.exhibiting .caption small{display:none}
+.exhibiting .caption{padding:18px 24px 30px;max-width:300px}
+.exhibiting #tour-cue{display:block;font:600 16px/1.5 var(--serif);margin-bottom:5px}
+.exhibiting #exhibit-steps{display:grid;grid-template-columns:1fr auto 1fr;gap:15px;border-top:1px solid var(--rule);height:40px;font-size:12px}
+#exhibit-steps button{text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--red)}
+#exhibit-steps button:last-child{text-align:right}
+#exhibit-steps span{color:#78664e;font-size:11px}
+.exhibiting #scope.travel:not(:empty){padding:0}
+@media(max-width:820px){
+  .exhibiting .caption{padding:8px 10px;max-width:78%}
+  .exhibiting #tour-cue{font-size:12px;margin-bottom:0}
+  .exhibiting #exhibit-steps{height:36px;grid-template-columns:1fr 1fr;font-size:11px}
+  #exhibit-steps span{display:none}
+}
+@media(max-width:690px){
+  .hall #body{padding:22px 7% 28px}
+  .hall #body:after{opacity:.45}
+  .hall form{top:12px;margin-right:12px}
+  .hall form button{width:28px;height:28px}
+  .hall-heading h2{font-size:20px;margin-top:7px;white-space:nowrap;gap:12px;letter-spacing:5px}
+  .hall-heading h2:before,.hall-heading h2:after{width:14vw}
+  .hall-heading small{font-size:9px;letter-spacing:1.6px}
+  .hall-heading{margin-bottom:25px}
+  .hall-page{grid-template-columns:1fr;gap:22px}
+  .route{display:grid;grid-template-columns:34% 1fr;grid-template-rows:auto 1fr auto;column-gap:19px;text-align:left}
+  .arch{grid-row:1/4;height:clamp(132px,20dvh,177px);box-shadow:0 0 0 3px var(--sheet),0 0 0 4px var(--trim),0 6px 12px #49361e1a}
+  .arch i{font-size:11px;line-height:22px;height:24px;width:24px;top:-11px;text-align:center}
+  .inscription{text-align:center;letter-spacing:1px;font-size:10px;padding:4px 7px;outline:0}
+  .route strong{font-size:17px;margin:7px 0}
+  .synopsis{font-size:12px;margin-bottom:5px}
+  .admit{font-size:10px;padding:6px 0 4px}
+  .leaf{padding:5%}
+  .leaf i{width:18%;border-width:3px}
+}
+@media(prefers-reduced-motion:reduce){
+  .doors{display:none}
+  .hall:not(.entering) .portals{animation:none}
+  .hall *,#exhibit-title i{transition:none!important}
+}
+
+@media(max-width:690px) and (max-height:620px){
+  .hall #body{padding-block:19px}
+  .hall-heading{margin-bottom:22px}
+  .portals{gap:19px}
+  .arch{height:clamp(108px,20dvh,122px)}
+  .route strong{font-size:16px;margin:2px 0 4px}
+  .synopsis{line-height:1.55;margin-bottom:3px}
+  .admit{padding-block:4px 1px}
+}
+
+/* Additional rooms are paged inside the same hall. */
+.collection-tools:not([hidden]){
+  display:flex;justify-content:center;align-items:center;gap:12px;color:var(--muted);font-size:12px
+}
+.pages[hidden]{display:none}
+.collection-tools:not([hidden]){margin:-12px 0 34px}
+.collection-tools input,.collection-tools select{
+  background:var(--sheet);color:inherit;border:1px solid var(--trim);border-radius:2px;padding:7px 12px;font:inherit;min-width:0
+}
+.collection-tools input{width:min(240px,56%)}
+.collection-tools select{max-width:43%}
+.collection-tools input::placeholder{color:var(--muted)}
+/* The whole button is clickable, including the space above and below the bar. */
+.pages{margin-top:18px;justify-content:center}
+.pages button{flex:0 1 52px;min-width:0;height:36px;padding:0 4px}
+.pages button:before{
+  content:"";display:block;height:4px;border-radius:2px;background:var(--trim);
+  transition:background-color .18s
+}
+.pages button:is(:hover,:focus-visible):before{background:var(--brass)}
+.pages button[aria-current=page]:before{background:var(--red)}
+.hall:has(.pages:not([hidden])) .arch{height:clamp(165px,28dvh,272px)}
+.hall .portals>p{grid-column:1/-1;text-align:center}
+.hall .portals{animation-fill-mode:backwards}
+@media(max-width:690px){
+  .hall:has(.pages:not([hidden])) .arch{height:clamp(120px,16dvh,155px)}
+  .collection-tools:not([hidden]){margin:0 0 22px}
+  .pages{margin-top:14px}
+}
+
+/* The tour belongs to the artwork reader. Keep the site navigation unchanged. */
+.exhibiting aside{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.exhibiting #tour svg{stroke-width:1.9}
+.exhibiting #exhibit-title{
+  display:flex;position:relative;align-items:center;justify-content:space-between;
+  gap:8px;padding:10px var(--pad) 12px;background:var(--paper);border-bottom:1px solid var(--rule)
+}
+.tour-heading{min-width:0}
+.tour-heading strong{display:block;font:600 18px/1.45 var(--serif);letter-spacing:.7px}
+#return-atlas{display:block;font-size:11px;color:var(--red);margin-bottom:2px}
+#exhibit-title nav{flex:none;gap:3px}
+#piece-index{height:35px;color:var(--red);font:14px var(--roman);padding:0 6px;border-radius:3px}
+#piece-index:hover{background:var(--stone)}
+#exhibit-title i{position:absolute;bottom:-1px;left:0;height:2px;background:var(--red);transition:width .35s}
+.exhibiting .meta em{display:none}
+.piece-list{width:min(515px,94vw)}
+.choice{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:9px 6px;border-bottom:1px solid var(--rule)}
+.choice img{width:50px;height:46px;object-fit:cover}
+.choice span{flex:1}
+.choice strong{font:600 14px var(--serif)}
+.choice small{font:11px/1.6 system-ui;letter-spacing:0;margin-top:3px}
+.choice b,.choice em{font-size:11px;color:var(--red)}
+.choice[aria-current=step],.choice:hover{background:var(--stone)}
+.piece-list h2{font-size:20px;margin:5px 0 12px}
+@media(max-width:820px){
+  .exhibiting #exhibit-title{padding:6px 12px}
+  .tour-heading strong{font-size:15px}
+  #return-atlas{font-size:10px;margin:0}
+  #piece-index{font-size:13px}
+  .exhibiting #card{height:auto}
+}
+.exhibiting #tour-cue{text-wrap:balance}
+.hall.entering .collection-tools,.hall.entering .pages{pointer-events:none}
+
+/* Opening plate and closing comparison */
+.chapter{background:var(--wall)}
+.chapter small,.chapter-hint{color:var(--red);letter-spacing:1px}
+.chapter h2{font:600 clamp(23px,2.4vw,32px)/1.45 var(--serif);margin:16px 0}
+.chapter p,.passage{font:15px/1.9 var(--serif);margin:12px 0}
+.opening #body{display:grid;grid-template-columns:1fr 1fr;padding:0}
+.chapter-cover{width:100%;height:100%;min-height:0;object-fit:cover}
+.chapter-copy{padding:clamp(34px,4vw,60px) 10%}
+.chapter .chapter-tip,.chapter figure p,.passage{font:13px/1.8 system-ui;color:var(--muted)}
+.chapter-go{padding:11px 19px;background:var(--red);color:var(--sheet);border-radius:2px}
+.chapter-go:hover{background:#723022;color:white}
+.opening .chapter-go{margin-top:14px}
+.ending{width:min(1180px,95vw);text-align:center}
+.ending h2{margin:8px 0}
+.chapter-pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:22px 0 8px}
+.chapter figure{margin:0;min-width:0}
+.chapter figure img{display:block;width:100%;height:min(36dvh,29vw);object-fit:contain;background:#29251f}
+.chapter figcaption{margin-top:9px;font:14px/1.6 var(--serif)}
+.chapter figure p{text-align:left;margin:8px 0}
+.chapter-hint{padding:8px}
+.chapter-actions{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:12px;padding-top:18px;border-top:1px solid var(--rule)}
+@media(max-width:720px){
+  .opening #body,.chapter-pair{grid-template-columns:1fr}
+  .chapter-cover{height:26dvh;object-position:50% 72%}
+  .chapter-copy,.ending #body{padding:24px 18px}
+  .chapter-pair{gap:12px;margin:12px 0 0}
+  .chapter figure img{height:auto;max-height:25dvh}
+  .chapter h2{font-size:21px;margin:10px 0}
+  .chapter p{font-size:14px;line-height:1.65;margin:8px 0}
+  .chapter-actions{gap:12px;font-size:12px}
+  .chapter-go{padding:10px}
+}
+.continuations{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;margin-top:16px}
+.continuations a{font-size:14px;color:var(--red);text-underline-offset:4px}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-500 -500 1000 1000" fill="none" stroke="#a98a55">
+  <!-- Compass construction used as a watermark on the facing pages. -->
+  <g opacity=".2">
+    <circle r="398"/>
+    <circle r="406" stroke-dasharray="1 6.086" stroke-width="5"/>
+    <circle r="414"/>
+    <path d="M-470 0h940M0-470v940"/>
+    <path d="M-293-293h586v586h-586zM0-414 414 0 0 414-414 0Z" opacity=".62"/>
+    <path d="M-346-346 346 346M-346 346 346-346" opacity=".6"/>
+    <g id="point">
+      <path d="M-5-414l5-12 5 12-5 12z" fill="#a98a55"/>
+      <path d="M-20-436h40"/>
+    </g>
+    <use href="#point" transform="rotate(90)"/>
+    <use href="#point" transform="rotate(180)"/>
+    <use href="#point" transform="rotate(270)"/>
+  </g>
+</svg>
