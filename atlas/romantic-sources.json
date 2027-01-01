@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1001,
+    "reference": "https://en.wikipedia.org/wiki/The_Embarkation_for_Cythera",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/L%27Embarquement_pour_Cyth%C3%A8re%2C_by_Antoine_Watteau%2C_from_C2RMF_retouched.jpg/1280px-L%27Embarquement_pour_Cyth%C3%A8re%2C_by_Antoine_Watteau%2C_from_C2RMF_retouched.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re%2C_by_Antoine_Watteau%2C_from_C2RMF_retouched.jpg",
+    "credit": "Antoine Watteau",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      839
+    ],
+    "sha256": "5858db0ab22cc67ae8141c52ee6c4323123b70b99c397b012f3ac1b2c49f0cd6"
+  },
+  {
+    "id": 1002,
+    "reference": "https://en.wikipedia.org/wiki/The_Swing_(Fragonard)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/The_Swing_%28P430%29.jpg/1280px-The_Swing_%28P430%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Swing_%28P430%29.jpg",
+    "credit": "Jean-Honoré Fragonard",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1653
+    ],
+    "sha256": "50464ae4eca76d2ddf1e429c7cfdb86cbe0da8a2beab9becae0baf2d6c4a2c5a"
+  },
+  {
+    "id": 1003,
+    "reference": "https://en.wikipedia.org/wiki/The_Blue_Boy",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Blue_Boy.jpg/1280px-The_Blue_Boy.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Blue_Boy.jpg",
+    "credit": "Thomas Gainsborough",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1892
+    ],
+    "sha256": "7b3ba8861791c1c6650198fc5a6789ce00d0120a0a67cd99d88c19ed99f557aa"
+  },
+  {
+    "id": 1004,
+    "reference": "https://en.wikipedia.org/wiki/The_Nightmare",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg/1280px-Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg",
+    "credit": "Henry Fuseli",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1028
+    ],
+    "sha256": "203a14dc8d856b24bb2d9861680145d9b9d4eb9f3f98159c161d5aa3df099184"
+  },
+  {
+    "id": 1005,
+    "reference": "https://en.wikipedia.org/wiki/Oath_of_the_Horatii",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_%3B_MR_1432.jpg/1280px-Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_%3B_MR_1432.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_%3B_MR_1432.jpg",
+    "credit": "Jacques-Louis David",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      993
+    ],
+    "sha256": "25ade38b3381bfaac0068c0a8f1174c606dd9b06f7a4815bf438b1f9577c5730"
+  },
+  {
+    "id": 1006,
+    "reference": "https://en.wikipedia.org/wiki/The_Death_of_Socrates",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/David_-_The_Death_of_Socrates.jpg/1280px-David_-_The_Death_of_Socrates.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+    "credit": "Jacques-Louis David",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      841
+    ],
+    "sha256": "538818128ddbbfa1aaff8408079aa4042b6d1d378a4e24d7dcdbb6e4e9ab903e"
+  },
+  {
+    "id": 1007,
+    "reference": "https://en.wikipedia.org/wiki/The_Death_of_Marat",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Death_of_Marat_by_David.jpg/1280px-Death_of_Marat_by_David.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg",
+    "credit": "Jacques-Louis David",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1647
+    ],
+    "sha256": "267bdaae7b209fc437fa4b7e5f1cbf4aa44b65fc4aaaa99cafe6078e8f5aef9a"
+  },
+  {
+    "id": 1008,
+    "reference": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg/960px-David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg",
+    "credit": "Jacques-Louis David",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1169
+    ],
+    "sha256": "db3e6638ef13f4be497b95ab7910816a5d9d771efeeab453d48adf09cf3dcf5b"
+  },
+  {
+    "id": 1009,
+    "reference": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg/1280px-Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+    "credit": "Caspar David Friedrich",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1642
+    ],
+    "sha256": "2ca3b90ed75a991e32050dbc2ad60ad93f70d3eaa4965a829e046ad998543db8"
+  },
+  {
+    "id": 1010,
+    "reference": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/1280px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg",
+    "credit": "Théodore Géricault",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      874
+    ],
+    "sha256": "af85919d348fd3c49f84382e76b6b0df0545bccf4d4987e049bc63f239d56c23"
+  },
+  {
+    "id": 1011,
+    "reference": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg/1280px-La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+    "credit": "Eugène Delacroix",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1024
+    ],
+    "sha256": "c0f653f04e5e0d17a39dac11d73695f7c1a3839a0090747b728c7bc4c254ff13"
+  },
+  {
+    "id": 1012,
+    "reference": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg/1280px-The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg",
+    "credit": "J. M. W. Turner",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      951
+    ],
+    "sha256": "e6fd8954fb601ef17718e3809b631b97e5bb58097b93819b9a09a27f51100119"
+  },
+  {
+    "id": 1013,
+    "reference": "https://en.wikipedia.org/wiki/The_Slave_Ship",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Slave-ship.jpg/960px-Slave-ship.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Slave-ship.jpg",
+    "credit": "J. M. W. Turner",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      721
+    ],
+    "sha256": "663796bf4624cc3f9c50b10785aa8fbc8ad7529d4cee873bf1de9f025f176ff4"
+  },
+  {
+    "id": 1014,
+    "reference": "https://en.wikipedia.org/wiki/Rain,_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Rain_Steam_and_Speed_the_Great_Western_Railway.jpg/1280px-Rain_Steam_and_Speed_the_Great_Western_Railway.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Rain_Steam_and_Speed_the_Great_Western_Railway.jpg",
+    "credit": "J. M. W. Turner",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      956
+    ],
+    "sha256": "e034c000bb13d3779a62de0b6466d4b82c99d2b8a519a61987bf12cde0779a2b"
+  },
+  {
+    "id": 1015,
+    "reference": "https://en.wikipedia.org/wiki/The_Ancient_of_Days",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Europe_a_Prophecy_copy_K_plate_01.jpg/960px-Europe_a_Prophecy_copy_K_plate_01.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Europe_a_Prophecy_copy_K_plate_01.jpg",
+    "credit": "William Blake",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1301
+    ],
+    "sha256": "d17a6b9594bfaa9320ff7e3213714513b89fe0ede1fbd0f27f5278c934f60ff8"
+  }
+]

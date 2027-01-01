@@ -183,13 +183,19 @@ export function renderStudy(tour,work,select,open,swipe,state){
   }
 }
 
+// Two artists may paint the same subject in the same place and year.
+export function tourLabel(tour,work){
+  const duplicate=tour.items.some(item=>item.title===work.title&&item.artist!==work.artist);
+  return duplicate?work.artist+'《'+work.title+'》':work.title;
+}
+
 function dialogue(stage,tour,work,open,state){
   const others=tour.items.filter(item=>item!==work);
   const notes=document.querySelector('.study-notes');
   stage.innerHTML=heading(tour.theme+'　/　双图对读',tour.cues[work.id])+`
     <div class="conversation"></div>
     <nav class="companions" aria-label="更换右图">
-      换右图 ${others.map(item=>`<button title="${item.title}"><img src="${src(item)}" alt="${item.title}"></button>`).join('')}
+      换右图 ${others.map(item=>`<button title="${tourLabel(tour,item)}"><img src="${src(item)}" alt="${tourLabel(tour,item)}"></button>`).join('')}
       <button class="both">并看大图 ↗</button>
     </nav>`;
   const buttons=stage.querySelectorAll('.companions button:not(.both)');
@@ -199,12 +205,12 @@ function dialogue(stage,tour,work,open,state){
     buttons.forEach((b,i)=>b.setAttribute('aria-pressed',others[i]===partner));
     const pair=[work,partner];
     wall.innerHTML=pair.map(item=>`<button>
-      <img src="${src(item)}" alt="${item.title}">
-      <strong>${item.title}</strong><span>${item.city} · ${item.date}</span>
+      <img src="${src(item)}" alt="">
+      <strong>${tourLabel(tour,item)}</strong><span>${item.city} · ${item.date}</span>
     </button>`).join('');
     wall.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>open([pair[i]]));
     stage.querySelector('.both').onclick=()=>open(pair);
-    notes.innerHTML=`<details><summary>对读提示 · ${partner.title}</summary>
+    notes.innerHTML=`<details><summary>对读提示 · ${tourLabel(tour,partner)}</summary>
       <strong>${tour.cues[partner.id]}</strong><p>${tour.story.passages[partner.id]}</p></details>`;
   }
   buttons.forEach((b,i)=>b.onclick=()=>choose(others[i]));

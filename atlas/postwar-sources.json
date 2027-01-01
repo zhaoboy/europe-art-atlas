@@ -1,0 +1,577 @@
+[
+  {
+    "id": 1501,
+    "reference": "https://en.wikipedia.org/wiki/Three_Studies_for_Figures_at_the_Base_of_a_Crucifixion",
+    "download": "https://upload.wikimedia.org/wikipedia/en/1/11/Three_Studies_for_Figures_at_the_Base_of_a_Crucifixion.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Three_Studies_for_Figures_at_the_Base_of_a_Crucifixion.jpg",
+    "credit": "弗朗西斯·培根",
+    "offered": [],
+    "sha256": "76f2cec06fd6e1ec00c94881ee8d51426160e2bd3c132a18be6ba6b1dc870af2",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1502,
+    "reference": "https://en.wikipedia.org/wiki/The_Destroyed_City",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Rotterdam_zadkine_monument.jpg/1280px-Rotterdam_zadkine_monument.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Rotterdam_zadkine_monument.jpg",
+    "credit": "F.Eveleens",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "sha256": "b4c5f7fca1e1982ac7a18807338664c09b4ba8bee034fdb6959d1149ac4344d9"
+  },
+  {
+    "id": 1503,
+    "reference": "https://en.wikipedia.org/wiki/Notre-Dame_du_Haut",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Ronchamp_Notre_dame_du_Haut_1954.jpg/1280px-Ronchamp_Notre_dame_du_Haut_1954.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ronchamp_Notre_dame_du_Haut_1954.jpg",
+    "credit": "Rory Hyde",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "6b54bbbf0a1acfe6ddbb2c61053e7a3c9384f2edc993a9e81c91e9cecf717e18"
+  },
+  {
+    "id": 1504,
+    "reference": "https://en.wikipedia.org/wiki/Just_what_is_it_that_makes_today%27s_homes_so_different,_so_appealing%3F",
+    "download": "https://upload.wikimedia.org/wikipedia/en/f/ff/Hamilton-appealing2.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Hamilton-appealing2.jpg",
+    "credit": "理查德·汉密尔顿",
+    "offered": [],
+    "sha256": "ee7b532e1e6459ce0b69ed7fa65cc4579b13909d883ddd50aa03b5cfe03fc9f2",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1505,
+    "reference": "https://en.wikipedia.org/wiki/Atomium",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg/1280px-The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg",
+    "credit": "Trougnouf (Benoit Brummer)",
+    "offered": [
+      "CC BY 4.0"
+    ],
+    "sha256": "3ddf17aff33273f4c9a9cdc2790972d82bf3639edaff2f7529db6236668abce4"
+  },
+  {
+    "id": 1506,
+    "reference": "https://en.wikipedia.org/wiki/International_Klein_Blue",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/IKB_191.jpg/1280px-IKB_191.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:IKB_191.jpg",
+    "credit": "Yves Klein",
+    "offered": [
+      "Public domain"
+    ],
+    "sha256": "32df8a150ef929b18c0ff926b673f6553fcb510f96a5f1d469ab14b4da422aed"
+  },
+  {
+    "id": 1507,
+    "reference": "https://en.wikipedia.org/wiki/Artist%27s_Shit",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Piero_Manzoni_-_Merda_D%27artista_%281961%29_-_panoramio.jpg/1280px-Piero_Manzoni_-_Merda_D%27artista_%281961%29_-_panoramio.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Piero_Manzoni_-_Merda_D%27artista_%281961%29_-_panoramio.jpg",
+    "credit": "Jens Cederskjold",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "sha256": "195fd265f8818b853b6b8f7727fc52fe2875f0b059cebc1d6c0f69a5f94d6626"
+  },
+  {
+    "id": 1508,
+    "reference": "https://en.wikipedia.org/wiki/Berlin_Philharmonie",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Berlin_Philharmonie_asv2018-05_img2.jpg/1280px-Berlin_Philharmonie_asv2018-05_img2.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Berlin_Philharmonie_asv2018-05_img2.jpg",
+    "credit": "A.Savin",
+    "offered": [
+      "FAL"
+    ],
+    "sha256": "1399ebe113ae293a19c305f3e65cd13743fa83d7d7ec67f0e710a8939c1318ae"
+  },
+  {
+    "id": 1509,
+    "reference": "https://en.wikipedia.org/wiki/A_Bigger_Splash",
+    "download": "https://upload.wikimedia.org/wikipedia/en/5/53/Hockney%2C_A_Bigger_Splash.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Hockney%2C_A_Bigger_Splash.jpg",
+    "credit": "大卫·霍克尼",
+    "offered": [],
+    "sha256": "3c0e8935bc09f0b99cfc15d04f0e34e6b09ef92c6eb14a9c347e12eed2820a12",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1510,
+    "reference": "https://www.tate.org.uk/art/artworks/long-a-line-made-by-walking-p07149",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_cP2eSRz.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/long-a-line-made-by-walking-p07149",
+    "credit": "Richard Long · Tate · P07149",
+    "offered": [],
+    "sha256": "cd26f8c08c03841d132d259cedcd917dc0ff84d3d5f588e2aa699e3e1e692b80",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1511,
+    "reference": "https://en.wikipedia.org/wiki/Centre_Pompidou",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/0_Centre_Georges-Pompidou_-_1986_Paris.JPG/1280px-0_Centre_Georges-Pompidou_-_1986_Paris.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:0_Centre_Georges-Pompidou_-_1986_Paris.JPG",
+    "credit": "Jean-Pol GRANDMONT",
+    "offered": [
+      "CC BY 4.0"
+    ],
+    "sha256": "d4b34693b0ae18cd89c2f20d16b2d2ba8c4bb1fd8c22870d11ccea6ff98a58d5"
+  },
+  {
+    "id": 1512,
+    "reference": "https://en.wikipedia.org/wiki/7000_Oaks",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/FridericianumBeuys_kasselgalerie_de.jpg/1280px-FridericianumBeuys_kasselgalerie_de.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:FridericianumBeuys_kasselgalerie_de.jpg",
+    "credit": "Malte Ruhnke (kasselgalerie.de)",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "sha256": "923f73fdec178efa37be2aea59c2c55c794cce41add39674e82ebeaab392eda2"
+  },
+  {
+    "id": 1513,
+    "reference": "https://en.wikipedia.org/wiki/Study_after_Vel%C3%A1zquez's_Portrait_of_Pope_Innocent_X",
+    "download": "https://upload.wikimedia.org/wikipedia/en/5/56/Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg",
+    "credit": "弗朗西斯·培根",
+    "offered": [],
+    "sha256": "bd7cea03292e8c8b60a9a32d94fb97c71ef8cb9b8f7f22a4e273f048dcd4b921",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1514,
+    "reference": "https://en.wikipedia.org/wiki/Three_Studies_of_Lucian_Freud",
+    "download": "https://upload.wikimedia.org/wikipedia/en/3/31/Three_Studies_of_Lucian_Freud.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Three_Studies_of_Lucian_Freud.jpg",
+    "credit": "弗朗西斯·培根",
+    "offered": [],
+    "sha256": "f2dcf152587b4135307ccf328ad30cc5d8f2f06bacc9ca34bcd329fd3447ebc2",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1515,
+    "reference": "https://en.wikipedia.org/wiki/Triptych,_May%E2%80%93June_1973",
+    "download": "https://upload.wikimedia.org/wikipedia/en/a/ab/Triptych_May-June%2C_1973.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Triptych_May-June%2C_1973.jpg",
+    "credit": "弗朗西斯·培根",
+    "offered": [],
+    "sha256": "cd87f6f685b76202b22e4421c245f03064ed0051e2b6032a0d848a6384e251f2",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1517,
+    "reference": "https://en.wikipedia.org/wiki/Mr_and_Mrs_Clark_and_Percy",
+    "download": "https://upload.wikimedia.org/wikipedia/en/7/77/Hockney.clark-percy.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Hockney.clark-percy.jpg",
+    "credit": "大卫·霍克尼",
+    "offered": [],
+    "sha256": "2f9ef0ec697b09b683379be8eaf9a80e1785e4404f10bb2bdb17281af3a69816",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1518,
+    "reference": "https://en.wikipedia.org/wiki/Portrait_of_an_Artist_(Pool_with_Two_Figures)",
+    "download": "https://upload.wikimedia.org/wikipedia/en/a/a5/Hockney_Pool_Figures.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Hockney_Pool_Figures.jpg",
+    "credit": "大卫·霍克尼",
+    "offered": [],
+    "sha256": "ec3fd7b66712d3677b65c5c35552a4ac0ce37d6bbef041bed495d8bbabe80f27",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1521,
+    "reference": "https://en.wikipedia.org/wiki/Blue_Nudes",
+    "download": "https://upload.wikimedia.org/wikipedia/en/7/78/Blue_Nudes_Henri_Matisse.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Blue_Nudes_Henri_Matisse.jpg",
+    "credit": "马蒂斯",
+    "offered": [],
+    "sha256": "da3460c8b3025257742ce7042000fd09a32aa521ac4a2d475d0f15b9b81ed377",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1523,
+    "reference": "https://en.wikipedia.org/wiki/The_Son_of_Man",
+    "download": "https://upload.wikimedia.org/wikipedia/en/e/e5/Magritte_TheSonOfMan.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Magritte_TheSonOfMan.jpg",
+    "credit": "马格利特",
+    "offered": [],
+    "sha256": "2687f8047bf62b76f35e1af00aa0307cf4cc0b53dee912930388781dfb8f788e",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1524,
+    "reference": "https://en.wikipedia.org/wiki/Golconda_(Magritte)",
+    "download": "https://upload.wikimedia.org/wikipedia/en/7/71/Golconde.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Golconde.jpg",
+    "credit": "马格利特",
+    "offered": [],
+    "sha256": "3c8e4c09e6c697cc815d768a7cd22c96aebd922ad7047df38b060a2bcba9f55e",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1525,
+    "reference": "https://en.wikipedia.org/wiki/The_Empire_of_Light",
+    "download": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Empire_of_Light_Belgium.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:The_Empire_of_Light_Belgium.jpg",
+    "credit": "马格利特",
+    "offered": [],
+    "sha256": "5cada02d170e82512d0f7a9072a011ce5981939e04111ff2b960a93d7b28b1d5",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1527,
+    "reference": "https://en.wikipedia.org/wiki/The_Mysteries_of_the_Horizon",
+    "download": "https://upload.wikimedia.org/wikipedia/en/e/e7/Mysteries_of_the_Horizon.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Mysteries_of_the_Horizon.jpg",
+    "credit": "马格利特",
+    "offered": [],
+    "sha256": "b9fdbeda8de9f35ba38efde807cfa7e0ea0c5fd2e138893963359e6968cdf80d",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1528,
+    "reference": "https://en.wikipedia.org/wiki/Christ_of_Saint_John_of_the_Cross",
+    "download": "https://upload.wikimedia.org/wikipedia/en/8/8c/Christ_of_Saint_John_of_the_Cross.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Christ_of_Saint_John_of_the_Cross.jpg",
+    "credit": "达利",
+    "offered": [],
+    "sha256": "fa995cd4e682c9e0128948560e9eba7d37e26fb086b63a13591486ec440047e2",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1529,
+    "reference": "https://en.wikipedia.org/wiki/Galatea_of_the_Spheres",
+    "download": "https://upload.wikimedia.org/wikipedia/en/0/08/Galaofspheres.JPG",
+    "photo": "https://en.wikipedia.org/wiki/File:Galaofspheres.JPG",
+    "credit": "达利",
+    "offered": [],
+    "sha256": "534384a586fb941cfbeb070d5c8ed6f17e5bfcfbbf5338ed63513f836d57f36d",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1530,
+    "reference": "https://en.wikipedia.org/wiki/The_Sacrament_of_the_Last_Supper",
+    "download": "https://upload.wikimedia.org/wikipedia/en/f/f1/Dali_-_The_Sacrament_of_the_Last_Supper_-_lowres.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Dali_-_The_Sacrament_of_the_Last_Supper_-_lowres.jpg",
+    "credit": "达利",
+    "offered": [],
+    "sha256": "4b129932ef466204be4a6abac55b9d725b323fab8be1f7e01adc1b1b6db6b43e",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1532,
+    "reference": "https://en.wikipedia.org/wiki/The_Disintegration_of_the_Persistence_of_Memory",
+    "download": "https://upload.wikimedia.org/wikipedia/en/7/7c/DisintegrationofPersistence.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:DisintegrationofPersistence.jpg",
+    "credit": "达利",
+    "offered": [],
+    "sha256": "201e9688fa3c2362c78e6f63765fc04d52135c0c3a3294ea5fec86059a09e408",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1537,
+    "reference": "https://en.wikipedia.org/wiki/Reclining_Figure%3A_Festival",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Scottish_National_Gallery_of_Modern_Art_Henry_Moore_2004_SMC.jpg/1280px-Scottish_National_Gallery_of_Modern_Art_Henry_Moore_2004_SMC.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Scottish_National_Gallery_of_Modern_Art_Henry_Moore_2004_SMC.jpg",
+    "credit": "SeanMack at English Wikipedia",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "sha256": "c90ccb7499b9163290f70b56cae0f6d63224b14ad8033589768e56399906582b"
+  },
+  {
+    "id": 1538,
+    "reference": "https://en.wikipedia.org/wiki/King_and_Queen_(sculpture)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/%27King_and_Queen%27_by_Henry_Moore%2C_Glenkiln_-_geograph.org.uk_-_36115.jpg/1280px-%27King_and_Queen%27_by_Henry_Moore%2C_Glenkiln_-_geograph.org.uk_-_36115.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:%27King_and_Queen%27_by_Henry_Moore%2C_Glenkiln_-_geograph.org.uk_-_36115.jpg",
+    "credit": "paddy heron",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "a8508a6d81a0110f6805c21e83953e1f763aaca906730273af2cf3486db564a3"
+  },
+  {
+    "id": 1539,
+    "reference": "https://en.wikipedia.org/wiki/Large_Two_Forms",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Bonn_Two_Large_Forms_%282%29.jpg/1280px-Bonn_Two_Large_Forms_%282%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bonn_Two_Large_Forms_%282%29.jpg",
+    "credit": "Hans Weingartz",
+    "offered": [
+      "CC BY-SA 2.0 de"
+    ],
+    "sha256": "018bf154b2efc5ddc3e1d79375b0f02ffdfb9984e203e2c531e69fc971b97d34"
+  },
+  {
+    "id": 1540,
+    "reference": "https://en.wikipedia.org/wiki/The_Pont_Neuf_Wrapped",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Pont-Neuf_emball%C3%A9%2C_septembre_1985.jpg/1280px-Pont-Neuf_emball%C3%A9%2C_septembre_1985.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pont-Neuf_emball%C3%A9%2C_septembre_1985.jpg",
+    "credit": "Michel Bourdais",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "619e64a8df0af1dff1d73da9c58970a7e1065cabbb8f8acfad148423676a8859"
+  },
+  {
+    "id": 1542,
+    "reference": "https://en.wikipedia.org/wiki/Unit%C3%A9_d'habitation",
+    "download": "https://upload.wikimedia.org/wikipedia/en/e/ec/Unit%C3%A9_d%27habitation_Marseille%2C_France.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Unit%C3%A9_d%27habitation_Marseille%2C_France.jpg",
+    "credit": "勒·柯布西耶",
+    "offered": [],
+    "sha256": "22260ae8137ecd434e5ba2d9e175e975f215317c42031d61874b4c51e64a00a9",
+    "rightsStatus": "未核实开放许可",
+    "conversion": "JPEG · 保持原比例，长边不超过 2200 像素"
+  },
+  {
+    "id": 1543,
+    "reference": "https://en.wikipedia.org/wiki/Sainte_Marie_de_La_Tourette",
+    "download": "https://upload.wikimedia.org/wikipedia/en/d/d8/Sainte_Marie_de_La_Tourette_2007.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Sainte_Marie_de_La_Tourette_2007.jpg",
+    "credit": "勒·柯布西耶",
+    "offered": [],
+    "sha256": "701866037e3a6c921067bfeea0ec8745aeb57616772bf02d308cd31c108d4452",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1544,
+    "reference": "https://en.wikipedia.org/wiki/Centre_Point",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Centre_Point%2C_New_Oxford_Street_%281%29_-_geograph.org.uk_-_2659023.jpg/1280px-Centre_Point%2C_New_Oxford_Street_%281%29_-_geograph.org.uk_-_2659023.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Centre_Point%2C_New_Oxford_Street_%281%29_-_geograph.org.uk_-_2659023.jpg",
+    "credit": "Stephen Richards",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "a039b1d8f408a2e6cb3bbf166cb0254a894175a61702f51d89884179a248a14b",
+    "conversion": "JPEG · 保持原比例，长边不超过 2200 像素"
+  },
+  {
+    "id": 1545,
+    "reference": "https://en.wikipedia.org/wiki/Barbican_Estate",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/1352667_II_BARBICAN%2C_John_Trundle_Court%2C_Bunyan_Court_City_of_London_London_20250613_0001.jpg/1280px-1352667_II_BARBICAN%2C_John_Trundle_Court%2C_Bunyan_Court_City_of_London_London_20250613_0001.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:1352667_II_BARBICAN%2C_John_Trundle_Court%2C_Bunyan_Court_City_of_London_London_20250613_0001.jpg",
+    "credit": "Tilman2007",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "8b55f7459a860bdb2385adc8887df8ed742ed0916ffa9f44c379246b71c12262"
+  },
+  {
+    "id": 1546,
+    "reference": "https://en.wikipedia.org/wiki/National_Theatre,_London",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/The_National_Theatre%2C_South_Bank%2C_London_-_geograph.org.uk_-_1861458.jpg/1280px-The_National_Theatre%2C_South_Bank%2C_London_-_geograph.org.uk_-_1861458.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_National_Theatre%2C_South_Bank%2C_London_-_geograph.org.uk_-_1861458.jpg",
+    "credit": "Anthony O'Neil",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "d1a7c1ff263a9606b97623d1520061a4c44f5c26a2ceed4b2a160fbe87848884"
+  },
+  {
+    "id": 1547,
+    "reference": "https://en.wikipedia.org/wiki/Neue_Nationalgalerie",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Berlin_Neue_Nationalgalerie_asv2021-11_img1.jpg/1280px-Berlin_Neue_Nationalgalerie_asv2021-11_img1.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Berlin_Neue_Nationalgalerie_asv2021-11_img1.jpg",
+    "credit": "A.Savin",
+    "offered": [
+      "FAL"
+    ],
+    "sha256": "9a2854c5f5d70ff610dd3b26ce2c3489680c4c7c90bcd03c45ed2a0a249beafc"
+  },
+  {
+    "id": 1548,
+    "reference": "https://en.wikipedia.org/wiki/Finlandia_Hall",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Finlandia_Hall-7141.jpg/1280px-Finlandia_Hall-7141.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Finlandia_Hall-7141.jpg",
+    "credit": "User:Matthias Süßen",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "sha256": "5bd7e1f74c5b7fec451906715417809edb74f4df73c6ce860822027afff7068e"
+  },
+  {
+    "id": 1550,
+    "reference": "https://en.wikipedia.org/wiki/Lloyd's_building",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Lloyds_building_taken_2011.jpg/1280px-Lloyds_building_taken_2011.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Lloyds_building_taken_2011.jpg",
+    "credit": "Stephen Richards",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "a9f67cfa49e02967a23f65a52741b35cd95743a9012905e2e8663b642a1d5831"
+  },
+  {
+    "id": 1553,
+    "reference": "https://en.wikipedia.org/wiki/Stravinsky_Fountain",
+    "download": "https://upload.wikimedia.org/wikipedia/en/2/2a/Stravinsky_fountain_paris.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Stravinsky_fountain_paris.jpg",
+    "credit": "让·丁格利、妮基·德·圣法勒",
+    "offered": [],
+    "sha256": "1d60a98d85b43807456697ab97898097ca62ac4703d694b5149b65500f789d33",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1554,
+    "reference": "https://www.tate.org.uk/art/artworks/riley-hesitate-t04132",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_36Lcmyu.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/riley-hesitate-t04132",
+    "credit": "布里奇特·赖利 · Tate · T04132",
+    "offered": [],
+    "sha256": "b4b484123690c3cd1739baf40134700d8eee808f28c8c2b117fb7693febfd4a6",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1555,
+    "reference": "https://www.tate.org.uk/art/artworks/riley-fall-t00616",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_Nv8p6RL.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/riley-fall-t00616",
+    "credit": "布里奇特·赖利 · Tate · T00616",
+    "offered": [],
+    "sha256": "4c02d6a6426e1a65ad3c8976d74bf3a5600f6363af8ec6f06b9f45dfe1177c08",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1557,
+    "reference": "https://www.tate.org.uk/art/artworks/bacon-study-for-a-portrait-t12616",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_ygjODkq.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/bacon-study-for-a-portrait-t12616",
+    "credit": "弗朗西斯·培根 · Tate · T12616",
+    "offered": [],
+    "sha256": "ffc3fc6dc365ca9fc6144f07675d8c30a7443e847c422c9ce791a6f47c228188",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1560,
+    "reference": "https://www.tate.org.uk/art/artworks/warhol-marilyn-diptych-t03093",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_JJlQj5T.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/warhol-marilyn-diptych-t03093",
+    "credit": "安迪·沃霍尔 · Tate · T03093",
+    "offered": [],
+    "sha256": "0c39abf9be3896ae5dd90b370547f5fc1bca414037672adc7fa3f629bb27caf1",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1561,
+    "reference": "https://en.wikipedia.org/wiki/Figure_with_Meat",
+    "download": "https://upload.wikimedia.org/wikipedia/en/0/02/Figure_with_Meat_Bacon.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Figure_with_Meat_Bacon.jpg",
+    "credit": "弗朗西斯·培根",
+    "offered": [],
+    "sha256": "df78c308246dc64338eff912577157eb2b923c53e236b7546717f9579d5eb1d9",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1562,
+    "reference": "https://www.tate.org.uk/art/artworks/lichtenstein-whaam-t00897",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_L1x2luY.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/lichtenstein-whaam-t00897",
+    "credit": "罗伊·利希滕斯坦 · Tate · T00897",
+    "offered": [],
+    "sha256": "2c5bf11241ef3317f5af41b0e2e73954bcadb0714be4c26b98738ebb84261d2b",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1563,
+    "reference": "https://www.tate.org.uk/art/artworks/pollock-summertime-number-9a-t03977",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_qdqC8x7.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/pollock-summertime-number-9a-t03977",
+    "credit": "杰克逊·波洛克 · Tate · T03977",
+    "offered": [],
+    "sha256": "e06c1d64b4258a13510b7bca3d7bbf770fb1f8d6fa7747cd47109bb927922f53",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1564,
+    "reference": "https://www.tate.org.uk/art/artworks/rothko-black-on-maroon-t01031",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_DdDKwoH.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/rothko-black-on-maroon-t01031",
+    "credit": "马克·罗斯科 · Tate · T01031",
+    "offered": [],
+    "sha256": "4ccf29b6d7f71faf86a438367ec6aae7d706616aef18731b84c7c757d14bd1b5",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1565,
+    "reference": "https://www.tate.org.uk/art/artworks/kosuth-clock-one-and-five-english-latin-version-t01909",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_hpTDZLB.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/kosuth-clock-one-and-five-english-latin-version-t01909",
+    "credit": "约瑟夫·科苏斯 · Tate · T01909",
+    "offered": [],
+    "sha256": "68050da92cfadbc031d3c3a3ffcf9d44cd4978e85157d0535684431b83b2e72d",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1566,
+    "reference": "https://www.tate.org.uk/art/artworks/andre-equivalent-viii-t01534",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_bAqaV8U.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/andre-equivalent-viii-t01534",
+    "credit": "卡尔·安德烈 · Tate · T01534",
+    "offered": [],
+    "sha256": "f64d8bd1f4b64f199e1f2fee6fae2af11528b3e8df4973e26ec0c69a2bec7e73",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1567,
+    "reference": "https://www.tate.org.uk/art/artworks/judd-untitled-t03087",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_t0BriHK.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/judd-untitled-t03087",
+    "credit": "唐纳德·贾德 · Tate · T03087",
+    "offered": [],
+    "sha256": "301b8685e6406140575f4a83878d9a9370edf19b365d4ec1c750eabcaf982074",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1568,
+    "reference": "https://en.wikipedia.org/wiki/Family_Group_(Moore)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Henry_Moore%2C_Family_Group_%281950%29.jpg/1280px-Henry_Moore%2C_Family_Group_%281950%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Henry_Moore%2C_Family_Group_%281950%29.jpg",
+    "credit": "© Andrew Dunn, 21 November 2005.",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "11b3858a49fef19b4a8e44a87f98375e1db802ea45bb734123caede14849dd33"
+  },
+  {
+    "id": 1572,
+    "reference": "https://en.wikipedia.org/wiki/Single_Form",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Barbara_Hepworth_Single_Form_Battersea.JPG/1280px-Barbara_Hepworth_Single_Form_Battersea.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Barbara_Hepworth_Single_Form_Battersea.JPG",
+    "credit": "QuentinUK at English Wikipedia",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "sha256": "b202d6daec05a0094f5d78f4292bad1ad221a89a65481ca2200d459929c8080b"
+  },
+  {
+    "id": 1573,
+    "reference": "https://en.wikipedia.org/wiki/Winged_Figure",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Barbara_Hepworth_Winged_Figure_1963.jpg/1280px-Barbara_Hepworth_Winged_Figure_1963.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Barbara_Hepworth_Winged_Figure_1963.jpg",
+    "credit": "Justinc",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "907a04dc483f54ecb3ca3fc9221f8d89551a7d31e5d55a2077391d5a5557d920",
+    "conversion": "JPEG · 保持原比例，长边不超过 2200 像素"
+  },
+  {
+    "id": 1580,
+    "reference": "https://en.wikipedia.org/wiki/Les_Deux_Plateaux",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Colonnes_de_Buren.jpg/1280px-Colonnes_de_Buren.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Colonnes_de_Buren.jpg",
+    "credit": "Lieseylulu",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "9a255938832c3a40391a88ef5bc1b69fbe293a30f4f1895842277fd8dc3b29ee"
+  },
+  {
+    "id": 1581,
+    "reference": "https://en.wikipedia.org/wiki/The_Snail",
+    "download": "https://upload.wikimedia.org/wikipedia/en/7/7d/Matissesnail.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Matissesnail.jpg",
+    "credit": "马蒂斯",
+    "offered": [],
+    "sha256": "a952afbf9f06282617c3a5c5ad78a7a86e2b42b903bd42c1f7e1acacea349bfe",
+    "rightsStatus": "未核实开放许可"
+  }
+]

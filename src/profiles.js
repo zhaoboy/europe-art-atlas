@@ -1,5 +1,6 @@
 import { chronologicalEditions } from './edition.js';
 import { greekNames } from './greece.js';
+import { media } from './catalog-index.js';
 import { yearLabel, yearRange } from './dates.js';
 import { northPeople } from './northern-people.js';
 import { baroquePeople } from './baroque-people.js';
@@ -58,15 +59,17 @@ const makers = {
   詹博洛尼亚:['Giambologna','绕着雕像走一圈，试着找到一个能同时看清三张面孔的角度。']
 };
 
+const artistProfiles=Object.assign({},...chronologicalEditions.map(e=>e.artistProfiles));
 const workshopNames=Object.assign({},greekNames,...chronologicalEditions.map(e=>e.namesByArtist));
 export const artistName=name=>workshopNames[name]||makers[name]?.[0]||baroquePeople[name]?.name||northPeople[name]?.name||aliases[name]||'';
 
 export function openProfile({name,items,town,city,italian,periods,works,artists,image,panel,journey,select,icon,openWork,historyEntries,enterHistory}){
   const bio=!city&&(people[name]||northPeople[name]||baroquePeople[name]);
-  const [identity,intro] = (city&&town?.slice(3))||(city ? towns : makers)[name]||[artistName(name),bio?.text||items[0].note];
-  const cover=city?identity:({'米开朗基罗':22,'达·芬奇':21,'波提切利':16,'拉斐尔':24,'多纳泰罗':58,'布鲁内莱斯基':41})[name];
+  const profile=!city&&artistProfiles[name];
+  const [identity,intro] = (city&&town?.slice(3))||(city ? towns : makers)[name]||[artistName(name),profile?.[1]||bio?.text||items[0].note];
+  const cover=city?identity:profile?.[0]??({'米开朗基罗':22,'达·芬奇':21,'波提切利':16,'拉斐尔':24,'多纳泰罗':58,'布鲁内莱斯基':41})[name];
   const featured=items.find(w=>w.id===cover) || items.find(w=>w.detail) || items[0];
-  const groups=city ? ['建筑','雕塑','绘画','版画','素描','陶绘','工艺'] : [...new Set(items.map(w=>w.city))];
+  const groups=city ? media : [...new Set(items.map(w=>w.city))];
   const value=w=>city?w.kind:w.city;
   const count=g=>items.filter(w=>value(w)===g).length;
   const countText=periods[0][1]<1300?(city?new Set(items.flatMap(artists)).size+' 组作者与工坊':groups.length+' 处地点'):city?new Set(items.flatMap(artists)).size+' 位艺术家':groups.length+' 座城市';

@@ -1,3 +1,4 @@
+import { chapterSpans } from './timeline.js';
 // The same crop appears as a full-page plate or a small mobile illustration.
 const plates={
   greece:[571,'萨莫色雷斯的胜利女神','50% 32%'],
@@ -7,27 +8,36 @@ const plates={
   gothic:[906,'巴黎圣礼拜堂上堂','50% 35%'],
   italy:[16,'维纳斯的诞生','50% 22%'],
   north:[152,'阿尔诺芬尼夫妇像','50% 30%'],
+  romantic:[1011,'自由引导人民','53% 35%'],
+  impression:[1115,'星月夜','51% 38%'],
+  avant:[1406,'泉 · 斯蒂格利茨摄','50% 40%'],
+  postwar:[1502,'被摧毁的城市','50% 32%'],
+  contemporary:[1607,'天气计划','50% 56%'],
+  modern:[1201,'呐喊','50% 46%'],
   baroque:[301,'圣马太蒙召','38% 45%']
 };
 
 export function openPeriodIndex(panel,chapters,current){
   panel(`<div class="period-plate"></div>
     <div class="period-directory">
-      <div class="period-head"><h2 id="period-heading">全部时期</h2><small>INDICE</small></div>
+      <div class="period-head"><h2 id="period-heading">全部时期</h2><small>${chapters.length} 篇 · 年代总览</small></div>
+      <p class="span-key">各篇共用同一时间尺度，横线重叠处为同期。</p>
       <nav aria-labelledby="period-heading"></nav>
     </div>`,'period-index');
   const host=document.getElementById('panel');
   host.setAttribute('aria-labelledby','period-heading');
   const stage=host.querySelector('.period-plate');
   const list=host.querySelector('.period-directory nav');
-  const links=chapters.map(chapter=>{
+  const spans=chapterSpans(chapters);
+  const links=chapters.map((chapter,i)=>{
     const [id,,position]=plates[chapter.id]||[chapter.home];
     const link=document.createElement('a');
     link.href='?chapter='+chapter.id;
     if(chapter===current)link.setAttribute('aria-current','page');
     link.innerHTML=`<svg viewBox="0 0 48 48" aria-hidden="true"><use href="src/periods.svg#${chapter.id}"/></svg>
       <img alt="" loading="lazy" src="assets/works/${id}.jpg" style="object-position:${position||'center'}">
-      <strong>${chapter.heading}</strong><small>${chapter.years}</small>`;
+      <strong>${chapter.heading}</strong><small>${chapter.years}</small>
+      <span class="chapter-span" aria-hidden="true" style="--from:${spans[i].left}%;--duration:${spans[i].width}%"></span>`;
     return link;
   });
   list.replaceChildren(...links);

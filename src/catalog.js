@@ -1,7 +1,7 @@
 import { yearRange } from './dates.js';
 import { periods as italianPeriods } from './guide.js';
 import { artistName } from './profiles.js';
-import { axes, indexWorks, matching, groupBy, normalize, paginate } from './catalog-index.js';
+import { axes, media, indexWorks, matching, groupBy, normalize, paginate } from './catalog-index.js';
 
 const savedKey='arte.bookmarks.v1';
 const pageSize=8;
@@ -99,7 +99,7 @@ export function createCatalog({works,periods=italianPeriods,names,image,icon,pan
     function chapter(group,i){
       const {name,items}=group;
       const era=view.view==='era';
-      const index=era?periods.findIndex(p=>p[0]===name):['建筑','雕塑','绘画','版画','素描','陶绘','工艺'].indexOf(name);
+      const index=era?periods.findIndex(p=>p[0]===name):media.indexOf(name);
       const date=periods[index];
       const caption=era&&date?yearRange(date[1],date[2]):groupBy(items,'artist').length+(periods[0][1]<1300?' 组作者与工坊':' 位艺术家');
       const cover=(items.find(r=>r.work.id===covers[view.view][index])||items[0]).work;

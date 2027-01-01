@@ -36,4 +36,18 @@
     <path d="M24 2v7m-3-4h6M12 16l12-7 12 7ZM15 16v12m18-12v12M12 19C13 27 2 20 3 26c1 4 7 1 4-1m29-6c-1 8 10 1 9 7-1 4-7 1-4-1M3 29h42M4 32h40M3 44h42M6 32v12m5-12v12m5-12v12m16-12v12m5-12v12m5-12v12M20 44v-7q4-6 8 0v7"/>
     <circle cx="24" cy="22" r="3.5"/>
   </g>
+  <g id="romantic">
+    <path d="M3 40L17 19l5 6L32 8l13 32ZM12 27l5-3 4 5 4-2 3-6 4 2 4-4M4 44h40"/>
+    <circle cx="11" cy="11" r="5"/>
+  </g>
+  <g id="impression">
+    <circle cx="30" cy="14" r="7"/>
+    <path d="M3 25h42M6 25V14m7 11V8m-3 9h8M5 31h12m7 0h11m2 5h7M9 39h12m5-3h6m-9 6h12"/>
+  </g>
+  <g id="modern">
+    <path d="M5 5h38v38H5zM15 5v38M5 32h38M5 17h10m20 15v11m0-6h8"/>
+  </g>
+  <g id="avant"><path d="M6 6h36v36H6zM6 32 25 6l-4 36 21-22L6 12"/><circle cx="30" cy="20" r="8"/></g>
+  <g id="postwar"><path d="M8 35 24 8l16 27H8l16-9 16 9M24 8v18"/><circle cx="24" cy="8" r="5"/><circle cx="8" cy="35" r="5"/><circle cx="40" cy="35" r="5"/></g>
+  <g id="contemporary"><circle cx="24" cy="21" r="16"/><path d="M4 21h40M7 40h34M16 44h16"/></g>
 </svg>

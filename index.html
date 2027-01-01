@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg">
+<script src="src/theme.js"></script>
 <title>艺术的旅程 · 古希腊艺术</title>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="src/styles.css?v=periods-10">
+<link rel="stylesheet" href="src/styles.css?v=periods-17">
 <script src="vendor/leaflet/leaflet.js"></script>
-<script type="module" src="src/app.js?v=atlas-8-9"></script>
-<link rel="stylesheet" href="src/period-index.css">
+<script type="module" src="src/app.js?v=atlas-11-20"></script>
+<link rel="stylesheet" href="src/period-index.css?v=2">
 <link rel="stylesheet" href="src/catalog.css">
-<link rel="stylesheet" href="src/exhibition.css?v=3">
+<link rel="stylesheet" href="src/exhibition.css?v=4">
 <link rel="stylesheet" href="src/study-views.css">
 <link rel="stylesheet" href="src/history.css">
 <link rel="stylesheet" href="src/history-index.css">
@@ -28,7 +29,11 @@
 <button id="later" aria-label="浏览更晚的时期" aria-controls="edition"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
 <button id="all-periods" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M3 4h7v7H3zM14 4h7v7h-7zM3 15h7v6H3zM14 15h7v6h-7z"/></svg>全部时期</button>
 </nav>
-<div class="tools"><button id="tour">专题旅程</button><button id="catalog">作品目录</button></div>
+<div class="tools"><button id="tour">专题旅程</button><button id="catalog">作品目录</button>
+<button id="theme" aria-label="深色模式">
+  <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></svg>
+  <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1m0-15.6-2.1 2.1M6.3 17.7l-2.1 2.1"/></svg>
+</button></div>
 </header>
 <main>
 <section id="atlas">
@@ -48,11 +53,12 @@
 <div class="attr">Natural Earth · Leaflet</div>
 </section>
 <aside>
+<button id="panel-grip" aria-controls="card" title="上下拖动或点击切换布局"></button>
 <nav id="kinds" aria-label="艺术门类"></nav>
 <div id="exhibit-title"></div><article id="card" aria-live="polite"></article><nav id="strip" aria-label="相邻作品"></nav></aside>
 <footer>
 <div id="scope"></div>
-<div class="track"><button id="year" title="浏览跨篇时间线" aria-haspopup="dialog"></button><button id="prev" aria-label="上一件">←</button><div class="axis"><div id="marks"></div><input type="range" id="time" aria-label="按创作年代浏览"><div id="ticks"></div></div><button id="next" aria-label="下一件">→</button></div>
+<div class="track"><button id="year" title="浏览跨篇时间线" aria-haspopup="dialog"></button><button id="prev" aria-label="上一件">←</button><div class="axis"><div id="marks"></div><input type="range" id="time" aria-label="按作品浏览，刻度等距，年代间隔不等"><div id="ticks"></div></div><button id="next" aria-label="下一件">→</button></div>
 <nav id="exhibit-steps" aria-label="专题作品"></nav>
 <nav id="periods" aria-label="艺术阶段"></nav>
 </footer>

@@ -4,7 +4,7 @@
 #view-mode:not([hidden]){
   position:absolute;z-index:710;right:18px;top:18px;min-height:32px;
   display:inline-flex;align-items:center;justify-content:center;gap:7px;
-  border:1px solid var(--trim);background:#fffdf8ed;color:var(--red);
+  border:1px solid var(--trim);background:var(--overlay,#fffdf8ed);color:var(--red);
   padding:5px 11px;border-radius:2px;font-size:12px;
 }
 #view-mode svg{width:14px;height:14px}
@@ -61,7 +61,7 @@
 .show-guides .plane svg{opacity:1}
 .pinpoint{
   position:absolute;transform:translate(-50%,-50%);border-radius:50%;width:27px;height:27px;
-  color:white;background:var(--red);border:1px solid var(--sheet);
+  color:var(--on-accent,white);background:var(--red);border:1px solid var(--sheet);
   box-shadow:0 0 0 4px #fffdf863,0 0 0 5px #fffdf8a6,0 2px 9px #25160366;
   font:italic 15px var(--roman)
 }
@@ -94,7 +94,7 @@
 }
 .study-notes:empty{display:none}
 .study-notes:not(:empty){margin:16px 0 10px;border-block:1px solid var(--rule);padding:5px 0}
-.note-point{display:flex;width:100%;gap:14px;padding:10px 0;text-align:left;align-items:center;font-size:12px;line-height:1.6;color:#5b554b}
+.note-point{display:flex;width:100%;gap:14px;padding:10px 0;text-align:left;align-items:center;font-size:12px;line-height:1.6;color:var(--secondary,#5b554b)}
 .note-point strong{font:600 14px var(--serif);display:block;color:var(--ink);margin-bottom:3px}
 .note-point i{color:var(--red);font:italic 14px Georgia;margin-right:4px}
 .note-point:hover strong,.note-point[aria-pressed=true] strong{color:var(--red)}
@@ -128,7 +128,7 @@ body[data-study="architecture"] #exhibit-stage{
 .pair-note{display:grid;grid-template-columns:1fr auto;align-items:center;gap:5px;padding:6px 0}
 .pair-note strong{font:600 14px var(--serif)}
 .pair-note button{grid-area:1/2;color:var(--red);font-size:12px}
-.pair-note p{grid-column:1/-1;margin:0;color:#685f51;font-size:12px;line-height:1.75}
+.pair-note p{grid-column:1/-1;margin:0;color:var(--secondary,#685f51);font-size:12px;line-height:1.75}
 @media(prefers-reduced-motion:no-preference){
   .plane{transition:transform .62s cubic-bezier(.2,.7,.19,1)}
   .show-guides .plane path{stroke-dasharray:1;animation:trace .85s ease-out}

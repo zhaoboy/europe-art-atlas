@@ -1,9 +1,10 @@
-import { studyWork } from './study-views.js';
+import { studyWork, tourLabel } from './study-views.js?v=2';
 
 const motion=()=>!matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pad=n=>String(n).padStart(2,'0');
 const byId=id=>document.getElementById(id);
 
+let hallVisited=false;
 export function openHall(tours, active, panel, enter, region='ITALIA'){
   const host=byId('panel');
   panel(`
@@ -19,7 +20,8 @@ export function openHall(tours, active, panel, enter, region='ITALIA'){
     <nav class="pages" aria-label="专题翻页" hidden></nav>
     <div class="doors" aria-hidden="true">${['left','right'].map(side=>`
        <div class="leaf ${side}"><div></div><div></div><i></i></div>`).join('')}</div>
-    `,'hall');
+    `,hallVisited?'hall returning':'hall');
+  hallVisited=true;
   host.setAttribute('aria-labelledby','hall-title');
   const size=3;
   let page=Math.floor(Math.max(0,tours.indexOf(active))/size);
@@ -30,7 +32,8 @@ export function openHall(tours, active, panel, enter, region='ITALIA'){
   const pager=host.querySelector('.pages');
   tools.hidden=tours.length<=size;
   for(const value of new Set(tours.map(t=>t.theme)))theme.add(new Option(value,value));
-  const indexes=tours.map(t=>[t.title,t.description,t.theme,...t.items.flatMap(w=>[
+  const inscription=t=>t.view==='perspective'?'精读 · '+t.theme:t.theme;
+  const indexes=tours.map(t=>[t.title,t.description,inscription(t),...t.items.flatMap(w=>[
     w.title,studyWork(t,w).title,w.artist,w.city,t.details?.[w.id]?.[0],t.cues[w.id],t.story?.passages[w.id],
     ...(t.studies?.[w.id]?.points||[]).flatMap(p=>p.slice(3))
   ])].join(' ').toLowerCase());
@@ -40,12 +43,13 @@ export function openHall(tours, active, panel, enter, region='ITALIA'){
     room.innerHTML=visible.map(t=>`<button class="route" aria-pressed="${active===t}">
       <span class="arch">
         <img data-src="assets/works/${t.cover}.jpg" alt="">
-        <span class="inscription">${t.theme}</span>
+        <span class="inscription">${inscription(t)}</span>
         <i>${t.roman}</i>
       </span>
       <strong>${t.title}</strong>
       <span class="synopsis">${t.description}</span>
-      <span class="admit">${active===t?'继续旅程':'进入专题'}　·　${t.items.length} 件作品${t.story?`　·　约 ${t.story.minutes} 分钟`:''}　→</span>
+      <span class="admit"><span>${active===t?'继续旅程':'进入专题'}</span>
+        <span>${t.items.length} 件作品</span>${t.story?`<span>约 ${t.story.minutes} 分钟</span>`:''}</span>
     </button>`).join('');
     room.querySelectorAll('.route').forEach((button,i)=>{
       button.onclick=()=>choose(button,visible[i]);
@@ -123,8 +127,8 @@ export function openHall(tours, active, panel, enter, region='ITALIA'){
       host.classList.add('entering');
       if(motion()){
         const transition=host.querySelector('.portals').animate(
-          [{opacity:1,transform:'scale(1)'},{opacity:0,transform:'scale(1.13)'}],
-          {duration:440,easing:'cubic-bezier(.5,0,.3,1)',fill:'forwards'});
+          [{opacity:1,transform:'scale(1)'},{opacity:0,transform:'scale(1.06)'}],
+          {duration:320,easing:'cubic-bezier(.5,0,.3,1)',fill:'forwards'});
         await transition.finished.catch(()=>{});
       }
       if(!host.open||!button.isConnected)return;
@@ -173,8 +177,8 @@ export function updateExhibition(tour,work,index,select,exit,showMap,panel,chapt
   nextPiece.disabled=!ending&&index===items.length-1;
   prev.onclick=()=>opening?chapter(false):select(items[index-1]);
   nextPiece.onclick=()=>ending?chapter(true):select(items[index+1]);
-  prev.title=opening?'回看序章':index?'上一件 · '+plates[index-1].title:'已是第一件';
-  nextPiece.title=ending?'进入终章':nextPiece.disabled?'已是最后一件':'下一件 · '+plates[index+1].title;
+  prev.title=opening?'回看序章':index?'上一件 · '+tourLabel(tour,plates[index-1]):'已是第一件';
+  nextPiece.title=ending?'进入终章':nextPiece.disabled?'已是最后一件':'下一件 · '+tourLabel(tour,plates[index+1]);
   prev.setAttribute('aria-label',opening?'回看序章':'上一件作品');
   nextPiece.setAttribute('aria-label',ending?'进入终章':'下一件作品');
   const progress=byId('piece-index');
@@ -194,7 +198,7 @@ export function updateExhibition(tour,work,index,select,exit,showMap,panel,chapt
   };
   byId('tour-cue').textContent=cue;
   const previous=items[index-1], next=items[index+1];
-  const label=w=>singleCity?w.artist:studyWork(tour,w).title;
+  const label=w=>singleCity&&w.artist!==work.artist?w.artist:tourLabel(tour,studyWork(tour,w));
   steps.innerHTML=`<button id="back-work">${previous?'←　'+label(previous):opening?'←　回看序章':'←　专题展厅'}</button>
     <span>${work.city}　·　${work.date}</span>
     <button id="forward-work">${next?label(next)+'　→':ending?'终章 · 对照欣赏　→':'返回展厅　→'}</button>`;
@@ -219,7 +223,7 @@ export function openChapter(tour,ending,panel,nextTour,enter){
       </figure>`).join('')}</div>
     <button class="chapter-hint" aria-expanded="false">展开看画提示 ＋</button>
     <p class="takeaway" hidden>${story.takeaway}</p>
-    ${story.continueTo?`<nav class="continuations" aria-label="进入意大利文艺复兴篇">${story.continueTo.map(([id,label])=>
+    ${story.continueTo?`<nav class="continuations" aria-label="跨篇延伸阅读">${story.continueTo.map(([id,label])=>
       `<a href="?work=${id}">${label} →</a>`).join('')}</nav>`:''}
     <div class="chapter-actions">
       <button data-replay>从头再看</button>

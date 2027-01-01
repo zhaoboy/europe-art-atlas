@@ -1,0 +1,1682 @@
+[
+  {
+    "id": 1101,
+    "reference": "https://en.wikipedia.org/wiki/A_Burial_at_Ornans",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg/1280px-Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg",
+    "credit": "Gustave Courbet",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      589
+    ],
+    "sha256": "f7d8e32ccf0704f05a0f8b38da7a462dac8ef6bef0f5b0049c36a2fb58be2dc6"
+  },
+  {
+    "id": 1102,
+    "reference": "https://en.wikipedia.org/wiki/The_Horse_Fair",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg/1280px-Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg",
+    "credit": "Rosa Bonheur",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      606
+    ],
+    "sha256": "00ccd1da714ff8e59ace624c5413d83eb94761759faca64dfc56d409c2b4eda2"
+  },
+  {
+    "id": 1103,
+    "reference": "https://en.wikipedia.org/wiki/The_Gleaners",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/960px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+    "credit": "Jean-François Millet",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      718
+    ],
+    "sha256": "8ec5c01c5c2badc131dec6ee94828c3adcd7a3a5071cdb0f7a7ccdbf8487e4cd"
+  },
+  {
+    "id": 1104,
+    "reference": "https://en.wikipedia.org/wiki/The_Angelus_(painting)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_%28Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm%29.jpg/960px-JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_%28Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_%28Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm%29.jpg",
+    "credit": "Jean-François Millet",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      798
+    ],
+    "sha256": "06424e8b15350ccde6447c8bf02230e09dfc82f5bb836926c9e15fcfc42a1d92"
+  },
+  {
+    "id": 1105,
+    "reference": "https://en.wikipedia.org/wiki/Olympia_(Manet)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg/1280px-Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg",
+    "credit": "Édouard Manet",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      866
+    ],
+    "sha256": "b5dcdfb846f6b8a5ac79d02818a734602f6262e468cc58cd4a8e173d3e62b254"
+  },
+  {
+    "id": 1106,
+    "reference": "https://en.wikipedia.org/wiki/The_Cradle_(Morisot)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Berthe_Morisot_008.jpg/960px-Berthe_Morisot_008.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Berthe_Morisot_008.jpg",
+    "credit": "Berthe Morisot",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1235
+    ],
+    "sha256": "47c3f519ed320ea6821fc364df0d5282f058b54491af61a71d3183f760f8281c"
+  },
+  {
+    "id": 1107,
+    "reference": "https://en.wikipedia.org/wiki/Impression,_Sunrise",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/960px-Monet_-_Impression%2C_Sunrise.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg",
+    "credit": "Claude Monet",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      745
+    ],
+    "sha256": "323304a644bdbb5acdde292d8cfb2f87d64725f7ed8503bcd49ffcbc36fd9ed2"
+  },
+  {
+    "id": 1108,
+    "reference": "https://en.wikipedia.org/wiki/The_Ballet_Class_(Degas,_Mus%C3%A9e_d%27Orsay)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Edgar_Degas_-_La_Classe_de_danse.jpg/1280px-Edgar_Degas_-_La_Classe_de_danse.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_La_Classe_de_danse.jpg",
+    "credit": "Edgar Degas",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1469
+    ],
+    "sha256": "881dbf5be2e5f69e4229f50cd3d1020498db82cd7847ceefdc76c6c473b09cea"
+  },
+  {
+    "id": 1109,
+    "reference": "https://en.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg/1280px-Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg",
+    "credit": "Pierre-Auguste Renoir",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      951
+    ],
+    "sha256": "8e21bbf8e3c5e63ca1edec058861355173f8bf1df7081d6459b2839d796ca72e"
+  },
+  {
+    "id": 1110,
+    "reference": "https://en.wikipedia.org/wiki/Paris_Street;_Rainy_Day",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Gustave_Caillebotte_-_Paris_Street%3B_Rainy_Day_-_Google_Art_Project.jpg/1280px-Gustave_Caillebotte_-_Paris_Street%3B_Rainy_Day_-_Google_Art_Project.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street%3B_Rainy_Day_-_Google_Art_Project.jpg",
+    "credit": "Gustave Caillebotte",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      970
+    ],
+    "sha256": "99721da043dc3b965765b17327627653e1e226480f8d69c6034efe1074fcd04a"
+  },
+  {
+    "id": 1111,
+    "reference": "https://en.wikipedia.org/wiki/A_Bar_at_the_Folies-Berg%C3%A8re",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg/1280px-%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg",
+    "credit": "Édouard Manet",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      940
+    ],
+    "sha256": "ee2b56ae91059938f28848d66c2b9ef84c16e4e5dbd2fab31f5c1360906d6234"
+  },
+  {
+    "id": 1112,
+    "reference": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg/1280px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg",
+    "credit": "Georges Seurat",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      852
+    ],
+    "sha256": "131ac8fcd2bfb74a7c189c7956ebaef4295e22d3efdcfed7e950ad7fccaf31db"
+  },
+  {
+    "id": 1113,
+    "reference": "https://en.wikipedia.org/wiki/The_Potato_Eaters",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg/1280px-De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg",
+    "credit": "Vincent van Gogh",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      905
+    ],
+    "sha256": "8eaacb814007360d4e321a0993bd1fced13b9281a1f1fcc1e4f89fbb54ff7d1e"
+  },
+  {
+    "id": 1114,
+    "reference": "https://en.wikipedia.org/wiki/Bedroom_in_Arles",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg/960px-Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg",
+    "credit": "Vincent van Gogh",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      762
+    ],
+    "sha256": "c6ab693eb589cc7ee5d41f5b67230fe01a2f0e6e88d64095fc6cd652cf380a67"
+  },
+  {
+    "id": 1115,
+    "reference": "https://en.wikipedia.org/wiki/The_Starry_Night",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/VanGogh-starry_night_ballance1.jpg/1280px-VanGogh-starry_night_ballance1.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg",
+    "credit": "Vincent van Gogh",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1022
+    ],
+    "sha256": "3e49f00cde701b3933614427a0dce308a8a6b69062ccd344d5783c22a61c8ea5"
+  },
+  {
+    "id": 1116,
+    "reference": "https://en.wikipedia.org/wiki/The_Yellow_Christ",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Paul_Gauguin_-_The_Yellow_Christ_%28Le_Christ_jaune%29_1889.jpg/1280px-Paul_Gauguin_-_The_Yellow_Christ_%28Le_Christ_jaune%29_1889.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_The_Yellow_Christ_%28Le_Christ_jaune%29_1889.jpg",
+    "credit": "Paul Gauguin",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1610
+    ],
+    "sha256": "b0bd8c550c5a98e4e7053e5bb885a6251d06df3a397b75709a4eb8cd931d1d79"
+  },
+  {
+    "id": 1117,
+    "reference": "https://en.wikipedia.org/wiki/The_Card_Players",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg/1280px-Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg",
+    "credit": "Paul Cézanne",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1050
+    ],
+    "sha256": "2ca235bd08b01d60d91db18dcd3f5e638e519a590145405a217cd74d64d66adf"
+  },
+  {
+    "id": 1118,
+    "reference": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Van_Gogh_-_Portrait_of_Pere_Tanguy_1887-8.JPG/1280px-Van_Gogh_-_Portrait_of_Pere_Tanguy_1887-8.JPG",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Portrait_of_Pere_Tanguy_1887-8.JPG",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1613
+    ],
+    "sha256": "e3f5df67e73001e8488ac7c7750cb1de9d27d3d25b16b087bd7814b01c49fb1d"
+  },
+  {
+    "id": 1119,
+    "reference": "https://www.vangoghmuseum.nl/en/collection/s0016V1962",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Vincent_van_Gogh_-_Self-portrait_with_grey_felt_hat_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Self-portrait_with_grey_felt_hat_-_Google_Art_Project.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-portrait_with_grey_felt_hat_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1552
+    ],
+    "sha256": "3c044808fe260246d999c00bb7450adf3e9019aa1fcc8233348c7847fad5eebe"
+  },
+  {
+    "id": 1120,
+    "reference": "https://www.vangoghmuseum.nl/en/collection/s0032V1962",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Vincent_van_Gogh_-_The_yellow_house_%28%27The_street%27%29.jpg/1280px-Vincent_van_Gogh_-_The_yellow_house_%28%27The_street%27%29.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_yellow_house_%28%27The_street%27%29.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      993
+    ],
+    "sha256": "b18aeb17f8a60562aca687ffd31f10567b40ec33e3841740f1acf605736bd119"
+  },
+  {
+    "id": 1121,
+    "reference": "https://www.nationalgallery.org.uk/audio/audio-descriptions/vincent-van-gogh-s-sunflowers",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Vincent_Willem_van_Gogh_127.jpg/960px-Vincent_Willem_van_Gogh_127.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1211
+    ],
+    "sha256": "7fbd77dab7763beb3f222bcfb19434a5d1bf0bfb5da1c5b0557deb5c1fee0878"
+  },
+  {
+    "id": 1122,
+    "reference": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg/1280px-Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1010
+    ],
+    "sha256": "2b240b9d3d94cc9fd7439f817924347ef0567ab0bdff5f8a7d801cd2d759d98b"
+  },
+  {
+    "id": 1123,
+    "reference": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg/1280px-Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1596
+    ],
+    "sha256": "735f6ff8a44866c80106f5b0d23d945df491d9137a1c9067beff8fe7feae8e65"
+  },
+  {
+    "id": 1124,
+    "reference": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      989
+    ],
+    "sha256": "c32e374304309b8d042a2758dfb18a15127baf875a0f1a7aee74b2b0ca483f1d"
+  },
+  {
+    "id": 1125,
+    "reference": "https://www.vangoghmuseum.nl/en/collection/s0029V1962",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/De_zaaier_-_s0029V1962_-_Van_Gogh_Museum.jpg/1280px-De_zaaier_-_s0029V1962_-_Van_Gogh_Museum.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:De_zaaier_-_s0029V1962_-_Van_Gogh_Museum.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1028
+    ],
+    "sha256": "cfa1460de2867e0a7bc3b00099df23c5e0750eebe16575008dc15ecda6608968"
+  },
+  {
+    "id": 1126,
+    "reference": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-van-gogh-s-chair",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Vincent_Willem_van_Gogh_138.jpg/1280px-Vincent_Willem_van_Gogh_138.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_138.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1642
+    ],
+    "sha256": "7ea48e4ac03856824880b1cee9b9294d36f7a412786f94d0165d6c53f95a5230"
+  },
+  {
+    "id": 1127,
+    "reference": "https://www.vangoghmuseum.nl/en/collection/s0048V1962",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Vincent_van_Gogh_-_De_stoel_van_Gauguin_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_De_stoel_van_Gauguin_-_Google_Art_Project.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_stoel_van_Gauguin_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1599
+    ],
+    "sha256": "b1a5fa28370f9cd52e10cdb5229777bb6eadf7a356aa46ec735e2178ab238a10"
+  },
+  {
+    "id": 1128,
+    "reference": "https://virtualtour.courtauld.ac.uk/gal-hotspot/self-portrait-with-bandaged-ear-1889/",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_%281889%2C_Courtauld_Institute%29.jpg/1280px-Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_%281889%2C_Courtauld_Institute%29.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_%281889%2C_Courtauld_Institute%29.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1556
+    ],
+    "sha256": "fb238eb61256d63f66d06f3944d647d53a6413e41de6d1319e481df54e8ce363"
+  },
+  {
+    "id": 1129,
+    "reference": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Irises-Vincent_van_Gogh.jpg/960px-Irises-Vincent_van_Gogh.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Irises-Vincent_van_Gogh.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      734
+    ],
+    "sha256": "4436cd9846ce91aa4df05794c84f88335631790de97d26519aff9b70b3cdf3b2"
+  },
+  {
+    "id": 1130,
+    "reference": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Self-Portrait_%28Van_Gogh_September_1889%29.jpg/1280px-Self-Portrait_%28Van_Gogh_September_1889%29.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Self-Portrait_%28Van_Gogh_September_1889%29.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1539
+    ],
+    "sha256": "bcb570d634f55a3af11523ea2fed3db41351790422d011c8ac61040066131a91"
+  },
+  {
+    "id": 1131,
+    "reference": "https://www.vangoghmuseum.nl/en/collection/s0176V1962",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg/960px-Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      758
+    ],
+    "sha256": "b83b27f17a150dc49108791967951265ad272847fe827391e8eece9b66481eda"
+  },
+  {
+    "id": 1132,
+    "reference": "https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Portrait_of_Dr._Gachet.jpg/960px-Portrait_of_Dr._Gachet.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Portrait_of_Dr._Gachet.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1182
+    ],
+    "sha256": "95bf6d432c6710217941691bd2e4fa2c9fc0085bcd59f3d150a40a8cbc2cbbef"
+  },
+  {
+    "id": 1133,
+    "reference": "https://en.wikipedia.org/wiki/The_Church_at_Auvers",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise%2C_View_from_the_Chevet_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1652
+    ],
+    "sha256": "598b000b64b76cb5c2eaf6f0423e555b88eba0a74b5ab41d57161fc6414f9717"
+  },
+  {
+    "id": 1134,
+    "reference": "https://www.vangoghmuseum.nl/en/collection/s0149v1962",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg/1280px-Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg",
+    "credit": "Vincent van Gogh",
+    "photo": "https://commons.wikimedia.org/wiki/File:Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      613
+    ],
+    "sha256": "66335957cb8efac49a3b71489f25f982c0c14faac3fbdf2996e46d27260f0c95"
+  },
+  {
+    "id": 1135,
+    "reference": "https://www.metmuseum.org/fr/art/collection/search/437133",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Claude_Monet_-_Jardin_%C3%A0_Sainte-Adresse.jpg/1280px-Claude_Monet_-_Jardin_%C3%A0_Sainte-Adresse.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Jardin_%C3%A0_Sainte-Adresse.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "11b698dafab0403116e1e9b4b892a7a3352860843b53e07cb2fbe0944b77dd12"
+  },
+  {
+    "id": 1136,
+    "reference": "https://en.wikipedia.org/wiki/The_Magpie_(Monet)",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg/960px-Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      651
+    ],
+    "sha256": "b8a56f9ce418afce1c45174a02e7325c5e62766181d008b78123e29db3ca86c6"
+  },
+  {
+    "id": 1137,
+    "reference": "https://www.metmuseum.org/art/collection/search/437135",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Claude_Monet_La_Grenouill%C3%A9re.jpg/1280px-Claude_Monet_La_Grenouill%C3%A9re.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Claude_Monet_La_Grenouill%C3%A9re.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      957
+    ],
+    "sha256": "6a1ed4b01505b78e2b0611e5be122991c9e49ae9858cab50fd1eadc92d2bc486"
+  },
+  {
+    "id": 1138,
+    "reference": "https://en.wikipedia.org/wiki/Claude_Monet",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg/960px-Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      732
+    ],
+    "sha256": "245f34c2a6fd1c6b05e68046d5bcf608b62f16e037c72c9e40d47684198a526e"
+  },
+  {
+    "id": 1139,
+    "reference": "https://www.nga.gov/artworks/61379-woman-parasol-madame-monet-and-her-son",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1590
+    ],
+    "sha256": "9eedb3f9b27b8b2c95bd03db8bb09e358f7d8c88321ec9186c791b77a3f442d3"
+  },
+  {
+    "id": 1140,
+    "reference": "https://en.wikipedia.org/wiki/Claude_Monet",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/La_Gare_Saint-Lazare_-_Claude_Monet.jpg/1280px-La_Gare_Saint-Lazare_-_Claude_Monet.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:La_Gare_Saint-Lazare_-_Claude_Monet.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      936
+    ],
+    "sha256": "84fcf6cc48504f9f8590148b998961776bbc4924b08ef5cec3307f09cbf7677b"
+  },
+  {
+    "id": 1141,
+    "reference": "https://en.wikipedia.org/wiki/Claude_Monet",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Claude_Monet_The_Cliffs_at_Etretat.jpg/960px-Claude_Monet_The_Cliffs_at_Etretat.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Claude_Monet_The_Cliffs_at_Etretat.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      767
+    ],
+    "sha256": "ecec48866227be66c30ba48940a4edd5aeb47c818acacc2098e0d42aba357085"
+  },
+  {
+    "id": 1142,
+    "reference": "https://publications.artic.edu/node/135601",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/1270_Wheatstacks%2C_1890-91%2C_65.8_x_101_cm%2C_25_7-8_x_39_3-4_in%2C_The_Art_Institute_of_Chicago.jpg/960px-1270_Wheatstacks%2C_1890-91%2C_65.8_x_101_cm%2C_25_7-8_x_39_3-4_in%2C_The_Art_Institute_of_Chicago.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:1270_Wheatstacks%2C_1890-91%2C_65.8_x_101_cm%2C_25_7-8_x_39_3-4_in%2C_The_Art_Institute_of_Chicago.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      628
+    ],
+    "sha256": "ec4683a8251841c6832e3d08a2914c1ba3e3bf952c6e11d89f0abc82125546d7"
+  },
+  {
+    "id": 1143,
+    "reference": "https://en.wikipedia.org/wiki/Claude_Monet",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/MonetRouenClark.jpg/960px-MonetRouenClark.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:MonetRouenClark.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1379
+    ],
+    "sha256": "1398944141059690ac0d446bb4b43f53815084997f5dcf13fa2a323de84938e1"
+  },
+  {
+    "id": 1144,
+    "reference": "https://en.wikipedia.org/wiki/Claude_Monet",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Claude_Monet_-_Rouen_Cathedral%2C_Facade_%28Sunset%29.JPG/960px-Claude_Monet_-_Rouen_Cathedral%2C_Facade_%28Sunset%29.JPG",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Rouen_Cathedral%2C_Facade_%28Sunset%29.JPG",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1498
+    ],
+    "sha256": "3b3c76f475d42e141cc27e65ebc425953be27ba79205621373437a694a6ecf23"
+  },
+  {
+    "id": 1145,
+    "reference": "https://artmuseum.princeton.edu/art/collections/objects/31852",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Water-Lilies-and-Japanese-Bridge-%281897-1899%29-Monet.jpg/960px-Water-Lilies-and-Japanese-Bridge-%281897-1899%29-Monet.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Water-Lilies-and-Japanese-Bridge-%281897-1899%29-Monet.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      932
+    ],
+    "sha256": "bff370eb4b5a258356eccfc4603255d069a1033a7602f032b9581e0ca72f06ba"
+  },
+  {
+    "id": 1146,
+    "reference": "https://en.wikipedia.org/wiki/Claude_Monet",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/London%2C_the_Houses_of_Parliament%2C_Sunlight_Opening_in_Fog%2C_by_Claude_Monet.jpg/1280px-London%2C_the_Houses_of_Parliament%2C_Sunlight_Opening_in_Fog%2C_by_Claude_Monet.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:London%2C_the_Houses_of_Parliament%2C_Sunlight_Opening_in_Fog%2C_by_Claude_Monet.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1111
+    ],
+    "sha256": "95e82a8d3b01db22d39ee411a4645993acf73942afd09d59b94fb106d57b9041"
+  },
+  {
+    "id": 1147,
+    "reference": "https://publications.artic.edu/node/135621",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Monet_-_Seerosen_1906.jpg/1280px-Monet_-_Seerosen_1906.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Monet_-_Seerosen_1906.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1230
+    ],
+    "sha256": "319b2016943d03139ae306ac5912eb797a4bbf50b83f52344e1bf881abc341ba"
+  },
+  {
+    "id": 1148,
+    "reference": "https://en.wikipedia.org/wiki/Claude_Monet",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Amgueddfa_Cymru_-_San_Giorgio_Maggiore_yn_y_Gwyll_-_San_Giorgio_Maggiore%2C_Twilight_-_220983.jpeg/960px-Amgueddfa_Cymru_-_San_Giorgio_Maggiore_yn_y_Gwyll_-_San_Giorgio_Maggiore%2C_Twilight_-_220983.jpeg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_San_Giorgio_Maggiore_yn_y_Gwyll_-_San_Giorgio_Maggiore%2C_Twilight_-_220983.jpeg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      681
+    ],
+    "sha256": "6ccf6bb9f9f68a8cfeb501074b3b2fb1a9c63e53ac6815d4b1ebbb9ea904734a"
+  },
+  {
+    "id": 1149,
+    "reference": "https://www.metmuseum.org/art/collection/search/438008",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/WLA_metmuseum_Water_Lilies_by_Claude_Monet.jpg/960px-WLA_metmuseum_Water_Lilies_by_Claude_Monet.jpg",
+    "credit": "Claude Monet",
+    "photo": "https://commons.wikimedia.org/wiki/File:WLA_metmuseum_Water_Lilies_by_Claude_Monet.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      481
+    ],
+    "sha256": "778d9cc11e85aca8462b5afeaddc1948480ae3bbc66478d9b4d244e04bf5ecc3"
+  },
+  {
+    "id": 1150,
+    "reference": "https://collection.nationalmuseum.se/en/collection/item/19486/",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Auguste_Renoir_-_La_Grenouill%C3%A8re_-_Google_Art_Project.jpg/960px-Auguste_Renoir_-_La_Grenouill%C3%A8re_-_Google_Art_Project.jpg",
+    "credit": "Pierre-Auguste Renoir",
+    "photo": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_La_Grenouill%C3%A8re_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      774
+    ],
+    "sha256": "ba295b2387049460df4cd664ddf920afcc825850048d1cf6093cbb1e942fd072"
+  },
+  {
+    "id": 1151,
+    "reference": "https://virtualtour.courtauld.ac.uk/gal-hotspot/la-loge-the-theatre-box/",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/La_Loge_de_P.-A._Renoir_%28Fondation_Vuitton%2C_Paris%29_%2846499625955%29.jpg/960px-La_Loge_de_P.-A._Renoir_%28Fondation_Vuitton%2C_Paris%29_%2846499625955%29.jpg",
+    "credit": "Pierre-Auguste Renoir",
+    "photo": "https://commons.wikimedia.org/wiki/File:La_Loge_de_P.-A._Renoir_%28Fondation_Vuitton%2C_Paris%29_%2846499625955%29.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1216
+    ],
+    "sha256": "411e714732284fd6c89af7fb90c65e70f596dff2e6a7ff56f61beb9567351005"
+  },
+  {
+    "id": 1152,
+    "reference": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Auguste_Renoir_-_The_Swing_-_Google_Art_Project.jpg/960px-Auguste_Renoir_-_The_Swing_-_Google_Art_Project.jpg",
+    "credit": "Pierre-Auguste Renoir",
+    "photo": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_The_Swing_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1255
+    ],
+    "sha256": "7de5da1e5fb5cc32aa7b128be2eaac7ae11e2b3e840ae39b0a641ed81539758b"
+  },
+  {
+    "id": 1153,
+    "reference": "https://www.phillipscollection.org/collection/luncheon-boating-party",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg/960px-Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg",
+    "credit": "Pierre-Auguste Renoir",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      711
+    ],
+    "sha256": "791ddaa7360532b55dfd8c7493dc64d15123c48e216ecf295d89d268acf9c975"
+  },
+  {
+    "id": 1154,
+    "reference": "https://publications.artic.edu/renoir/api/epub/135446/135639/print_view",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Two_Sisters_%28On_the_Terrace%29.jpg/1280px-Two_Sisters_%28On_the_Terrace%29.jpg",
+    "credit": "Pierre-Auguste Renoir",
+    "photo": "https://commons.wikimedia.org/wiki/File:Two_Sisters_%28On_the_Terrace%29.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1572
+    ],
+    "sha256": "9904279a65a1a1cd431a6613409ac621b5c08f1d86157594eb8a8049d1853a93"
+  },
+  {
+    "id": 1155,
+    "reference": "https://www.nationalgallery.org.uk/media/31366/notes_renoir-umbrellas.pdf#page=2",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Pierre-Auguste_Renoir%2C_The_Umbrellas%2C_ca._1881-86.jpg/960px-Pierre-Auguste_Renoir%2C_The_Umbrellas%2C_ca._1881-86.jpg",
+    "credit": "Pierre-Auguste Renoir",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir%2C_The_Umbrellas%2C_ca._1881-86.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1510
+    ],
+    "sha256": "e1397ba387d83c714e1faa11a3e8acd1185c6dc67c919eb1841c5124692944e0"
+  },
+  {
+    "id": 1156,
+    "reference": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Pierre_Auguste_Renoir_-_Country_Dance_-_Google_Art_Project.jpg/960px-Pierre_Auguste_Renoir_-_Country_Dance_-_Google_Art_Project.jpg",
+    "credit": "Pierre-Auguste Renoir",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pierre_Auguste_Renoir_-_Country_Dance_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1993
+    ],
+    "sha256": "88591313631f5b1a7e8b37b6b664753b68b488bbc639d8d55517c3deefd13dd0"
+  },
+  {
+    "id": 1157,
+    "reference": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Pierre-Auguste_Renoir_019.jpg/1280px-Pierre-Auguste_Renoir_019.jpg",
+    "credit": "Pierre-Auguste Renoir",
+    "photo": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_019.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      932,
+      1920
+    ],
+    "sha256": "04382434c84eb7abb101626a1ec0fea5b71f52347c647f4564be430dd523a865"
+  },
+  {
+    "id": 1158,
+    "reference": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg/960px-Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg",
+    "credit": "Pierre-Auguste Renoir",
+    "photo": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1268
+    ],
+    "sha256": "03952ded66b6141278c6b58346a61f584d06214a1c77890984daa9e66a52427c"
+  },
+  {
+    "id": 1159,
+    "reference": "https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Le_P%C3%A8re_du_peintre%2C_lisant_L%27%C3%89v%C3%A9nement%2C_par_Paul_C%C3%A9zanne.jpg/1280px-Le_P%C3%A8re_du_peintre%2C_lisant_L%27%C3%89v%C3%A9nement%2C_par_Paul_C%C3%A9zanne.jpg",
+    "credit": "Paul Cézanne",
+    "photo": "https://commons.wikimedia.org/wiki/File:Le_P%C3%A8re_du_peintre%2C_lisant_L%27%C3%89v%C3%A9nement%2C_par_Paul_C%C3%A9zanne.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1139,
+      1920
+    ],
+    "sha256": "f9d6f85243956315b4d0885de9b8f1dc831111e1471c6d9705cb2931890e4f8d"
+  },
+  {
+    "id": 1160,
+    "reference": "https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/La_Maison_du_pendu%2C_Auvers-sur-Oise%2C_par_Paul_C%C3%A9zanne%2C_FWN_81.jpg/960px-La_Maison_du_pendu%2C_Auvers-sur-Oise%2C_par_Paul_C%C3%A9zanne%2C_FWN_81.jpg",
+    "credit": "Paul Cézanne",
+    "photo": "https://commons.wikimedia.org/wiki/File:La_Maison_du_pendu%2C_Auvers-sur-Oise%2C_par_Paul_C%C3%A9zanne%2C_FWN_81.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      789
+    ],
+    "sha256": "76991bd20aaba8b0aff50992ffa583d910415843137150e062ca3e94dc27f65c"
+  },
+  {
+    "id": 1161,
+    "reference": "https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Paul_C%C3%A9zanne_-_The_Bay_of_Marseilles%2C_Seen_from_L%27Estaque_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_The_Bay_of_Marseilles%2C_Seen_from_L%27Estaque_-_Google_Art_Project.jpg",
+    "credit": "Paul Cézanne",
+    "photo": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_The_Bay_of_Marseilles%2C_Seen_from_L%27Estaque_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1019
+    ],
+    "sha256": "fdac607c2eb31451491d9c7726a0b4a4de6ba1c3bfb023168511f7889f504ada"
+  },
+  {
+    "id": 1162,
+    "reference": "https://gallerycollections.courtauld.ac.uk/object-p-1934-sc-55",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Mont_Sainte-Victoire_with_Large_Pine%2C_by_Paul_C%C3%A9zanne.jpg/1280px-Mont_Sainte-Victoire_with_Large_Pine%2C_by_Paul_C%C3%A9zanne.jpg",
+    "credit": "Paul Cézanne",
+    "photo": "https://commons.wikimedia.org/wiki/File:Mont_Sainte-Victoire_with_Large_Pine%2C_by_Paul_C%C3%A9zanne.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      945
+    ],
+    "sha256": "007a48bbeb9e1aec307eca83f7899f3ede2a04bd5b358a44e786f08b77117ae6"
+  },
+  {
+    "id": 1163,
+    "reference": "https://www.metmuseum.org/art/collection/search/435876",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Paul_C%C3%A9zanne%2C_1888-90%2C_Madame_C%C3%A9zanne_%28Hortense_Fiquet%2C_1850%E2%80%931922%29_in_a_Red_Dress%2C_oil_on_canvas%2C_116.5_x_89.5_cm%2C_The_Metropolitan_Museum_of_Art%2C_New_York.jpg/960px-Paul_C%C3%A9zanne%2C_1888-90%2C_Madame_C%C3%A9zanne_%28Hortense_Fiquet%2C_1850%E2%80%931922%29_in_a_Red_Dress%2C_oil_on_canvas%2C_116.5_x_89.5_cm%2C_The_Metropolitan_Museum_of_Art%2C_New_York.jpg",
+    "credit": "Paul Cézanne",
+    "photo": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne%2C_1888-90%2C_Madame_C%C3%A9zanne_%28Hortense_Fiquet%2C_1850%E2%80%931922%29_in_a_Red_Dress%2C_oil_on_canvas%2C_116.5_x_89.5_cm%2C_The_Metropolitan_Museum_of_Art%2C_New_York.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1256
+    ],
+    "sha256": "bf3be12f91d202902d5fed708932a58a783b2286f0763a672e38f7b7b1c7c397"
+  },
+  {
+    "id": 1164,
+    "reference": "https://en.wikipedia.org/wiki/The_Basket_of_Apples",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Le_panier_de_pommes%2C_par_Paul_C%C3%A9zanne.jpg/1280px-Le_panier_de_pommes%2C_par_Paul_C%C3%A9zanne.jpg",
+    "credit": "Paul Cézanne",
+    "photo": "https://commons.wikimedia.org/wiki/File:Le_panier_de_pommes%2C_par_Paul_C%C3%A9zanne.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1011
+    ],
+    "sha256": "1a43578c31aa61d69533c624e8c6a46162827c0ef857db786a9bddeac4a038ce"
+  },
+  {
+    "id": 1165,
+    "reference": "https://www.musee-orsay.fr/fr/oeuvres/la-femme-la-cafetiere-1485",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Paul_C%C3%A9zanne_-_Woman_with_a_Coffeepot_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne_-_Woman_with_a_Coffeepot_-_Google_Art_Project.jpg",
+    "credit": "Paul Cézanne",
+    "photo": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Woman_with_a_Coffeepot_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1762
+    ],
+    "sha256": "3d8a3a1594ab7e1ca4ad7349dccd3ba4ddd5c06863e1860dfe1c8bea971d0c5a"
+  },
+  {
+    "id": 1166,
+    "reference": "https://www.philamuseum.org/objects/104464",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Paul_C%C3%A9zanne%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg",
+    "credit": "Paul Cézanne",
+    "photo": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1070
+    ],
+    "sha256": "28e86a6113c22eaa2df8415494cc24b85b62a95c59e1cb48b62c1773126ce684"
+  },
+  {
+    "id": 1167,
+    "reference": "https://www.artizon.museum/en/collection/category/detail/11949",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Paul_Cezanne_-_Mont_Sainte-Victoire_and_Ch%C3%A2teau_Noir_-_Google_Art_Project.jpg/1280px-Paul_Cezanne_-_Mont_Sainte-Victoire_and_Ch%C3%A2teau_Noir_-_Google_Art_Project.jpg",
+    "credit": "Paul Cézanne",
+    "photo": "https://commons.wikimedia.org/wiki/File:Paul_Cezanne_-_Mont_Sainte-Victoire_and_Ch%C3%A2teau_Noir_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1019
+    ],
+    "sha256": "a47884e87e52adb94cc0e877cb4667251de1e78e753d3c6c712cc41a97c83326"
+  },
+  {
+    "id": 1168,
+    "reference": "https://en.wikipedia.org/wiki/Bathers_at_Asni%C3%A8res",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Baigneurs_a_Asnieres.jpg/1280px-Baigneurs_a_Asnieres.jpg",
+    "credit": "Georges Seurat",
+    "photo": "https://commons.wikimedia.org/wiki/File:Baigneurs_a_Asnieres.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      850
+    ],
+    "sha256": "3c0abf6f3b4945c23bee6f731f5cc4d241bb6495d915db47bd1b4e0109d31066"
+  },
+  {
+    "id": 1169,
+    "reference": "https://collection.barnesfoundation.org/objects/6994/Models-%28Poseuses%29/information",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Georges_Seurat_-_Les_Poseuses.jpg/1280px-Georges_Seurat_-_Les_Poseuses.jpg",
+    "credit": "Georges Seurat",
+    "photo": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_Les_Poseuses.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1012
+    ],
+    "sha256": "7bec2072035356caf3985120007ac417e6287d2d1317ce35473c3a005234d130"
+  },
+  {
+    "id": 1170,
+    "reference": "https://www.metmuseum.org/art/collection/search/437654",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/36/Georges_Seurat_066.jpg",
+    "credit": "Georges Seurat",
+    "photo": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_066.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1920,
+      1284
+    ],
+    "sha256": "b3e4f1f599ab317258e2a843c515874f6eebfb5274857843af936ab11430e2e5"
+  },
+  {
+    "id": 1171,
+    "reference": "https://en.wikipedia.org/wiki/Georges_Seurat",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Georges_Seurat_043.jpg/960px-Georges_Seurat_043.jpg",
+    "credit": "Georges Seurat",
+    "photo": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_043.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1508
+    ],
+    "sha256": "bb879d821cdeb4880f2b683b0375ad5480ff5606d645152ebdab385f7880edb3"
+  },
+  {
+    "id": 1172,
+    "reference": "https://virtualtour.courtauld.ac.uk/gal-hotspot/young-woman-powdering-herself-around-1888-90/",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Georges_Seurat%2C_1889-90%2C_Jeune_femme_se_poudrant_%28Young_Woman_Powdering_Herself%29%2C_oil_on_canvas%2C_95.5_x_79.5_cm%2C_Courtauld_Institute_of_Art.jpg/1280px-Georges_Seurat%2C_1889-90%2C_Jeune_femme_se_poudrant_%28Young_Woman_Powdering_Herself%29%2C_oil_on_canvas%2C_95.5_x_79.5_cm%2C_Courtauld_Institute_of_Art.jpg",
+    "credit": "Georges Seurat",
+    "photo": "https://commons.wikimedia.org/wiki/File:Georges_Seurat%2C_1889-90%2C_Jeune_femme_se_poudrant_%28Young_Woman_Powdering_Herself%29%2C_oil_on_canvas%2C_95.5_x_79.5_cm%2C_Courtauld_Institute_of_Art.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1553
+    ],
+    "sha256": "eec67c267ab5a7e128a8d5daa0c7aa6d85976f71afbb491d3acff31c88700a78"
+  },
+  {
+    "id": 1173,
+    "reference": "https://www.krollermuller.nl/en/collection/georges-seurat-le-chahut-km-108-357",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Georges_Seurat%2C_1889-90%2C_Le_Chahut%2C_Kr%C3%B6ller-M%C3%BCller_Museum.jpg/960px-Georges_Seurat%2C_1889-90%2C_Le_Chahut%2C_Kr%C3%B6ller-M%C3%BCller_Museum.jpg",
+    "credit": "Georges Seurat",
+    "photo": "https://commons.wikimedia.org/wiki/File:Georges_Seurat%2C_1889-90%2C_Le_Chahut%2C_Kr%C3%B6ller-M%C3%BCller_Museum.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1166
+    ],
+    "sha256": "213d3f9a080788d98edf25ea312c4d643668ce7ec1f70614b7cb0daf36cf2c30"
+  },
+  {
+    "id": 1174,
+    "reference": "https://en.wikipedia.org/wiki/Georges_Seurat",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Georges_Seurat_019.jpg/1280px-Georges_Seurat_019.jpg",
+    "credit": "Georges Seurat",
+    "photo": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_019.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1591
+    ],
+    "sha256": "b8a1b111aa7eb839616e25f0f736e333ed66c80c54e950b9a0a363803b418391"
+  },
+  {
+    "id": 1175,
+    "reference": "https://www.metmuseum.org/art/collection/search/436944",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/The_Spanish_Singer_MET_dp130799.jpg/960px-The_Spanish_Singer_MET_dp130799.jpg",
+    "credit": "Édouard Manet",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Spanish_Singer_MET_dp130799.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1222
+    ],
+    "sha256": "ad5ad23b54a6f5915c5250b0a2b19330e87912156d254c29c68bfc8bb77b752f"
+  },
+  {
+    "id": 1176,
+    "reference": "https://www.nationalgallery.org.uk/paintings/edouard-manet-music-in-the-tuileries-gardens",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/MANET_-_M%C3%BAsica_en_las_Tuller%C3%ADas_(National_Gallery,_Londres,_1862).jpg/1280px-MANET_-_M%C3%BAsica_en_las_Tuller%C3%ADas_(National_Gallery,_Londres,_1862).jpg",
+    "credit": "Édouard Manet",
+    "photo": "https://commons.wikimedia.org/wiki/File:MANET_-_M%C3%BAsica_en_las_Tuller%C3%ADas_%28National_Gallery%2C_Londres%2C_1862%29.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      813
+    ],
+    "sha256": "eac47148837b25477991f333654486ed00aabf4d7faa6ab6550e7884cbee760d"
+  },
+  {
+    "id": 1177,
+    "reference": "https://en.wikipedia.org/wiki/Le_D%C3%A9jeuner_sur_l%27herbe",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg/1280px-Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg",
+    "credit": "Édouard Manet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      994
+    ],
+    "sha256": "da74cd23423806e8a1273169e3573dc5cd83e9e1368cbc15dee1cc41c09046ca"
+  },
+  {
+    "id": 1178,
+    "reference": "https://www.musee-orsay.fr/fr/oeuvres/le-fifre-709",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Manet%2C_Edouard_-_Young_Flautist%2C_or_The_Fifer%2C_1866_%282%29.jpg/960px-Manet%2C_Edouard_-_Young_Flautist%2C_or_The_Fifer%2C_1866_%282%29.jpg",
+    "credit": "Édouard Manet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Manet%2C_Edouard_-_Young_Flautist%2C_or_The_Fifer%2C_1866_%282%29.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1638
+    ],
+    "sha256": "3b2d6da7a155bad249c4ae1537c42c0aafe3f8c693e9438d61b54cdb4b11dee3"
+  },
+  {
+    "id": 1179,
+    "reference": "https://en.wikipedia.org/wiki/The_Execution_of_Emperor_Maximilian",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Edouard_Manet_022.jpg/1280px-Edouard_Manet_022.jpg",
+    "credit": "Édouard Manet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_022.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1084
+    ],
+    "sha256": "d14ef95b9aa18f0854f6298ec3bba16d5b93bd8958fef774a36e4b775e8ac493"
+  },
+  {
+    "id": 1180,
+    "reference": "https://en.wikipedia.org/wiki/%C3%89douard_Manet",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Edouard_Manet_049.jpg",
+    "credit": "Édouard Manet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_049.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1461,
+      1920
+    ],
+    "sha256": "d79c2f5822603e9b96d82b7a260f3ed69395738ba09901b35b644e6e35911721"
+  },
+  {
+    "id": 1181,
+    "reference": "https://en.wikipedia.org/wiki/The_Balcony_(Manet)",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg/960px-Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg",
+    "credit": "Édouard Manet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1334
+    ],
+    "sha256": "4961ed80696eef5a4835d6c790a4728744121f404eaff53219ca90cddead86da"
+  },
+  {
+    "id": 1182,
+    "reference": "https://www.nga.gov/artworks/43624-railway",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Edouard_Manet_-_Le_Chemin_de_fer_-_Google_Art_Project.jpg/960px-Edouard_Manet_-_Le_Chemin_de_fer_-_Google_Art_Project.jpg",
+    "credit": "Édouard Manet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Le_Chemin_de_fer_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      782
+    ],
+    "sha256": "1f272f2c2f464d1a0079dd076410e075f75e8fcfc9e2fb91eba5a0ce2ea5a019"
+  },
+  {
+    "id": 1183,
+    "reference": "https://en.wikipedia.org/wiki/The_Stone_Breakers",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/46/Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg",
+    "credit": "Gustave Courbet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1315,
+      800
+    ],
+    "sha256": "dd155f9ca69d5a03cf359a89f402da21134db4cc3fee408f7a6773c8e5ef0dfc"
+  },
+  {
+    "id": 1184,
+    "reference": "https://en.wikipedia.org/wiki/The_Painter%27s_Studio",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Courbet_LAtelier_du_peintre.jpg/960px-Courbet_LAtelier_du_peintre.jpg",
+    "credit": "Gustave Courbet",
+    "photo": "https://commons.wikimedia.org/wiki/File:Courbet_LAtelier_du_peintre.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      566
+    ],
+    "sha256": "5419da9cd3401439c3ff813500d6c10c8ff6c126355cc1ec6aea602b4deb96b9"
+  },
+  {
+    "id": 1185,
+    "reference": "https://www.musee-orsay.fr/it/opere/lorchestre-de-lopera-10001",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Edgar_Degas_-_The_Orchestra_at_the_Opera_-_Google_Art_Project_2.jpg/1280px-Edgar_Degas_-_The_Orchestra_at_the_Opera_-_Google_Art_Project_2.jpg",
+    "credit": "Edgar Degas",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Orchestra_at_the_Opera_-_Google_Art_Project_2.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1562
+    ],
+    "sha256": "477101664b15c33fe731cdbcd7b51c0a64fd953419605b85043e3e81f0f9c947"
+  },
+  {
+    "id": 1186,
+    "reference": "https://en.wikipedia.org/wiki/L%27Absinthe",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg/960px-Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg",
+    "credit": "Edgar Degas",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1317
+    ],
+    "sha256": "d724ff1d9621bb0d2873d0fe351cf35e74d2a05809e2e8b30726031bdde37444"
+  },
+  {
+    "id": 1187,
+    "reference": "https://en.wikipedia.org/wiki/Edgar_Degas",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Edgar_Degas_-_Blue_Dancers_%281898_Pushkin_Museum%29.jpg/960px-Edgar_Degas_-_Blue_Dancers_%281898_Pushkin_Museum%29.jpg",
+    "credit": "Edgar Degas",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Blue_Dancers_%281898_Pushkin_Museum%29.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      944
+    ],
+    "sha256": "4beb2cb2808f743bee40131aa7c15abd9240946eac11b5d56243dc04473ae1c9"
+  },
+  {
+    "id": 1188,
+    "reference": "https://www.nga.gov/artworks/66426-hanging-laundry-out-dry",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/1875_Morisot_Laundry.jpg/1280px-1875_Morisot_Laundry.jpg",
+    "credit": "Berthe Morisot",
+    "photo": "https://commons.wikimedia.org/wiki/File:1875_Morisot_Laundry.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1039
+    ],
+    "sha256": "ab07d89d66c4e6bb8b0fb4770c004da33d9634005c15c6d2e75b806b0070f38f"
+  },
+  {
+    "id": 1189,
+    "reference": "https://www.nationalgallery.org.uk/paintings/berthe-morisot-summer-s-day",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Berthe_Morisot_-_Jour_d%27%C3%A9t%C3%A9%2C_1879.jpg/960px-Berthe_Morisot_-_Jour_d%27%C3%A9t%C3%A9%2C_1879.jpg",
+    "credit": "Berthe Morisot",
+    "photo": "https://commons.wikimedia.org/wiki/File:Berthe_Morisot_-_Jour_d%27%C3%A9t%C3%A9%2C_1879.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      587
+    ],
+    "sha256": "0386f13f1a99e5d6675f07dbeef7354413e5b6319d53f591adead1966c513ca6"
+  },
+  {
+    "id": 1190,
+    "reference": "https://www.nga.gov/artworks/61368-little-girl-blue-armchair",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Cassat_-_Blue_Armchair_NGA.jpg/960px-Cassat_-_Blue_Armchair_NGA.jpg",
+    "credit": "Mary Cassatt",
+    "photo": "https://commons.wikimedia.org/wiki/File:Cassat_-_Blue_Armchair_NGA.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      643
+    ],
+    "sha256": "9bdf9f169768786ca18bec9c82e6190f296662a6ffa2f0614d75008d5d5865ec"
+  },
+  {
+    "id": 1191,
+    "reference": "https://en.wikipedia.org/wiki/The_Child%27s_Bath",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Mary_Cassatt_-_The_Child%27s_Bath_-_Google_Art_Project.jpg/1280px-Mary_Cassatt_-_The_Child%27s_Bath_-_Google_Art_Project.jpg",
+    "credit": "Mary Cassatt",
+    "photo": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt_-_The_Child%27s_Bath_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1953
+    ],
+    "sha256": "72bd28c44d37a2cb6c5f0e06f9e8e8dd74884985e91c16e8b34942dee1629338"
+  },
+  {
+    "id": 1192,
+    "reference": "https://www.nga.gov/artworks/46569-boating-party",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Mary_Cassatt_-_The_Boating_Party_-_Google_Art_Project.jpg/1280px-Mary_Cassatt_-_The_Boating_Party_-_Google_Art_Project.jpg",
+    "credit": "Mary Cassatt",
+    "photo": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt_-_The_Boating_Party_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      982
+    ],
+    "sha256": "418d0dde7ebb55618036ed9d68aefbc1a949f2f157415ebcf9afcfa56b38cf57"
+  },
+  {
+    "id": 1193,
+    "reference": "https://www.metmuseum.org/art/collection/search/437310",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/The_Boulevard_Montmartre_on_a_Winter_Morning.JPG/1280px-The_Boulevard_Montmartre_on_a_Winter_Morning.JPG",
+    "credit": "Camille Pissarro",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Boulevard_Montmartre_on_a_Winter_Morning.JPG",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1022
+    ],
+    "sha256": "e47d4b4d8b0e1dee970b321bc8c0370609abb523e1f817138177dee1a80905fe"
+  },
+  {
+    "id": 1194,
+    "reference": "https://www.nationalgallery.org.uk/paintings/camille-pissarro-the-boulevard-montmartre-at-night/",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Camille_Pissarro_-_Boulevard_Montmartre_at_Night_-_c_1897_-_National_Gallery_UK.jpg/960px-Camille_Pissarro_-_Boulevard_Montmartre_at_Night_-_c_1897_-_National_Gallery_UK.jpg",
+    "credit": "Camille Pissarro",
+    "photo": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_Montmartre_at_Night_-_c_1897_-_National_Gallery_UK.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      789
+    ],
+    "sha256": "9301aee94522861e87d7ef965d2930d2dc5ba5f3459c6a3e29973d81637e73c1"
+  },
+  {
+    "id": 1195,
+    "reference": "https://www.metmuseum.org/art/collection/search/437680",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_Bridge_at_Villeneuve-la-Garenne_MET_DT1040.jpg",
+    "credit": "Alfred Sisley",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Bridge_at_Villeneuve-la-Garenne_MET_DT1040.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1906,
+      1456
+    ],
+    "sha256": "b33723bf6d28f22b34d2e7e9c18c256d391a8826b0088c86901cf140c897d373"
+  },
+  {
+    "id": 1196,
+    "reference": "https://en.wikipedia.org/wiki/Vision_After_the_Sermon",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/La_vision_apr%C3%A8s_le_sermon_%28Paul_Gauguin%29.jpg/960px-La_vision_apr%C3%A8s_le_sermon_%28Paul_Gauguin%29.jpg",
+    "credit": "Paul Gauguin",
+    "photo": "https://commons.wikimedia.org/wiki/File:La_vision_apr%C3%A8s_le_sermon_%28Paul_Gauguin%29.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      767
+    ],
+    "sha256": "825b6624a5b0b9b258f6faf0576d5ee1a49d52827cb8b6f116e066f6a6ce2276"
+  },
+  {
+    "id": 1197,
+    "reference": "https://en.wikipedia.org/wiki/At_the_Moulin_Rouge",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_Google_Art_Project.jpg/1280px-Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_Google_Art_Project.jpg",
+    "credit": "Henri de Toulouse-Lautrec",
+    "photo": "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec_-_At_the_Moulin_Rouge_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1123
+    ],
+    "sha256": "a1340a65a8eb13e57a33a8b777141304fd48a9b93c04e720424a002b0ee24bfc"
+  },
+  {
+    "id": 1198,
+    "reference": "https://www.moma.org/collection/works/78734",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Signac_-_Portrait_de_F%C3%A9lix_F%C3%A9n%C3%A9on.jpg/960px-Signac_-_Portrait_de_F%C3%A9lix_F%C3%A9n%C3%A9on.jpg",
+    "credit": "Paul Signac",
+    "photo": "https://commons.wikimedia.org/wiki/File:Signac_-_Portrait_de_F%C3%A9lix_F%C3%A9n%C3%A9on.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      766
+    ],
+    "sha256": "bdb6194355e0d9c8662e7a9b35958a266f39c242d4dac106924224e9ed7b95bf"
+  },
+  {
+    "id": 1199,
+    "reference": "https://en.wikipedia.org/wiki/The_Floor_Scrapers",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg/1280px-Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg",
+    "credit": "Gustave Caillebotte",
+    "photo": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      899
+    ],
+    "sha256": "d232881c7ea2445990a2b881c3214b5275b8293bd36582ce53e117d5a9bd8edc"
+  },
+  {
+    "id": 1200,
+    "reference": "https://search.artmuseums.go.jp/records.php?sakuhin=100431",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Paul_Signac_-_The_Port_of_Saint-Tropez_-_Google_Art_Project.jpg/960px-Paul_Signac_-_The_Port_of_Saint-Tropez_-_Google_Art_Project.jpg",
+    "credit": "Paul Signac",
+    "photo": "https://commons.wikimedia.org/wiki/File:Paul_Signac_-_The_Port_of_Saint-Tropez_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      764
+    ],
+    "sha256": "b50083af13d3b0c3be5ae7c7f9d30838008f516d3f1d0a928083bcc8d81b832f"
+  },
+  {
+    "id": 1301,
+    "reference": "https://www.artic.edu/artworks/64818/stacks-of-wheat-end-of-summer",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg/960px-Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg",
+    "credit": "Claude Monet",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      569
+    ],
+    "sha256": "35219bd231068eed52461c8f23b0e1b52e66225c554fa2081f6e3af6c51d5e15"
+  },
+  {
+    "id": 1302,
+    "reference": "https://www.artic.edu/artworks/81545/stacks-of-wheat-sunset-snow-effect",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/1278_Wheatstacks_%28Sunset%2C_Snow_Effect%29%2C_1890-91%2C_65.3_x_100.4_cm%2C_25_11-16_x_39_1-2_in.%2C_The_Art_Institute_of_Chicago.jpg/1280px-1278_Wheatstacks_%28Sunset%2C_Snow_Effect%29%2C_1890-91%2C_65.3_x_100.4_cm%2C_25_11-16_x_39_1-2_in.%2C_The_Art_Institute_of_Chicago.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:1278_Wheatstacks_%28Sunset%2C_Snow_Effect%29%2C_1890-91%2C_65.3_x_100.4_cm%2C_25_11-16_x_39_1-2_in.%2C_The_Art_Institute_of_Chicago.jpg",
+    "credit": "Claude Monet",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      833
+    ],
+    "sha256": "dd1d1baed7c63d466c8957f8d7f3760ae143aa90936465d259d22f3a16cc6e01"
+  },
+  {
+    "id": 1303,
+    "reference": "https://www.artic.edu/artworks/16560/stack-of-wheat-snow-effect-overcast-day",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/1281_Wheatstack_%28Snow_Effect%2C_Overcast_day%29%2C_1890-91%2C_66_x_93_cm%2C_26_x_36_5-8%2C_The_Art_Institute_of_Chicago.jpg/1280px-1281_Wheatstack_%28Snow_Effect%2C_Overcast_day%29%2C_1890-91%2C_66_x_93_cm%2C_26_x_36_5-8%2C_The_Art_Institute_of_Chicago.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:1281_Wheatstack_%28Snow_Effect%2C_Overcast_day%29%2C_1890-91%2C_66_x_93_cm%2C_26_x_36_5-8%2C_The_Art_Institute_of_Chicago.jpg",
+    "credit": "Claude Monet",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      918
+    ],
+    "sha256": "5ba0f7124c8b473626f92014a348dd33b7ab96b4dd2192aa88ca6647e5e807f8"
+  },
+  {
+    "id": 1304,
+    "reference": "https://www.artic.edu/artworks/111318/stack-of-wheat",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/1283_Wheatstack%2C_1890-91%2C_65.6_x_92_cm%2C_25_13-16_x_36_1-4_in.%2C_The_Art_Institute_of_Chicago.jpg/1280px-1283_Wheatstack%2C_1890-91%2C_65.6_x_92_cm%2C_25_13-16_x_36_1-4_in.%2C_The_Art_Institute_of_Chicago.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:1283_Wheatstack%2C_1890-91%2C_65.6_x_92_cm%2C_25_13-16_x_36_1-4_in.%2C_The_Art_Institute_of_Chicago.jpg",
+    "credit": "Claude Monet",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      910
+    ],
+    "sha256": "503b4fb64ed7726eec6990271b08f70517ffff6d90a95bb3f9905c8c5c783bf5"
+  },
+  {
+    "id": 1305,
+    "reference": "https://www.artic.edu/artworks/100191/stack-of-wheat-thaw-sunset",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/1284_Wheatstack_%28Thaw%2C_Sunset%29%2C_1890-91%2C_66_x_93%2C_26_x_36_5-8_in._The_Art_Institute_of_Chicago.jpg/1280px-1284_Wheatstack_%28Thaw%2C_Sunset%29%2C_1890-91%2C_66_x_93%2C_26_x_36_5-8_in._The_Art_Institute_of_Chicago.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:1284_Wheatstack_%28Thaw%2C_Sunset%29%2C_1890-91%2C_66_x_93%2C_26_x_36_5-8_in._The_Art_Institute_of_Chicago.jpg",
+    "credit": "Claude Monet",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      888
+    ],
+    "sha256": "a82e45c5573c5a4f452451bd0b57246d5107d80281163b610e31944633a8d289"
+  }
+]

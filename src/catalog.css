@@ -37,7 +37,7 @@
 }
 .catalog-rail nav i{margin-left:auto;font:italic 13px var(--roman);color:var(--muted)}
 .catalog-rail nav svg{color:var(--brass)}
-.catalog-rail nav button:hover{background:#fffdf899}
+.catalog-rail nav button:hover{background:var(--hover,#fffdf899)}
 .catalog-rail [aria-pressed=true]{background:var(--sheet);color:var(--red);box-shadow:inset 2px 0 var(--red),0 2px 6px #7258330d}
 .catalog-rail nav [aria-pressed=true] :is(i,svg){color:inherit}
 .catalog-rail [data-view=saved]{margin-top:18px}
@@ -77,7 +77,7 @@
 .chapter-cover .sample-title{
   position:absolute;right:0;bottom:0;max-width:46%;padding:5px 10px;
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
-  background:#fffdf8ed;border-left:2px solid var(--red);font:11px var(--serif);letter-spacing:.3px
+  background:var(--overlay,#fffdf8ed);border-left:2px solid var(--red);font:11px var(--serif);letter-spacing:.3px
 }
 .chapter-cover>i{width:var(--inset);text-align:center;color:var(--brass);font:italic 29px var(--roman)}
 .chapter-cover>span{padding-bottom:27px}
@@ -86,7 +86,7 @@
 .chapter-cover em{color:var(--muted);margin-left:12px;font:11px system-ui}
 .chapter-cover b{
   position:absolute;right:20px;top:calc(50% - 16px);width:32px;height:32px;text-align:center;
-  border-radius:50%;background:#fffdf8ed;color:var(--red);font:16px/31px var(--roman);
+  border-radius:50%;background:var(--overlay,#fffdf8ed);color:var(--red);font:16px/31px var(--roman);
   border:1px solid #d8c8ab;box-shadow:0 2px 10px #49351e1f
 }
 .chapter:hover .chapter-cover,.chapter:focus-within .chapter-cover{border-color:var(--trim);color:var(--red)}
@@ -148,10 +148,10 @@
 .tiles .work-label{display:block;padding-top:9px}
 .work-label strong{display:block;font:600 14px/1.45 var(--serif)}
 .work-label small,.work-date{display:block;color:var(--muted);font:11px/1.55 system-ui;letter-spacing:0;margin-top:2px}
-.reading-now{position:absolute;top:6px;left:6px;font-size:10px;padding:2px 6px;background:var(--red);color:white}
+.reading-now{position:absolute;top:6px;left:6px;font-size:10px;padding:2px 6px;background:var(--red);color:var(--on-accent,white)}
 .catalog-work [data-save]{
   position:absolute;right:6px;top:5px;width:29px;height:30px;display:grid;place-items:center;
-  background:#fffdf8ed;border:1px solid var(--rule);border-radius:2px;color:var(--muted)
+  background:var(--overlay,#fffdf8ed);border:1px solid var(--rule);border-radius:2px;color:var(--muted)
 }
 [data-save]:hover,[data-save][aria-pressed=true]{color:var(--red)}
 [data-save][aria-pressed=true] svg{fill:currentColor}

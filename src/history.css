@@ -1,7 +1,7 @@
 #history-bar:not([hidden]){
   position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:640;
   display:flex;align-items:center;max-width:calc(100% - 124px);white-space:nowrap;
-  background:#fffdf6f5;box-shadow:0 3px 12px #59421e24;border:1px solid var(--trim);
+  background:var(--overlay,#fffdf6f5);box-shadow:0 3px 12px #59421e24;border:1px solid var(--trim);
   border-radius:3px;font:14px/1.5 var(--serif)
 }
 .history-open{padding:10px 16px;min-width:0;display:flex;align-items:center;gap:12px}

@@ -1,12 +1,17 @@
-import { openPeriodIndex } from './period-index.js';
+import { createNotes } from './map/annotations.js?v=4';
+import { mapPlate } from './map/plates.js';
+import { stageAt,stageBand,previewPosition } from './timeline.js';
+import { workReading } from './work-reading.js';
+import { setupWorkPanel } from './work-panel.js';
+import { openPeriodIndex } from './period-index.js?v=2';
 import { yearLabel, yearRange } from './dates.js';
 import { openConnections } from './connections.js';
-import { arrangeCities } from './map/city-labels.js';
+import { arrangeCities } from './map/city-labels.js?v=2';
 import { chronology, nearbyStory, openHistory } from './history.js';
 import { createViewer } from './viewer.js';
 import { createCatalog } from './catalog.js';
-import { renderStudy, studyWork } from './study-views.js';
-import { openHall, openChapter, updateExhibition } from './exhibition.js?v=3';
+import { renderStudy, studyWork } from './study-views.js?v=2';
+import { openHall, openChapter, updateExhibition } from './exhibition.js?v=6';
 import { itinerary, createJourneyLayer, renderStops } from './map-journey.js';
 import { openProfile } from './profiles.js';
 import { createTerrainLayer } from './map/terrain.js';
@@ -52,7 +57,7 @@ function updatePeriodArrows(){
 }
 function positionPeriods(){
   const width=rail.clientWidth;
-  const count=Math.max(1,Math.min(rail.childElementCount,Math.floor(width/196)));
+  const count=Math.max(1,Math.min(rail.childElementCount,Math.floor(width/158)));
   rail.style.setProperty('--visible',count);
   const first=chronologicalEditions.indexOf(edition)-Math.floor((count-1)/2);
   rail.scrollTo({left:Math.max(0,first)*width/count,behavior:'instant'});
@@ -166,7 +171,8 @@ document.querySelector('.caption h1').textContent=heading;
 let exhibition=null, showMap=false;
 let studyState={};
 
-const map = L.map('map',{zoomControl:false, attributionControl:false,zoomSnap:0.1,
+// The atlas ResizeObserver owns resizing, including panel and breakpoint changes.
+const map = L.map('map',{trackResize:false,zoomControl:false, attributionControl:false,zoomSnap:0.1,
   minZoom:5.5,maxZoom:10, maxBounds:edition.bounds,maxBoundsViscosity:1});
 L.geoJSON(land,{interactive:false,color:'var(--map-coast)',weight:.9,fillColor:'var(--map-land)',fillOpacity:1}).addTo(map);
 createTerrainLayer(map,relief).addTo(map);
@@ -177,10 +183,7 @@ chart.style.pointerEvents='none';
 const grid={pane:'chart',color:'#594d34',opacity:.16,weight:.65,dashArray:'3 4',interactive:false};
 for(let lon=wide?-14:0;lon<=42;lon+=2)L.polyline([[28,lon],[62,lon]],grid).addTo(map);
 for(let lat=28;lat<=62;lat+=2)L.polyline([[lat,wide?-14:0],[lat,42]],grid).addTo(map);
-for(const [point,label,tilt] of edition.seas??(wide?[[[52.6,2.6],'Noordzee',-12],[[50.35,0.25],'Channel',-18]]:[[[43.2,8.95],'Mar Ligure',-16],[[44.2,13.65],'Mare Adriatico',35],[[41.9,10.95],'Mar Tirreno',12]])){
-  L.marker(point,{pane:'chart',interactive:false,keyboard:false,icon:L.divIcon({className:'sea',iconSize:[0,0],
-    html:'<i style="transform:translate(-50%,-50%) rotate('+tilt+'deg)">'+label+'</i>'})}).addTo(map);
-}
+const layoutNotes=createNotes(map,chart,edition.id);
 const paths={
   全部:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
   建筑:'M2 9l10-6 10 6H2Zm2 3h16M6 12v7m6-7v7m6-7v7M3 21h18',
@@ -189,6 +192,14 @@ const paths={
   陶绘:'M7 3h10M9 3v4q-9 3 0 13v1h6v-1q9-10 0-13V3M7 10h10M7 15h10M8 7Q1 4 6 13M16 7q7-3 2 6',
   版画:'M4 3h16v14H4zM4 21h16M8 13l8-6M12 14l5-4M7 9l4-3',
   素描:'M4 20l1-5L17 3l4 4-12 12zM14 6l4 4M12 21h9',
+  现成品:'M4 5h16l-2 14H6zM8 5a4 4 0 0 1 8 0',
+  拼贴:'M3 3h12v12H3zM9 9h12v12H9z',
+  观念艺术:'M9 18h6m-5 3h4M9 15a7 7 0 1 1 6 0z',
+  街头艺术:'M5 9h12v12H5zM7 9V6h8v3M10 6V3h4v3M17 4h2m1-2h1m-1 4h1M5 13h12',
+  公共艺术:'M3 21h18M12 21V8m-7 5 7-10 7 10z',
+  装置:'M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4m-9 4v10',
+  设计:'M4 3h16v18H4zM8 7h8M8 17l4-7 4 7z',
+  摄影:'M2 7h5l2-3h6l2 3h5v13H2zM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
   雕塑:'M7 21v-3h10v3zM9 18l1-3q-5-1-4-6l2-2Q8 2 13 2q5 0 5 5l-2 5v2l3 2-2 2M9 7l4 1 2-3',
   map:'M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16',
   tour:'M6 8a3 3 0 1 0-.01 0M18 22a3 3 0 1 0-.01 0M9 5h8a3.5 3.5 0 0 1 0 7H7a3.5 3.5 0 0 0 0 7h8',
@@ -217,7 +228,17 @@ let route = null;
 let current = byId(new URLSearchParams(location.search).get('work')) || byId(home);
 let kind='全部', period=-1, focus='', series=null, list=works;
 const bounds=L.latLngBounds(Object.values(cities));
+setupWorkPanel($('panel-grip'),resizeAtlas);
+const main=$('atlas').closest('main');
+function readingMap(){
+  return main.dataset.panel==='read'&&$('panel-grip').offsetHeight>0;
+}
 function fit(){
+  if(readingMap()){
+    map.setMinZoom(4);
+    map.setView(cities[current.city],Math.max(7,map.getZoom()),{animate:false});
+    return;
+  }
   const compact = map.getSize().x<600;
   const panorama=compact&&wide&&!route&&!historyStop;
   map.setMinZoom(4);
@@ -229,7 +250,13 @@ function fit(){
   else map.setMinZoom(Math.min(map.getZoom(),map.getBoundsZoom(bounds,false,[140,130])));
 }
 fit();
-const atlasSize=new ResizeObserver(()=>{map.invalidateSize();fit()});
+function resizeAtlas(){
+  map.invalidateSize({pan:false});
+  if(main.style.getPropertyValue('--drag-height'))return;
+  fit();
+  layoutCities();
+}
+const atlasSize=new ResizeObserver(resizeAtlas);
 atlasSize.observe($('atlas'));
 $('reset').onclick=fit;
 $('plus').onclick=()=>map.zoomIn();
@@ -250,14 +277,17 @@ function journey(name,items,start=items[0],tour=null,mapView=false){
   kind='全部';period=-1;series=items;list=items;focus=name;
   select(start,true);
 }
-const layoutCities=()=>arrangeCities(map,pins,$('atlas'));
+const layoutCities=()=>{
+  const obstacles=arrangeCities(map,pins,$('atlas'));
+  layoutNotes(obstacles);
+};
 map.on('moveend zoomend resize',layoutCities);
 const atlas=$('atlas');
 document.fonts.ready.then(()=>{if(atlas.isConnected)layoutCities()});
 function historyPlaces(){
   return [...new Set(entries.filter(e=>e.era===historyStop.era||e.index===historyStop.index-1).map(e=>e.work.city))];
 }
-function draw(){
+function draw(arriving){
   pins.clearLayers();
   const places=historyStop?historyPlaces():[...new Set(list.map(w=>w.city))];
   showJourney(comparison||route);
@@ -271,6 +301,23 @@ function draw(){
     const marker=L.marker(cities[city],{icon:L.divIcon({html,className:'pin',iconSize:[0,0]}),
       keyboard:false,zIndexOffset:active?500:0}).addTo(pins);
     const pin=marker.getElement().querySelector('button');
+    if(active&&arriving)pin.classList.add('arriving');
+    if(!series){
+      const {work,position,priority}=mapPlate(edition,city,items,current);
+      const plate=document.createElement('button');
+      plate.className='map-plate';
+      plate.hidden=true;
+      pin.dataset.priority=priority;
+      plate.title=city+' · '+work.title;
+      plate.setAttribute('aria-label','查看'+city+'的《'+work.title+'》');
+      const thumb=new Image();
+      thumb.alt='';
+      thumb.dataset.src=image(work);
+      thumb.style.objectPosition=position;
+      plate.append(thumb);
+      plate.onclick=()=>active?$('art').click():select(work);
+      pin.after(plate);
+    }
     pin.setAttribute('aria-label',city+' · '+items.length+' 件作品');
     if(historyStop&&!active){
       const target=entries.find(e=>e.index===historyStop.index-1&&e.work.city===city)||
@@ -282,9 +329,11 @@ function draw(){
 }
 function link(url,label){return '<a href="'+url+'" target="_blank" rel="noopener">'+label+' ↗</a>'}
 function attribution(w){
-  const cc=w.license.match(/^CC (BY(?:-SA)?) ([\d.]+)/);
-  const license=cc?link('https://creativecommons.org/licenses/'+cc[1].toLowerCase()+'/'+cc[2]+'/',w.license):w.license;
-  return link(w.photo,'Wikimedia Commons')+' · '+w.credit+' · '+license+' · 缩略图';
+  const cc=w.license.match(/^CC (BY(?:-SA)?) ([\d.]+)(?: ([a-z]{2}))?/);
+  const license=cc?link('https://creativecommons.org/licenses/'+cc[1].toLowerCase()+'/'+cc[2]+'/'+(cc[3]?cc[3]+'/':''),w.license)
+    :w.license==='FAL'?link('https://artlibre.org/licence/lal/en/',w.license)
+    :w.license==='CC0'?link('https://creativecommons.org/publicdomain/zero/1.0/',w.license):w.license;
+  return link(w.photo,w.photoLabel||'Wikimedia Commons')+' · '+w.credit+' · '+license+' · 缩略图';
 }
 const position = i => i / Math.max(1,list.length-1);
 function renderYears(){
@@ -301,31 +350,69 @@ preview.id='preview';
 preview.hidden=true;
 preview.setAttribute('aria-hidden','true');
 $('time').parentNode.append(preview);
-$('time').addEventListener('pointermove',event=>{
-  if(event.pointerType==='touch'||list.length<2)return;
-  const rect=$('time').getBoundingClientRect();
-  const ratio=Math.max(0,Math.min(1,(event.clientX-rect.left-5)/(rect.width-10)));
-  const i=Math.round(ratio*(list.length-1));
+const time=$('time');
+let touching=false;
+function showPreview(i){
+  if(list.length<2)return;
   const item=studyWork(exhibition,list[i]);
-  const key=(historyStop?'history:':'')+image(item);
-  preview.hidden=false;
+  const stage=stageAt(periods,list[i].year);
+  const key=[historyStop?'history':'work',i,list.length,image(item),item.title].join(':');
   if(preview.dataset.id!==key){
     preview.dataset.id=key;
-    preview.innerHTML=`<img src="${image(item)}" alt=""><div><small>${item.date} · ${item.city}</small><strong>${historyStop?entries[i].title:item.title}</strong><br>${historyStop?item.title:item.artist}</div>`;
+    preview.innerHTML=`<img src="${image(item)}" alt=""><div>
+      <small>${periods[stage]?.[0]||''} · ${i+1} / ${list.length}</small>
+      <strong>${historyStop?entries[i].title:item.title}</strong>
+      <span>${item.date} · ${item.city}</span>
+      <span class="preview-by">${historyStop?item.title:item.artist}</span></div>`;
   }
-  preview.style.left=Math.max(10,Math.min(rect.width-preview.offsetWidth/2+24,
-    position(i)*(rect.width-10)+5))+'px';
-});
-$('time').onpointerleave=()=>preview.hidden=true;
-function workDescription(w){
+  preview.hidden=false;
+  const pos=previewPosition(i,list.length,time.getBoundingClientRect(),preview.offsetWidth,innerWidth);
+  preview.style.left=pos.left+'px';
+  preview.style.setProperty('--pointer',pos.offset+'px');
+}
+time.onpointerdown=e=>{
+  touching=e.pointerType==='touch';
+  if(touching)showPreview(+time.value);
+};
+time.onpointermove=e=>{
+  if(e.pointerType==='touch')return;
+  const rect=time.getBoundingClientRect();
+  const ratio=Math.max(0,Math.min(1,(e.clientX-rect.left-5)/(rect.width-10)));
+  showPreview(Math.round(ratio*(list.length-1)));
+};
+time.onpointerup=time.onpointercancel=time.onblur=()=>{
+  touching=false;
+  preview.hidden=true;
+};
+time.onpointerleave=()=>{if(!touching)preview.hidden=true};
+time.onkeydown=e=>{if(e.key==='Escape')preview.hidden=true};
+function renderStage(index){
+  const band=(!series||historyStop)&&stageBand(periods,list,index);
+  const marks=$('marks');
+  marks.classList.toggle('has-stage',!!band);
+  if(!band)return;
+  marks.style.setProperty('--start',band.left+'%');
+  marks.style.setProperty('--end',band.right+'%');
+  $('periods').children[band.stage+1]?.setAttribute('aria-current','step');
+}
+function workDescription(w,fold=false,shownHistory){
+  const parts=workReading(w,shownHistory);
   return `<div class="reading">
     <p>${w.note}</p>${w.detail?`<p>${w.detail}</p>`:''}
+    ${parts.length?`<details class="more-reading">
+      <summary><span>更多解读</span><span>收起解读</span></summary>
+      ${parts.map(([title,text,url,source])=>`<section>
+        <h3>${title}</h3><p>${text}</p>
+        ${url?link(url,source):''}
+      </section>`).join('')}
+    </details>`:''}
   </div>
+  ${fold?'<details class="work-info"><summary>地点与馆藏</summary>':''}
   <div class="location">
     ${w.context?'<label>地图关联</label>'+w.city+' · '+w.context+'<br>':''}
     ${origins[w.id]?'<label>原址或委托</label>'+origins[w.id]+'<br>':''}
     <label>现藏或原址</label>${w.place}
-  </div>`;
+  </div>${fold?'</details>':''}`;
 }
 function chapterLabel(delta,index){
   if(!exhibition?.story)return '';
@@ -368,8 +455,8 @@ async function changePlate(art,plate,direction){
   previous.classList.add('outgoing');
   previous.setAttribute('aria-hidden','true');
   art.append(next);
-  const shift=direction*Math.min(22,art.clientWidth*.06);
-  const timing={duration:230,easing:'cubic-bezier(.22,.7,.28,1)'};
+  const shift=direction*Math.min(12,art.clientWidth*.04);
+  const timing={duration:220,easing:'cubic-bezier(.22,.7,.28,1)'};
   previous.animate([{opacity:1},{opacity:0,transform:`translateX(${-shift}px)`}],timing)
     .onfinish=()=>previous.remove();
   next.animate([{opacity:0,transform:`translateX(${shift}px)`},{opacity:1,transform:'none'}],timing);
@@ -382,6 +469,7 @@ function select(w,reset=false,keepViewer=false){
     $('panel').close();
   }
   const previousIndex=list.indexOf(current);
+  const arriving=reset||current.city!==w.city;
   if(w!==current)studyState={};
   current=w;
   const index=list.indexOf(w);
@@ -401,9 +489,11 @@ function select(w,reset=false,keepViewer=false){
   else if(exhibition&&showMap)url.searchParams.set('view','map');
   else url.searchParams.delete('view');
   history.replaceState(null,'',url);
-  if(reset)fit();
-  else map.panInside(cities[w.city],{padding:route?[72,66]:[110,72],paddingBottomRight:route?[72,66]:[100,historyStop?94:78],animate:false});
-  draw();
+  main.classList.toggle('work-panel',!series);
+  if(reset||readingMap())fit();
+  else map.panInside(cities[w.city],{padding:route?[72,66]:[110,72],paddingBottomRight:route?[72,66]:[100,historyStop?94:78],
+    animate:!matchMedia('(prefers-reduced-motion: reduce)').matches,duration:.28});
+  draw(arriving);
   $('kinds').innerHTML=modes.map(k=>'<button aria-pressed="'+(k===kind)+'">'+icon(k)+k+'</button>').join('');
   $('summary').textContent=focus || (period>=0?periods[period][3]:new Set(list.map(x=>x.city)).size+(usePlaces?' 处地点　·　':' 座城市　·　')+list.length+' 件作品');
   $('periods').innerHTML=[['全时期'],...periods].map(([name,a,b,description],i)=>
@@ -434,14 +524,16 @@ function select(w,reset=false,keepViewer=false){
   const fullStage=['perspective','dialogue'].includes(study?.view);
   const plate=studyWork(exhibition,w);
   if(exhibition&&!route)$('summary').textContent=w.city;
-  $('year').textContent=yearLabel(w.year,true);
+  $('year').innerHTML='<span>'+yearLabel(w.year,true)+'</span><small>'+(historyStop?'按站点':series?'按顺序':'按作品')+'</small>';
   $('year').setAttribute('aria-label',yearLabel(w.year)+'年，浏览跨篇时间线');
   $('time').max=list.length-1;
   $('time').value=index;
   $('time').disabled=list.length<2;
-  $('time').setAttribute('aria-valuetext',w.date+' '+plate.title);
+  time.setAttribute('aria-label',historyStop?'按史话站点浏览':series?'按选集顺序浏览':'按作品浏览，刻度等距，年代间隔不等');
+  time.setAttribute('aria-valuetext',[periods[stageAt(periods,w.year)]?.[0],w.date,plate.title,(index+1)+' / '+list.length].join(' '));
   $('time').style.setProperty('--progress',100*index/Math.max(1,list.length-1)+'%');
   $('marks').innerHTML=list.map((x,i)=>'<i class="'+(i<=index?'past':'')+'"></i>').join('');
+  renderStage(index);
   const start=Math.max(0,Math.min(index-3,list.length-7));
   $('strip').innerHTML=list.slice(start,start+7).map(x=>studyWork(exhibition,x)).map(x=>`<button data-id="${x.id}" title="${x.date} · ${x.title}" aria-current="${x.id===w.id}"><img src="${image(x)}" alt="${x.title}"></button>`).join('');
   renderYears();
@@ -466,7 +558,7 @@ function select(w,reset=false,keepViewer=false){
   card.insertAdjacentHTML('beforeend',`
     <div class="copy">
       <div class="work-heading">
-        <div class="meta">${w.kind}　/　${w.date}　/　<button id="city">${w.city} ↗</button><em>№　${String(index+1).padStart(2,"0")} / ${list.length}</em></div>
+        <div class="meta"><span>${w.kind}</span><time>${w.date}</time><button id="city">${w.city} ↗</button><em>№　${String(index+1).padStart(2,"0")} / ${list.length}</em></div>
         <h2>${plate.title}</h2>
         <div id="artist">${artists(w).map(a=>'<button>'+a+' ↗</button>').join(' · ')}${w.artist.includes('及')?' 及'+w.artist.split('及')[1]:''}</div>
       </div>
@@ -479,7 +571,7 @@ function select(w,reset=false,keepViewer=false){
         ${!entries[index+1]&&following?`<a class="continue-history" href="?chapter=${following.id}&view=history">下一篇 · ${following.heading} →</a>`:''}
       </section>`:''}
       <div class="study-notes"></div>
-      ${workDescription(w)}
+      ${workDescription(w,!series,historyStop?.text)}
       ${localStory?`<button id="local-story"><time>${yearLabel(localStory.work.year)} · ${w.city}史话</time>${localStory.title} →</button>`:''}
       <div class="actions"><button id="compare">${icon("compare")}对照欣赏</button><button id="connections">作品关系 ↗</button>${link(w.source,'作品资料')}</div>
       <div class="credits">${attribution(plate)}</div>
@@ -521,7 +613,7 @@ function renderHistory(w){
   bar.replaceChildren();
   if(bar.hidden)return;
   if(!historyStop){
-    const era=periods.findIndex(([,a,b])=>w.year>=a&&w.year<=b);
+    const era=stageAt(periods,w.year);
     bar.innerHTML=`<button class="history-open"><b>城市史话</b> ${chapters[era][1]}　→</button>`;
   }else{
     const previous=entries[historyStop.index-1]?.work;
@@ -608,7 +700,7 @@ function startTour(tour,resume){
   journey(tour.title,tour.items,start,tour);
   if(tour.story&&!resume)chapter(false);
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-    document.querySelector('main').animate([{opacity:.35},{opacity:1}],{duration:420});
+    document.querySelector('main').animate([{opacity:.35},{opacity:1}],{duration:280});
   }
 }
 $('panel').onclick=e=>{if(e.target===$('panel'))$('panel').close()};
@@ -622,7 +714,12 @@ $('periods').onclick=e=>{
   else select(entries.find(e=>e.era===i).work,true);
 };
 $('home').onclick=()=>{current=byId(home);filter('全部',-1)};
-$('time').oninput=e=>select(list[e.target.value]);
+time.oninput=()=>{
+  const i=+time.value;
+  const previewing=touching||!preview.hidden||time.matches(':focus-visible');
+  select(list[i]);
+  if(previewing)showPreview(i);
+};
 function enableSwipe(art,turn){
   let start;
   art.addEventListener('touchstart',e=>{
@@ -688,6 +785,7 @@ return {
     atlasSize.disconnect();
     timeSize.disconnect();
     document.removeEventListener('keydown',onKey);
+    map.off('moveend zoomend resize',layoutCities);
     map.remove();
   }
 };

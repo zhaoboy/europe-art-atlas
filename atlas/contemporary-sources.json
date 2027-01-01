@@ -1,0 +1,583 @@
+[
+  {
+    "id": 1601,
+    "reference": "https://en.wikipedia.org/wiki/Louvre_Pyramid",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/View_of_the_Louvre_Palace_from_inside_of_the_Louvre_Pyramid.jpg/1280px-View_of_the_Louvre_Palace_from_inside_of_the_Louvre_Pyramid.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:View_of_the_Louvre_Palace_from_inside_of_the_Louvre_Pyramid.jpg",
+    "credit": "Babyaimeesmom",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "c782af52e51d826f169f652ee994c55a22b2e4db32050153f70fa53feb83c41b"
+  },
+  {
+    "id": 1602,
+    "reference": "https://en.wikipedia.org/wiki/The_Physical_Impossibility_of_Death_in_the_Mind_of_Someone_Living",
+    "download": "https://upload.wikimedia.org/wikipedia/en/3/38/Hirst-Shark.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Hirst-Shark.jpg",
+    "credit": "达明·赫斯特",
+    "offered": [],
+    "sha256": "4e39d0a50edef98d8b6296f0fdd546f56ca67d620c95ffe4c3b2cb12604a026b",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1603,
+    "reference": "https://www.artangel.org.uk/project/house/",
+    "download": "https://media.artangel.org.uk/images/1993h_28_jd_cbc690ab.width-800.jpg",
+    "photo": "https://www.artangel.org.uk/project/house/",
+    "credit": "John Davies · Artangel",
+    "offered": [],
+    "sha256": "dd5ff2469de62e27a29c15f73a87b2194dd83c49ea843047685470de21baf8fb",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1604,
+    "reference": "https://en.wikipedia.org/wiki/Wrapped_Reichstag",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Reichstagchristo010.jpg/1280px-Reichstagchristo010.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Reichstagchristo010.jpg",
+    "credit": "dontworry",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "sha256": "783b49400d33cbcf3349952018d489ba7b9f163337726ba5b53a167475b1a16c"
+  },
+  {
+    "id": 1605,
+    "reference": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/1280px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg",
+    "credit": "Naotake Murayama",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "sha256": "2076ff9af9a218a7a8213cdd99a545b2ab771679ebd192af803628c874c5074b"
+  },
+  {
+    "id": 1606,
+    "reference": "https://en.wikipedia.org/wiki/Maman_(sculpture)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Maman_de_Louise_Bourgeois_-_Bilbao.jpg/1280px-Maman_de_Louise_Bourgeois_-_Bilbao.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Maman_de_Louise_Bourgeois_-_Bilbao.jpg",
+    "credit": "Didier Descouens",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "04df265c9b38a93debbac70039b8e48acecfc11792c6a7f5b03b1c118c00d1f4"
+  },
+  {
+    "id": 1607,
+    "reference": "https://en.wikipedia.org/wiki/The_Weather_Project",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tate.modern.weather.project.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Tate.modern.weather.project.jpg",
+    "credit": "Michael Reeve",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "sha256": "408e08db53e75ef109b75ebd3a28d8519eba3551cbcd905879c5da8e1417e890"
+  },
+  {
+    "id": 1608,
+    "reference": "https://en.wikipedia.org/wiki/Memorial_to_the_Murdered_Jews_of_Europe",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Memorial_to_the_Murdered_Jews_of_Europeabove.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Memorial_to_the_Murdered_Jews_of_Europeabove.jpg",
+    "credit": "Alexander Blum",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "501a182ee92db79778b37c36170eaaceaf550a611aef232e760f2a790dbc77d7"
+  },
+  {
+    "id": 1609,
+    "reference": "https://en.wikipedia.org/wiki/Shibboleth_(artwork)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Shibboleth_Tate_Modern.jpg/1280px-Shibboleth_Tate_Modern.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Shibboleth_Tate_Modern.jpg",
+    "credit": "Nuno Nogueira (Nmnogueira at English Wikipedia)",
+    "offered": [
+      "CC BY-SA 2.5"
+    ],
+    "sha256": "3af3c77e3e80cc291664e1cf22f1227e309c0fa286c21f70ed139549c90cf338"
+  },
+  {
+    "id": 1610,
+    "reference": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Ai_Weiwei%27s_Sunflower_Seeds%2C_Tate_Modern.jpg/1280px-Ai_Weiwei%27s_Sunflower_Seeds%2C_Tate_Modern.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ai_Weiwei%27s_Sunflower_Seeds%2C_Tate_Modern.jpg",
+    "credit": "Photograph by Mike Peel (www.mikepeel.net).",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "cff1072245d385afbd6dca7e8330fa14ee89100ce62dad0713f4b5438f878a68"
+  },
+  {
+    "id": 1611,
+    "reference": "https://en.wikipedia.org/wiki/The_Floating_Piers",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/The_Floating_Piers_from_Rocca_di_Monte_Isola_-_P1000799_straighten.jpg/1280px-The_Floating_Piers_from_Rocca_di_Monte_Isola_-_P1000799_straighten.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Floating_Piers_from_Rocca_di_Monte_Isola_-_P1000799_straighten.jpg",
+    "credit": "NewtonCourt",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "eb2fb9951d887d6c53ce16ea21e854e25173a86d8fd25f158252bbb8400bd744"
+  },
+  {
+    "id": 1612,
+    "reference": "https://www.archdaily.com/969161/larc-de-triomphes-wrapped-intervention-through-the-lens-of-jared-chulski",
+    "download": "https://images.adsttc.com/media/images/6151/610e/f91c/81a0/9d00/0162/large_jpg/Arc_de_Triomphe_-_Christo_Jeanne-Claude_-_Jared_Chulski_-_Editorial_52.jpg",
+    "photo": "https://www.archdaily.com/969161/larc-de-triomphes-wrapped-intervention-through-the-lens-of-jared-chulski",
+    "credit": "Jared Chulski",
+    "offered": [],
+    "sha256": "6f18eea235f295dd0c76211f7057134c01c970b0d518757a85f804f390498f4f",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1613,
+    "reference": "https://www.serpentinegalleries.org/whats-on/serpentine-pavilion-2025-by-marina-tabassum/",
+    "download": "https://images.adsttc.com/media/images/683e/c215/c985/fd01/8a4f/91dc/large_jpg/first-look-at-the-2025-serpentine-pavilion-designed-by-marina-tabassum_3.jpg",
+    "photo": "https://www.archdaily.com/1030786/first-look-at-the-2025-serpentine-pavilion-designed-by-marina-tabassum",
+    "credit": "Iwan Baan · Courtesy of Serpentine",
+    "offered": [],
+    "sha256": "eab933ac25883623c292e7118f0ff90a7334182fdb25f9bfe8d4adf698334863",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1614,
+    "reference": "https://en.wikipedia.org/wiki/My_Bed",
+    "download": "https://upload.wikimedia.org/wikipedia/en/9/9d/Emin-My-Bed.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Emin-My-Bed.jpg",
+    "credit": "特蕾西·艾敏",
+    "offered": [],
+    "sha256": "41ca3fdd950964b370aa325f4b0321761bbfcf02469f2dbea8f964417a13b92b",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1615,
+    "reference": "https://en.wikipedia.org/wiki/Everyone_I_Have_Ever_Slept_With_1963%E2%80%931995",
+    "download": "https://upload.wikimedia.org/wikipedia/en/b/b9/Emin-Tent-Exterior.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Emin-Tent-Exterior.jpg",
+    "credit": "特蕾西·艾敏",
+    "offered": [],
+    "sha256": "ab6ae784ad9d038ba05b2b590e1222264f96a7a468a4f5068f4895040dc85f64",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1616,
+    "reference": "https://en.wikipedia.org/wiki/For_the_Love_of_God",
+    "download": "https://upload.wikimedia.org/wikipedia/en/6/6d/Hirst-Love-Of-God.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Hirst-Love-Of-God.jpg",
+    "credit": "达明·赫斯特",
+    "offered": [],
+    "sha256": "04dfe150c7a29cbf8339a3a6c8ec4d205b8b05e441dce4889354e7075eac2e7e",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1619,
+    "reference": "https://en.wikipedia.org/wiki/Angel_of_the_North",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Angel_of_the_North_2010.jpg/1280px-Angel_of_the_North_2010.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Angel_of_the_North_2010.jpg",
+    "credit": "saw2th",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "7db092b50ec497ae047eca7952e50145d6c1a3b781c19cc532e8ffb8495b3f34"
+  },
+  {
+    "id": 1620,
+    "reference": "https://en.wikipedia.org/wiki/Another_Place_(sculpture)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Another_Place3_edit2.jpg/1280px-Another_Place3_edit2.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Another_Place3_edit2.jpg",
+    "credit": "Chris Howells",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "sha256": "cde3c03a9fba6e21b2a024a77948ff81b80ded3ac28c0c7a50634325b0f99874"
+  },
+  {
+    "id": 1621,
+    "reference": "https://en.wikipedia.org/wiki/Event_Horizon_(sculpture)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Event_horizon_sculpture.jpg/1280px-Event_horizon_sculpture.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Event_horizon_sculpture.jpg",
+    "credit": "TomHannen",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "63d1685665d694d60ae4d070f97d0d97b494bd2990a058e0517047206e6c605a"
+  },
+  {
+    "id": 1622,
+    "reference": "https://en.wikipedia.org/wiki/Quantum_Cloud",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Antony_Gormley_Quantum_Cloud_2000.jpg/1280px-Antony_Gormley_Quantum_Cloud_2000.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Antony_Gormley_Quantum_Cloud_2000.jpg",
+    "credit": "Andy Roberts from East London, England",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "sha256": "b3a62a455ea5dd0623caddd05c0687af415604d28ea1e65f9788f4d1583f495a"
+  },
+  {
+    "id": 1624,
+    "reference": "https://en.wikipedia.org/wiki/Girl_with_Balloon",
+    "download": "https://upload.wikimedia.org/wikipedia/en/7/77/Girl_with_balloon.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Girl_with_balloon.jpg",
+    "credit": "班克斯",
+    "offered": [],
+    "sha256": "4c4b7d28e3c128342ff3cdfee8af381105b1d4c4e1171184d816424d05f196cd",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1625,
+    "reference": "https://en.wikipedia.org/wiki/Love_is_in_the_Bin",
+    "download": "https://upload.wikimedia.org/wikipedia/en/f/fe/Love_is_in_the_Bin.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Love_is_in_the_Bin.jpg",
+    "credit": "班克斯",
+    "offered": [],
+    "sha256": "44d70897af2df4c020248f79c6bb098d963c96ba34d60e559164608cc13e6f73",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1626,
+    "reference": "https://en.wikipedia.org/wiki/Dismaland",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Dismaland_-_Dismal_Castle_and_Police_vehicle_%28stranded%29_-_geograph.org.uk_-_4679411.jpg/1280px-Dismaland_-_Dismal_Castle_and_Police_vehicle_%28stranded%29_-_geograph.org.uk_-_4679411.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Dismaland_-_Dismal_Castle_and_Police_vehicle_%28stranded%29_-_geograph.org.uk_-_4679411.jpg",
+    "credit": "Rob Farrow",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "233d2400bf96a42ee1f6bf018d3f2bfb7b103dbe13f1574baf81bad341b48640"
+  },
+  {
+    "id": 1630,
+    "reference": "https://en.wikipedia.org/wiki/ArcelorMittal_Orbit",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/ArcelorMittal_Orbit_at_night.jpg/1280px-ArcelorMittal_Orbit_at_night.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:ArcelorMittal_Orbit_at_night.jpg",
+    "credit": "you_only_live_twice from Lighthorne Heath, England",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "bafec76f54d66d6eea4e4c4ebc8e772276edd05dfe4725565c39231f4219e9be"
+  },
+  {
+    "id": 1632,
+    "reference": "https://en.wikipedia.org/wiki/Sky_Mirror",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Sky_Mirror%2C_Nottingham_Playhouse_-_geograph.org.uk_-_4326405.jpg/1280px-Sky_Mirror%2C_Nottingham_Playhouse_-_geograph.org.uk_-_4326405.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Sky_Mirror%2C_Nottingham_Playhouse_-_geograph.org.uk_-_4326405.jpg",
+    "credit": "Peter Barr",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "a3e264e17e8bd16334a7703c421c50feff7ffac6dc278a5cd53ff26e94df5cba"
+  },
+  {
+    "id": 1633,
+    "reference": "https://en.wikipedia.org/wiki/The_Kelpies",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Kelpies_at_The_Helix_in_Falkirk%2C_Scotland%2C_June_2014.jpg/1280px-The_Kelpies_at_The_Helix_in_Falkirk%2C_Scotland%2C_June_2014.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Kelpies_at_The_Helix_in_Falkirk%2C_Scotland%2C_June_2014.jpg",
+    "credit": "Steven Straiton",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "sha256": "3bc7f9bf1831d0280bf55ee63163cdc12a2a1edbace1fca1bf9e7a26bb80dda2"
+  },
+  {
+    "id": 1636,
+    "reference": "https://en.wikipedia.org/wiki/Stolperstein",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/K%C3%B6ln-Stolperstein-Rathaus-024.jpg/1280px-K%C3%B6ln-Stolperstein-Rathaus-024.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln-Stolperstein-Rathaus-024.jpg",
+    "credit": "Horsch, Willy",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "sha256": "8a2220fe0bd4bdd49aac57ee883c3530bba1e3eafc160594c496abd9156a9949"
+  },
+  {
+    "id": 1637,
+    "reference": "https://en.wikipedia.org/wiki/Judenplatz_Holocaust_Memorial",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Wien_-_Holocaust-Mahnmal_%282%29.JPG/1280px-Wien_-_Holocaust-Mahnmal_%282%29.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Wien_-_Holocaust-Mahnmal_%282%29.JPG",
+    "credit": "C.Stadler/Bwag",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "a7ea639dd5c405b0b34653a985026008dff0dcecdbda26036ed84c52b39b849b"
+  },
+  {
+    "id": 1639,
+    "reference": "https://en.wikipedia.org/wiki/Jewish_Museum_Berlin",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Berlin_J%C3%BCdisches_Museum_und_der_Libeskind-Bau_%28cropped%29.jpg/1280px-Berlin_J%C3%BCdisches_Museum_und_der_Libeskind-Bau_%28cropped%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Berlin_J%C3%BCdisches_Museum_und_der_Libeskind-Bau_%28cropped%29.jpg",
+    "credit": "Marek Śliwecki",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "30d3d5adeee21d3ba75b39641a275345cb501b4b49b266d8e7de2d8efa74a06a"
+  },
+  {
+    "id": 1640,
+    "reference": "https://en.wikipedia.org/wiki/Reichstag_dome",
+    "download": "https://upload.wikimedia.org/wikipedia/en/d/d8/Reichstag_Dome_2019.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Reichstag_Dome_2019.jpg",
+    "credit": "诺曼·福斯特",
+    "offered": [],
+    "sha256": "4a6cecf0b3ce310a5285a5e857c180dd0cfab29a649af769f2a15a22d5ed27f6",
+    "rightsStatus": "未核实开放许可",
+    "conversion": "JPEG · 保持原比例，长边不超过 2200 像素"
+  },
+  {
+    "id": 1641,
+    "reference": "https://en.wikipedia.org/wiki/Dancing_House",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Tanzendes_Haus_2023.jpg/1280px-Tanzendes_Haus_2023.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Tanzendes_Haus_2023.jpg",
+    "credit": "Danny Alexander Lettkemann, Architekt",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "028db3a97a87a13fee0d42bf62c8fbeead5fb342c6d7c50ecfa1906ec2c68ada"
+  },
+  {
+    "id": 1642,
+    "reference": "https://en.wikipedia.org/wiki/The_Gherkin",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/30_St_Mary_Axe%2C_%27Gherkin%27.JPG/1280px-30_St_Mary_Axe%2C_%27Gherkin%27.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe%2C_%27Gherkin%27.JPG",
+    "credit": "Paste at English Wikipedia",
+    "offered": [
+      "Public domain"
+    ],
+    "sha256": "56300ce8f113e6619c921ee67e381c3953e920b83c197cefc8db355f4b5b1a21"
+  },
+  {
+    "id": 1643,
+    "reference": "https://en.wikipedia.org/wiki/The_Shard",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/The_Shard_at_sunset_2017_%28cropped%29.jpg/1280px-The_Shard_at_sunset_2017_%28cropped%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Shard_at_sunset_2017_%28cropped%29.jpg",
+    "credit": "Colin",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "45aa6cbf27445983a285f921bdb9d4d6dfc2f4dd8dbc7c2e372484ff028c8cf6",
+    "conversion": "JPEG · 保持原比例，长边不超过 2200 像素"
+  },
+  {
+    "id": 1644,
+    "reference": "https://en.wikipedia.org/wiki/London_Aquatics_Centre",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/London%2C_England_%2815513446165%29.jpg/1280px-London%2C_England_%2815513446165%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:London%2C_England_%2815513446165%29.jpg",
+    "credit": "Rick Ligthelm from Rotterdam, The Netherlands",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "sha256": "4173ba1ece12c2b62a0340a8578598dfa762d61d7bbb381474f161e52afbc043"
+  },
+  {
+    "id": 1645,
+    "reference": "https://en.wikipedia.org/wiki/MAXXI",
+    "download": "https://upload.wikimedia.org/wikipedia/en/9/9b/MAXXI_%2827483747665%29.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:MAXXI_%2827483747665%29.jpg",
+    "credit": "扎哈·哈迪德",
+    "offered": [],
+    "sha256": "9ce1f98874d45c4aa5c4680b36524ee4b2c7eb21eaab0dff6ccf5a35b0a18528",
+    "rightsStatus": "未核实开放许可",
+    "conversion": "JPEG · 保持原比例，长边不超过 2200 像素"
+  },
+  {
+    "id": 1646,
+    "reference": "https://en.wikipedia.org/wiki/Vitra_Fire_Station",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Baden-W%C3%BCrttemberg_Weil_am_Rhein_Vitra_Fire_station_01.jpg/1280px-Baden-W%C3%BCrttemberg_Weil_am_Rhein_Vitra_Fire_station_01.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Baden-W%C3%BCrttemberg_Weil_am_Rhein_Vitra_Fire_station_01.jpg",
+    "credit": "Calips",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "sha256": "731cd62cc520936f0667649a1711fd76c9678cdf916edeb02162ec679ff00656"
+  },
+  {
+    "id": 1647,
+    "reference": "https://en.wikipedia.org/wiki/Kunsthaus_Graz",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Graz_Kunsthaus_vom_Schlossberg_20061126.jpg/1280px-Graz_Kunsthaus_vom_Schlossberg_20061126.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Graz_Kunsthaus_vom_Schlossberg_20061126.jpg",
+    "credit": "Marion Schneider & Christoph Aistleitner",
+    "offered": [
+      "CC BY-SA 2.5"
+    ],
+    "sha256": "aa9745376dae1d0a7033eb72ac45baf6ff9ee245b1fd28250a983aad257e08e6"
+  },
+  {
+    "id": 1648,
+    "reference": "https://en.wikipedia.org/wiki/Turning_Torso",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Turning_Torso2.jpg/1280px-Turning_Torso2.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Turning_Torso2.jpg",
+    "credit": "Amjad Sheikh",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "b9bfdd15302725cdd944f058fb5a3171855009915524cb69aa0a5551a8046cf1",
+    "conversion": "JPEG · 保持原比例，长边不超过 2200 像素"
+  },
+  {
+    "id": 1649,
+    "reference": "https://en.wikipedia.org/wiki/Harpa_(concert_hall)",
+    "download": "https://upload.wikimedia.org/wikipedia/en/d/df/Harpa_Concert_Hall%2C_Reykjavik.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Harpa_Concert_Hall%2C_Reykjavik.jpg",
+    "credit": "亨宁·拉森建筑事务所、巴特里德建筑事务所、奥拉维尔·埃利亚松",
+    "offered": [],
+    "sha256": "4253b253b46878b8553555f137f93d97a75a51c7ec8aa005505265a8fae63642",
+    "rightsStatus": "未核实开放许可",
+    "conversion": "JPEG · 保持原比例，长边不超过 2200 像素"
+  },
+  {
+    "id": 1650,
+    "reference": "https://en.wikipedia.org/wiki/Oslo_Opera_House",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Oslo_Opera_House_-_2025.jpg/1280px-Oslo_Opera_House_-_2025.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_-_2025.jpg",
+    "credit": "Pierre Blaché",
+    "offered": [
+      "CC0"
+    ],
+    "sha256": "02be5c59fbe5f24191facb1886a6cb08d28877e2cc7c0005a1cc756f7c2d881a"
+  },
+  {
+    "id": 1651,
+    "reference": "https://en.wikipedia.org/wiki/Elbphilharmonie",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Elbphilharmonie_2025.jpg/1280px-Elbphilharmonie_2025.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie_2025.jpg",
+    "credit": "Evgenii Salganik",
+    "offered": [
+      "CC BY 4.0"
+    ],
+    "sha256": "fdb61745d5a0470c07b2c22a78230106980d2fef2fc4f56e6d180361a8697c6b"
+  },
+  {
+    "id": 1652,
+    "reference": "https://en.wikipedia.org/wiki/Tate_Modern",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Tate_Modern_-_Bankside_Power_Station.jpg/1280px-Tate_Modern_-_Bankside_Power_Station.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Tate_Modern_-_Bankside_Power_Station.jpg",
+    "credit": "Acabashi",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "2ddd123546775aba9c11715908d62b9b08891bbb7dbe60d2c2a822919c6d24d1"
+  },
+  {
+    "id": 1653,
+    "reference": "https://en.wikipedia.org/wiki/Fondation_Louis_Vuitton",
+    "download": "https://upload.wikimedia.org/wikipedia/en/0/03/Fondation_Louis_Vuitton_-_Paris_%2850569906682%29.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Fondation_Louis_Vuitton_-_Paris_%2850569906682%29.jpg",
+    "credit": "弗兰克·盖里",
+    "offered": [],
+    "sha256": "d7255569f5955a555cd062d5f4d28880e898bb7fcaef4dc23bca5ce3f0c2e586",
+    "rightsStatus": "未核实开放许可",
+    "conversion": "JPEG · 保持原比例，长边不超过 2200 像素"
+  },
+  {
+    "id": 1654,
+    "reference": "https://en.wikipedia.org/wiki/Metropol_Parasol",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Metropolparasolnov2011001.jpg/1280px-Metropolparasolnov2011001.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Metropolparasolnov2011001.jpg",
+    "credit": "Anual",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "sha256": "d340607bbc305bbba493772d888cfacdaee0ac731880fd0cd0db478b197f4de9"
+  },
+  {
+    "id": 1657,
+    "reference": "https://www.tate.org.uk/art/artworks/ofili-no-woman-no-cry-t07502",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_6uJxNpD.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/ofili-no-woman-no-cry-t07502",
+    "credit": "克里斯·奥菲利 · Tate · T07502",
+    "offered": [],
+    "sha256": "c2a657ffd03925e21d51abf6f4bf22b626cbd8079dddaeb96773ae77bc967ab6",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1658,
+    "reference": "https://www.tate.org.uk/art/artworks/hirst-away-from-the-flock-ar00499",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_rGuIdLY.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/hirst-away-from-the-flock-ar00499",
+    "credit": "达明·赫斯特 · Tate · AR00499",
+    "offered": [],
+    "sha256": "b4c2b22e3ead37587a2748d73098e71e69cc37343b99d032c150ac28bf2eee0d",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1659,
+    "reference": "https://www.tate.org.uk/art/artworks/emin-hate-and-power-can-be-a-terrible-thing-t11891",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_wk95c7p.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/emin-hate-and-power-can-be-a-terrible-thing-t11891",
+    "credit": "特蕾西·艾敏 · Tate · T11891",
+    "offered": [],
+    "sha256": "8fac2820316b748a1db5ebedb9382f5ae07e12283896be1600f24ba3d91f6ca6",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1660,
+    "reference": "https://en.wikipedia.org/wiki/Verity_(statue)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Verity_Both_Sides.jpg/1280px-Verity_Both_Sides.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Verity_Both_Sides.jpg",
+    "credit": "Pepperdom / Ian Capper",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "sha256": "9aec4ae317bee91f588acc7846b5179ce586c963faaa4f301f4dd92b38626b95"
+  },
+  {
+    "id": 1664,
+    "reference": "https://www.tate.org.uk/art/artworks/shonibare-the-swing-after-fragonard-t07952",
+    "download": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_6Apm1xk.jpg",
+    "photo": "https://www.tate.org.uk/art/artworks/shonibare-the-swing-after-fragonard-t07952",
+    "credit": "因卡·修尼巴雷 · Tate · T07952",
+    "offered": [],
+    "sha256": "94006da2b9460f588140b0fa18cc2c034427224dbf00ebee5d4468b61a4a6d22",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1669,
+    "reference": "https://en.wikipedia.org/wiki/My_God,_Help_Me_to_Survive_This_Deadly_Love",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Bundesarchiv_B_145_Bild-F088809-0038%2C_Berlin%2C_East_Side_Gallery.jpg/1280px-Bundesarchiv_B_145_Bild-F088809-0038%2C_Berlin%2C_East_Side_Gallery.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F088809-0038%2C_Berlin%2C_East_Side_Gallery.jpg",
+    "credit": "Bundesarchiv, B 145 Bild-F088809-0038 / Joachim F. Thurn",
+    "offered": [
+      "CC BY-SA 3.0 de"
+    ],
+    "sha256": "bbd9dc90e018e4524d85ac0def2b6c38f9f77610f793df786b502ea79f044138"
+  },
+  {
+    "id": 1674,
+    "reference": "https://en.wikipedia.org/wiki/Hahn%2FCock",
+    "download": "https://upload.wikimedia.org/wikipedia/en/c/ca/Hahn-Cock.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Hahn-Cock.jpg",
+    "credit": "卡塔琳娜·弗里奇",
+    "offered": [],
+    "sha256": "cfbdcb1c6df5a875a6aa8da395033d4b3f2e9b1927bc2d889687f04f7c7278f1",
+    "rightsStatus": "未核实开放许可"
+  },
+  {
+    "id": 1681,
+    "reference": "https://en.wikipedia.org/wiki/Well_Hung_Lover",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Bridge_over_Frogmore_Street_-_geograph.org.uk_-_200561.jpg/1280px-Bridge_over_Frogmore_Street_-_geograph.org.uk_-_200561.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bridge_over_Frogmore_Street_-_geograph.org.uk_-_200561.jpg",
+    "credit": "Linda Bailey",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "8c7051e71def8bbcc2f16a88aa2928bf1de9a1b692cd8f529c5e126254714584"
+  },
+  {
+    "id": 1682,
+    "reference": "https://en.wikipedia.org/wiki/One_Nation_Under_CCTV",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bansky_one_nation_under_cctv.jpg/1280px-Bansky_one_nation_under_cctv.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bansky_one_nation_under_cctv.jpg",
+    "credit": "ogglog",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "sha256": "a57d380e86cba8c13c77e225e8b964c115538401c7de99aa2a6e831173dbd00f"
+  },
+  {
+    "id": 1683,
+    "reference": "https://en.wikipedia.org/wiki/Slave_Labour_(mural)",
+    "download": "https://upload.wikimedia.org/wikipedia/en/5/5a/Banksy_Slave_Labour_Mural%2C_2012.jpg",
+    "photo": "https://en.wikipedia.org/wiki/File:Banksy_Slave_Labour_Mural%2C_2012.jpg",
+    "credit": "班克斯",
+    "offered": [],
+    "sha256": "932656856c516e299cc47bf1bd54d03ddb5b1145d7d54922faa50eaa99b933cc",
+    "rightsStatus": "未核实开放许可"
+  }
+]

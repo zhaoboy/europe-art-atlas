@@ -3,7 +3,8 @@ import { patrons } from './patrons.js';
 import { periods, artists } from './guide.js';
 
 export const axes={era:'时期',kind:'门类',artist:'艺术家',city:'城市'};
-const order={era:periods.map(p=>p[0]),kind:['建筑','雕塑','绘画','版画','素描','陶绘','工艺']};
+export const media=['建筑','雕塑','绘画','版画','素描','陶绘','工艺','设计','摄影','现成品','拼贴','观念艺术','装置','公共艺术','街头艺术'];
+const order={era:periods.map(p=>p[0]),kind:media};
 const collator=new Intl.Collator('zh-CN');
 export const normalize=value=>value.normalize('NFKC').toLowerCase().replace(/[·・《》]/gu,'');
 

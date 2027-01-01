@@ -1,0 +1,1071 @@
+[
+  {
+    "id": 1201,
+    "reference": "https://en.wikipedia.org/wiki/The_Scream",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg/1280px-Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg",
+    "credit": "Edvard Munch",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1589
+    ],
+    "sha256": "2fcbcc4554496812fe37c4bc9c6da2ee45da98ce9d5c21de271f7ef3b3431a34"
+  },
+  {
+    "id": 1202,
+    "reference": "https://en.wikipedia.org/wiki/The_Sleeping_Gypsy",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/La_Boh%C3%A9mienne_endormie.jpg/960px-La_Boh%C3%A9mienne_endormie.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:La_Boh%C3%A9mienne_endormie.jpg",
+    "credit": "Henri Rousseau",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      613
+    ],
+    "sha256": "2b45dd1e752042807302ba4813846c347fb16b89cc7818971aa8fc2b81616e01"
+  },
+  {
+    "id": 1203,
+    "reference": "https://en.wikipedia.org/wiki/The_Blue_Rider_(painting)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Wassily_Kandinsky%2C_1903%2C_The_Blue_Rider_%28Der_Blaue_Reiter%29%2C_oil_on_canvas%2C_52.1_x_54.6_cm%2C_Stiftung_Sammlung_E.G._B%C3%BChrle%2C_Zurich.jpg/1280px-Wassily_Kandinsky%2C_1903%2C_The_Blue_Rider_%28Der_Blaue_Reiter%29%2C_oil_on_canvas%2C_52.1_x_54.6_cm%2C_Stiftung_Sammlung_E.G._B%C3%BChrle%2C_Zurich.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky%2C_1903%2C_The_Blue_Rider_%28Der_Blaue_Reiter%29%2C_oil_on_canvas%2C_52.1_x_54.6_cm%2C_Stiftung_Sammlung_E.G._B%C3%BChrle%2C_Zurich.jpg",
+    "credit": "Wassily Kandinsky",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1229
+    ],
+    "sha256": "4a1e3566cda1b447d6f3f8c1fe00c09f54e9e27ac6c3ce0d9a9a822cd7e06ecd"
+  },
+  {
+    "id": 1204,
+    "reference": "https://en.wikipedia.org/wiki/Portrait_of_Adele_Bloch-Bauer_I",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg/1280px-Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg",
+    "credit": "Gustav Klimt",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1279
+    ],
+    "sha256": "84558c1e655882422a375dec9e41e31a4ab6b0e7b4ec8b24c7e1512133bd00da"
+  },
+  {
+    "id": 1205,
+    "reference": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg/1280px-The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+    "credit": "Gustav Klimt",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1284
+    ],
+    "sha256": "18dfd7f75d912605128bcd30bc74b260221d3d4aead87770bf5bdb84b946bd0e"
+  },
+  {
+    "id": 1206,
+    "reference": "https://en.wikipedia.org/wiki/The_Dream_(Rousseau_painting)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg/1280px-Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg",
+    "credit": "Henri Rousseau",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      871
+    ],
+    "sha256": "050b081022d9beb55ba4dcd180eaa77380e9efa469ccbc749480b4967c7eeb46"
+  },
+  {
+    "id": 1207,
+    "reference": "https://en.wikipedia.org/wiki/Gray_Tree",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Gray_Tree_1911.jpg/1280px-Gray_Tree_1911.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Gray_Tree_1911.jpg",
+    "credit": "Piet Mondrian",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      946
+    ],
+    "sha256": "691f80273fbcbb680434d141a5a5107d8c5784f56dbcff176c0fbad55af4010d"
+  },
+  {
+    "id": 1208,
+    "reference": "https://en.wikipedia.org/wiki/Windows_(Delaunay_series)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg/1280px-Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg",
+    "credit": "Robert Delaunay",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1462
+    ],
+    "sha256": "0c246f41ab495811d1ac45675df54a0e23fa591148aa9cbac952aec0e6a47328"
+  },
+  {
+    "id": 1209,
+    "reference": "https://en.wikipedia.org/wiki/The_Tower_of_Blue_Horses",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Franz_Marc_029a.jpg/1280px-Franz_Marc_029a.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Franz_Marc_029a.jpg",
+    "credit": "Franz Marc",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      2007
+    ],
+    "sha256": "6264409653a90104e0f4f5159ce741fc70db80d9797c14e1c08af8aacb543158"
+  },
+  {
+    "id": 1210,
+    "reference": "https://en.wikipedia.org/wiki/Fate_of_the_Animals",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Franz_Marc-The_fate_of_the_animals-1913.jpg/960px-Franz_Marc-The_fate_of_the_animals-1913.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Franz_Marc-The_fate_of_the_animals-1913.jpg",
+    "credit": "Franz Marc",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      700
+    ],
+    "sha256": "8745808d72784def518e85a7bbdc6a75b332375bf8fbbc5591ddf4b678301f15"
+  },
+  {
+    "id": 1211,
+    "reference": "https://en.wikipedia.org/wiki/Composition_VII",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg/1280px-Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg",
+    "credit": "Wassily Kandinsky",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      850
+    ],
+    "sha256": "6abecf8085bb3e67939ebeff79087934b5ab3bf6bde9efc82c68b2410c3cd639"
+  },
+  {
+    "id": 1212,
+    "reference": "https://en.wikipedia.org/wiki/Black_Square",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg/1280px-Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg",
+    "credit": "Kazimir Malevich",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1280
+    ],
+    "sha256": "31056261d257cd6ebad95d00d63c3662abef10d41b95ee517cb829ac894dbccb"
+  },
+  {
+    "id": 1213,
+    "reference": "https://en.wikipedia.org/wiki/Suprematist_Composition",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Suprematist_Composition_-_Kazimir_Malevich.jpg/1280px-Suprematist_Composition_-_Kazimir_Malevich.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Suprematist_Composition_-_Kazimir_Malevich.jpg",
+    "credit": "Kazimir Malevich",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1599
+    ],
+    "sha256": "cb81178aa5362a1ace82808dc67275a9645eeacf144dee8cb9e9a818a66f7bd5"
+  },
+  {
+    "id": 1214,
+    "reference": "https://en.wikipedia.org/wiki/Juan_Gris",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Juan_Gris%2C_Glass_and_Checkerboard%2C_c._1917%2C_NGA_166491.jpg/960px-Juan_Gris%2C_Glass_and_Checkerboard%2C_c._1917%2C_NGA_166491.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Juan_Gris%2C_Glass_and_Checkerboard%2C_c._1917%2C_NGA_166491.jpg",
+    "credit": "Juan Gris",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      716
+    ],
+    "sha256": "099ffa240b9f8c1a2f1b14320388f4a57da03f2a90ebede4301e96780dc62d48"
+  },
+  {
+    "id": 1215,
+    "reference": "https://en.wikipedia.org/wiki/White_on_White",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/White_on_White_%28Malevich%2C_1918%29.png/1280px-White_on_White_%28Malevich%2C_1918%29.png",
+    "photo": "https://commons.wikimedia.org/wiki/File:White_on_White_%28Malevich%2C_1918%29.png",
+    "credit": "Kazimir Malevich",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1280
+    ],
+    "sha256": "31b0bd5b6b043cb05ea26c7a55db244f74308b8dd8f00e96939a675e5b5e04ac"
+  },
+  {
+    "id": 1216,
+    "reference": "https://en.wikipedia.org/wiki/Juan_Gris",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Juan_Gris%2C_1919%2C_Arlequin_%C3%A0_la_guitare%2C_oil_on_canvas%2C_116_x_89_cm%2C_Mus%C3%A9e_National_d%27Art_Moderne.jpg/960px-Juan_Gris%2C_1919%2C_Arlequin_%C3%A0_la_guitare%2C_oil_on_canvas%2C_116_x_89_cm%2C_Mus%C3%A9e_National_d%27Art_Moderne.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Juan_Gris%2C_1919%2C_Arlequin_%C3%A0_la_guitare%2C_oil_on_canvas%2C_116_x_89_cm%2C_Mus%C3%A9e_National_d%27Art_Moderne.jpg",
+    "credit": "Juan Gris",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1240
+    ],
+    "sha256": "7c58c3b969638594a3fd32a56115ab0ddd682ec0fa0603013229040a75c348be"
+  },
+  {
+    "id": 1217,
+    "reference": "https://en.wikipedia.org/wiki/Angelus_Novus",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Paul_Klee_~_Angelus_Novus_~_1920.jpg/1280px-Paul_Klee_~_Angelus_Novus_~_1920.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Paul_Klee_~_Angelus_Novus_~_1920.jpg",
+    "credit": "Paul Klee",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1508
+    ],
+    "sha256": "3658052ec2d9496fa2827bceb48a377677b0f978a13be77bb372637104dbad75"
+  },
+  {
+    "id": 1218,
+    "reference": "https://en.wikipedia.org/wiki/Senecio_(Klee)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Paul_Klee%2C_1922%2C_Senecio%2C_oil_on_gauze%2C_40.3_%C3%97_37.4_cm%2C_Kunstmuseum_Basel.jpg/960px-Paul_Klee%2C_1922%2C_Senecio%2C_oil_on_gauze%2C_40.3_%C3%97_37.4_cm%2C_Kunstmuseum_Basel.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Paul_Klee%2C_1922%2C_Senecio%2C_oil_on_gauze%2C_40.3_%C3%97_37.4_cm%2C_Kunstmuseum_Basel.jpg",
+    "credit": "Paul Klee",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      1046
+    ],
+    "sha256": "b3e4baa621b5ae30bafc05ceb75b7051680ca48d77d1f8bc1932682fefe7adce"
+  },
+  {
+    "id": 1219,
+    "reference": "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Vassily_Kandinsky%2C_1923_-_Circles_in_a_Circle.jpg/960px-Vassily_Kandinsky%2C_1923_-_Circles_in_a_Circle.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1923_-_Circles_in_a_Circle.jpg",
+    "credit": "Wassily Kandinsky",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      960,
+      960
+    ],
+    "sha256": "5fbfa546bea6b26f7616480f7a18a33c35f04cd80eb5f9116898efc0f4d1cd81"
+  },
+  {
+    "id": 1220,
+    "reference": "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Vassily_Kandinsky%2C_1926_-_Several_Circles%2C_Gugg_0910_25.jpg/1280px-Vassily_Kandinsky%2C_1926_-_Several_Circles%2C_Gugg_0910_25.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1926_-_Several_Circles%2C_Gugg_0910_25.jpg",
+    "credit": "Wassily Kandinsky",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1303
+    ],
+    "sha256": "f709a926c3d5019e8583159cf99541bd1003319ca825bda214cb1f817a90e8c1"
+  },
+  {
+    "id": 1221,
+    "reference": "https://en.wikipedia.org/wiki/Piet_Mondrian",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg/1280px-Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg",
+    "credit": "Piet Mondrian",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1298
+    ],
+    "sha256": "4fe5bf33abe6f45a9aaf3d8d43be35801d6bc9e0b608547279f2036dfc1116f8"
+  },
+  {
+    "id": 1222,
+    "reference": "https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Victor_Horta_Hotel_Tassel.JPG/1280px-Victor_Horta_Hotel_Tassel.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Victor_Horta_Hotel_Tassel.JPG",
+    "credit": "Karl Stas",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      2022
+    ],
+    "sha256": "f99013041a46f9c546fa7a32a0c2489cbb6c7cc473b7f8c9756dfe5321579ae1"
+  },
+  {
+    "id": 1223,
+    "reference": "https://en.wikipedia.org/wiki/Secession_Building",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Secession_2016%2C_Vienna.jpg/1280px-Secession_2016%2C_Vienna.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Secession_2016%2C_Vienna.jpg",
+    "credit": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "sha256": "6ffb054cc3820a5b1831725ebd3e60b8c0c97f814d65073b6a57213ee04c3a63"
+  },
+  {
+    "id": 1224,
+    "reference": "https://en.wikipedia.org/wiki/Karlsplatz_Stadtbahn_Station",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Otto_Wagner_Pavillon_-_Karlsplatz.jpg/1280px-Otto_Wagner_Pavillon_-_Karlsplatz.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Otto_Wagner_Pavillon_-_Karlsplatz.jpg",
+    "credit": "Pudelek",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      797
+    ],
+    "sha256": "e5e3322a4c1af2bebc1fdce5e22f7926145b9be3d47cdf5e6b5b1b788c9aa8ac"
+  },
+  {
+    "id": 1225,
+    "reference": "https://en.wikipedia.org/wiki/Casa_Batll%C3%B3",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Casa_Batllo_Overview_Barcelona_Spain_cut.jpg/1280px-Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
+    "credit": "ChristianSchd",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      1577
+    ],
+    "sha256": "a2377868403ab6972aad0002f5a1b8dcb28820bea8ee4be157ff94265ccdce3e"
+  },
+  {
+    "id": 1226,
+    "reference": "https://en.wikipedia.org/wiki/Palau_de_la_M%C3%BAsica_Catalana",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Palau_-_Vitrall_platea.jpg/1280px-Palau_-_Vitrall_platea.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Palau_-_Vitrall_platea.jpg",
+    "credit": "Josep Renalias",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      642
+    ],
+    "sha256": "43ca5a001e90cefe8be3aec92706e887c890fac8deb7e17fe0312c987006403a"
+  },
+  {
+    "id": 1227,
+    "reference": "https://en.wikipedia.org/wiki/AEG_turbine_factory",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/AEG_by_Peter_Behrens.jpg/1280px-AEG_by_Peter_Behrens.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:AEG_by_Peter_Behrens.jpg",
+    "credit": "rucativava",
+    "license": "CC BY-SA 2.0",
+    "offered": [
+      "CC BY-SA 2.0"
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "5a52cbe242573dd6cf5df8244b83d5ce4cf42abd1954c2ee5eb1e5a301862f2b"
+  },
+  {
+    "id": 1228,
+    "reference": "https://en.wikipedia.org/wiki/Fagus_Factory",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Fagus_Gropius_Hauptgebaeude_200705_wiki_front.jpg/1280px-Fagus_Gropius_Hauptgebaeude_200705_wiki_front.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Fagus_Gropius_Hauptgebaeude_200705_wiki_front.jpg",
+    "credit": "Carsten Janssen",
+    "license": "CC BY-SA 2.0 de",
+    "offered": [
+      "CC BY-SA 2.0 de"
+    ],
+    "size": [
+      1280,
+      768
+    ],
+    "sha256": "612161a2c3ceb7f9661ab9595c8fac39b3a948b06a5c735f6fbc9676c0cc8ba0"
+  },
+  {
+    "id": 1229,
+    "reference": "https://en.wikipedia.org/wiki/Einstein_Tower",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Potsdam_Telegrafenberg_asv2023-09_img4.jpg/1280px-Potsdam_Telegrafenberg_asv2023-09_img4.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Potsdam_Telegrafenberg_asv2023-09_img4.jpg",
+    "credit": "A.Savin",
+    "license": "FAL",
+    "offered": [
+      "FAL"
+    ],
+    "size": [
+      1280,
+      1280
+    ],
+    "sha256": "d0182f122db03d5192723f3b0cbb7854e44d153f7249045ce81b7c173f6858ce"
+  },
+  {
+    "id": 1230,
+    "reference": "https://en.wikipedia.org/wiki/Rietveld_Schr%C3%B6der_House",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Rietveld_Schr%C3%B6derhuis_HayKranen-20.JPG/1280px-Rietveld_Schr%C3%B6derhuis_HayKranen-20.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Rietveld_Schr%C3%B6derhuis_HayKranen-20.JPG",
+    "credit": "User:Husky",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "sha256": "d939f3b2959b9e1fd2e246c5dc9695bb7a882a63a67672e9d273ccb27662eb17"
+  },
+  {
+    "id": 1231,
+    "reference": "https://bauhaus-dessau.de/en/venues/bauhaus-building/",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg/1280px-Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg",
+    "credit": "A.Savin",
+    "license": "FAL",
+    "offered": [
+      "FAL"
+    ],
+    "size": [
+      1280,
+      800
+    ],
+    "sha256": "522864a084e4695d0ea4e179e3514d1b3c40196e5af551e11d83597e2e0cd4d0"
+  },
+  {
+    "id": 1232,
+    "reference": "https://en.wikipedia.org/wiki/Barcelona_Pavilion",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg/1280px-The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg",
+    "credit": "Ashley Pomeroy at English Wikipedia",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "size": [
+      1280,
+      857
+    ],
+    "sha256": "444ea30e4dc9a35f12b88abfc09c2d036e56450254d8231865c93ede04ffd3b0"
+  },
+  {
+    "id": 1233,
+    "reference": "https://en.wikipedia.org/wiki/Villa_Tugendhat",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Vila_Tugendhat_exterior_Dvorak2.JPG/1280px-Vila_Tugendhat_exterior_Dvorak2.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Vila_Tugendhat_exterior_Dvorak2.JPG",
+    "credit": "Petr1987",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      851
+    ],
+    "sha256": "7c6129fb8f4408058e479ac3679a8f10008e4c66031ee6a13c514086e5a5cf5d"
+  },
+  {
+    "id": 1234,
+    "reference": "https://en.wikipedia.org/wiki/The_Waltz_(Claudel)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/La_Valse.jpg/1280px-La_Valse.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:La_Valse.jpg",
+    "credit": "Scott Lanphere",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 4.0",
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1906
+    ],
+    "sha256": "1c0d03fc9e6d9971f2edd26047e736416c25827e81d4fb4cd621a83a858c7aa9"
+  },
+  {
+    "id": 1235,
+    "reference": "https://en.wikipedia.org/wiki/The_Mature_Age",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/L%C3%A2ge_mur_%28Mus%C3%A9e_Rodin%29_%284921654776%29.jpg/1280px-L%C3%A2ge_mur_%28Mus%C3%A9e_Rodin%29_%284921654776%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:L%C3%A2ge_mur_%28Mus%C3%A9e_Rodin%29_%284921654776%29.jpg",
+    "credit": "Jean-Pierre Dalbéra from Paris, France",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "sha256": "a46a2da83b1a1fee71a5fe2a00c16b4ca978b9ca13c5207c4352cda08601cb96"
+  },
+  {
+    "id": 1236,
+    "reference": "https://en.wikipedia.org/wiki/Monument_to_Balzac",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/2018_Balzac_%281898%29_1.jpg/1280px-2018_Balzac_%281898%29_1.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:2018_Balzac_%281898%29_1.jpg",
+    "credit": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1934
+    ],
+    "sha256": "43837e5be63454940dc19a7ce751580029543cf1c37eee6f69397221e5a66ddb"
+  },
+  {
+    "id": 1237,
+    "reference": "https://en.wikipedia.org/wiki/The_Thinker",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/The_Thinker%2C_Rodin.jpg/1280px-The_Thinker%2C_Rodin.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Thinker%2C_Rodin.jpg",
+    "credit": "AndrewHorne",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1707
+    ],
+    "sha256": "ea383f9beedb07b7eeb928733738e1b26ccff28f9776f45edc29639e566cae5a"
+  },
+  {
+    "id": 1238,
+    "reference": "https://www.meudon.musee-rodin.fr/en/musee/collections/oeuvres/walking-man-large-model",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/The_Walking_Man_front.jpg/960px-The_Walking_Man_front.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Walking_Man_front.jpg",
+    "credit": "Mx. Granger",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      960,
+      1280
+    ],
+    "sha256": "977f80d416a54f62bd75dd5cee55fac54362b182a16c055496f9de58ef5ac9a8"
+  },
+  {
+    "id": 1239,
+    "reference": "https://www.moma.org/collection/works/81179",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/%27Unique_Forms_of_Continuity_in_Space%27%2C_1913_bronze_by_Umberto_Boccioni.jpg/1280px-%27Unique_Forms_of_Continuity_in_Space%27%2C_1913_bronze_by_Umberto_Boccioni.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:%27Unique_Forms_of_Continuity_in_Space%27%2C_1913_bronze_by_Umberto_Boccioni.jpg",
+    "credit": "Umberto Boccioni",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1595
+    ],
+    "sha256": "bf25f51c7cb2107dcaec94bcf923509969f91dcc64723510f9189aa415a9588b"
+  },
+  {
+    "id": 1240,
+    "reference": "https://en.wikipedia.org/wiki/Red_and_Blue_Chair",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Gerrit_thomas_rietveld%2C_red-blue_chair%2C_1946-56_ca.jpg/1280px-Gerrit_thomas_rietveld%2C_red-blue_chair%2C_1946-56_ca.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Gerrit_thomas_rietveld%2C_red-blue_chair%2C_1946-56_ca.jpg",
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "offered": [
+      "CC BY 3.0"
+    ],
+    "size": [
+      1280,
+      1515
+    ],
+    "sha256": "5395d27224133a7619ed7eeb8497d37b4a86050c9f39b699de51d0c17b83151c"
+  },
+  {
+    "id": 1241,
+    "reference": "https://en.wikipedia.org/wiki/Wassily_Chair",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Bauhaus_building_-_Wassily_Chairs_by_Marcel_Breuer_%281925_26%29_%283925088681%29.jpg/960px-Bauhaus_building_-_Wassily_Chairs_by_Marcel_Breuer_%281925_26%29_%283925088681%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bauhaus_building_-_Wassily_Chairs_by_Marcel_Breuer_%281925_26%29_%283925088681%29.jpg",
+    "credit": "Kai 'Oswald' Seidler from Berlin, Germany",
+    "license": "CC BY 2.0",
+    "offered": [
+      "CC BY 2.0"
+    ],
+    "size": [
+      960,
+      638
+    ],
+    "sha256": "dbd9898188a489fdda71407c112c6d3ffc76948f210c34d284fec021ddd7e991"
+  },
+  {
+    "id": 1242,
+    "reference": "https://en.wikipedia.org/wiki/Barcelona_chair",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Ngv_design%2C_ludwig_mies_van_der_rohe_%26_co%2C_barcelona_chair.JPG/1280px-Ngv_design%2C_ludwig_mies_van_der_rohe_%26_co%2C_barcelona_chair.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ngv_design%2C_ludwig_mies_van_der_rohe_%26_co%2C_barcelona_chair.JPG",
+    "credit": "sailko",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0",
+      "CC BY 2.5"
+    ],
+    "size": [
+      1280,
+      1393
+    ],
+    "sha256": "394fec66b110ddedb2e6b531e955372eb3f4150bba32187b5f8f42bcdb81c566"
+  },
+  {
+    "id": 1243,
+    "reference": "https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/M%C3%A9tro_P%C3%A8re_Lachaise_sous_la_neige_01.jpg/1280px-M%C3%A9tro_P%C3%A8re_Lachaise_sous_la_neige_01.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:M%C3%A9tro_P%C3%A8re_Lachaise_sous_la_neige_01.jpg",
+    "credit": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "offered": [
+      "GFDL",
+      "CC BY-SA 3.0"
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "sha256": "91ea4c500c93f3da5c9c912c01b525cc337317be7270e9687f2beeac654e7126"
+  },
+  {
+    "id": 1244,
+    "reference": "https://en.wikipedia.org/wiki/Divan_Japonais",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/%28Albi%29_Le_Divan_japonais_1893_lithographie_-_Toulouse-Lautrec_MTH.A3.jpg/1280px-%28Albi%29_Le_Divan_japonais_1893_lithographie_-_Toulouse-Lautrec_MTH.A3.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:%28Albi%29_Le_Divan_japonais_1893_lithographie_-_Toulouse-Lautrec_MTH.A3.jpg",
+    "credit": "Henri de Toulouse-Lautrec · Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "offered": [
+      "Public domain",
+      "PDM",
+      "CC BY-SA 4.0"
+    ],
+    "size": [
+      1280,
+      1698
+    ],
+    "sha256": "de8c562c41902fb5da1101c0c8403979b4e96e50589c31718748ac3a9528c25b"
+  },
+  {
+    "id": 1245,
+    "reference": "https://en.wikipedia.org/wiki/Gismonda",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Alphonse_Mucha_-_Poster_for_Victorien_Sardou%27s_Gismonda_starring_Sarah_Bernhardt.jpg/1280px-Alphonse_Mucha_-_Poster_for_Victorien_Sardou%27s_Gismonda_starring_Sarah_Bernhardt.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Alphonse_Mucha_-_Poster_for_Victorien_Sardou%27s_Gismonda_starring_Sarah_Bernhardt.jpg",
+    "credit": "Alphonse Mucha",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      3622
+    ],
+    "sha256": "ffeb96ee089a212c4cb8e3abe312fcfcc468a316dddd1f0f7036d6ee5b8192a0"
+  },
+  {
+    "id": 1246,
+    "reference": "https://en.wikipedia.org/wiki/Alphonse_Mucha",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Alfons_Mucha_-_1896_-_La_Dame_aux_Cam%C3%A9lias_-_Sarah_Bernhardt.jpg/1280px-Alfons_Mucha_-_1896_-_La_Dame_aux_Cam%C3%A9lias_-_Sarah_Bernhardt.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_1896_-_La_Dame_aux_Cam%C3%A9lias_-_Sarah_Bernhardt.jpg",
+    "credit": "Alphonse Mucha",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      3412
+    ],
+    "sha256": "0b20311f80e68b896e986fb251bacceefdae1a41b4e263bd4b2b6c562b81a40d"
+  },
+  {
+    "id": 1247,
+    "reference": "https://en.wikipedia.org/wiki/Alphonse_Mucha",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Alfons_Mucha_-_Medea.jpg/1280px-Alfons_Mucha_-_Medea.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_Medea.jpg",
+    "credit": "Alphonse Mucha",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      3788
+    ],
+    "sha256": "76d7a6cbde3775a253018d2ac045da81913ab4b2f08915e17393d76858d0a289"
+  },
+  {
+    "id": 1248,
+    "reference": "https://en.wikipedia.org/wiki/El_Lissitzky",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Klinom_Krasnym_Bej_Belych.JPG/1280px-Klinom_Krasnym_Bej_Belych.JPG",
+    "photo": "https://commons.wikimedia.org/wiki/File:Klinom_Krasnym_Bej_Belych.JPG",
+    "credit": "El Lissitzky",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1024
+    ],
+    "sha256": "769bb48f91c94070c4848aee8fd92553062a6c2092dfa1b600e242444a888211"
+  },
+  {
+    "id": 1249,
+    "reference": "https://www.moma.org/interactives/objectphoto/publications/771.html",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/L%C3%A1szl%C3%B3_Moholy-Nagy_Malerei_Umschlag_1925.jpg/1280px-L%C3%A1szl%C3%B3_Moholy-Nagy_Malerei_Umschlag_1925.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:L%C3%A1szl%C3%B3_Moholy-Nagy_Malerei_Umschlag_1925.jpg",
+    "credit": "László Moholy-Nagy",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1554
+    ],
+    "sha256": "dc9ff14dbf263c0a8f44ddb9af2ecb419ef60a10b2073504426d842331185905"
+  },
+  {
+    "id": 1250,
+    "reference": "https://en.wikipedia.org/wiki/K%C3%A4the_Kollwitz",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/The_March_of_the_Weavers_in_Berlin_-_K%C3%A4the_Kollwitz_-_1897.jpg/1280px-The_March_of_the_Weavers_in_Berlin_-_K%C3%A4the_Kollwitz_-_1897.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_March_of_the_Weavers_in_Berlin_-_K%C3%A4the_Kollwitz_-_1897.jpg",
+    "credit": "Käthe Kollwitz",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      918
+    ],
+    "sha256": "00f6caff392b1a8127b5bd3ff15dfa44bed85572364f10729202374a915ad32e"
+  },
+  {
+    "id": 1251,
+    "reference": "https://en.wikipedia.org/wiki/K%C3%A4the_Kollwitz",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Kollwitz_Whetting_the_scythe.jpg/1280px-Kollwitz_Whetting_the_scythe.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kollwitz_Whetting_the_scythe.jpg",
+    "credit": "Käthe Kollwitz",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1271
+    ],
+    "sha256": "f951fe6e2d437e67694a2d781c9623412a4f884a098a3ebf3ea32687b93326f0"
+  },
+  {
+    "id": 1252,
+    "reference": "https://lccn.loc.gov/2009630850",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/%22Die_M%C3%BCtter%22_-_K%C3%A4the_Kollwitz_%3B_Felsing_%28printer%29._LCCN2009630850.jpg/1280px-%22Die_M%C3%BCtter%22_-_K%C3%A4the_Kollwitz_%3B_Felsing_%28printer%29._LCCN2009630850.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:%22Die_M%C3%BCtter%22_-_K%C3%A4the_Kollwitz_%3B_Felsing_%28printer%29._LCCN2009630850.jpg",
+    "credit": "Käthe Kollwitz · Otto Felsing",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      938
+    ],
+    "sha256": "d43643e3e200325b23d7297e7312d344853cbaf22fd1974364eec047a437e6c1"
+  },
+  {
+    "id": 1253,
+    "reference": "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Moholy-Nagy",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Der_Sturm%2C_Januar_1923_-_L%C3%A1szl%C3%B3_Moholy-Nagy.jpg/1280px-Der_Sturm%2C_Januar_1923_-_L%C3%A1szl%C3%B3_Moholy-Nagy.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Der_Sturm%2C_Januar_1923_-_L%C3%A1szl%C3%B3_Moholy-Nagy.jpg",
+    "credit": "László Moholy-Nagy",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1699
+    ],
+    "sha256": "24d588c0a3068aa53e7f395d258b68aa1f53227069cd0de05922c680ab5dcdac"
+  },
+  {
+    "id": 1254,
+    "reference": "https://lccn.loc.gov/93511527",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/The_Kiss_LCCN93511527.jpg/1280px-The_Kiss_LCCN93511527.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Kiss_LCCN93511527.jpg",
+    "credit": "Constantin Brâncuși",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1716
+    ],
+    "sha256": "c18284b50c1eb9463b7d567310101d358d7ceea21dab8252a7429a9be02467db"
+  },
+  {
+    "id": 1255,
+    "reference": "https://en.wikipedia.org/wiki/Edward_Steichen",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Auguste_Rodin_by_Edward_Steichen%2C_1902.jpg/1280px-Auguste_Rodin_by_Edward_Steichen%2C_1902.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Auguste_Rodin_by_Edward_Steichen%2C_1902.jpg",
+    "credit": "Edward Steichen",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1918
+    ],
+    "sha256": "a36abad6698363a9713c3f08fd919d4dc0284595198e02e075a669319fdebbc8"
+  },
+  {
+    "id": 1256,
+    "reference": "https://en.wikipedia.org/wiki/Edward_Steichen",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Edward_Steichen_-_Rodin--Le_Penseur_-_Google_Art_Project.jpg/1280px-Edward_Steichen_-_Rodin--Le_Penseur_-_Google_Art_Project.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edward_Steichen_-_Rodin--Le_Penseur_-_Google_Art_Project.jpg",
+    "credit": "Edward Steichen",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PD-1923"
+    ],
+    "size": [
+      1280,
+      1052
+    ],
+    "sha256": "0898224d11fac09cdbc4daa1c49e1fb18d842268e70b98897e17781d5d444cef"
+  },
+  {
+    "id": 1257,
+    "reference": "https://www.metmuseum.org/art/collection/search/267775",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Steichen-rodin-balzac-1911.jpg/1280px-Steichen-rodin-balzac-1911.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Steichen-rodin-balzac-1911.jpg",
+    "credit": "Edward Steichen",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1632
+    ],
+    "sha256": "58354e865b96223722a2ac5858aee381bb8d9211270e88381628bce993ffe021"
+  },
+  {
+    "id": 1258,
+    "reference": "https://en.wikipedia.org/wiki/Edward_Steichen",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Henri_Matisse_and_La_Serpentine%2C_fall_1909%2C_Issy-les-Moulineaux%2C_photograph_by_Edward_Steichen..jpg/1280px-Henri_Matisse_and_La_Serpentine%2C_fall_1909%2C_Issy-les-Moulineaux%2C_photograph_by_Edward_Steichen..jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Henri_Matisse_and_La_Serpentine%2C_fall_1909%2C_Issy-les-Moulineaux%2C_photograph_by_Edward_Steichen..jpg",
+    "credit": "Edward Steichen",
+    "license": "Public domain",
+    "offered": [
+      "Public domain"
+    ],
+    "size": [
+      1280,
+      1627
+    ],
+    "sha256": "f7eb183868418ad09e9a17d782a75065f137ea8e419899006ac12d7931143c43"
+  },
+  {
+    "id": 1259,
+    "reference": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Atget",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Saint-Cloud_by_Eug%C3%A8ne_Atget_1924.jpeg/1280px-Saint-Cloud_by_Eug%C3%A8ne_Atget_1924.jpeg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Saint-Cloud_by_Eug%C3%A8ne_Atget_1924.jpeg",
+    "credit": "Eugène Atget",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1583
+    ],
+    "sha256": "58c52f8a9f93ab8bf08b92f61dd8ff258a6a279838b3830199e40a5b72f84ace"
+  },
+  {
+    "id": 1260,
+    "reference": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Atget",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Atget_-_Avenue_des_Gobelins.jpg/1280px-Atget_-_Avenue_des_Gobelins.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Atget_-_Avenue_des_Gobelins.jpg",
+    "credit": "Eugène Atget",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1610
+    ],
+    "sha256": "e12b564c3c0cc47caf786ffffebae16f66ed0263e8e50be857af1eebbf5d6102"
+  },
+  {
+    "id": 1261,
+    "reference": "https://www.metmuseum.org/art/collection/search/265536",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Lucia_Moholy_MET_DP103133.jpg/1280px-Lucia_Moholy_MET_DP103133.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Lucia_Moholy_MET_DP103133.jpg",
+    "credit": "László Moholy-Nagy · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "offered": [
+      "CC0",
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1790
+    ],
+    "sha256": "5bd42ed350b285aaf790ab41f8516d2d59491b244b624400464827cf4762ba92"
+  },
+  {
+    "id": 1262,
+    "reference": "https://www.metmuseum.org/art/collection/search/265279",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Lucia_MET_DP111651.jpg/1280px-Lucia_MET_DP111651.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Lucia_MET_DP111651.jpg",
+    "credit": "László Moholy-Nagy · The Metropolitan Museum of Art",
+    "license": "CC0",
+    "offered": [
+      "CC0"
+    ],
+    "size": [
+      1280,
+      1861
+    ],
+    "sha256": "628a4fe2e4fbaaa027cf71ea1c53a8f0f0c0d1f1fbce23c4410805d492ca2aac"
+  },
+  {
+    "id": 1263,
+    "reference": "https://en.wikipedia.org/wiki/The_City_Rises",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/The_City_Rises_by_Umberto_Boccioni_1910.jpg/1280px-The_City_Rises_by_Umberto_Boccioni_1910.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_City_Rises_by_Umberto_Boccioni_1910.jpg",
+    "credit": "Umberto Boccioni",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      850
+    ],
+    "sha256": "1d257398a6a396160582fce1e19115b97415f720b06eb88696576ff95aa63df9"
+  },
+  {
+    "id": 1264,
+    "reference": "https://en.wikipedia.org/wiki/Self-Portrait_as_a_Soldier",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg/1280px-Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg",
+    "credit": "Ernst Ludwig Kirchner",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1480
+    ],
+    "sha256": "2035f615a84c5e545ee23477259c91f87bb2ab0b024b065b886ca5eaab63eeaa"
+  },
+  {
+    "id": 1265,
+    "reference": "https://en.wikipedia.org/wiki/Madonna_(Munch)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Edvard_Munch_-_Madonna_-_Google_Art_Project.jpg/1280px-Edvard_Munch_-_Madonna_-_Google_Art_Project.jpg",
+    "photo": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Madonna_-_Google_Art_Project.jpg",
+    "credit": "Edvard Munch",
+    "license": "Public domain",
+    "offered": [
+      "Public domain",
+      "PDM"
+    ],
+    "size": [
+      1280,
+      1688
+    ],
+    "sha256": "7b224f056ace73ef5d5b0126da8db78497a4c8de935210123ff05d218aa27f42"
+  }
+]
